@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Annexe | 50 codes pour la France</title><meta name="description" content="Proposition citoyenne indépendante : le droit français réécrit en 50 codes lisibles."><link rel="stylesheet" href="style.css"></head>
+<body><nav class="haut"><div class="w"><b><a href="index.html">50 codes pour la France</a></b><a href="index.html">Codes</a><a href="choix.html">Choix</a><a href="positions.html">Positions</a><a href="annexe.html" class=ici>Annexe</a><a href="concordance.html">Concordance</a><a href="https://github.com/anonyme2704/50-codes-pour-la-france">GitHub</a></div></nav>
+<main class="w">
+<h1>Annexe : ce qu'une loi ordinaire ne peut pas faire</h1><p class="chapo">Ces mesures correspondent à des positions connues, mais elles supposent de modifier la Constitution, un traité ou une directive, ou reposent seulement sur la presse. Les codes ne les écrivent pas.</p>
+<h2>À faire par la Constitution, un traité ou le droit européen</h2><div id="x"></div><h2>Positions lues seulement dans la presse</h2><div id="y"></div>
+</main>
+<footer><div class="w">Contribution citoyenne indépendante, sans valeur juridique. Ni David Lisnard ni Nouvelle Énergie ne l'ont demandée ou approuvée. Textes rédigés avec une intelligence artificielle. Licence MIT.</div></footer>
+<script src="data/index.js"></script><script src="data/choix.js"></script><script src="commun.js"></script>
+<script>for(const[i,t]of[['x','annexe'],['y','presse']])$(i).innerHTML=CHOIX.filter(r=>r.type===t).map(r=>fiche(r,true)).join('')</script>
+</body></html>

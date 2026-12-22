@@ -1,0 +1,381 @@
+# Code de la recherche
+
+> Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
+
+
+## Partie législative
+
+
+### Livre I — Liberté et financement de la recherche
+
+
+**Article 1. Liberté de la recherche et indépendance scientifique**
+
+La recherche scientifique est libre et indépendante. Les chercheurs choisissent librement leurs sujets, méthodes et collaborations internationales, à l'abri de toute ingérence idéologique ou administrative. Les enseignants-chercheurs et chercheurs jouissent d'une pleine indépendance et d'une entière liberté d'expression dans l'exercice de leurs fonctions d'enseignement et de recherche, sous les réserves que leur imposent les principes de tolérance et d'objectivité.
+
+
+**Article 2. Financement par dotations et appels à projets**
+
+Les financements publics de la recherche associent des dotations pluriannuelles aux laboratoires et aux équipes et des appels à projets compétitifs, notamment ceux de l'Agence nationale de la recherche, dans la limite des crédits ouverts par les lois de finances. La loi ne plafonne pas la part des appels à projets. Un dossier de candidature compte au plus deux pages et est instruit en quarante-cinq jours au plus.
+
+
+**Article 3. Autonomie financière et comptable des laboratoires**
+
+Chaque laboratoire public ou mixte gère librement son budget, ses achats scientifiques jusqu'aux seuils européens et ses contrats de recherche privés, sans visa préalable d'une tutelle centrale, sans préjudice des contrôles exercés par l'agent comptable en application du décret n° 2012-1246 du 7 novembre 2012 et du contrôle juridictionnel de la Cour des comptes.
+
+
+**Article 4. Recrutement des chercheurs**
+
+Les établissements et organismes de recherche recrutent librement leurs chercheurs, ingénieurs et post-doctorants, français ou étrangers, après publicité de l'emploi. Le recrutement et la promotion des enseignants-chercheurs et chercheurs sont prononcés sur avis d'un comité composé majoritairement de pairs de rang au moins égal, dont au moins la moitié extérieurs à l'établissement, au vu des seuls mérites scientifiques. Les rémunérations et primes sont fixées sans plafond indiciaire national par le conseil d'administration selon des critères rendus publics, dans la limite des crédits ouverts en loi de finances et de la masse salariale votée.
+
+
+**Article 5. Accueil des chercheurs étrangers**
+
+Les chercheurs ressortissants de pays tiers titulaires d'une convention d'accueil signée avec un organisme de recherche public ou privé agréé bénéficient d'une procédure de délivrance du visa et du titre de séjour dans un délai de trente jours, conformément aux articles 9, 10 et 34 de la directive (UE) 2016/801. L'agrément, d'une durée de cinq ans, est délivré par le ministre chargé de la recherche à tout organisme justifiant d'une activité de recherche réelle ; il peut être retiré en cas de fraude ou de manquement aux obligations de la directive.
+
+
+**Article 6. Programme Horizon Europe et coopération européenne**
+
+Conformément au règlement (UE) 2021/695 établissant Horizon Europe, les organismes publics, universités et entreprises françaises participent librement aux programmes-cadres européens de recherche et d'innovation sans autorisation ministérielle préalable.
+
+
+**Article 7. Organismes publics et tutelle des laboratoires**
+
+Un laboratoire rattaché à une université autonome relève d'une tutelle administrative et comptable unique.
+
+
+**Article 8. Évaluation par les pairs**
+
+L'évaluation des laboratoires et établissements est conduite par une autorité publique indépendante, l'Autorité d'évaluation de la recherche, qui succède au Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) dans ses droits et obligations. Ses membres sont des pairs désignés pour une durée non renouvelable de six ans, dont un tiers au moins exercent à l'étranger ; ils ne peuvent recevoir d'instruction. L'évaluation, réalisée au moins tous les six ans, repose sur des revues par les pairs internationaux et sur des indicateurs d'impact et de valorisation dont la liste est publiée ; ses rapports sont publics. Les règles d'organisation de l'autorité sont fixées par la loi n° 2017-55 du 20 janvier 2017.
+
+
+**Article 9. Fondations de recherche et mécénat**
+
+Les fondations, instituts privés et chaires financés par le mécénat ou les entreprises exercent librement leurs activités de recherche fondamentale ou appliquée et bénéficient des incitations fiscales votées en loi de finances.
+
+
+**Article 10. Recherche en intelligence artificielle et biotechnologies**
+
+La recherche fondamentale et appliquée en intelligence artificielle, calcul quantique, énergie nucléaire et biotechnologies s'exerce librement dans le strict respect du droit de l'Union européenne, sans interdiction nationale isolée.
+
+
+**Article 11. Accès aux grandes infrastructures**
+
+Les grandes infrastructures publiques de recherche (calculateurs, synchrotrons, plateformes d'essais) sont ouvertes aux startups et entreprises privées selon une tarification transparente au coût marginal.
+
+
+**Article 12. Intégrité scientifique et discipline**
+
+Les chercheurs respectent les principes d'intégrité scientifique. La fabrication, la falsification ou le plagiat de données ou de résultats constituent une faute disciplinaire. Les signalements sont instruits par un référent intégrité désigné dans chaque établissement, dans le respect du contradictoire ; les sanctions sont prononcées par l'autorité investie du pouvoir disciplinaire, selon l'échelle et les garanties du statut ou du contrat de l'agent, sous le contrôle du juge compétent. La décision de sanction est publiée sous forme anonymisée, sans préjudice des articles 45 et 52 du Code pénal minimal.
+
+
+**Article 13. Mobilité entre recherche publique et entreprises**
+
+Tout chercheur public peut librement effectuer des missions de conseil, diriger une équipe de recherche en entreprise ou suspendre temporairement ses fonctions publiques sur simple déclaration de transparence.
+
+
+### Livre II — Valorisation et partenariats de recherche
+
+
+**Article 14. Valorisation des brevets**
+
+Le monopole des sociétés d'accélération du transfert de technologies (SATT) est abrogé. Chaque université, laboratoire ou chercheur choisit librement son mode de dépôt de brevet, de licence ou de cession industrielle.
+
+
+**Article 15. Intéressement des chercheurs-inventeurs aux redevances**
+
+Sous réserve de l'article 19 du Code de la propriété intellectuelle minimal, l'agent public auteur d'une invention de service brevetée et exploitée perçoit chaque année cinquante pour cent des revenus nets de licence ou de cession revenant à son établissement, dans la limite du traitement brut annuel correspondant au deuxième chevron du groupe hors échelle D, puis vingt-cinq pour cent au-delà. Ces revenus s'entendent après déduction des frais directs de protection et de valorisation et de la part due aux copropriétaires et cofinanceurs, et selon la contribution de chaque inventeur. Le présent article s'applique aux revenus perçus après l'entrée en vigueur du présent code.
+
+
+**Article 16. Création d'entreprises par les chercheurs**
+
+Tout chercheur ou enseignant-chercheur peut librement fonder une entreprise valorisant ses travaux, y détenir une participation majoritaire au capital et en assurer la direction, sur simple déclaration de prévention des conflits d'intérêts.
+
+
+**Article 17. Contrats de recherche partenariale**
+
+Lorsqu'une entreprise finance un projet de recherche en laboratoire public, la répartition de la propriété intellectuelle et des licences d'exploitation est librement négociée par contrat, sans clause type imposée par l'administration.
+
+
+**Article 18. Licence au profit de l'inventeur**
+
+Si l'établissement propriétaire n'a ni déposé de demande de brevet, ni engagé de démarche de valorisation, ni conclu de licence dans les douze mois suivant la déclaration de l'invention, l'inventeur peut obtenir de droit une licence exclusive d'exploitation. Cette licence est consentie en contrepartie d'une redevance sur le chiffre d'affaires réalisé, fixée par référence aux conditions du marché ou, à défaut d'accord, par le tribunal judiciaire ; elle est résiliée de plein droit en cas d'absence d'exploitation pendant trois ans et ne peut porter atteinte aux droits des copropriétaires et cofinanceurs ni aux obligations résultant de l'article 22.
+
+
+**Article 19. Rescrit sur le crédit d'impôt recherche**
+
+L'éligibilité d'un projet aux dispositifs fiscaux de soutien à la recherche fait l'objet, sur demande, d'une prise de position formelle dans un délai de trente jours. Le silence gardé vaut accord sur l'éligibilité du projet décrit, dans les conditions de l'article 48 du Code général des impôts minimal. L'accord ne vaut pas sur le montant des dépenses, et il est inopposable en cas de présentation inexacte ou incomplète de la situation par le contribuable.
+
+
+**Article 20. Recherche privée et expérimentations encadrées**
+
+Les entreprises et laboratoires peuvent conduire des expérimentations technologiques encadrées en bac à sable réglementaire sur simple déclaration électronique avec garanties de sécurité.
+
+
+**Article 21. Conventions industrielles de formation par la recherche**
+
+Les conventions industrielles de formation par la recherche (CIFRE) sont conclues librement entre l'entreprise, le doctorant et le laboratoire sur simple enregistrement électronique.
+
+
+**Article 22. Protection des savoirs et technologies sensibles**
+
+Les travaux de recherche portant sur la défense nationale ou les technologies duales critiques font l'objet de mesures proportionnées de protection du secret et de la sécurité nationale. Les unités détenant des savoirs ou technologies sensibles peuvent être qualifiées de zones à régime restrictif dont l'accès est subordonné à une autorisation ; le fait de s'y introduire sans autorisation est puni de six mois d'emprisonnement et de 7 500 euros d'amende ; les travaux couverts par le secret de la défense nationale relèvent de l'article 58 du Code pénal minimal, et les exportations de biens et technologies à double usage sont régies par le règlement (UE) 2021/821. La recherche scientifique marine dans les eaux sous souveraineté ou juridiction française reste soumise à autorisation ; demeurent en vigueur les articles L. 251-1 à L. 251-3 du code de la recherche antérieur.
+
+
+**Article 23. Logiciels libres issus de la recherche**
+
+Les chercheurs peuvent librement diffuser sous licence libre (open source) les logiciels et algorithmes issus de leurs recherches publiques.
+
+
+**Article 24. Publication des aides à la recherche**
+
+Toute subvention publique de recherche supérieure à 5 000 euros est publiée en open data sous quinze jours.
+
+
+### Livre III — Science ouverte, données de recherche et éthique
+
+
+**Article 25. Accès ouvert aux publications**
+
+Les articles scientifiques issus de recherches financées majoritairement sur fonds publics sont librement accessibles en accès ouvert dès leur publication, conformément aux principes de science ouverte du règlement (UE) 2021/695.
+
+
+**Article 26. Réutilisation des données de recherche**
+
+Conformément au règlement (UE) 2022/868 sur la gouvernance européenne des données, la réutilisation sécurisée des données protégées détenues par les organismes publics et l'altruisme des données à des fins de recherche scientifique s'exercent librement sans surcouche administrative nationale.
+
+
+**Article 27. Animaux utilisés à des fins scientifiques**
+
+L'utilisation d'animaux à des fins scientifiques respecte les principes de remplacement, de réduction et de raffinement de la directive 2010/63/UE. Le ministre chargé de la recherche est l'autorité compétente au sens de l'article 59 de la directive ; les projets sont évalués par des comités d'éthique en expérimentation animale, et chaque éleveur, fournisseur ou utilisateur dispose d'une structure chargée du bien-être des animaux. L'autorisation de projet est délivrée dans un délai de quarante jours ouvrables à compter de la réception du dossier complet, prolongeable une fois de quinze jours ouvrables par décision motivée, conformément à l'article 41 de la directive. Les établissements font l'objet d'inspections régulières selon l'article 34 de la directive, et le ministre peut, après mise en demeure, suspendre ou retirer l'autorisation ou l'agrément. Le fait de pratiquer une expérience sur un animal sans autorisation de projet, ou en méconnaissance délibérée de celle-ci, est puni, comme les actes de cruauté, de trois ans d'emprisonnement et de 45 000 euros d'amende. Aucune exigence nationale n'excède celles de la directive, sous réserve du maintien des mesures plus protectrices en vigueur au 9 novembre 2010 permis par l'article 2 de la directive.
+
+
+**Article 28. Fouille de textes et de données**
+
+Les organismes de recherche et institutions du patrimoine culturel peuvent réaliser, à des fins de recherche scientifique, des fouilles de textes et de données sur les œuvres et bases de données auxquelles ils ont un accès licite ; toute stipulation contraire est réputée non écrite. Les copies sont stockées avec un niveau de sécurité approprié, conformément à l'article 3 de la directive (UE) 2019/790. Les fouilles réalisées à d'autres fins sont autorisées sauf opposition exprimée par le titulaire de droits de manière appropriée, conformément à l'article 4 de la directive (UE) 2019/790.
+
+
+**Article 29. Recherches impliquant la personne humaine**
+
+Les essais cliniques et recherches biomédicales sur la personne humaine sont régis directement par le règlement (UE) 536/2014 et le Code de la santé publique minimal, sans double guichet administratif.
+
+
+**Article 30. Coopération éthique européenne et essais cliniques**
+
+Les essais cliniques sont évalués selon la procédure coordonnée et le système d'information prévus par le règlement (UE) n° 536/2014. Pour les recherches non couvertes par un acte de l'Union, l'avis favorable d'un comité d'éthique d'un autre État membre est pris en compte par le comité français, qui statue en procédure simplifiée dans un délai de vingt jours.
+
+
+**Article 31. Interopérabilité des données de recherche (principes FAIR)**
+
+Les jeux de données issus de recherches publiques sont publiés en format ouvert et réutilisable, sous réserve du secret des affaires, de la propriété intellectuelle et de la vie privée, et dans le respect du règlement (UE) 2016/679 et de la loi n° 78-17 du 6 janvier 1978.
+
+
+**Article 32. Semences, techniques génomiques et climat**
+
+Les travaux expérimentaux sur les nouvelles techniques génomiques, l'adaptation agricole et la décarbonation industrielle s'exercent librement dans le strict cadre des autorisations européennes.
+
+
+**Article 33. Suppression d'instances consultatives**
+
+Le Conseil stratégique de la recherche, les alliances nationales thématiques redondantes et les commissions administratives consultatives institués par le code antérieur sont supprimés. Lorsqu'un avis d'un organisme supprimé est requis par un autre texte, il est réputé ne plus être exigé, sauf s'il est imposé par le droit de l'Union, auquel cas le ministre chargé de la recherche est compétent.
+
+
+**Article 34. Rapports au Parlement**
+
+Les obligations légales de remise de rapports périodiques au Parlement figurant dans le code antérieur sont abrogées et remplacées par un tableau de bord public open data.
+
+
+**Article 35. Démarches en ligne**
+
+Toutes les démarches administratives de recherche s'effectuent sur un portail numérique unique appliquant la règle Dites-le nous une fois.
+
+
+### Livre IV — Dispositions financières, transitoires et finales
+
+
+**Article 36. Vote annuel des crédits de recherche en loi de finances**
+
+Les dotations publiques de recherche sont votées chaque année en loi de finances sur une trajectoire pluriannuelle lisible, sans taxes parafiscales affectées hors budget, dans la limite des crédits ouverts par les lois de finances.
+
+
+**Article 37. Droits des chercheurs statutaires**
+
+Les chercheurs et ingénieurs déjà titularisés conservent intégralement leur statut et leurs droits acquis, avec faculté volontaire d'opter pour les nouveaux contrats de chaire revalorisés.
+
+
+**Article 38. Continuité des contrats de recherche et bourses en cours**
+
+Les contrats de recherche, bourses doctorales, brevets et licences conclus avant l'entrée en vigueur du présent code demeurent pleinement exécutoires.
+
+
+**Article 39. Transposition du droit de l'Union**
+
+Aucun acte réglementaire ne peut instaurer de procédure d'autorisation ou de restriction de la recherche excédant les exigences du droit de l'Union européenne, à l'exception des mesures nécessaires à sa transposition ou à sa mise en œuvre effective, notamment la désignation des autorités compétentes, les contrôles et les sanctions. Une mesure allant au-delà, justifiée par la protection de la santé, de l'ordre public ou de la sécurité nationale, ne peut être adoptée que par une loi votée par le Parlement, sur justification écrite et après avis du Conseil national d'évaluation des normes.
+
+
+**Article 40. Recours en matière scientifique**
+
+Les refus d'autorisation de recherche et les décisions relatives à la valorisation des inventions des personnes publiques sont motivés et peuvent être contestés devant le juge compétent. Le juge des référés peut les suspendre dans les conditions de droit commun.
+
+
+**Article 41. Manquements formels**
+
+Le défaut, le retard ou l'inexactitude non intentionnelle d'une déclaration prévue aux articles 13, 16, 20, 21 et 24 donne lieu à une mise en demeure de régulariser dans un délai d'un mois. Le défaut de régularisation peut être sanctionné par une amende administrative d'un montant maximal de 15 000 euros, prononcée, après procédure contradictoire, par l'autorité administrative ou l'établissement public auprès duquel la déclaration devait être faite, et susceptible de recours de plein contentieux. Demeurent applicables les sanctions pénales prévues par le code pénal, le code de la santé publique et le code rural et de la pêche maritime pour les atteintes à la sécurité des personnes, la santé publique ou le bien-être animal.
+
+
+**Article 42. Évaluation triennale**
+
+Tous les trois ans, un bilan public open data mesure le nombre de brevets exploités, les créations de startups deep-tech, le solde migratoire des chercheurs et la part du temps chercheur consacrée à l'administration.
+
+
+**Article 43. Cohérence inter-codes**
+
+Les règles relatives aux diplômes, aux inventions et aux recherches impliquant la personne humaine demeurent régies respectivement par le Code de l'éducation minimal, le Code de la propriété intellectuelle minimal et le Code de la santé publique minimal et, jusqu'à leur entrée en vigueur, par les codes qu'ils remplacent.
+
+
+**Article 44. Abrogation du code antérieur**
+
+Sous réserve des articles 22 et 46, les articles du Code de la recherche antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
+
+
+**Article 45. Entrée en vigueur**
+
+Le présent code entre en vigueur six mois après sa promulgation.
+
+
+**Article 46. Coordination et dispositions transitoires**
+
+I. Les références au code de la recherche figurant dans d'autres textes sont réputées faites aux dispositions correspondantes du présent code ; une table de concordance est publiée au Journal officiel avant l'entrée en vigueur. II. Les dispositions réglementaires prises pour l'application du code antérieur demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur. III. Les établissements publics à caractère scientifique et technologique conservent leur statut, et les dispositions législatives instituant le Commissariat à l'énergie atomique et aux énergies alternatives, le Centre national d'études spatiales et l'Agence nationale de la recherche demeurent en vigueur ; leurs statuts particuliers sont mis en conformité avec l'article 7 par décret en Conseil d'État au plus tard deux ans après l'entrée en vigueur du présent code ; les procédures disciplinaires, d'évaluation et d'autorisation en cours sont poursuivies selon les règles antérieures.
+
+
+## Partie réglementaire
+
+
+### Livre I — Dispositions générales et principes
+
+
+**Article R. 1. Encadrement des textes d'application**
+
+1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire ou par un acte contraignant de l'Union européenne. Conformément à l'article 39 de la partie législative, ils ne peuvent instaurer aucune procédure d'autorisation ou de restriction de la recherche excédant les exigences du droit de l'Union, sous les réserves prévues par cet article.
+
+2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
+
+3. Conformément au II de l'article 46 de la partie législative, les arrêtés, instructions et circulaires pris pour l'application du code antérieur demeurent en vigueur, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur du présent code, sauf s'ils ont été repris dans le répertoire numérique unique avant cette date.
+
+
+**Article R. 2. Démarches en ligne**
+
+Les démarches prévues par le présent code sont déposées sur le portail numérique unique désigné par arrêté du ministre chargé de la recherche. Le téléservice délivre un accusé de réception électronique horodaté dans un délai de deux jours ouvrés. Les pièces justificatives sont transmises sous forme électronique, sans copie papier. Une information ou une pièce déjà transmise n'est pas redemandée ; les données déjà versées sont préremplies par le téléservice. Sauf délai différent prévu par la partie législative ou par la présente partie, l'administration statue dans un délai de trente jours à compter de la réception du dossier complet.
+
+
+**Article R. 3. Modalités d'enregistrement au répertoire numérique des actes**
+
+Le répertoire numérique unique est tenu par le secrétariat général du ministère chargé de la recherche. Chaque acte y est enregistré dans un délai de quinze jours suivant sa publication, avec mention de sa date, de son objet, de sa base légale et de sa date d'expiration. Le format d'enregistrement et le schéma de métadonnées sont fixés par arrêté. Le répertoire est accessible en open data sur le portail numérique unique. Les modalités de consolidation et de mise à jour sont précisées par arrêté.
+
+
+### Livre II — Financement et autonomie des laboratoires
+
+
+**Article R. 4. Modalités d'attribution et de gestion des dotations pluriannuelles**
+
+Les dotations pluriannuelles sont attribuées aux laboratoires et équipes sur critères d'excellence scientifique mesurée, dans la limite des crédits ouverts en loi de finances, et notifiées par arrêté du ministre chargé de la recherche pour une durée minimale de trois ans. Le dossier comprend le projet scientifique, le budget prévisionnel et la liste des équipes, déposés sur le portail numérique unique. Les appels à projets, notamment ceux de l'Agence nationale de la recherche, ne sont soumis à aucun plafond légal ; le dossier de candidature à un appel à projets n'excède pas deux pages et est instruit en quarante-cinq jours au plus. Les seuils jusqu'auxquels un laboratoire gère librement ses achats scientifiques sont ceux de l'article 4 de la directive 2014/24/UE, tels que révisés par les règlements délégués de la Commission.
+
+
+**Article R. 5. Modalités de la demande de rescrit fiscal recherche**
+
+La demande de prise de position formelle sur l'éligibilité d'un projet aux dispositifs fiscaux de soutien à la recherche est adressée par voie électronique, par le guichet numérique unique, à la direction générale des finances publiques. Elle comprend la description du projet, le budget prévisionnel et le plan de financement. L'administration se prononce dans un délai de trente jours à compter de la réception de la demande complète ; son silence vaut accord sur l'éligibilité du projet décrit, dans les conditions et limites de l'article 19 de la partie législative. La réponse est notifiée par voie électronique.
+
+
+**Article R. 6. Tutelle unique des laboratoires rattachés à une université**
+
+Un laboratoire rattaché à une université autonome relève de la tutelle administrative et comptable de cette seule université. Sa gestion budgétaire et comptable est assurée par l'université et par son agent comptable. Les organismes nationaux de recherche qui contribuent à ses moyens le font par une convention conclue avec l'université, qui ne peut instituer ni visa préalable ni seconde tutelle. Les conventions de tutelle multiple en cours sont mises en conformité avec le présent article dans un délai de deux ans à compter de l'entrée en vigueur de la présente partie.
+
+
+### Livre III — Carrières, mobilité et évaluation
+
+
+**Article R. 7. Modalités de recrutement et de convention d'accueil des chercheurs étrangers**
+
+L'offre d'emploi est publiée sur le portail numérique unique pendant au moins quinze jours. La convention d'accueil prévue à l'article 5 est enregistrée par voie électronique selon le formulaire fixé par arrêté conjoint des ministres chargés de la recherche et de l'immigration. Le dossier de demande de visa et de titre de séjour comprend la convention d'accueil, le justificatif de ressources et l'attestation d'hébergement. L'autorité compétente instruit la demande dans un délai de trente jours à compter du dépôt du dossier complet, conformément à la directive (UE) 2016/801.
+
+
+**Article R. 8. Déclaration de transparence en cas de mobilité**
+
+La déclaration de transparence prévue à l'article 13 de la partie législative est adressée par voie électronique à l'établissement. Elle mentionne l'objet de la mission ou de l'activité, sa durée et l'absence de conflit d'intérêts. La mission, la direction d'équipe ou la suspension temporaire des fonctions prend effet à la date indiquée dans la déclaration. L'établissement peut formuler des observations dans un délai de quinze jours ; ces observations ne font pas obstacle à l'exercice de la faculté prévue à l'article 13.
+
+
+**Article R. 9. Modalités de l'évaluation par les pairs internationaux**
+
+L'Autorité d'évaluation de la recherche conduit les évaluations selon un cahier des charges qu'elle adopte et publie. Elle désigne les évaluateurs parmi les pairs internationaux selon une procédure qu'elle fixe et rend publique. Le dossier d'évaluation comprend le rapport d'activité, les indicateurs et les publications, déposés sur le portail numérique unique. L'évaluation est rendue dans un délai de six mois à compter de la saisine ; ses rapports sont publiés en données ouvertes. Le bilan triennal prévu à l'article 42 porte sur les indicateurs que cet article énumère.
+
+
+**Article R. 10. Modalités de signalement et d'instruction en matière d'intégrité scientifique**
+
+Chaque établissement désigne un référent intégrité scientifique et communique ses coordonnées au ministère chargé de la recherche. Le signalement est adressé par voie électronique au référent selon le formulaire fixé par arrêté. Le référent instruit le signalement dans un délai de deux mois, entend l'auteur des faits et le signalant, et peut proposer une médiation. La procédure est contradictoire et confidentielle. Lorsque les faits le justifient, le référent saisit l'autorité investie du pouvoir disciplinaire dans un délai de six mois à compter de la saisine. Les modalités de conservation des pièces sont fixées par arrêté.
+
+
+### Livre IV — Valorisation, innovation et propriété intellectuelle
+
+
+**Article R. 11. Modalités de déclaration d'invention et de partage des revenus de valorisation**
+
+La déclaration d'invention est adressée par voie électronique à l'établissement selon le formulaire fixé par arrêté. L'établissement notifie sa décision de valorisation dans un délai de douze mois à compter de la déclaration. La part des revenus nets de licence ou de cession revenant à l'agent auteur est fixée conformément à l'article 15. La demande de licence exclusive est déposée sur le portail numérique unique. Les modalités de dépôt et de notification sont fixées par arrêté.
+
+
+**Article R. 12. Modalités de déclaration de création d'entreprise et d'enregistrement des contrats**
+
+La déclaration de prévention des conflits d'intérêts prévue à l'article 16 de la partie législative est adressée par voie électronique à l'établissement dans un délai de quinze jours suivant la création de l'entreprise. Les conventions industrielles de formation par la recherche sont enregistrées par voie électronique sur le portail numérique unique. Les contrats de recherche partenariale mentionnés à l'article 17 ne sont soumis à aucune formalité d'enregistrement. La déclaration électronique préalable à une expérimentation en bac à sable réglementaire précise son périmètre, sa durée et les garanties de sécurité.
+
+
+**Article R. 13. Publication des aides à la recherche**
+
+Toute subvention publique de recherche supérieure à 5 000 euros est publiée en données ouvertes dans un délai de quinze jours à compter de sa notification, sur le portail numérique unique, dans un format ouvert et réutilisable. La publication mentionne le bénéficiaire, le montant, l'objet et la durée du financement. Le schéma de données est fixé par arrêté. Le manquement donne lieu à la mise en demeure et, le cas échéant, à l'amende administrative prévues à l'article 41, selon la procédure de l'article R. 18.
+
+
+### Livre V — Recherche, éthique et données
+
+
+**Article R. 14. Modalités de dépôt en accès ouvert et de fouille de textes et de données**
+
+Les articles scientifiques mentionnés à l'article 25 de la partie législative sont rendus librement accessibles dès leur publication, notamment par dépôt dans une archive ouverte nationale, dans un format ouvert et réutilisable. Les fouilles de textes et de données mentionnées à l'article 28 ne sont soumises à aucune déclaration ni autorisation ; les copies sont stockées avec un niveau de sécurité approprié. Les jeux de données sont publiés selon les principes FAIR, dans un format ouvert et réutilisable, sur le portail numérique unique, sous les réserves prévues à l'article 31. Les modalités techniques de dépôt et de citation sont fixées par arrêté.
+
+
+**Article R. 15. Modalités d'instruction des demandes de réutilisation des données de recherche**
+
+La demande de réutilisation de données protégées est adressée par voie électronique à l'organisme détenteur. Elle indique l'objet de la réutilisation et sa durée. L'organisme statue dans un délai de deux mois à compter de la réception de la demande complète. Les données sont mises à disposition du seul demandeur dans un environnement de traitement sécurisé, dans les conditions de l'article 5 du règlement (UE) 2022/868, sous réserve du secret des affaires, de la propriété intellectuelle et de la protection de la vie privée. Le traitement des données à caractère personnel respecte le règlement (UE) 2016/679 et la loi n° 78-17 du 6 janvier 1978.
+
+
+**Article R. 16. Modalités d'évaluation des projets impliquant des animaux ou la personne humaine**
+
+La demande d'autorisation de projet impliquant des animaux est déposée par voie électronique auprès du ministre chargé de la recherche, autorité compétente au sens de l'article 59 de la directive 2010/63/UE. Elle comprend les éléments mentionnés à l'annexe VI de cette directive. Le projet est évalué par un comité d'éthique en expérimentation animale. L'autorisation est délivrée dans un délai de quarante jours ouvrables à compter de la réception du dossier complet, prolongeable une fois de quinze jours ouvrables par décision motivée. Les essais cliniques sont déposés par le système d'information prévu par le règlement (UE) n° 536/2014 et évalués selon la procédure coordonnée qu'il prévoit.
+
+
+**Article R. 17. Modalités d'accès aux grandes infrastructures de recherche**
+
+La demande d'accès aux grandes infrastructures publiques de recherche est adressée par voie électronique à l'exploitant selon le formulaire fixé par arrêté. Le dossier comprend la description du projet, la durée d'accès et le volume de ressources demandé. La tarification au coût marginal et les modalités de facturation sont fixées par arrêté. La demande est instruite dans un délai de trente jours à compter de la réception du dossier complet. Les modalités de programmation des accès et de publication des créneaux sont fixées par arrêté.
+
+
+### Livre VI — Contentieux et sanctions
+
+
+**Article R. 18. Modalités de mise en demeure et de sanction administrative**
+
+La mise en demeure prévue à l'article 41 de la partie législative est adressée par voie électronique à l'auteur du manquement par l'autorité auprès de laquelle la déclaration devait être faite. Elle mentionne les faits reprochés et fixe un délai d'un mois pour régulariser. À défaut de régularisation, cette autorité informe l'intéressé de la sanction envisagée et l'invite à présenter ses observations écrites ou orales dans un délai de quinze jours ; il peut se faire assister d'un conseil. L'amende est prononcée par décision motivée, dans la limite prévue à l'article 41, en fonction de la gravité du manquement ; la décision mentionne la voie du recours de plein contentieux. L'amende est recouvrée comme les créances étrangères à l'impôt et au domaine de la personne publique dont relève l'autorité qui l'a prononcée.
+
+
+**Article R. 19. Modalités de qualification des unités et de protection du secret**
+
+La demande de qualification d'une unité détenant des savoirs ou technologies sensibles est adressée par voie électronique au ministre chargé de la recherche selon le formulaire fixé par arrêté. Le dossier comprend la description des travaux, l'identification des personnels habilités et les mesures de protection envisagées. La qualification est prononcée par arrêté après avis de l'organisme compétent, dans un délai de deux mois à compter de la réception du dossier complet. La diffusion sous licence libre des logiciels et algorithmes ne requiert aucune formalité au titre du présent code.
+
+
+### Livre VII — Dispositions abrogatoires et transitoires
+
+
+**Article R. 20. Abrogation des dispositions réglementaires antérieures**
+
+Sont abrogées les dispositions réglementaires antérieures du code de la recherche, sous réserve de celles que l'article 46 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article : les dispositions non contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après son entrée en vigueur ; celles relatives au statut des établissements publics à caractère scientifique et technologique et aux procédures disciplinaires, d'évaluation et d'autorisation en cours, dans les conditions du III de cet article. Demeurent également en vigueur les dispositions réglementaires prises pour l'application des articles L. 251-1 à L. 251-3 du code antérieur, relatifs à la recherche marine, que l'article 22 maintient. Une table de concordance est publiée au Journal officiel avant l'entrée en vigueur.
+
+
+**Article R. 21. Entrée en vigueur et continuité des contrats en cours**
+
+La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit six mois après sa promulgation. Les contrats de recherche, bourses doctorales, brevets et licences conclus avant cette date demeurent pleinement exécutoires. Les chercheurs et ingénieurs déjà titularisés conservent intégralement leur statut et leurs droits acquis, avec faculté volontaire d'opter pour les nouveaux contrats de chaire revalorisés.

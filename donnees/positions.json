@@ -1,0 +1,716 @@
+[
+ {
+  "id": "A1",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Réécrire le droit domaine par domaine : une règle est-elle nécessaire, protège-t-elle la liberté ou l'ordre public ? Si oui, la réécrire en français clair ; sinon la supprimer. « Tout ce qui n'est pas interdit est permis. » Principes généraux clairs, règles simples. (Une page de programme parle aussi de « codes simplifiés » d'abord à droit constant.)"
+ },
+ {
+  "id": "A2",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Une norme créée, deux supprimées, de rang équivalent. Évaluation préalable contraignante, avec effet sur la croissance ; compensation si l'effet est négatif."
+ },
+ {
+  "id": "A3",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Surtransposition interdite, sauf justification écrite, avis du Conseil national d'évaluation des normes et vote du Parlement."
+ },
+ {
+  "id": "A4",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Silence vaut accord presque partout, fin des 1 600 exceptions ; quinze jours pour réclamer les pièces manquantes, après quoi le dossier est réputé complet ; conversion d'unités ou défaut de format : dix jours de correction sans suspendre le délai."
+ },
+ {
+  "id": "A5",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "« Dites-le nous une fois » opposable ; dossier numérique unique ; un signalement (décès, adresse, mariage) met à jour tous les fichiers en 48 h ; aucun renouvellement pour un handicap définitif ; pas de présence physique imposée aux personnes lourdement handicapées."
+ },
+ {
+  "id": "A6",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "« Rescrit de cohérence » : usager face à deux règles contradictoires, le préfet arbitre en trois mois, silence favorable à l'usager sauf sécurité des personnes."
+ },
+ {
+  "id": "A7",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Droit à l'erreur opposable : aucune pénalité au premier manquement de bonne foi ; charge de la preuve de la fraude à l'administration ; pas d'huissier sous 500 € sans mise en demeure restée trente jours sans réponse."
+ },
+ {
+  "id": "A8",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Indemnisation automatique des erreurs de l'administration, instruite en trois mois par le médiateur ; intérêts moratoires automatiques sur les remboursements tardifs de l'État ; droit de suspendre une saisie en prouvant le paiement."
+ },
+ {
+  "id": "A9",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Versement automatique des prestations vérifiables, sans demande annuelle."
+ },
+ {
+  "id": "A10",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Médiateur de la simplification pouvant valider un dossier bloqué depuis plus de cinq ans."
+ },
+ {
+  "id": "A11",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Droit de contester une norme, une procédure ou un formulaire inutile devant une autorité rattachée au Premier ministre ; l'administration doit en prouver la nécessité."
+ },
+ {
+  "id": "A12",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Préfet interlocuteur unique : contrôle a posteriori au lieu d'autorisations préalables. Suppression de la moitié des 1 200 agences, dont ARS, DREAL, MRAe, DREETS."
+ },
+ {
+  "id": "A13",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Principe de responsabilité au lieu du principe de précaution (exige une révision constitutionnelle)."
+ },
+ {
+  "id": "A14",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Titre d'identité valide = preuve de nationalité dans toutes les démarches."
+ },
+ {
+  "id": "B1",
+  "theme": "Fonction publique et État",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Contrat systématique hors régalien ; directeurs d'administration centrale sur contrats d'objectifs, révocables ; DRH de l'État ; suppression de l'INSP."
+ },
+ {
+  "id": "B2",
+  "theme": "Fonction publique et État",
+  "source": "O/P",
+  "livre_noir": false,
+  "texte": "450 000 postes administratifs en moins, départs non remplacés."
+ },
+ {
+  "id": "B3",
+  "theme": "Fonction publique et État",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Règle d'or sur le fonctionnement ; dépense sous 50 % du PIB."
+ },
+ {
+  "id": "B4",
+  "theme": "Fonction publique et État",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Externaliser quand il y a concurrence."
+ },
+ {
+  "id": "C1",
+  "theme": "Collectivités, logement, urbanisme",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "État / 40 à 50 provinces (fusion régions-départements) / communes, par référendum : constitutionnel. Vrai pouvoir réglementaire local, compétences exclusives, autonomie fiscale."
+ },
+ {
+  "id": "C2",
+  "theme": "Collectivités, logement, urbanisme",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "SRU : supprimer l'article 55 / la loi (Livre noir : à défaut quotas négociés par contrat EPCI-État). Fin de la reprise préfectorale du droit de préemption. ZAN supprimé (Livre noir : objectif décentralisé aux EPCI)."
+ },
+ {
+  "id": "C3",
+  "theme": "Collectivités, logement, urbanisme",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Interdiction de louer les passoires thermiques supprimée, remplacée par un bonus-malus ; DPE sans énergie primaire."
+ },
+ {
+  "id": "C4",
+  "theme": "Collectivités, logement, urbanisme",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Architectes des bâtiments de France : avis simple hors façade principale, toiture visible et éléments classés ; deux mois, silence favorable ; pas d'opposition à l'isolation adaptée au bâti ancien."
+ },
+ {
+  "id": "C5",
+  "theme": "Collectivités, logement, urbanisme",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Architecte obligatoire au-delà de 250 m² pour une maison individuelle ; modification mineure du projet déclarée, réputée conforme sauf opposition en trente jours ; bornage limité ; contentieux d'urbanisme plafonné à deux ans."
+ },
+ {
+  "id": "C6",
+  "theme": "Collectivités, logement, urbanisme",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Loi Littoral : densification en tissu urbain exclue de l'extension d'urbanisation ; rescrit littoral en trois mois. PPRI : études contradictoires, risque fort / modéré distincts, révision tous les dix ans."
+ },
+ {
+  "id": "C7",
+  "theme": "Collectivités, logement, urbanisme",
+  "source": "P",
+  "livre_noir": false,
+  "texte": "Squatteurs : expulsion immédiate."
+ },
+ {
+  "id": "C8",
+  "theme": "Collectivités, logement, urbanisme",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Retrait du logement social et des aides aux délinquants ; pouvoir d'exclusion des maires."
+ },
+ {
+  "id": "C9",
+  "theme": "Collectivités, logement, urbanisme",
+  "source": "",
+  "livre_noir": false,
+  "texte": "Encadrement des loyers : position inconnue."
+ },
+ {
+  "id": "C10",
+  "theme": "Collectivités, logement, urbanisme",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Taxe sur les logements vacants : exonération pendant les travaux."
+ },
+ {
+  "id": "D1",
+  "theme": "Fiscalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Suppression des droits de succession en ligne directe, des droits de mutation et de l'IFI ; transmission d'entreprise exonérée (IFI remplacé par une fiscalité foncière sur valeurs actualisées, Livre noir)."
+ },
+ {
+  "id": "D2",
+  "theme": "Fiscalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Déplafonnement du quotient familial. Barème de l'impôt sur le revenu : position inconnue (à vérifier : moins de tranches ; prélèvement unique de 25 % sur les revenus du capital)."
+ },
+ {
+  "id": "D3",
+  "theme": "Fiscalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Suppression de la C3S et, le cas échéant, de la CVAE ; impôts de production −40 Md€. IS à 20 %, dont une part locale de 0 à 5 % (2024)."
+ },
+ {
+  "id": "D4",
+  "theme": "Fiscalité",
+  "source": "P",
+  "livre_noir": false,
+  "texte": "CSG des actifs −3 points."
+ },
+ {
+  "id": "D5",
+  "theme": "Fiscalité",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Entreprise nouvelle : ni CFE ni cotisations pendant douze mois, puis cotisations sur revenus réels, sans assiette forfaitaire avant la troisième année."
+ },
+ {
+  "id": "D6",
+  "theme": "Fiscalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Contre les aides aux entreprises."
+ },
+ {
+  "id": "D7",
+  "theme": "Fiscalité",
+  "source": "P",
+  "livre_noir": false,
+  "texte": "Suppression de la part État de l'accise sur l'électricité."
+ },
+ {
+  "id": "D8",
+  "theme": "Fiscalité",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Seuil de déclaration des petits intérêts : 50 €."
+ },
+ {
+  "id": "D9",
+  "theme": "Fiscalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Médecins en zone sous-dense : exonération de CFE."
+ },
+ {
+  "id": "D10",
+  "theme": "Fiscalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "TVA « compétitivité » non tranchée."
+ },
+ {
+  "id": "D11",
+  "theme": "Fiscalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Compte épargne aléas agricole, plafonné à un an de chiffre d'affaires, défiscalisé à l'entrée et à la sortie."
+ },
+ {
+  "id": "E1",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Accord d'entreprise dérogeant à la durée légale à la hausse comme à la baisse, repos de 11 h ; heures supplémentaires majorées de 10 % par défaut, sans surcharge patronale."
+ },
+ {
+  "id": "E2",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Contrat unique, indemnités de licenciement progressives (presse : pas de licenciement sans motif)."
+ },
+ {
+  "id": "E3",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Code du travail limité aux principes, le reste aux accords d'entreprise."
+ },
+ {
+  "id": "E4",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Fin de l'obligation des 12 jours consécutifs de congés."
+ },
+ {
+  "id": "E5",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Pas de visite d'embauche pour un contrat de moins de trois mois sans risque particulier."
+ },
+ {
+  "id": "E6",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Loi Hamon : fin de l'information préalable des salariés à la cession."
+ },
+ {
+  "id": "E7",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "CACES valable dix ans ; Qualiopi non exclusif, évaluation par les résultats."
+ },
+ {
+  "id": "E8",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Chômage dégressif et formation."
+ },
+ {
+  "id": "E9",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Aides à l'embauche des allocataires du RSA de plus de deux ans. SMIC, syndicats, prud'hommes : position inconnue."
+ },
+ {
+  "id": "F1",
+  "theme": "Retraites et social",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Socle par répartition dès 65 ans (presse : âge librement choisi) ; ASPA maintenue ; capitalisation obligatoire (3 points au départ, montée en huit tranches), individuelle ou collective selon les textes ; part transmissible (presse) ; retrait possible pour la résidence principale ; fin des régimes spéciaux ; usure selon des critères communs."
+ },
+ {
+  "id": "F2",
+  "theme": "Retraites et social",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Désindexation possible des pensions les plus élevées (2 000 € et plus)."
+ },
+ {
+  "id": "F3",
+  "theme": "Retraites et social",
+  "source": "O/P",
+  "livre_noir": false,
+  "texte": "Allocation sociale unique plafonnée à un pourcentage du SMIC ; au moins 500 € d'écart avec un temps plein au salaire le plus bas."
+ },
+ {
+  "id": "F4",
+  "theme": "Retraites et social",
+  "source": "P",
+  "livre_noir": false,
+  "texte": "Prestations non contributives aux étrangers après 10 ans (à vérifier : 5 ans) de résidence régulière."
+ },
+ {
+  "id": "F5",
+  "theme": "Retraites et social",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Fin du certificat annuel de non-remariage."
+ },
+ {
+  "id": "G1",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Assurance maladie en concurrence, modèle néerlandais, panier obligatoire, sans sélection ; assureur privé non lucratif ; guichet unique ; couverture universelle maintenue."
+ },
+ {
+  "id": "G2",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "ARS supprimées, missions utiles aux préfets, avec collectivités et soignants ; maires présidents des conseils des hôpitaux ; communautés soignantes à l'échelle de l'ancien canton."
+ },
+ {
+  "id": "G3",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Liberté d'installation, conventionnement différencié selon les besoins locaux."
+ },
+ {
+  "id": "G4",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Accès direct aux infirmiers, kinés, pharmaciens, spécialistes, remboursement plein."
+ },
+ {
+  "id": "G5",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Étudiants en médecine doublés d'ici 2030, exercice supervisé dès la 5e année, fin de Parcoursup et du LAS/PASS."
+ },
+ {
+  "id": "G6",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Dossier médical partagé et prescription électronique obligatoires ; pas de double examen ; entente préalable pour les actes coûteux ; carte Vitale biométrique."
+ },
+ {
+  "id": "G7",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Bilans de santé obligatoires à des âges clés."
+ },
+ {
+  "id": "G8",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "AME remplacée par une aide médicale d'urgence (soins vitaux, maladies transmissibles, grossesse)."
+ },
+ {
+  "id": "G9",
+  "theme": "Santé",
+  "source": "O/P",
+  "livre_noir": false,
+  "texte": "Aide à mourir : juge la loi de 2026 mauvaise, préfère Claeys-Leonetti ; référendum pour la revoir."
+ },
+ {
+  "id": "G10",
+  "theme": "Santé",
+  "source": "",
+  "livre_noir": false,
+  "texte": "Obligation vaccinale : position inconnue (favorable à la vaccination des personnes fragiles)."
+ },
+ {
+  "id": "G11",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "PMA : pas de retour ; GPA : opposition totale."
+ },
+ {
+  "id": "G12",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Laboratoires : pas d'exigence au-delà de la norme ISO 15189 ; cabinet de télémédecine sans salle d'attente ; certificats de sport supprimés pour le loisir sans risque."
+ },
+ {
+  "id": "G13",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Loi pluriannuelle de santé ; convergence tarifaire public-privé."
+ },
+ {
+  "id": "H1",
+  "theme": "Drogues",
+  "source": "",
+  "livre_noir": false,
+  "texte": "Usage : position ouverte, non tranchée (2023 : contre la légalisation ; 2026 : « vrai débat », envisage de « sortir de la prohibition sur certaines drogues »). Sanction de l'usage : position inconnue."
+ },
+ {
+  "id": "H2",
+  "theme": "Drogues",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Fermeté sur le trafic : confiscations, cellules préfectorales, infiltration numérique."
+ },
+ {
+  "id": "I1",
+  "theme": "École",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Financement suivant l'élève, public ou privé sous contrat, bonifications sociales et handicap ; carte scolaire supprimée en trois ans (18/12 : en milieu urbain)."
+ },
+ {
+  "id": "I2",
+  "theme": "École",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Autonomie et recrutement par le chef d'établissement, qui peut refuser les élèves nuisant au collectif."
+ },
+ {
+  "id": "I3",
+  "theme": "École",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Nouveaux enseignants contractuels, +20 % en cinq ans."
+ },
+ {
+  "id": "I4",
+  "theme": "École",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Certificat ou examen de fin de primaire, filières dès la 4e, internats disciplinaires."
+ },
+ {
+  "id": "I5",
+  "theme": "École",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Suppression de Parcoursup, affectation sur résultats, libre accès aux filières non contingentées."
+ },
+ {
+  "id": "I6",
+  "theme": "École",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Contrôle du hors contrat ; voile interdit à l'université ; pas de signes ostentatoires pour les accompagnateurs scolaires."
+ },
+ {
+  "id": "J1",
+  "theme": "Immigration et nationalité",
+  "source": "O/P",
+  "livre_noir": false,
+  "texte": "Quotas, titres divisés par huit ; regroupement familial restreint (test d'assimilation) ; aucune régularisation après entrée clandestine."
+ },
+ {
+  "id": "J2",
+  "theme": "Immigration et nationalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Délit de séjour irrégulier rétabli."
+ },
+ {
+  "id": "J3",
+  "theme": "Immigration et nationalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Fin du droit du sol automatique."
+ },
+ {
+  "id": "J4",
+  "theme": "Immigration et nationalité",
+  "source": "P",
+  "livre_noir": false,
+  "texte": "Retrait du titre après six mois de chômage."
+ },
+ {
+  "id": "J5",
+  "theme": "Immigration et nationalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Rétention jusqu'à 24 mois ; expulsion des étrangers condamnés pour délits graves et des étrangers fichés S."
+ },
+ {
+  "id": "J6",
+  "theme": "Immigration et nationalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Déchéance pour binationaux récemment naturalisés, faits graves et répétés (doutes constitutionnels)."
+ },
+ {
+  "id": "J7",
+  "theme": "Immigration et nationalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Asile instruit dans les consulats ; dérogation européenne ; accord de 1968 dénoncé (hors loi)."
+ },
+ {
+  "id": "K1",
+  "theme": "Justice pénale et sécurité",
+  "source": "O/P",
+  "livre_noir": false,
+  "texte": "Peines planchers pour récidivistes et agresseurs des forces de l'ordre ; fin des réductions automatiques et des aménagements dès l'audience ; cumul des peines pour crimes graves ; perpétuité réelle ; 20 000 places ; détenus participant aux frais."
+ },
+ {
+  "id": "K2",
+  "theme": "Justice pénale et sécurité",
+  "source": "O/P",
+  "livre_noir": false,
+  "texte": "Mineurs : majorité pénale à 16 ans ; excuse de minorité levée ou inversée dès 13 ans pour les crimes ; comparution immédiate dès 13 ans pour les cas graves ; internats fermés ; délit d'instrumentalisation de mineurs."
+ },
+ {
+  "id": "K3",
+  "theme": "Justice pénale et sécurité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Parents : réparation payée par les solvables, sinon retenue sur aides."
+ },
+ {
+  "id": "K4",
+  "theme": "Justice pénale et sécurité",
+  "source": "A/O",
+  "livre_noir": false,
+  "texte": "Polices municipales : armement et accès aux fichiers pour les communes volontaires, amendes forfaitaires."
+ },
+ {
+  "id": "K5",
+  "theme": "Justice pénale et sécurité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Responsabilité des magistrats ; syndicat de la magistrature interdit (constitutionnel) ; objectifs de délais. Légitime défense, armes des particuliers : position inconnue."
+ },
+ {
+  "id": "K6",
+  "theme": "Justice pénale et sécurité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Contre la peine de mort."
+ },
+ {
+  "id": "K7",
+  "theme": "Justice pénale et sécurité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Frères musulmans interdits."
+ },
+ {
+  "id": "L1",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Nucléaire : réacteurs à 60 ans, EPR, petits réacteurs ; renouvelables au droit commun, sans subvention hors marché."
+ },
+ {
+  "id": "L2",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "ZFE supprimées."
+ },
+ {
+  "id": "L3",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Retenues d'eau agricoles d'intérêt général majeur : douze mois d'instruction, recours limités à dix-huit mois, études « quatre saisons » supprimées sous seuil."
+ },
+ {
+  "id": "L4",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Zones de non-traitement à 5 m ; pas d'interdiction de substances au-delà de l'UE ; vente et conseil réunis ; nouvelles techniques génomiques autorisées."
+ },
+ {
+  "id": "L5",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Ouvrages hydrauliques existants présumés utiles ; riverains autorisés à entretenir seuils et vannes."
+ },
+ {
+  "id": "L6",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Contrat d'objectifs PAC sur cinq ans, déclaration viticole unique ; statut unique d'entreprise rurale ; cépages résistants et expérimentation en AOC."
+ },
+ {
+  "id": "L7",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Clauses miroirs, réciprocité des normes."
+ },
+ {
+  "id": "L8",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Vente du carbone stocké par agriculteurs et forestiers."
+ },
+ {
+  "id": "L9",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Suspension six mois des certificats d'économies d'énergie. Chasse : position inconnue."
+ },
+ {
+  "id": "M1",
+  "theme": "Entreprises, normes sectorielles",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "CSRD : seuils européens stricts, moins de 50 salariés exonérées, y compris par contrat."
+ },
+ {
+  "id": "M2",
+  "theme": "Entreprises, normes sectorielles",
+  "source": "O",
+  "livre_noir": true,
+  "texte": "Antiblanchiment selon le risque réel, structures de moins de cinq salariés exemptées de cartographie."
+ },
+ {
+  "id": "M3",
+  "theme": "Entreprises, normes sectorielles",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Liberté d'implantation industrielle, contrôle a posteriori."
+ },
+ {
+  "id": "M4",
+  "theme": "Entreprises, normes sectorielles",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "France 2 privatisée, autres chaînes fermées, fusionnées ou vendues. Culture, sport, commerce judiciaire : position inconnue."
+ },
+ {
+  "id": "N1",
+  "theme": "Institutions (hors codes ordinaires)",
+  "source": "O/P",
+  "livre_noir": false,
+  "texte": "Article 11 élargi, référendum d'initiative populaire, article 55 révisé, septennat, contrôle constitutionnel restreint, provinces, principe de responsabilité : à placer dans une annexe constitutionnelle."
+ }
+]

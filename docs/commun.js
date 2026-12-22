@@ -1,0 +1,7 @@
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const plat=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe');
+const TYPES={aligne:'Position connue',droit_actuel:'Droit actuel',correction:'Correction',annexe:'Annexe : hors des codes',presse:'Position lue dans la presse, non écrite'};
+const charge=(f)=>new Promise((ok,ko)=>{const s=document.createElement('script');s.src='data/'+f+'.js';s.onload=ok;s.onerror=()=>ko(new Error(f));document.head.append(s)});
+const art=(c,a)=>`<a href="code.html?c=${c}#${a}">${a[0]==='R'?'R. ':''}${a.slice(1)}</a>`;
+const arts=(c,l)=>l.length?(l.length>1?'Articles ':'Article ')+l.map(a=>art(c,a)).join(', '):'';
+const fiche=(r,avecCode)=>`<div class="fiche"><p><span class="b ${r.type}">${TYPES[r.type]}</span> ${avecCode?`<strong>${esc(INDEX.codes.find(c=>c.code===r.code).titre)}</strong>. `:''}${arts(r.code,r.articles)}${r.position?` <span class="doux">Position ${r.position.split(/,\s*/).map(p=>`<a href="positions.html#${p}">${p}</a>`).join(', ')}</span>`:''}</p>${r.regle?`<p>${esc(r.regle)}</p>`:''}${r.option?`<p><strong>${r.type==='annexe'||r.type==='presse'?'Ce qui serait proposé':'Option non retenue'} :</strong> ${esc(r.option)}</p>`:''}${r.source?`<p class="doux petit">Droit actuel : ${esc(r.source)}</p>`:''}${r.reserve?`<p class="doux petit">Réserve : ${esc(r.reserve)}</p>`:''}</div>`;

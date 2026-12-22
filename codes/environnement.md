@@ -1,0 +1,576 @@
+# Code de l'environnement
+
+> Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
+
+
+## Partie législative
+
+
+### Livre I — Principes, participation et évaluation environnementale
+
+
+**Article 1. Principes de la Charte de l'environnement et liberté économique**
+
+Conformément à la Charte de l'environnement de 2004, chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé et le devoir de prendre part à sa préservation. Les politiques publiques concilient la protection de l'environnement, le développement économique, la réindustrialisation, la souveraineté énergétique et le progrès social. Le principe de non-régression s'applique : la protection de l'environnement, assurée par les dispositions législatives et réglementaires relatives à l'environnement, ne peut faire l'objet que d'une amélioration constante, compte tenu des connaissances scientifiques et techniques du moment ; toute norme environnementale repose sur des données scientifiques vérifiables et un bilan coûts-avantages proportionné.
+
+
+**Article 2. Principe de précaution**
+
+Conformément à l'article 5 de la Charte de l'environnement, lorsque la réalisation d'un dommage, bien qu'incertaine en l'état des connaissances scientifiques, pourrait affecter de manière grave et irréversible l'environnement, les autorités publiques veillent, par application du principe de précaution, à la mise en œuvre de procédures d'évaluation des risques et à l'adoption de mesures provisoires et proportionnées afin de parer à la réalisation du dommage. Ces mesures sont réexaminées à la lumière de l'évolution des connaissances scientifiques.
+
+
+**Article 3. Principe de prévention et principe pollueur-payeur**
+
+Toute personne doit prévenir les atteintes qu'elle est susceptible de porter à l'environnement ou, à défaut, en limiter les conséquences, et contribuer à la réparation des dommages qu'elle cause à l'environnement, conformément aux articles 3 et 4 de la Charte de l'environnement. Les obligations prévues par le présent code sont proportionnées à la gravité du risque et à la nature de l'activité.
+
+
+**Article 4. Limitation aux exigences du droit de l'Union**
+
+Aucune disposition réglementaire ne peut fixer de seuil d'émission, d'interdiction de substance, de délai d'instruction ou d'obligation de déclaration plus contraignant que le droit de l'Union européenne en vigueur, sauf disposition législative expresse motivée par une étude d'impact. Le présent article ne fait pas obstacle aux mesures nationales exigées par le droit de l'Union ou par la Charte de l'environnement.
+
+
+**Article 5. Évaluation des incidences des projets**
+
+Les projets susceptibles d'avoir des incidences notables sur l'environnement font l'objet d'une évaluation des incidences sur l'environnement exclusivement dans les cas prévus par la directive 2011/92/UE modifiée par la directive 2014/52/UE : de plein droit pour les projets de l'annexe I de ladite directive, et pour les projets de l'annexe II, soit au-delà des seuils fixés par décret, soit après un examen au cas par cas fondé sur les critères de l'annexe III de ladite directive, tenant compte des effets cumulés avec d'autres projets existants ou approuvés. Ce cas par cas donne lieu à une décision motivée et publiée dans un délai de trente jours ; le silence de l'autorité ne vaut pas dispense d'évaluation. Le rapport d'évaluation est proportionné et réutilise les données environnementales publiques existantes. L'autorité compétente et l'autorité environnementale sont désignées à l'article 61.
+
+
+**Article 6. Participation du public : enquête publique, débat public et consultation électronique**
+
+Conformément à l'article 7 de la Charte de l'environnement, à l'article 6 de la directive 2011/92/UE et à l'article 6 de la directive 2001/42/CE, le public participe aux décisions, plans et programmes ayant une incidence sur l'environnement à un stade où toutes les options sont encore ouvertes. Les projets, plans et programmes soumis à évaluation environnementale font l'objet, sauf exception prévue par les articles maintenus, d'une enquête publique conduite par un commissaire enquêteur ou une commission d'enquête que désigne le président du tribunal administratif. L'enquête dure trente jours au moins ; elle peut être réduite à quinze jours lorsqu'il n'y a pas d'évaluation environnementale. Pour les projets soumis à autorisation environnementale, un commissaire enquêteur conduit la consultation du public prévue à l'article L. 181-10-1. Les autres décisions font l'objet d'une participation du public par voie électronique, de quinze jours au moins, sa durée étant de trente jours au moins pour les plans et programmes et les projets soumis à évaluation. La Commission nationale du débat public organise ou garantit le débat public et la concertation préalable sur les grands projets et les plans nationaux. Un dossier papier est consultable gratuitement en mairie. L'autorité compétente rend publique une synthèse des observations et indique les motifs de sa décision. Les enquêtes publiques prévues par d'autres codes suivent les mêmes règles. Demeurent en vigueur les articles L. 121-1 à L. 121-24, L. 123-1 à L. 123-19-12 et L. 181-10-1 du code antérieur.
+
+
+**Article 7. Évaluation environnementale des plans et programmes**
+
+L'évaluation environnementale des plans et programmes est strictement limitée au champ obligatoire de la directive 2001/42/CE, y compris les plans et programmes soumis à évaluation en application de l'article 6 §3 de la directive 92/43/CEE, et est menée conjointement avec la procédure d'adoption du plan afin d'éviter toute redondance.
+
+
+**Article 8. Accès à l'information environnementale**
+
+Toute personne a le droit d'accéder gratuitement aux informations relatives à l'environnement détenues par les autorités publiques, publiées proactivement en données ouvertes conformément à la directive 2003/4/CE, sous réserve des secrets protégés par la loi (défense nationale, secret des affaires, vie privée).
+
+
+**Article 9. Contentieux environnemental**
+
+Le délai de recours est de deux mois à compter de la publication de l'autorisation sur le site internet de la préfecture, complétée d'un affichage sur le terrain d'assiette. Lorsqu'il constate un vice susceptible de régularisation, le juge sursoit à statuer pour permettre la régularisation sans annuler l'ensemble du projet. Le juge peut également prononcer une annulation partielle limitée à la phase ou à la partie viciée. Le juge statue dans un délai cible de dix mois sur les projets industriels, énergétiques et d'infrastructures.
+
+
+**Article 10. Intérêt à agir et recours abusifs**
+
+L'intérêt à agir contre une autorisation environnementale appartient aux personnes directement lésées dans leurs conditions de vie ou de propriété, aux communes et à leurs groupements intéressés et aux associations de protection de l'environnement régulièrement déclarées depuis au moins un an avant l'affichage de la demande et justifiant d'un objet et d'un ressort territorial en lien direct avec le projet. Lorsque le droit de former un recours est mis en œuvre de manière abusive, dans des conditions qui excèdent la défense d'intérêts légitimes et causent un préjudice excessif au bénéficiaire, le juge peut condamner l'auteur du recours à des dommages et intérêts. Le montant est apprécié en tenant compte de la bonne foi et des capacités contributives de l'auteur, sans rendre la procédure prohibitivement coûteuse au sens de l'article 9 §4 de la Convention d'Aarhus. Conformément à l'article 9 §2 de la Convention d'Aarhus, les associations de protection de l'environnement agréées disposent de la qualité pour agir devant le juge civil en réparation du préjudice écologique ainsi que pour se constituer partie civile devant le juge pénal relativement aux infractions portant un préjudice direct ou indirect aux intérêts collectifs qu'elles défendent. L'agrément est délivré par le préfet, pour cinq ans et par décision motivée, aux associations déclarées qui exercent depuis au moins trois ans une activité statutaire de protection de l'environnement.
+
+
+**Article 11. Publicité extérieure et enseignes**
+
+Toute personne a le droit d'exprimer et de diffuser des informations par la publicité, les enseignes et les préenseignes, dans le respect de la protection du cadre de vie. La publicité est interdite hors agglomération, sur les monuments historiques et les arbres et dans les sites classés. Elle est soumise en agglomération aux restrictions de la loi et du règlement local de publicité. Demeurent en vigueur les articles L. 581-1 à L. 581-45 du code antérieur ; les compétences de police y sont exercées par le maire.
+
+
+**Article 12. Prévention et information sur les risques naturels**
+
+L'État publie en données ouvertes la cartographie scientifique des zones inondables (directive 2007/60/CE) et des risques sismiques ou littoraux avérés, sans interdiction de construire dépourvue de justification technique mesurable ni confiscation sans indemnité. Tout vendeur ou bailleur d'un bien immobilier situé dans une zone couverte par un plan de prévention des risques naturels ou technologiques ou en zone de sismicité remet à l'acquéreur ou au locataire un état des risques fondé sur ces données publiques (information des acquéreurs et locataires) ; à défaut, l'acquéreur ou le locataire peut poursuivre la résolution du contrat ou demander au juge une diminution du prix. Le préfet approuve, après la participation du public prévue à l'article 6, les plans de prévention des risques naturels et technologiques, qui délimitent les zones où les constructions et activités sont interdites ou soumises à prescriptions. Ces plans valent servitude d'utilité publique et sont reportés au plan parcellaire. Les plans approuvés avant l'entrée en vigueur du présent code demeurent applicables. Lorsqu'un risque naturel menace gravement des vies, les biens exposés peuvent être expropriés contre indemnité ; le fonds de prévention des risques naturels majeurs finance ces mesures. L'État assure la prévision des crues. Les travaux près des réseaux et les canalisations de transport dangereuses sont encadrés pour la sécurité. Demeurent en vigueur les articles L. 554-1 à L. 555-30, L. 561-1 à L. 561-5 et L. 564-1 à L. 564-3 du code antérieur.
+
+
+### Livre II — Installations, risques industriels et climat
+
+
+**Article 13. Champ de l'autorisation environnementale unique**
+
+Sont soumises à l'autorisation environnementale unique :
+
+1° les installations de l'annexe I de la directive 2010/75/UE relative aux émissions industrielles (IED) ;
+
+2° les établissements relevant de la directive 2012/18/UE (SEVESO III) ;
+
+3° les installations de traitement de déchets soumises à permis par l'article 23 de la directive 2008/98/CE. Les autres installations industrielles, artisanales ou agricoles relèvent d'une déclaration électronique gratuite. Celle-ci vaut enregistrement au sens de la directive (UE) 2015/2193 et du chapitre V de la directive 2010/75/UE lorsque ces textes s'appliquent. Elle emporte droit d'exploiter dans le respect de prescriptions générales fixées par décret, au niveau des exigences du droit de l'Union. La déclaration ne dispense pas de l'examen au cas par cas prévu à l'article 5 lorsque le projet relève de l'annexe II de la directive 2011/92/UE. Les projets fonctionnellement liés sont appréciés globalement. La déclaration est publiée et peut faire l'objet d'un recours dans les conditions de l'article 9.
+
+
+**Article 14. Contenu et délai de l'autorisation environnementale unique**
+
+L'autorisation environnementale unique mentionnée à l'article 13 intègre l'ensemble des décisions environnementales requises pour le projet (IED, eau, dérogation espèces protégées, défrichement). Elle est instruite par un guichet unique préfectoral en parallèle du permis de construire et délivrée dans un délai maximal de six mois (neuf mois pour les sites SEVESO seuil haut). Pour les autres demandes individuelles prévues par le présent code, le silence gardé pendant deux mois vaut accord, sauf lorsque le droit de l'Union exige une décision expresse, notamment pour les projets soumis à évaluation, les sites Natura 2000 et les dérogations relatives aux espèces protégées.
+
+
+**Article 15. Meilleures techniques disponibles**
+
+Les valeurs limites d'émission des installations soumises à autorisation sont fixées par référence directe aux conclusions sur les meilleures techniques disponibles (MTD) adoptées par la Commission européenne en application de la directive 2010/75/UE. Le préfet ne peut imposer de valeurs plus sévères que si une norme de qualité environnementale européenne l'exige localement, et accorde les dérogations techniques prévues à l'article 15 paragraphe 4 de ladite directive lorsque le coût est disproportionné au bénéfice environnemental.
+
+
+**Article 16. Établissements exposant à des accidents majeurs**
+
+Les établissements présentant des dangers d'accidents majeurs impliquant des substances dangereuses sont régis exclusivement par la directive 2012/18/UE (politique de prévention, rapport de sécurité, plan d'opération interne et information des riverains).
+
+
+**Article 17. Remise en état des sites industriels**
+
+Lors de la cessation définitive d'une installation IED, la remise en état du site vise uniquement à le rendre compatible avec son usage futur industriel ou commercial convenu et à supprimer les risques graves pour la santé humaine, conformément au rapport de base prévu à l'article 22 de la directive 2010/75/UE. Un tiers aménageur peut librement se substituer à l'exploitant pour réhabiliter une friche industrielle. Lors de la vente d'un terrain sur lequel a été exploitée une installation soumise à autorisation ou à enregistrement au titre des installations classées (ICPE), le vendeur est tenu d'en informer par écrit l'acheteur ainsi que des dangers ou inconvénients importants qui résultent de cette exploitation ; à défaut, l'acheteur a le choix de poursuivre la résolution de la vente ou de se faire restituer une partie du prix, ou d'exiger la réhabilitation du site aux frais du vendeur. La pollution des sols qui menace la santé ou l'environnement est traitée aux frais du responsable. Demeurent en vigueur les articles L. 556-1 à L. 556-3 du code antérieur.
+
+
+**Article 18. Substances chimiques et biocides**
+
+La fabrication, l'importation, l'utilisation et la mise sur le marché des substances chimiques, mélanges et produits biocides sont directement régies par les règlements européens REACH, CLP et Biocides, sans interdiction nationale unilatérale ni double déclaration.
+
+
+**Article 19. Sûreté nucléaire**
+
+La sûreté des installations nucléaires civiles et la gestion responsable des combustibles usés et déchets radioactifs sont contrôlées par une autorité de sûreté nucléaire indépendante sur des critères exclusivement scientifiques et techniques conformément aux directives Euratom en vigueur, sans plafond politique de puissance ni fermeture administrative d'un réacteur jugé sûr. L'Autorité de sûreté nucléaire et de radioprotection exerce ces missions. Les dispositions législatives et réglementaires relatives à cette autorité, aux installations nucléaires de base, au transport de substances radioactives, au plan national de gestion des matières et déchets radioactifs et à la responsabilité civile nucléaire demeurent en vigueur par dérogation à l'article 59.
+
+
+**Article 20. Quotas d'émission et ajustement carbone aux frontières**
+
+La tarification du carbone pour l'industrie, l'énergie et les transports couverts relève exclusivement du système européen d'échange de quotas d'émission (EU ETS) et du mécanisme d'ajustement carbone aux frontières (MACF), sans taxe carbone nationale redondante sur les secteurs déjà couverts par l'ETS.
+
+
+**Article 21. Organismes génétiquement modifiés et nouvelles techniques génomiques (NGT)**
+
+La recherche, la culture et la mise sur le marché d'organismes issus de biotechnologies modernes ou de nouvelles techniques génomiques sont exclusivement régies par le droit de l'Union européenne ; les autorisations qu'il prévoit sont délivrées après évaluation scientifique, notamment de l'Autorité européenne de sécurité des aliments (EFSA), toute clause de sauvegarde nationale non fondée sur un danger scientifique nouveau avéré étant abrogée.
+
+
+**Article 22. Bilans d'émissions et plans de transition**
+
+L'obligation nationale d'établir des bilans d'émissions de gaz à effet de serre (BEGES) ou des plans de transition climatique pour les entreprises situées en dessous des seuils européens applicables est abrogée.
+
+
+**Article 23. Carrières et matières premières critiques**
+
+L'extraction et le raffinage de matières premières critiques et minéraux stratégiques bénéficient des délais accélérés et du statut de projet stratégique prévus par le règlement (UE) 2024/1252.
+
+
+**Article 24. Autocontrôle et inspections**
+
+Les inspections environnementales des installations autorisées sont proportionnées au niveau de risque réel (tous les un à trois ans selon l'article 23 de la directive 2010/75/UE), privilégiant la mise en conformité rapide avant toute sanction.
+
+
+### Livre III — Eau, air, bruit et littoral
+
+
+**Article 25. Planification de la gestion de l'eau**
+
+La politique de l'eau vise la prévention de la détérioration et l'atteinte du bon état des masses d'eau de surface et souterraines au moyen des plans de gestion de district hydrographique prévus à l'article 13 de la directive 2000/60/CE. Des schémas d'aménagement et de gestion des eaux (SAGE) précisent ces objectifs par sous-bassin. Le règlement d'un schéma approuvé et publié est opposable à toute personne pour les installations, ouvrages, travaux et activités soumis à déclaration ou à autorisation au titre de l'eau. Un schéma ne peut pas restreindre les projets de stockage d'eau au-delà de ce que prévoient la loi et le règlement. Demeurent en vigueur les articles L. 212-3 à L. 212-11 du code antérieur.
+
+
+**Article 26. Stockage de l'eau et hydroélectricité**
+
+Conformément à l'article 4 paragraphe 7 de la directive 2000/60/CE, les projets d'infrastructures hydrauliques, de stockage hivernal de l'eau pour l'agriculture ou l'eau potable, de navigation et d'hydroélectricité peuvent être autorisés pour des motifs d'intérêt général majeur ou lorsque leurs bénéfices pour la santé humaine, la sécurité ou le développement durable l'emportent sur les atteintes locales, sous réserve du maintien d'un débit biologique minimal et de mesures d'atténuation pratiques. Les ouvrages de stockage d'eau à finalité principale agricole sont d'intérêt général majeur, dans le respect des autres conditions de ce paragraphe. Leur instruction et les recours contre leur autorisation suivent les délais de l'article 20 du Code rural et de la pêche maritime minimal.
+
+
+**Article 27. Police de l'eau et entretien des cours d'eau**
+
+L'entretien courant des fossés, drainages agricoles existants, berges et embâcles par les propriétaires riverains ou collectivités est libre sans autorisation préalable. Seuls les prélèvements ou rejets susceptibles d'altérer significativement une masse d'eau au sens de la directive 2000/60/CE relèvent d'une déclaration ou de l'autorisation unique de l'article 14. Les ouvrages hydrauliques existants et régulièrement établis, notamment les seuils, les vannes et les ouvrages des moulins, sont présumés utiles. Les propriétaires riverains sont autorisés à entretenir et à manœuvrer leurs seuils et vannes. Ces règles ne dispensent ni du débit minimal, ni des obligations de continuité écologique, ni des prescriptions de sécurité ; les articles L. 214-17 et L. 214-18 du code antérieur demeurent en vigueur. La gestion de l'eau est équilibrée et durable. Les communes et leurs groupements assurent la prévention des inondations. La pollution des eaux et la destruction des poissons sont des délits. Demeurent en vigueur les articles L. 211-1, L. 211-7, L. 216-6 et L. 432-2 du code antérieur.
+
+
+**Article 28. Assainissement urbain et eaux de baignade**
+
+La collecte et le traitement des eaux résiduaires urbaines ainsi que la surveillance de la qualité des eaux de baignade sont régis exclusivement par les directives européennes en vigueur.
+
+
+**Article 29. Réutilisation des eaux usées traitées**
+
+La réutilisation des eaux usées traitées pour l'irrigation agricole, l'industrie, le lavage urbain ou l'arrosage est libre dès lors que les normes sanitaires du règlement (UE) 2020/741 sont respectées, sans autorisation préfectorale complexe.
+
+
+**Article 30. Agences de l'eau et redevances affectées**
+
+Une agence de l'eau, établissement public de l'État, est instituée dans chaque grand bassin. Elle établit et perçoit des redevances affectées, notamment pour la pollution de l'eau, la consommation d'eau potable et le prélèvement sur la ressource. Elle finance, selon un programme pluriannuel d'intervention, les actions qui contribuent à la gestion de l'eau et de la biodiversité. Le Parlement fixe les orientations de ce programme et le plafond de ses dépenses. Les taux des redevances sont votés par le conseil d'administration de l'agence sur avis conforme du comité de bassin. Les redevances et les prix respectent le principe de récupération des coûts des services liés à l'utilisation de l'eau prévu à l'article 9 de la directive 2000/60/CE. Demeurent en vigueur les articles L. 213-8 à L. 213-12 du code antérieur.
+
+
+**Article 31. Qualité de l'air ambiant**
+
+La surveillance et le respect des valeurs limites de qualité de l'air ambiant s'exercent conformément au droit de l'Union européenne. L'obligation faite aux intercommunalités d'adopter des plans climat-air-énergie territoriaux (PCAET) et d'instaurer des zones à faibles émissions (ZFE) est abrogée. En cas de dépassement d'une valeur limite, le préfet arrête dans un délai de neuf mois un plan relatif à la qualité de l'air comportant les mesures permettant que la période de dépassement soit la plus courte possible, conformément au droit de l'Union. Il peut y inclure des restrictions de circulation.
+
+
+**Article 32. Nuisances sonores**
+
+La cartographie du bruit des grandes infrastructures de transport et agglomérations est strictement alignée sur les seuils de la directive 2002/49/CE.
+
+
+**Article 33. Protection du littoral**
+
+La bande littorale des cent mètres hors zones urbanisées demeure protégée contre l'urbanisation diffuse, mais les communes littorales peuvent librement densifier les bourgs et hameaux existants et implanter des infrastructures portuaires, énergétiques ou économiques dans le cadre du Code Construction & Urbanisme minimal. L'accès des piétons aux plages est libre, sauf motif de sécurité, de défense ou de protection de l'environnement. Demeurent en vigueur les articles L. 321-9 du code antérieur.
+
+
+**Article 34. Milieu marin**
+
+La protection du milieu marin s'exerce dans le strict cadre de la directive 2008/56/CE, sans interdiction nationale unilatérale des activités de pêche ou d'énergie en mer autorisées par l'Union. L'environnement de l'Antarctique est protégé ; les activités minières y sont interdites. Demeurent en vigueur les articles L. 711-1 à L. 713-9 du code antérieur.
+
+
+**Article 35. Restrictions d'eau en période de sécheresse**
+
+Les mesures temporaires de restriction des prélèvements en cas de sécheresse avérée reposent sur des seuils hydrologiques scientifiques publiés en temps réel, sont strictement proportionnées et préservent l'eau potable, la sûreté industrielle et les cultures stratégiques.
+
+
+### Livre IV — Biodiversité, chasse, déchets et élevages
+
+
+**Article 36. Réseau Natura 2000**
+
+La conservation des habitats naturels et espèces d'intérêt communautaire des sites Natura 2000 désignés en application des directives 92/43/CEE et 2009/147/CE est assurée en priorité par des contrats librement négociés et rémunérés avec les propriétaires, exploitants agricoles et forestiers, dans le respect du droit de propriété garanti par l'article 17 de la Déclaration des droits de l'homme et du citoyen. Tout plan ou projet non directement lié ou nécessaire à la gestion d'un site, mais susceptible de l'affecter de manière significative, individuellement ou en conjugaison avec d'autres, fait l'objet d'une évaluation appropriée de ses incidences. L'autorité compétente ne l'autorise que s'il ne porte pas atteinte à l'intégrité du site, sous réserve de l'article 37. Le projet qui ne relève d'aucune autre autorisation est, à ce titre, autorisé par le préfet.
+
+
+**Article 37. Dérogations pour raisons impératives d'intérêt public majeur**
+
+Conformément aux articles 6 paragraphe 4 et 16 de la directive 92/43/CEE, lorsqu'un projet affecte un site Natura 2000 ou une espèce protégée, il peut être autorisé pour des raisons impératives d'intérêt public majeur (RIIPM), y compris de nature sociale ou économique, en l'absence de solution alternative raisonnable et moyennant des mesures compensatoires proportionnées. Les projets d'industrie stratégique, d'énergie décarbonée, de logement en zone tendue et d'infrastructures essentielles bénéficient d'une priorité d'instruction et d'une présomption simple de raison impérative d'intérêt public majeur, soumise dans chaque cas à l'examen concret au cas par cas exigé par l'article 6 paragraphe 4 de la directive 92/43/CEE. Cette priorité et cette présomption simple ne dispensent ni de la démonstration concrète de la raison impérative d'intérêt public majeur, ni de l'examen des solutions alternatives, ni des mesures compensatoires. Pour les habitats et espèces prioritaires, seules les considérations de santé humaine, de sécurité publique ou d'effets bénéfiques primordiaux pour l'environnement peuvent être invoquées, sauf avis de la Commission européenne. Pour les espèces protégées, la dérogation ne peut nuire au maintien de leur état de conservation favorable.
+
+
+**Article 38. Espèces protégées : listes européennes et nationales**
+
+Sont protégées les espèces figurant sur les listes fixées par arrêté. Ces listes comprennent les espèces de l'annexe IV de la directive 92/43/CEE et les oiseaux visés à l'article 1er de la directive 2009/147/CE, ainsi que les autres espèces dont la préservation du patrimoine naturel justifie la conservation. Une dérogation n'est accordée que dans les conditions de l'article L. 411-2 du code antérieur : absence d'autre solution satisfaisante, maintien de l'état de conservation et motif prévu par la loi. Demeurent en vigueur les articles L. 411-1 à L. 411-2-2 du code antérieur. Sont interdites la capture, la mise à mort ou la perturbation délibérées de ces espèces, ce qui inclut l'acceptation de leur possibilité. La détérioration ou la destruction des sites de reproduction et aires de repos des espèces protégées est également interdite. Seule l'atteinte accidentelle à des spécimens, survenue lors d'une activité autorisée et respectant les mesures d'évitement prescrites, n'est pas pénalement sanctionnée. Cette exemption ne vaut que si l'état de conservation de la population n'est pas menacé. Sont également interdits la destruction et le ramassage intentionnels des œufs et des nids, la cueillette, la coupe et la destruction intentionnelles des végétaux de l'annexe IV, ainsi que la détention, le transport et le commerce de spécimens prélevés dans la nature. Le présent article s'applique sans préjudice de la chasse des espèces autorisée en application de l'article 41.
+
+
+**Article 39. Loup et ours : protection des troupeaux et prélèvements**
+
+La défense des troupeaux contre le loup et les prélèvements de loups s'exercent dans les conditions fixées par arrêtés des ministres chargés de l'environnement et de l'agriculture. Ces arrêtés déterminent les tirs permis, l'autorisation ou la déclaration requise et le plafond annuel de prélèvement. Ils interviennent lorsque des dommages importants à l'élevage sont constatés ou à prévenir, dans le respect de l'état de conservation favorable de l'espèce et de l'article 14 de la directive 92/43/CEE. Les prélèvements d'ours sont autorisés par décision motivée du préfet dans les conditions de l'article 16 de cette directive.
+
+
+**Article 40. Parcs nationaux, réserves et droit de propriété**
+
+Aucune création ou extension de réserve naturelle ou de parc national ne peut restreindre l'usage d'une propriété privée sans l'accord du propriétaire ou une indemnisation juste et préalable ; à défaut d'accord amiable, l'indemnité est fixée par le juge de l'expropriation. Les classements, servitudes et mesures de protection institués avant l'entrée en vigueur du présent code, les autorisations de travaux qui s'y attachent et les établissements publics qui en assurent la gestion demeurent régis par les dispositions applicables à cette date.
+
+
+**Article 41. Chasse et pêche de loisir**
+
+L'exercice de la chasse et de la pêche de loisir est libre sur les propriétés privées avec l'accord du propriétaire, dans le respect des périodes de reproduction et de migration fixées sur base scientifique conformément à la directive 2009/147/CE. Les dégâts causés aux cultures et aux récoltes agricoles par le grand gibier font l'objet d'une indemnisation proportionnée assurée par les fédérations départementales des chasseurs selon une procédure amiable et contradictoire, sans préjudice de l'action en responsabilité de droit commun devant le juge judiciaire en cas de faute ou de prolifération imputable à un fonds voisin. Nul ne peut chasser sans un permis de chasser, délivré par le préfet après un examen portant sur la sécurité et la connaissance des espèces ; les permis délivrés antérieurement demeurent valables. Un décret fixe la liste des espèces dont la chasse est autorisée, dans les limites de la directive 2009/147/CE. Les fédérations départementales des chasseurs sont des associations ; tout chasseur de grand gibier adhère à l'une d'elles et leurs cotisations financent l'indemnisation prévue au présent article. La chasse du grand gibier suit un plan de chasse. Les lieutenants de louveterie et les battues administratives préviennent les dégâts. Les infractions à la police de la chasse sont punies. Demeurent en vigueur les articles L. 425-1 à L. 425-15, L. 427-1 à L. 427-11 et L. 428-1 à L. 428-29 du code antérieur.
+
+
+**Article 42. Office français de la biodiversité et police de l'environnement**
+
+L'Office français de la biodiversité (OFB) est un établissement public de l'État. Il contribue à la police de l'eau, des espaces naturels, des espèces, de la chasse et de la pêche : police administrative sous l'autorité du préfet, police judiciaire sous la direction du procureur de la République. Il mène des missions de connaissance, de recherche et d'expertise et gère des espaces protégés. Les inspecteurs de l'environnement, commissionnés et assermentés, recherchent et constatent les infractions dans les conditions des articles L. 172-1 à L. 172-17 du code antérieur. L'inspection des installations reste assurée par des agents spécialisés conformément à l'article 23 de la directive 2010/75/UE. Demeurent en vigueur les articles L. 131-8 à L. 131-17 et L. 172-1 à L. 172-17 du code antérieur.
+
+
+**Article 43. Gestion des déchets**
+
+La gestion des déchets respecte la hiérarchie européenne (prévention, réemploi, recyclage, valorisation énergétique, élimination) sans mettre en danger la santé humaine ni nuire à l'environnement, conformément à la directive 2008/98/CE.
+
+
+**Article 44. Sous-produits et sortie du statut de déchet**
+
+Une substance ou un objet issu d'un processus de production est un sous-produit, et non un déchet, lorsque les conditions de l'article 5 §1 de la directive 2008/98/CE sont réunies. Une matière ayant subi une opération de valorisation cesse de plein droit d'être un déchet lorsque les conditions cumulatives suivantes, prévues à l'article 6 §1 de cette directive, sont réunies : elle est destinée à des fins spécifiques ; il existe un marché ou une demande ; elle satisfait aux exigences techniques et normes applicables ; son utilisation n'aura pas d'effets globaux nocifs pour l'environnement ou la santé humaine. Aucune autorisation préalable n'est requise. Le producteur établit une attestation de conformité tenue à la disposition de l'administration.
+
+
+**Article 45. Responsabilité élargie du producteur : filières et signalétique de tri**
+
+La responsabilité élargie du producteur s'applique aux produits énumérés à l'article L. 541-10-1 du code antérieur. Elle couvre les filières exigées par le droit de l'Union européenne et les filières nationales issues notamment de la loi AGEC, comme les jouets, les articles de sport, le bricolage ou le mobilier. Les producteurs pourvoient ou contribuent à la prévention et à la gestion des déchets de leurs produits, seuls ou au moyen d'un éco-organisme agréé. Les produits ménagers concernés portent la signalétique de tri Triman et l'information sur le tri, dans la mesure compatible avec le droit de l'Union. Demeurent en vigueur les articles L. 541-9 à L. 541-10-28 du code antérieur.
+
+
+**Article 46. Transferts transfrontaliers de déchets**
+
+Les transferts de déchets au sein de l'Union européenne et vers les pays tiers sont directement régis par le règlement (UE) 2024/1157. Les entreprises choisissent librement leur prestataire de collecte et de recyclage sans monopole territorial.
+
+
+**Article 47. Emballages et plastiques à usage unique**
+
+Les exigences relatives aux emballages, au réemploi et aux plastiques à usage unique sont fixées par les règlements et directives de l'Union européenne. Les interdictions nationales de produits et d'emballages prévues à l'article L. 541-15-10 du code antérieur demeurent applicables, dans la seule mesure où elles sont compatibles avec le règlement (UE) 2025/40 et l'article 34 du Traité sur le fonctionnement de l'Union européenne. Demeure en vigueur l'article L. 541-15-10 du code antérieur.
+
+
+**Article 48. Biodéchets**
+
+Les collectivités territoriales organisent librement le tri à la source ou le compostage volontaire des biodéchets conformément à l'article 22 de la directive 2008/98/CE, sans sanction administrative contre les particuliers.
+
+
+**Article 49. Protection des animaux d'élevage**
+
+Les normes de protection des animaux dans les élevages et lors du transport sont strictement alignées sur les directives et règlements de l'Union européenne, sans distorsion de concurrence nationale. La reproduction et l'achat d'animaux sauvages par les cirques itinérants et les spectacles de cétacés sont interdits. Demeurent en vigueur les articles L. 413-10 à L. 413-14 du code antérieur.
+
+
+### Livre V — Responsabilité, sanctions et dispositions finales
+
+
+**Article 50. Responsabilité environnementale (Directive 2004/35/CE)**
+
+Conformément à la directive 2004/35/CE et à l'article 4 de la Charte de l'environnement, l'exploitant dont l'activité professionnelle cause un dommage environnemental grave et avéré aux espèces et habitats protégés, aux eaux ou aux sols (risque grave pour la santé humaine), ou une menace imminente d'un tel dommage, prend sans délai les mesures de prévention et de réparation primaires nécessaires et en supporte le coût réel. Le présent article ne fait pas obstacle à la réparation du préjudice écologique prévue à l'article 72 du Code civil minimal, ni à la mise en jeu de la responsabilité pour faute. Les personnes publiques qui engagent des frais pour prévenir ou atténuer un dommage causé par une installation classée ou une activité industrielle polluante obtiennent de l'exploitant responsable le remboursement intégral des dépenses utiles exposées, le cas échéant devant le juge judiciaire.
+
+
+**Article 51. Exonérations et proportionnalité de la responsabilité environnementale**
+
+Conformément à l'article 8 paragraphe 4 de la directive 2004/35/CE, l'exploitant n'est pas tenu de supporter le coût des actions de réparation lorsqu'il apporte la preuve qu'il n'a commis aucune faute ni négligence et que le dommage résulte d'une émission expressément autorisée par son permis ou d'une activité qui n'était pas considérée comme susceptible de causer un dommage en l'état des connaissances scientifiques au moment des faits.
+
+
+**Article 52. Sanctions pénales des atteintes graves à l'environnement**
+
+Les atteintes les plus graves à l'environnement sont réprimées, conformément à la directive (UE) 2024/1203, par les articles 72 et 83 du Code pénal minimal et par le présent article. Est puni de cinq ans d'emprisonnement et de 300 000 euros d'amende le fait, commis intentionnellement, en violation du présent code, d'un acte de l'Union ou d'une décision prise pour leur application :
+
+1° de collecter, transporter, traiter, éliminer ou transférer des déchets dangereux, ou d'autres déchets en quantité non négligeable ;
+
+2° d'exploiter une installation mentionnée à l'article 13, lorsque ce fait cause ou est susceptible de causer la mort ou des lésions graves à des personnes, ou des dommages substantiels au milieu ou à un écosystème ;
+
+3° de tuer, détruire, prélever, détenir ou commercialiser des spécimens d'espèces protégées, sauf quantité négligeable, ou de détériorer de manière significative un habitat d'un site Natura 2000. Les mêmes faits commis par négligence grave sont punis de trois ans d'emprisonnement et de 150 000 euros d'amende, portés à cinq ans d'emprisonnement lorsqu'ils ont causé la mort d'une personne. Les faits intentionnels qui causent les dommages décrits au 2° de l'article 83 du Code pénal minimal sont punis des peines prévues à ce 2°. La peine d'emprisonnement est portée à dix ans lorsque les faits intentionnels ont causé la mort d'une personne. Lorsque les faits sont aussi réprimés par les articles 72 et 83 du Code pénal minimal, seules les peines de ces articles sont applicables. L'amende encourue par les personnes morales peut atteindre 5 % de leur chiffre d'affaires mondial. Les autres manquements aux obligations du présent code et des actes européens directement applicables relèvent des sanctions administratives de l'article 62. Les peines prévues par les articles que le présent code maintient en vigueur restent applicables.
+
+
+**Article 53. Taxes environnementales et dissolution de l'ADEME**
+
+Conformément à l'article 34 de la Constitution, les taxes environnementales sont établies par la loi. Les redevances des agences de l'eau et les contributions de responsabilité élargie du producteur suivent les articles 30 et 45. L'Agence de la transition écologique (ADEME) et les conseils consultatifs environnementaux redondants, à l'exception des comités de bassin, sont dissous, les crédits de recherche éventuellement maintenus étant gérés directement en loi de finances.
+
+
+**Article 54. Libre administration des collectivités territoriales**
+
+Conformément à l'article 72 de la Constitution, les collectivités territoriales gèrent librement leurs espaces verts, déchets et politiques locales de cadre de vie, sans planification climatique ou environnementale nationale obligatoire.
+
+
+**Article 55. Recours et médiation**
+
+Toute décision individuelle de refus, de mise en demeure ou de sanction prise en application du présent code est motivée et susceptible d'un recours juridictionnel effectif, les parties pouvant librement recourir à la médiation environnementale. Les associations agréées mentionnées à l'article 10 exercent les droits de la partie civile devant les juridictions répressives et l'action en réparation du préjudice écologique devant le juge judiciaire dans les conditions prévues par la loi et la Convention d'Aarhus.
+
+
+**Article 56. Limitation aux exigences législatives et européennes**
+
+Aucune circulaire, instruction ministérielle, doctrine administrative ou arrêté préfectoral ne peut opposer aux entreprises, agriculteurs ou citoyens une exigence environnementale plus stricte que le texte du présent code ou des actes européens directement applicables, sous réserve des décrets pris pour son application, des mesures exigées par le droit de l'Union et de l'interprétation conforme à celui-ci.
+
+
+**Article 57. Non-rétroactivité et maintien des autorisations en cours**
+
+Les autorisations environnementales, contrats Natura 2000 et agréments valablement délivrés avant l'entrée en vigueur du présent code demeurent valables, les exploitants situés sous les seuils européens de l'article 13 pouvant demander immédiatement leur bascule au régime déclaratif simplifié.
+
+
+**Article 58. Liquidation ordonnée des organismes dissous**
+
+Un décret en Conseil d'État organise dans un délai de douze mois le transfert des personnels et missions régaliennes ou scientifiques de l'ADEME dans le strict respect des droits acquis des agents.
+
+
+**Article 59. Abrogation du code antérieur**
+
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code de l'environnement en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes, sous réserve des articles 1, 6, 11, 12, 17, 19, 25, 27, 30, 33, 34, 38, 40, 41, 42, 45, 47, 49, 61 et 63. Les dispositions législatives et réglementaires nécessaires à l'application du droit de l'Union et non reprises au présent code demeurent en vigueur jusqu'à l'intervention des textes qui les remplacent, au plus tard vingt-quatre mois après l'entrée en vigueur.
+
+
+**Article 60. Entrée en vigueur et caractère de loi ordinaire**
+
+Le présent code relève intégralement du domaine de la loi ordinaire et entre en vigueur le premier jour du septième mois suivant sa promulgation.
+
+
+**Article 61. Autorités compétentes, autorité environnementale et police administrative**
+
+Le préfet est l'autorité compétente au sens des actes de l'Union mis en œuvre par le présent code, sauf désignation contraire par décret. Les directions régionales de l'environnement, de l'aménagement et du logement (DREAL), les services qui en tiennent lieu et les missions régionales d'autorité environnementale (MRAe) sont supprimés ; leurs missions sont exercées par le préfet. L'avis de l'autorité environnementale est préparé par un service placé auprès du préfet de région, séparé de celui qui instruit la décision, doté de moyens et d'agents propres, dont les avis sont publics, conformément à l'article 9 bis de la directive 2011/92/UE. En cas de manquement, il met l'intéressé en demeure de régulariser dans un délai qu'il fixe. À défaut de régularisation, il peut : suspendre l'activité ; faire exécuter d'office les mesures aux frais de l'exploitant ; en cas de danger grave, ordonner la fermeture. Ces décisions sont prises après procédure contradictoire, sauf urgence.
+
+
+**Article 62. Sanctions administratives**
+
+Les manquements aux obligations du présent code et des actes européens directement applicables qui ne relèvent pas des sanctions pénales de l'article 52 sont passibles de sanctions administratives effectives, proportionnées et dissuasives, prononcées par l'autorité compétente mentionnée à l'article 61 après procédure contradictoire et sous le contrôle du juge. L'amende administrative ne peut excéder 15 000 euros par manquement et l'astreinte journalière 1 500 euros ; pour les installations relevant de l'annexe I de la directive 2010/75/UE, le plafond de l'amende infligée à une personne morale est porté à 3 % de son chiffre d'affaires annuel réalisé dans l'Union, conformément à cette directive telle que modifiée par la directive (UE) 2024/1785. Leur montant tient compte de la gravité du manquement, de sa durée, de la bonne foi de l'intéressé et de sa capacité contributive. Elles sont prononcées après mise en demeure préalable lorsque la régularisation est possible, et les décisions de sanction sont motivées conformément à l'article 55.
+
+
+**Article 63. Coordination avec les autres codes et continuité des renvois**
+
+Les renvois opérés par d'autres codes et lois vers des dispositions du Code de l'environnement antérieur sont maintenus lorsque ces dispositions subsistent en application de l'article 19 et de l'article 59 ; à défaut, ils s'entendent comme renvoyant aux dispositions correspondantes du présent code. Le ministre chargé de l'environnement publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
+
+
+## Partie réglementaire
+
+
+### Livre I — Dispositions générales, évaluation et information
+
+
+**Article R. 1. Textes d'application**
+
+1. Conformément aux articles 4 et 56 du présent code, les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, formulaire, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire ou par un acte contraignant de l'Union européenne.
+
+2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
+
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris dans le répertoire numérique unique prévu à l'article R. 2 avant cette date et sous réserve des dispositions que l'article 59 et les articles auxquels il renvoie maintiennent en vigueur, notamment des mesures nécessaires à l'application du droit de l'Union, qui demeurent applicables jusqu'à leur remplacement et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code.
+
+
+**Article R. 2. Répertoire des prescriptions techniques et droit à l'erreur**
+
+Le ministre chargé de l'environnement publie gratuitement en données ouvertes un répertoire numérique unique consolidant l'intégralité des décrets, prescriptions générales et annexes techniques européennes applicables sur le territoire national. Ce répertoire est mis à jour en temps réel. Toute norme technique, fiche de doctrine, guide méthodologique ou arrêté n'y figurant pas est inopposable aux entreprises, aux collectivités, aux agriculteurs et aux particuliers, sous réserve des dispositions que l'article 59 et les articles auxquels il renvoie maintiennent en vigueur. En cas de première méconnaissance involontaire d'une règle de forme, l'exploitant de bonne foi bénéficie d'un droit à régularisation sans sanction dans le délai fixé par l'autorité compétente, hors atteinte grave à la santé humaine ou à l'environnement.
+
+
+**Article R. 3. Dépôt des dossiers par voie électronique**
+
+Toutes les déclarations, demandes d'examen au cas par cas, dossiers d'autorisation environnementale unique et transmissions d'autocontrôle s'effectuent exclusivement via un guichet numérique unique national rattaché à chaque préfecture, sans dépôt papier ni double saisie entre administrations. Le dépôt génère immédiatement un accusé de réception daté comportant le calendrier maximal d'instruction. L'autorité compétente vérifie la complétude formelle du dossier dans un délai maximal de quinze jours calendaires. Elle ne peut adresser qu'une seule demande de pièces complémentaires, strictement limitée aux éléments exigés par le présent code. À défaut de réponse dans ce délai de quinze jours, le dossier est réputé complet de plein droit.
+
+
+**Article R. 4. Silence valant accord et délai d'instruction**
+
+Pour toute demande individuelle prévue par le présent code ne relevant pas d'une obligation européenne de décision expresse, notamment hors évaluation environnementale, installations IED, sites SEVESO, sites Natura 2000 et dérogations relatives aux espèces protégées, le silence gardé par l'administration pendant deux mois à compter du dépôt complet vaut accord. L'autorisation environnementale unique visée à l'article 14 est instruite en parallèle du permis de construire et délivrée dans un délai maximal de six mois, porté à neuf mois pour les établissements SEVESO seuil haut. Les avis administratifs internes non rendus dans un délai de trente jours sont réputés favorables sans pouvoir suspendre le délai global d'instruction.
+
+
+**Article R. 5. Champ de l'évaluation environnementale**
+
+L'évaluation des incidences sur l'environnement prévue à l'article 5 s'applique par renvoi direct et exclusif aux catégories et seuils des annexes I et II de la directive 2011/92/UE modifiée par la directive 2014/52/UE, publiées au répertoire de l'article R. 2. Les projets de l'annexe I sont soumis de plein droit à évaluation ; ceux de l'annexe II qui atteignent les seuils de soumission d'office fixés à l'article R. 16 du Code de la construction et de l'urbanisme minimal le sont également ; les autres relèvent de l'examen au cas par cas régi par l'article R. 6. Toute nomenclature nationale abaissant ces seuils ou ajoutant des catégories de projets est abrogée. Les modifications mineures d'installations existantes sans accroissement notable des incidences sont dispensées d'évaluation environnementale.
+
+
+**Article R. 6. Examen au cas par cas**
+
+La demande d'examen au cas par cas est déposée sur le guichet de l'article R. 3 au moyen d'un formulaire électronique unique strictement limité aux informations de l'annexe II bis de la directive 2011/92/UE. L'autorité compétente, désignée à l'article 61 de la partie législative, se prononce au regard des seuls critères de l'annexe III, incluant les effets cumulés avec les projets existants ou approuvés, par décision motivée et publiée dans un délai de trente jours à compter du dépôt complet. Ce délai s'applique également lorsque l'autorité soumet à l'examen au cas par cas, au titre de la clause filet, un projet situé sous les seuils mais susceptible d'avoir des incidences notables sur l'environnement. Conformément à l'article 5, le silence de l'autorité ne vaut pas dispense d'évaluation.
+
+
+**Article R. 7. Contenu de l'étude d'impact**
+
+Le rapport d'évaluation des incidences sur l'environnement comprend exclusivement les éléments énumérés à l'annexe IV de la directive 2011/92/UE, proportionnés aux enjeux réels du projet et présentés avec un résumé non technique clair. Pour les plans et programmes visés à l'article 7, le rapport est strictement limité à l'annexe I de la directive 2001/42/CE et fusionné avec le rapport de présentation. Le maître d'ouvrage réutilise de plein droit les données environnementales publiques ouvertes disponibles sur le portail national ; l'administration ne peut exiger d'inventaires de terrain redondants lorsque des données scientifiques de moins de cinq ans existent.
+
+
+**Article R. 8. Enquête publique, débat public et consultation électronique**
+
+L'enquête publique prévue à l'article 6 est ouverte par l'autorité compétente. Le commissaire enquêteur est désigné par le président du tribunal administratif sur une liste d'aptitude. Le dossier et le registre des observations sont accessibles par voie électronique et en mairie. La durée est de trente jours au moins pour les projets, plans et programmes soumis à évaluation environnementale et peut être réduite à quinze jours dans les autres cas. Le commissaire enquêteur remet son rapport et ses conclusions motivées à l'autorité compétente. Pour les projets soumis à autorisation environnementale, un commissaire enquêteur conduit la consultation du public dans les conditions de l'article L. 181-10-1. La participation par voie électronique dure quinze jours au moins, trente jours au moins pour les plans et programmes et les projets soumis à évaluation, et le débat public est organisé par la Commission nationale du débat public. L'autorité compétente publie une synthèse des observations et les motifs de sa décision. Les dispositions réglementaires antérieures prises pour les articles L. 121-1 à L. 123-19-12 et L. 181-10-1 demeurent applicables.
+
+
+**Article R. 9. Publicité des autorisations, intérêt à agir et régularisation contentieuse**
+
+La publication intégrale de l'autorisation environnementale sur le site internet de la préfecture et l'affichage visible sur le terrain d'assiette pendant deux mois font courir le délai de recours contentieux de deux mois prévu à l'article 9. L'association requérante joint à sa requête ses statuts déposés depuis au moins un an avant l'affichage de la demande et la justification de son lien territorial direct au sens de l'article 10. En cas de sursis à statuer prononcé par le juge pour régularisation d'un vice, l'autorité compétente statue sur la mesure corrective dans un délai maximal de deux mois, sans reprendre les phases procédurales demeurées régulières.
+
+
+**Article R. 10. Information sur les risques majeurs**
+
+L'État maintient un portail numérique unique publiant en données ouvertes les cartes des surfaces inondables établies en application de la directive 2007/60/CE ainsi que les zonages scientifiques des risques sismiques, miniers, technologiques et littoraux avérés. Ce portail délivre gratuitement et instantanément, par référence cadastrale, l'état numérique unique d'information des acquéreurs et locataires (IAL), qui tient lieu de l'état des risques prévu à l'article 12 sans formulaire papier additionnel, sans préjudice de l'obligation d'information écrite prévue à l'article 17. Hors les lieux mentionnés à l'article 11, et sous réserve des règles de sécurité routière et des règlements locaux qu'il mentionne, l'installation d'enseignes et de dispositifs d'affichage commercial ne relève pas de l'autorisation environnementale ; elle reste soumise aux déclarations et autorisations prévues par les articles L. 581-1 à L. 581-45 du code antérieur, maintenus par l'article 11.
+
+
+### Livre II — Installations classées et contrôles
+
+
+**Article R. 11. Nomenclature des installations soumises à autorisation**
+
+La nomenclature des installations soumises à autorisation environnementale unique est strictement réduite aux seules rubriques et capacités fixées par l'annexe I de la directive 2010/75/UE (IED), l'annexe I de la directive 2012/18/UE (Seveso III) et l'article 23 de la directive 2008/98/CE pour le traitement de déchets. L'ancienne nomenclature ICPE nationale et le régime intermédiaire d'enregistrement franco-français sont abrogés. Tout exploitant titulaire d'une autorisation antérieure située sous ces seuils européens peut notifier sa bascule immédiate au régime déclaratif de l'article R. 12 sur le guichet unique ; cette bascule prend effet de plein droit dans un délai de quinze jours.
+
+
+**Article R. 12. Régime déclaratif électronique et prescriptions générales**
+
+Les installations industrielles, artisanales ou agricoles ne relevant pas de l'article R. 11 font l'objet d'une télédéclaration gratuite sur le guichet de l'article R. 3, délivrant immédiatement un récépissé valant droit d'exploiter et enregistrement au sens de la directive (UE) 2015/2193 ou du chapitre V de la directive 2010/75/UE lorsqu'ils sont applicables. Pour l'application de l'article 13, les prescriptions générales applicables aux installations déclarées sont :
+
+1° pour les installations de combustion moyennes, les valeurs limites d'émission et les règles de surveillance de la directive (UE) 2015/2193 ;
+
+2° pour les installations utilisant des solvants organiques, les exigences du chapitre V et de l'annexe VII de la directive 2010/75/UE ;
+
+3° pour toutes les installations, les exigences des actes de l'Union directement applicables à leur activité. Le récépissé ne dispense pas de l'examen au cas par cas prévu à l'article 5. La déclaration est publiée et peut faire l'objet d'un recours dans les conditions de l'article 9. Les projets fonctionnellement liés sont appréciés globalement. Aucune autre prescription générale ne leur est opposable ; le répertoire de l'article R. 2 en assure la publication. Conformément à l'article 22, aucun bilan d'émissions de gaz à effet de serre (BEGES) ne peut être exigé sous les seuils européens.
+
+
+**Article R. 13. Application des conclusions sur les meilleures techniques disponibles**
+
+Les valeurs limites d'émission, paramètres de surveillance et conditions d'exploitation des installations IED sont directement régis par les conclusions sur les meilleures techniques disponibles (MTD) et documents de référence BREF adoptés par la Commission européenne et publiés au Journal officiel de l'Union européenne (JOUE), accessibles depuis le répertoire de l'article R. 2. Leur recopie ou surtransposition dans des arrêtés ministériels nationaux est interdite. L'exploitant dispose du délai de quatre ans prévu à l'article 21 de la directive 2010/75/UE à compter de la publication au JOUE des conclusions MTD principales pour assurer la mise en conformité de son installation.
+
+
+**Article R. 14. Dérogation technique aux niveaux MTD pour coût disproportionné**
+
+Lorsqu'un exploitant démontre que le respect des niveaux d'émission associés aux conclusions MTD entraînerait des coûts disproportionnés par rapport aux bénéfices environnementaux en raison de la localisation géographique, des conditions environnementales locales ou des caractéristiques techniques de l'installation, il sollicite sur le guichet unique la dérogation prévue à l'article 15 paragraphe 4 de la directive 2010/75/UE. La demande s'appuie sur une évaluation technico-économique proportionnée. Le préfet statue par décision motivée dans un délai maximal de deux mois, sans pouvoir refuser la dérogation lorsque le critère de disproportion est objectivement établi et qu'aucune pollution importante n'est causée.
+
+
+**Article R. 15. Établissements à risque d'accident majeur**
+
+Les exploitants d'établissements relevant de la directive 2012/18/UE transmettent par le guichet de l'article R. 3 la notification, la politique de prévention des accidents majeurs et, pour les sites seuil haut, le rapport de sécurité et le plan d'opération interne établis strictement selon les annexes II à IV de cette directive. Le rapport de sécurité est réexaminé tous les cinq ans ou en cas de modification substantielle. Le préfet établit le plan particulier d'intervention et assure l'information périodique des riverains par voie électronique et affichage communal, sans étude de dangers redondante ni prescription excédant la directive.
+
+
+**Article R. 16. Remise en état des friches industrielles**
+
+Lors de la cessation définitive d'une installation IED, l'exploitant notifie la mise à l'arrêt sur le guichet unique et évalue l'état du sol et des eaux souterraines par rapport au rapport de base prévu à l'article 22 de la directive 2010/75/UE. La remise en état vise uniquement à rendre le site compatible avec l'usage futur industriel ou commercial convenu et à supprimer les risques graves pour la santé humaine ; l'exploitant en justifie sur le guichet unique. Conformément à l'article 17, un tiers aménageur peut librement se substituer à l'exploitant pour réhabiliter une friche industrielle ; l'exploitant mentionne cette substitution dans sa notification de mise à l'arrêt. La vente du terrain demeure soumise à l'obligation d'information écrite prévue à l'article 17.
+
+
+**Article R. 17. Autocontrôle et inspections**
+
+Les exploitants d'installations autorisées transmettent leurs résultats d'autocontrôle par flux numérique automatisé unique sur le guichet de l'article R. 3, supprimant toute double déclaration annuelle. Conformément à l'article 23 de la directive 2010/75/UE, les services placés sous l'autorité du préfet établissent un programme de visites périodiques fondé sur une évaluation systématique des risques environnementaux, dont l'intervalle est compris entre un an pour les sites présentant les risques les plus élevés et trois ans pour les autres. Chaque inspection donne lieu à un projet de rapport contradictoire communiqué à l'exploitant sous trente jours et publié sous deux mois, privilégiant la mise en conformité rapide avant sanction.
+
+
+**Article R. 18. Substances chimiques, quotas carbone et carrières**
+
+Les formalités d'exécution des règlements européens REACH, CLP et Biocides, des autorisations prévues par le droit de l'Union pour les biotechnologies et nouvelles techniques génomiques, délivrées après évaluation scientifique, notamment de l'EFSA, ainsi que les déclarations d'émissions du système EU ETS et du MACF s'opèrent directement via les registres européens sans déclaration nationale parallèle ni restriction unilatérale. Les projets d'extraction, de transformation ou de recyclage reconnus stratégiques au titre du règlement (UE) 2024/1252 (CRMA) bénéficient d'un point de contact unique préfectoral garantissant le respect strict des délais accélérés européens et l'instruction prioritaire de l'autorisation unique de l'article R. 4.
+
+
+**Article R. 19. Maintien des prescriptions réglementaires de sûreté nucléaire**
+
+Par dérogation à l'article R. 39 et conformément à l'article 19 du présent code, demeurent en vigueur les dispositions réglementaires régissant l'Autorité de sûreté nucléaire et de radioprotection, les installations nucléaires de base, le transport de substances radioactives, le plan national de gestion des matières et déchets radioactifs et la responsabilité civile nucléaire. Les décisions individuelles de sûreté sont rendues sur des critères exclusivement scientifiques et techniques conformes aux directives Euratom en vigueur, sans plafond administratif de capacité de production électrique d'origine nucléaire ni limitation de durée d'exploitation d'un réacteur jugé sûr.
+
+
+### Livre III — Eau, air, bruit, littoral et gestion des sécheresses
+
+
+**Article R. 20. Plans de gestion des districts hydrographiques**
+
+Un plan de gestion de district hydrographique est établi et révisé tous les six ans par grand bassin, selon le contenu exclusif de l'annexe VII de la directive 2000/60/CE et après consultation électronique de six mois prévue par son article 14. Les normes de qualité environnementale des masses d'eau sont celles fixées par le droit de l'Union européenne et publiées au répertoire de l'article R. 2. Les schémas d'aménagement et de gestion des eaux sont élaborés et révisés selon les dispositions réglementaires antérieures prises pour les articles L. 212-3 à L. 212-11, qui demeurent applicables. Les tarifs des services de l'eau retracent de façon transparente la récupération des coûts conformément à l'article 30.
+
+
+**Article R. 21. Police de l'eau et entretien des cours d'eau**
+
+Seuls les prélèvements ou rejets susceptibles d'altérer significativement l'état d'une masse d'eau au sens de la directive 2000/60/CE relèvent de la télédéclaration de l'article R. 12 ou de l'autorisation unique de l'article R. 4, selon les seuils techniques uniques publiés au répertoire de l'article R. 2. Sont dispensés de toute déclaration ou autorisation préalable l'entretien courant des fossés, le curage d'entretien des drainages agricoles existants, l'enlèvement des embâcles et la taille sélective des berges réalisés par les propriétaires riverains ou les collectivités sans modification du profil naturel du cours d'eau. Est également dispensé l'entretien des seuils et vannes existants, ainsi que leur manœuvre, dans le respect du débit minimal, des obligations de continuité écologique et des prescriptions de sécurité.
+
+
+**Article R. 22. Dérogation d'intérêt général majeur pour le stockage d'eau et l'hydroélectricité**
+
+L'autorisation d'un projet de stockage hivernal d'eau agricole ou potable, d'infrastructure hydraulique, de navigation ou d'hydroélectricité sollicitant la dérogation prévue à l'article 26 est instruite dans le cadre unique de l'article R. 4 ; pour les ouvrages de stockage d'eau à finalité principale agricole, qui sont d'intérêt général majeur, l'instruction et les recours suivent les délais de l'article 20 du Code rural et de la pêche maritime minimal. Le dossier démontre de façon concise les bénéfices d'intérêt général majeur pour la santé humaine, la sécurité ou le développement durable, l'absence d'alternative techniquement et économiquement raisonnable et les mesures pratiques d'atténuation retenues. Le débit biologique minimal est fixé sur base hydrologique locale vérifiable sans surcontrainte uniforme, et mentionné dans le plan de gestion de l'article R. 20.
+
+
+**Article R. 23. Assainissement urbain, eaux de baignade et réutilisation des eaux traitées**
+
+Les normes de collecte et de traitement des eaux résiduaires urbaines et les protocoles de contrôle sanitaire des eaux de baignade sont directement ceux des directives 91/271/CEE et 2006/7/CE publiés au répertoire de l'article R. 2, les résultats de baignade étant mis en ligne en temps réel. La production et la fourniture d'eaux de récupération destinées à l'irrigation agricole sont soumises au permis prévu par le règlement (UE) 2020/741, délivré par le préfet sur demande déposée au guichet de l'article R. 3 et accompagnée du plan de gestion des risques prévu par ce règlement ; le préfet statue par décision expresse dans un délai de deux mois à compter du dépôt complet. Conformément à l'article 29, la réutilisation pour l'industrie, le lavage urbain ou l'arrosage est libre, sans autorisation préfectorale, dès lors que les exigences de qualité minimales du même règlement sont respectées.
+
+
+**Article R. 24. Qualité de l'air et plans en cas de dépassement**
+
+Les valeurs limites, valeurs cibles, seuils d'alerte et critères d'implantation des stations de mesure de la qualité de l'air ambiant sont directement ceux de la directive (UE) 2024/2881. Les données de mesure sont publiées quotidiennement en données ouvertes. Conformément à l'article 31, les décrets imposant des PCAET ou des zones à faibles émissions (ZFE) aux collectivités sont abrogés. En cas de dépassement avéré d'une valeur limite européenne, le préfet arrête dans un délai maximal de neuf mois, après consultation de l'article R. 8, un plan de qualité de l'air proportionné contenant les mesures nécessaires pour rendre la période de dépassement la plus courte possible.
+
+
+**Article R. 25. Cartographie du bruit, milieu marin et bande littorale des cent mètres**
+
+Les cartes stratégiques de bruit et plans d'action sont établis exclusivement pour les agglomérations et grandes infrastructures atteignant les seuils de la directive 2002/49/CE, publiés sur le portail national de l'article R. 10. Les programmes de surveillance et de mesures du milieu marin respectent strictement le champ de la directive 2008/56/CE sans restreindre les activités de pêche ou d'énergie marine autorisées par l'Union. La limite technique de la bande littorale des cent mètres hors zones urbanisées visée à l'article 33 est publiée en données géographiques ouvertes, la densification des bourgs et hameaux existants relevant librement des communes.
+
+
+**Article R. 26. Restrictions d'eau en période de sécheresse**
+
+Les arrêtés temporaires de restriction des prélèvements d'eau en période de sécheresse s'appuient exclusivement sur quatre niveaux progressifs — vigilance, alerte, alerte renforcée et crise — déclenchés par des seuils hydrologiques et piézométriques objectifs publiés en temps réel sur un portail national unique. Toute restriction est territorialisée à l'échelle du sous-bassin concerné, limitée dans le temps et levée automatiquement dès le retour durable au-dessus du seuil pendant quinze jours. Les mesures préservent en priorité l'alimentation en eau potable, la sûreté industrielle, l'abreuvement des animaux et les cultures stratégiques.
+
+
+### Livre IV — Biodiversité, Natura 2000, chasse, pêche et déchets
+
+
+**Article R. 27. Gestion des sites Natura 2000**
+
+La gestion des sites Natura 2000 désignés en application des directives 92/43/CEE et 2009/147/CE repose prioritairement sur un contrat type pluriannuel librement conclu entre l'État et les propriétaires ou exploitants agricoles et forestiers, prévoyant une rémunération transparente des engagements de gestion. L'évaluation appropriée des incidences exigée par l'article 6 paragraphe 3 de la directive 92/43/CEE est limitée aux seuls projets et plans susceptibles d'affecter de manière significative un site Natura 2000 ; elle est intégrée au rapport de l'article R. 7 afin d'éviter toute procédure ou étude redondante.
+
+
+**Article R. 28. Dérogations relatives aux espèces et sites protégés**
+
+Les demandes de dérogation relatives aux espèces protégées ou aux sites Natura 2000 sont instruites dans le cadre de l'autorisation environnementale unique de l'article R. 4. Les projets d'industrie stratégique, d'énergie décarbonée, de logement en zone tendue et d'infrastructures essentielles bénéficient d'une instruction prioritaire et de la présomption simple de raison impérative d'intérêt public majeur (RIIPM) prévue à l'article 37, soumise à l'examen concret au cas par cas des alternatives raisonnables, des mesures compensatoires proportionnées et du maintien dans un état de conservation favorable. Tout avis scientifique consultatif non émis sous trente jours est réputé favorable.
+
+
+**Article R. 29. Listes d'espèces protégées et régulation des grands prédateurs**
+
+Les listes d'espèces protégées sont fixées par arrêtés, publiées au répertoire de l'article R. 2. Les arrêtés nationaux de protection en vigueur demeurent applicables. Des arrêtés des ministres chargés de l'environnement et de l'agriculture fixent, sur base scientifique et dans le respect de l'état de conservation favorable, les tirs de loup permis en défense des troupeaux, l'autorisation ou la déclaration requise et le plafond annuel de prélèvement. Les prélèvements dérogatoires de l'ours en cas de dommages importants sont autorisés par décision motivée du préfet sous sept jours.
+
+
+**Article R. 30. Calendriers scientifiques de chasse et de pêche et protection de la propriété**
+
+Les dates d'ouverture et de fermeture de la chasse et de la pêche de loisir sont arrêtées pour une durée pluriannuelle de cinq ans sur la base exclusive des données scientifiques européennes relatives aux périodes de reproduction et de migration au sens de la directive 2009/147/CE. Conformément à l'article 40, toute création ou extension de réserve naturelle ou de parc national restreignant l'usage d'une propriété privée est subordonnée soit à l'accord écrit du propriétaire, soit au versement préalable d'une indemnité fixée amiablement ou, à défaut, par le juge de l'expropriation.
+
+
+**Article R. 31. Gestion des déchets, registre unique et sortie automatique du statut de déchet**
+
+Les producteurs et opérateurs de déchets dangereux tiennent un registre chronologique dématérialisé unique sur le guichet de l'article R. 3, limité aux informations exigées par l'article 35 de la directive 2008/98/CE. Conformément à l'article 44, la qualification de sous-produit ou la sortie de plein droit du statut de déchet après valorisation ne requiert aucune autorisation administrative préalable : l'opérateur établit et conserve pendant cinq ans une attestation numérique standardisée d'une page justifiant le respect des critères cumulatifs des articles 5 ou 6 de la directive 2008/98/CE, tenue à disposition lors des inspections de l'article R. 17.
+
+
+**Article R. 32. Filières de responsabilité élargie du producteur et signalétique de tri**
+
+Les cahiers des charges des filières de responsabilité élargie du producteur et les agréments des éco-organismes sont fixés dans les conditions des dispositions réglementaires antérieures prises pour les articles L. 541-9 à L. 541-10-28 et L. 541-15-10, qui demeurent applicables. La signalétique Triman et l'information sur le tri figurent sur le produit, son emballage ou les documents qui l'accompagnent, dans la mesure compatible avec le droit de l'Union européenne.
+
+
+**Article R. 33. Transferts de déchets, biodéchets et bien-être animal**
+
+Les notifications et documents de mouvement relatifs aux transferts transfrontaliers de déchets sont déposés exclusivement via le système numérique européen prévu par le règlement (UE) 2024/1157, sans formalité nationale additionnelle. Les collectivités territoriales définissent librement les solutions de tri à la source ou de compostage volontaire des biodéchets offertes aux habitants en application de l'article 48, toute amende administrative contre les particuliers étant exclue. Les normes techniques de protection des animaux dans les élevages et durant le transport renvoient directement aux annexes de la directive 98/58/CE et des règlements européens en vigueur.
+
+
+**Article R. 34. Compétences locales et médiation**
+
+Les collectivités territoriales exercent librement leurs compétences en matière de collecte des déchets ménagers, de gestion des espaces verts et d'amélioration du cadre de vie sans planification environnementale nationale contraignante ni rapportage climatique annuel. En cas de différend portant sur une décision individuelle prise en application du présent code, l'exploitant, le riverain ou l'association remplissant les conditions de l'article 10 peut saisir un médiateur inscrit sur la liste des cours administratives d'appel. La demande de médiation interrompt le délai de recours de l'article R. 9 pour une durée maximale de deux mois.
+
+
+### Livre V — Responsabilité, police, sanctions, abrogation et entrée en vigueur
+
+
+**Article R. 35. Procédure de responsabilité environnementale et preuve des exonérations**
+
+En cas de dommage environnemental grave ou de menace imminente au sens de l'article 50, l'exploitant informe le préfet sans délai via le guichet unique et soumet un programme proportionné de mesures de prévention ou de réparation primaire conforme à l'annexe II de la directive 2004/35/CE, approuvé dans un délai de trente jours. Pour bénéficier des exonérations de coûts prévues à l'article 51, l'exploitant produit son autorisation ou récépissé valide et les données scientifiques contemporaines des faits ; le préfet statue sur cette exonération par décision motivée susceptible de recours de pleine juridiction.
+
+
+**Article R. 36. Police de l'environnement : agents compétents**
+
+Les infractions mentionnées à l'article 52, correspondant aux incriminations de la directive (UE) 2024/1203, sont recherchées et constatées par les officiers et agents de police judiciaire et par les inspecteurs de l'environnement mentionnés à l'article 42, sous la direction du procureur de la République. Les visites, contrôles et constatations sont effectués dans les conditions des articles L. 172-1 à L. 172-17 du code antérieur, maintenus par l'article 42, et du code de procédure pénale. Les agents chargés de l'inspection des installations mentionnés à l'article 42 transmettent au procureur de la République les constats relevant d'une infraction mentionnée à l'article 52.
+
+
+**Article R. 37. Police administrative et procédure de sanction**
+
+Hors urgence caractérisée pour la santé ou la sécurité, toute mise en demeure ou sanction administrative prise en application des articles 61 et 62 est précédée d'une procédure contradictoire laissant à l'intéressé un délai minimal de quinze jours pour présenter ses observations. Lorsque la régularisation est possible, la sanction ne peut être prononcée qu'après une mise en demeure restée sans effet à l'expiration du délai fixé par le préfet. Le montant de la sanction tient compte de la gravité du manquement, de sa durée, de la bonne foi de l'intéressé et de sa capacité contributive, dans les plafonds et conditions prévus à l'article 62. La décision est motivée conformément à l'article 55 et mentionne les voies et délais de recours.
+
+
+**Article R. 38. Transfert des missions et personnels de l'ADEME et table de concordance**
+
+Pour l'application de l'article 58, dans un délai de douze mois à compter de l'entrée en vigueur du présent code : les missions de l'ADEME sont transférées au ministre chargé de l'environnement et de l'énergie. Les agents suivent les missions transférées ; les fonctionnaires sont affectés ou détachés dans les services d'accueil et les contractuels conservent les clauses de leur contrat, avec maintien de leur rémunération et de leur ancienneté. Un arrêté conjoint des ministres chargés du budget et de l'environnement fixe le seul calendrier opérationnel. La table de concordance indicative prévue à l'article 63 est reprise au répertoire de l'article R. 2.
+
+
+**Article R. 39. Abrogation des articles réglementaires antérieurs**
+
+Sont abrogées les dispositions réglementaires antérieures du Code de l'environnement, soit l'ensemble de ses parties réglementaires (R, D et A), sous réserve de celles que les articles 1, 6, 11, 12, 17, 19, 25, 27, 30, 33, 34, 38, 40, 41, 42, 45, 47, 49, 59, 61 et 63 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles. En particulier, les mesures réglementaires nécessaires à l'application du droit de l'Union demeurent en vigueur jusqu'à l'intervention des décrets qui les remplacent, et au plus tard vingt-quatre mois après l'entrée en vigueur du présent code. Les décisions individuelles prises sur le fondement des dispositions abrogées demeurent valables dans les conditions prévues à l'article 57.
+
+
+**Article R. 40. Entrée en vigueur, continuité des titres et audit quinquennal anti-inflation**
+
+La présente partie réglementaire entre en vigueur simultanément avec la partie législative du présent code, le premier jour du septième mois suivant sa promulgation. Les autorisations, récépissés, contrats Natura 2000 et agréments européens valablement délivrés antérieurement demeurent en vigueur sans nouvelle formalité, les exploitants sous seuils pouvant exercer immédiatement leur droit de bascule au régime déclaratif prévu à l'article R. 11. Tous les cinq ans, un audit indépendant public vérifie le respect du plafond de quarante articles réglementaires, la conformité au droit de l'Union et l'application effective de l'article R. 1.

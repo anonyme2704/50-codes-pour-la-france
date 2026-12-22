@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Code | 50 codes pour la France</title><meta name="description" content="Proposition citoyenne indépendante : le droit français réécrit en 50 codes lisibles."><link rel="stylesheet" href="style.css"></head>
+<body><nav class="haut"><div class="w"><b><a href="index.html">50 codes pour la France</a></b><a href="index.html">Codes</a><a href="choix.html">Choix</a><a href="positions.html">Positions</a><a href="annexe.html">Annexe</a><a href="concordance.html">Concordance</a><a href="https://github.com/anonyme2704/50-codes-pour-la-france">GitHub</a></div></nav>
+<main class="w">
+<div class="deux"><aside class="plan" id="plan" aria-label="Plan du code"></aside><div>
+<h1 id="t">Chargement…</h1><p id="s" class="doux"></p>
+<div class="outils"><label>Changer de code<select id="c"></select></label><label>Filtrer les articles<input id="q" type="search" placeholder="mot ou numéro"></label><button id="bl" aria-pressed="true">Loi</button><button id="br" aria-pressed="false">Règlement</button></div>
+<div id="a"></div></div></div>
+</main>
+<footer><div class="w">Contribution citoyenne indépendante, sans valeur juridique. Ni David Lisnard ni Nouvelle Énergie ne l'ont demandée ou approuvée. Textes rédigés avec une intelligence artificielle. Licence MIT.</div></footer>
+<script src="data/index.js"></script><script src="data/choix.js"></script><script src="commun.js"></script>
+<script>
+let c=new URLSearchParams(location.search).get('c');if(!INDEX.codes.some(x=>x.code===c))c='crpa';let p=location.hash[1]==='R'?'R':'L',D;
+$('c').innerHTML=INDEX.codes.map(x=>`<option value="${x.code}"${x.code===c?' selected':''}>${esc(x.titre)}</option>`).join('');
+$('c').onchange=()=>location.href='code.html?c='+$('c').value;$('bl').onclick=()=>{p='L';rendu()};$('br').onclick=()=>{p='R';rendu()};$('q').oninput=rendu;
+const lien=s=>esc(s).replace(/\b(articles? )((?:R\. ?)?\d+(?:(?:, | et | ou | à )(?:R\. ?)?\d+)*)(?![\d-]|er| (?:du|de l|de la|des|de ce) (?!présent))/g,(m,a,l)=>a+l.replace(/(R\. ?)?(\d+)/g,(x,r,n)=>{const k=r?'reglement':'loi';return +n>0&&+n<=D[k].length&&(r||p==='L')?`<a href="#${r?'R':'L'}${n}">${x}</a>`:x}));
+function para(s){return s.split(/\n+/).filter(Boolean).map(x=>`<p>${lien(x)}</p>`).join('')}
+function rendu(){const k=p==='L'?'loi':'reglement',q=plat($('q').value.trim());$('bl').setAttribute('aria-pressed',p==='L');$('br').setAttribute('aria-pressed',p==='R');
+ const L=D[k].filter(a=>!q||String(a.num)===q||q.split(/\s+/).every(w=>plat(a.titre+' '+a.texte).includes(w)));let v='',P='',H='';
+ for(const a of L){if(a.livre!==v){v=a.livre;H+=`<h2>${esc(v)}</h2>`;P+=`<strong>${esc(v)}</strong>`}const i=p+a.num,ch=CHOIX.filter(r=>r.code===c&&r.articles.includes(i)),an=p==='L'?(D.anciens[a.num]||''):'';
+  P+=`<a href="#${i}">${a.num}. ${esc(a.titre)}</a>`;
+  H+=`<article id="${i}"><h3><span class="n">Article ${p==='R'?'R. ':''}${a.num}</span>${esc(a.titre)}</h3><div class="t">${para(a.texte)}</div>${ch.length?`<details><summary>Pourquoi cette règle ? ${ch.length} choix</summary><div>${ch.map(r=>fiche(r)).join('')}</div></details>`:''}${an?`<details><summary>Anciens articles</summary><div>${esc(an)}</div></details>`:''}</article>`}
+ $('a').innerHTML=H||'<p>Aucun article ne correspond.</p>';$('plan').innerHTML=P}
+function aller(){const h=location.hash.slice(1);if(!/^[LR]\d+$/.test(h))return;if(h[0]!==p||!$(h)){p=h[0];$('q').value='';rendu()}$(h)?.scrollIntoView()}
+charge(c).then(()=>{D=CODES[c];document.title=D.titre+' | 50 codes pour la France';$('t').textContent=D.titre;$('s').textContent=`${D.loi.length} articles de loi, ${D.reglement.length} articles réglementaires. Proposition citoyenne, sans valeur juridique.`;rendu();aller();addEventListener('hashchange',aller)}).catch(()=>$('t').textContent='Le chargement a échoué. Rechargez la page.');
+</script>
+</body></html>

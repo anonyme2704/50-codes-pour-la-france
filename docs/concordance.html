@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Table de concordance | 50 codes pour la France</title><meta name="description" content="Proposition citoyenne indépendante : le droit français réécrit en 50 codes lisibles."><link rel="stylesheet" href="style.css"></head>
+<body><nav class="haut"><div class="w"><b><a href="index.html">50 codes pour la France</a></b><a href="index.html">Codes</a><a href="choix.html">Choix</a><a href="positions.html">Positions</a><a href="annexe.html">Annexe</a><a href="concordance.html" class=ici>Concordance</a><a href="https://github.com/anonyme2704/50-codes-pour-la-france">GitHub</a></div></nav>
+<main class="w">
+<h1>Table de concordance</h1><p class="chapo">Ce que devient un article du droit actuel, et d'où vient chaque article nouveau.</p>
+<h2>Que devient un ancien article ?</h2><div class="outils"><label>Code actuel<select id="oc"></select></label><label>Numéro de l'article<input id="on" placeholder="ex. L. 1235-3" autocomplete="off"></label></div><div id="rep" aria-live="polite"></div>
+<h2>Table par code</h2><div class="outils"><label>Code du projet<select id="nc"></select></label><label>Filtrer par mot<input id="q" type="search"></label></div><div id="tab"></div>
+<p class="petit doux">Table indicative. L'existence des numéros est contrôlée sur la base publique LEGI. Le rapprochement de fond a été fait avec une intelligence artificielle, sans relecture par un juriste. « Repris » ou « simplifié » ne veut pas dire que l'ancienne règle est conservée en entier.</p>
+</main>
+<footer><div class="w">Contribution citoyenne indépendante, sans valeur juridique. Ni David Lisnard ni Nouvelle Énergie ne l'ont demandée ou approuvée. Textes rédigés avec une intelligence artificielle. Licence MIT.</div></footer>
+<script src="data/index.js"></script><script src="commun.js"></script><script src="data/concordance.js"></script>
+<script>
+const D=CONC,ST={REPRIS:'Repris',SIMPLIFIE:'Simplifié ou modifié',FUSIONNE:'Fusionné',NOUVEAU:'Nouveau',ABROGE:'Supprimé',MAINTENU:'Reste en vigueur',RENVOI_AUTRE_CODE:'Réglé par un autre code',TRANSFERE_DECRET:'Réglé par décret'},A={};for(const c in D.arts)A[c]=D.arts[c].split(' ');
+const TI=c=>INDEX.codes.find(x=>x.code===c),LX=/QUATERDECIES|QUINDECIES|SEXDECIES|SEPTDECIES|OCTODECIES|NOVODECIES|DUODECIES|TERDECIES|UNDECIES|QUINQUIES|SEPTIES|DECIES|SEXIES|OCTIES|NONIES|VICIES|QUATER|TER|BIS/g;
+const lis=n=>{const m=/^(LO|L|R|D|A)(?=\d)/.exec(n),p=m?m[1]:'';return(p?p+'. ':'')+n.slice(p.length).replace(LX,x=>' '+x.toLowerCase()+' ').replace(/(\d)([A-Z])/g,'$1 $2').replace(/\s+/g,' ').trim()};
+const pl=([c,a,b])=>lis(A[c][a])+(a===b?'':' à '+lis(A[c][b])),bd=k=>`<span class="b ${k}">${ST[k]}</span>`;
+const anc=(L,pr)=>{const g=new Map();for(const p of L){if(!g.has(p[0]))g.set(p[0],[]);g.get(p[0]).push(pl(p))}return[...g].map(([c,v])=>esc(v.join(', '))+(pr.length===1&&pr[0]===c?'':` <span class="doux">(${esc(D.noms[c])})</span>`)).join('<br>')||'<span class="doux">aucun</span>'};
+$('oc').innerHTML=Object.keys(D.arts).sort((a,b)=>D.noms[a].localeCompare(D.noms[b],'fr')).map(c=>`<option value="${c}">${esc(D.noms[c])}</option>`).join('');$('oc').value='code_travail';
+$('nc').innerHTML=INDEX.codes.map(c=>`<option value="${c.code}">${esc(c.titre)}</option>`).join('');$('nc').value='travail';
+const norm=s=>s.toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/^ART(ICLE)?S?\.?\s*/,'').replace(/[\s.*]/g,'').replace(/[‐‑–—]/g,'-');
+function cherche(){const c=$('oc').value,n=norm($('on').value),R=$('rep');if(!n){R.innerHTML='';return}let i=A[c].indexOf(n);if(i<0&&/^\d/.test(n))for(const p of['L','LO'])if(i<0)i=A[c].indexOf(p+n);
+ if(i<0){const v=A[c].filter(x=>x.startsWith(n)||x.startsWith('L'+n)).slice(0,12);R.innerHTML=`<p>Aucun article en vigueur sous ce numéro dans ce code.${v.length?' Voir : '+v.map(x=>esc(lis(x))).join(', '):''}</p>`;return}
+ const h=[],b=[],dans=L=>L.some(p=>p[0]===c&&p[1]<=i&&i<=p[2]);for(const[k,pr,a,bl]of D.codes){for(const r of a)if(dans(r[1]))h.push([pr.includes(c),`<div class="fiche"><p><a href="code.html?c=${k}#L${r[0]}">${esc(TI(k).titre)}, article ${r[0]}</a> ${bd(r[2])}</p><p>${esc(r[3])}</p></div>`]);for(const r of bl)if(dans(r[0]))b.push([pr.includes(c),`<div class="fiche"><p>${bd(r[2])} <strong>${esc(r[1])}</strong> <span class="doux">(${esc(TI(k).titre)})</span></p><p>${esc(r[3])}</p></div>`])}
+ const L=(h.length?h:b).sort((x,y)=>y[0]-x[0]).map(x=>x[1]).join('');R.innerHTML=`<p><strong>${esc(D.noms[c])}, article ${esc(lis(A[c][i]))}</strong></p>`+(L||'<p>Article réglementaire : pas de correspondance article par article. Voir la partie « Règlement » du code du projet.</p>')}
+function table(){const k=D.codes.find(x=>x[0]===$('nc').value),q=plat($('q').value.trim()),ok=h=>!q||plat(h.replace(/<[^>]+>/g,' ')).includes(q),T=TI(k[0]).titres;
+ const a=k[2].map(r=>`<tr><td><a href="code.html?c=${k[0]}#L${r[0]}">${r[0]}</a></td><td>${esc(T[r[0]-1])}</td><td>${anc(r[1],k[1])}</td><td>${bd(r[2])}</td><td>${esc(r[3])}</td></tr>`).filter(ok),b=k[3].map(r=>`<tr><td>${anc(r[0],k[1])}</td><td>${esc(r[1])}</td><td>${bd(r[2])}</td><td>${esc(r[3])}</td></tr>`).filter(ok);
+ $('tab').innerHTML=`<h3>Articles nouveaux (${a.length})</h3><div class="tab"><table><thead><tr><th>Article</th><th>Titre</th><th>Anciens articles</th><th>Statut</th><th>Ce qui change</th></tr></thead><tbody>${a.join('')}</tbody></table></div><h3>Autres anciens articles de loi (${b.length} groupes)</h3><div class="tab"><table><thead><tr><th>Anciens articles</th><th>Thème</th><th>Sort</th><th>Observation</th></tr></thead><tbody>${b.join('')}</tbody></table></div>`}
+$('on').oninput=$('oc').onchange=cherche;$('nc').onchange=$('q').oninput=table;table();
+</script>
+</body></html>

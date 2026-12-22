@@ -1,0 +1,43 @@
+# 50 codes pour la France
+
+Une proposition citoyenne : réécrire les codes français en 50 textes courts et lisibles, loi et règlement compris.
+
+**Lire les codes : https://anonyme2704.github.io/50-codes-pour-la-france/**
+
+> **Contribution citoyenne indépendante.** Les choix politiques suivent les positions publiques de David Lisnard, relevées au 22 décembre 2026. David Lisnard et Nouvelle Énergie n'ont ni demandé, ni relu, ni approuvé ce travail.
+>
+> Les textes ont été rédigés avec une intelligence artificielle et n'ont pas été relus par un juriste. Ils n'ont aucune valeur juridique et ne valent pas conseil.
+
+## La règle suivie pour chaque choix
+
+1. **Position publique connue :** le code l'écrit.
+2. **Aucune position connue :** le code garde le droit actuel, en plus simple. Les autres idées sont conservées à part, comme options.
+3. **Mesure qui exige de changer la Constitution, un traité ou une directive :** elle n'est pas dans les codes, mais en annexe.
+4. **Position connue seulement par la presse et qui change beaucoup le droit :** elle est signalée, sans être écrite.
+
+Chaque décision figure au registre des choix, avec sa raison, l'idée écartée et ses réserves.
+
+## Les limites à connaître
+
+- **Une partie de l'ancien droit reste applicable par renvoi.** Environ un ancien article de loi sur quatre reste en vigueur en attendant d'être réécrit. La table de concordance dit ce que devient chacun.
+- **Les contrôles automatiques ont une portée étroite.** Ils vérifient la numérotation, les renvois et le registre. Ils ne disent pas si une règle est bonne, complète ou conforme à la Constitution.
+- **Certaines sources restent à vérifier.** C'est le cas de plusieurs lois qui ne sont dans aucun code, comme celle du 6 juillet 1989 sur les loyers. Le registre le signale.
+- **Le relevé des positions peut être dépassé.** Le programme présidentiel de David Lisnard n'était pas encore présenté à la date du relevé.
+
+## Contenu du dépôt
+
+| Dossier | Contenu |
+|---|---|
+| `codes/` | les 50 codes, un fichier lisible par code |
+| `donnees/codes/` | les mêmes textes, au format JSON : c'est la source à modifier |
+| `donnees/choix.json` | le registre des choix |
+| `donnees/positions.json` | le relevé des positions publiques |
+| `donnees/concordance.json` | le sort des anciens articles |
+| `docs/` | le site et le PDF |
+| `outils/` | la vérification et la construction du site |
+
+## Contribuer
+
+Une erreur, une règle disparue, une position mal comprise ? Ouvrez une [issue](https://github.com/anonyme2704/50-codes-pour-la-france/issues) avec le code et le numéro de l'article. Voir [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Licence MIT.

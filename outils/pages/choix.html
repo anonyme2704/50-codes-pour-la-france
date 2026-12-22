@@ -1,0 +1,9 @@
+<h1>Registre des choix</h1><p class="chapo">Chaque règle qui résulte d'un choix, avec sa raison, l'idée écartée et ses réserves.</p>
+<div class="outils"><label>Nature du choix<select id="t"><option value="">Tous</option><option value="aligne">Position connue</option><option value="droit_actuel">Droit actuel</option><option value="correction">Correction</option><option value="option">Avec une option non retenue</option><option value="reserve">Avec une réserve</option></select></label><label>Code<select id="c"><option value="">Tous les codes</option></select></label><label>Mot<input id="q" type="search" placeholder="ex. retraite"></label></div>
+<p id="n" aria-live="polite"></p><div id="r"></div>
+<script src="data/index.js"></script><script src="data/choix.js"></script><script src="commun.js"></script>
+<script>
+$('c').innerHTML+=INDEX.codes.map(x=>`<option value="${x.code}">${esc(x.titre)}</option>`).join('');
+function rendu(){const t=$('t').value,c=$('c').value,q=plat($('q').value.trim());const L=CHOIX.filter(r=>r.type!=='annexe'&&r.type!=='presse'&&(!c||r.code===c)&&(!t||(t==='option'||t==='reserve'?r[t]:r.type===t))&&(!q||q.split(/\s+/).every(w=>plat([r.regle,r.option,r.reserve,r.position].join(' ')).includes(w))));$('n').textContent=L.length+' choix';$('r').innerHTML=L.map(r=>fiche(r,true)).join('')}
+for(const i of['t','c','q'])$(i).oninput=rendu;rendu();
+</script>

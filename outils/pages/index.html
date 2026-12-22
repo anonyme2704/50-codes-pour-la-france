@@ -1,0 +1,33 @@
+<h1>50 codes pour la France</h1>
+<p class="chapo">Le droit français en vigueur compte 68 codes et @@NLOI@@ articles de loi. Ce projet propose de le réécrire en 50 codes, @@NL@@ articles de loi et @@NR@@ articles réglementaires, dans une langue que l'on peut lire.</p>
+<p class="avis"><strong>Contribution citoyenne indépendante.</strong> Les choix politiques suivent les positions publiques de David Lisnard, relevées au @@DATE_POS@@. David Lisnard et Nouvelle Énergie n'ont ni demandé, ni relu, ni approuvé ce travail. Les textes ont été rédigés avec une intelligence artificielle et n'ont pas été relus par un juriste : ils ne valent pas conseil juridique.</p>
+<div class="outils"><label>Chercher dans tous les codes<input id="q" type="search" placeholder="ex. préavis, crèche, permis de construire"></label></div>
+<div id="res" aria-live="polite"></div>
+<div id="codes">@@LISTE@@</div>
+<h2>Comment les choix ont été faits</h2>
+<ol>
+<li><strong>Une position publique est connue :</strong> le code l'écrit. C'est le cas de @@N_aligne@@ points.</li>
+<li><strong>Aucune position n'est connue :</strong> le code garde le droit actuel, en plus simple. Les autres idées sont conservées à part, comme options (@@N_option@@ points).</li>
+<li><strong>La mesure exige de changer la Constitution, un traité ou une directive :</strong> elle n'est pas dans les codes. Elle figure en <a href="annexe.html">annexe</a>, avec le texte à modifier.</li>
+<li><strong>La position n'est connue que par la presse et change beaucoup le droit :</strong> elle est signalée, sans être écrite.</li>
+</ol>
+<p>Le <a href="choix.html">registre des choix</a> donne chaque décision, sa raison et ses réserves. Le <a href="positions.html">relevé des positions</a> indique la nature des sources.</p>
+<h2>Ce qu'il faut savoir avant de lire</h2>
+<div class="chiffres"><div><b>@@P_repris@@</b>des anciens articles de loi sont repris, simplifiés ou fusionnés dans un article nouveau</div><div><b>@@P_maint@@</b>restent en vigueur par renvoi, jusqu'à leur réécriture</div><div><b>@@P_abr@@</b>sont supprimés</div></div>
+<ul>
+<li>Le droit ne tient donc pas tout entier dans ces 50 codes : beaucoup d'articles techniques ou protecteurs restent applicables par renvoi. La <a href="concordance.html">table de concordance</a> dit ce que devient chaque ancien article de loi.</li>
+<li>Des contrôles automatiques vérifient la numérotation et les renvois. Ils ne vérifient pas qu'une règle est bonne, constitutionnelle ou complète.</li>
+<li>Les lois qui ne sont dans aucun code, comme celle du 6 juillet 1989 sur les loyers, n'ont pas toutes pu être vérifiées à la source.</li>
+<li>« Code … minimal » désigne toujours un code de ce projet ; « code antérieur », le code aujourd'hui en vigueur.</li>
+</ul>
+<h2>Corriger, contester, compléter</h2>
+<p>Une erreur, une règle disparue, une position mal comprise ? <a href="@@DEPOT@@/issues">Signalez-la sur GitHub</a>, avec le code et le numéro de l'article. Les textes peuvent être réutilisés librement (licence MIT). Ils existent aussi en <a href="50-codes-pour-la-france.pdf">un seul PDF</a>.</p>
+<script src="data/index.js"></script><script src="commun.js"></script>
+<script>
+let tout=false,t;
+$('q').oninput=()=>{clearTimeout(t);t=setTimeout(cherche,250)};
+async function cherche(){const q=plat($('q').value.trim()),R=$('res');$('codes').hidden=q.length>2;if(q.length<3){R.innerHTML='';return}
+ if(!tout){R.innerHTML='<p>Chargement des 50 codes…</p>';try{await Promise.all(INDEX.codes.map(c=>charge(c.code)));tout=true}catch(e){R.innerHTML='<p>Le chargement a échoué. Rechargez la page.</p>';return}}
+ const m=q.split(/\s+/),L=[];for(const c of INDEX.codes){const d=CODES[c.code];for(const[p,k]of[['L','loi'],['R','reglement']])for(const a of d[k]){const T=plat(a.titre),x=T+' '+plat(a.texte);if(m.every(w=>x.includes(w)))L.push([m.every(w=>T.includes(w))?0:1,c,p,a])}}
+ L.sort((a,b)=>a[0]-b[0]);R.innerHTML=`<p><strong>${L.length} article${L.length>1?'s':''}</strong>${L.length>80?', les 80 premiers sont affichés':''}</p><ul class="liste" style="columns:1">`+L.slice(0,80).map(([,c,p,a])=>`<li>${esc(c.titre)}, <a href="code.html?c=${c.code}#${p}${a.num}">article ${p==='R'?'R. ':''}${a.num}</a> : ${esc(a.titre)}</li>`).join('')+'</ul>'}
+</script>

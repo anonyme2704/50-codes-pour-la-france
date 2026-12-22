@@ -1,0 +1,339 @@
+{
+ "code": "expropriation",
+ "titre": "Code de l'expropriation pour cause d'utilité publique",
+ "domaine": "Logement et transports",
+ "loi": [
+  {
+   "num": 1,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Droit de propriété et expropriation",
+   "texte": "Conformément à l'article 17 de la Déclaration des droits de l'homme et du citoyen de 1789, nul ne peut être privé de sa propriété que lorsque la nécessité publique, légalement constatée, l'exige évidemment et sous la condition d'une juste et préalable indemnité."
+  },
+  {
+   "num": 2,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Négociation amiable préalable",
+   "texte": "Le juge de l'expropriation ne peut être saisi d'une demande de transfert de propriété que si l'autorité expropriante justifie avoir notifié au propriétaire, au moins deux mois auparavant, une offre écrite d'acquisition amiable. Cette offre est motivée par référence à au moins trois mutations comparables issues de la base des demandes de valeurs foncières, ou à défaut à l'avis du service du domaine. À défaut, la demande est irrecevable."
+  },
+  {
+   "num": 3,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Bénéficiaires de l'expropriation",
+   "texte": "L'expropriation ne peut être prononcée qu'au profit d'une personne publique, ou d'une personne privée chargée d'une concession de service public, d'aménagement ou de travaux, ou d'une mission de logement social, pour la réalisation d'une opération déclarée d'utilité publique. Est interdite l'expropriation ayant pour objet principal la cession du bien à une personne privée hors de ces cas, ou la constitution d'une réserve foncière dépourvue de projet défini dans la déclaration d'utilité publique."
+  },
+  {
+   "num": 4,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Bilan coûts-avantages",
+   "texte": "La déclaration d'utilité publique (DUP) démontre qu'aucune alternative foncière publique ou amiable n'existe et que l'atteinte à la propriété privée est strictement proportionnée aux avantages mesurables du projet. L'utilité publique est déclarée par arrêté du préfet ou, pour les catégories d'opérations désignées par décret en Conseil d'État en raison de leur nature ou de leur importance, par décret en Conseil d'État. Après avoir mis les propriétaires notifiés en application de l'article 6 à même de présenter leurs observations, le préfet arrête la liste des parcelles cessibles.\nLorsque l'opération n'est pas compatible avec le plan parcellaire ou le document d'urbanisme en vigueur, l'enquête porte aussi sur sa mise en compatibilité, que la déclaration d'utilité publique emporte."
+  },
+  {
+   "num": 5,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Enquête publique",
+   "texte": "Toute déclaration d'utilité publique est précédée d'une enquête publique unique d'une durée minimale de quinze jours, portée à trente jours pour les projets soumis à une évaluation des incidences sur l'environnement, conduite par un commissaire enquêteur ou une commission d'enquête que désigne le président du tribunal administratif, ouverte par voie électronique et sur support papier en mairie, assurant l'information et la participation effectives du public prévues à l'article 6 de la directive 2011/92/UE et à l'article 7 de la Charte de l'environnement. Cette enquête regroupe les procédures de participation requises pour le projet, sans préjudice des évaluations exigées par les directives 2001/42/CE, 92/43/CEE et 2000/60/CE.\nLes conclusions du commissaire enquêteur sont motivées et communiquées à toute personne intéressée qui le demande."
+  },
+  {
+   "num": 6,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Notification individuelle aux propriétaires",
+   "texte": "Chaque propriétaire, usufruitier et locataire commercial concerné reçoit une notification individuelle électronique et recommandée dès l'ouverture de l'enquête, précisant exactement l'emprise envisagée. La notification est faite par lettre recommandée avec avis de réception et, le cas échéant, par voie électronique. Lorsque le propriétaire est inconnu, introuvable ou que le bien est indivis sans mandataire, elle est valablement faite par affichage en mairie et par publication dans un journal d'annonces légales. Le défaut de notification rend la procédure inopposable à l'intéressé."
+  },
+  {
+   "num": 7,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Durée de la déclaration d'utilité publique",
+   "texte": "La déclaration d'utilité publique fixe le délai de réalisation de l'expropriation. Il ne dépasse pas cinq ans, ou dix ans pour les opérations prévues par un document d'urbanisme ou déclarées par décret en Conseil d'État. Un acte pris dans la même forme peut proroger une fois un délai de cinq ans au plus, pour une durée au plus égale ; toute autre prorogation exige un décret en Conseil d'État. À l'expiration du délai, la déclaration est caduque."
+  },
+  {
+   "num": 8,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Expropriation partielle et droit de délaissement",
+   "texte": "Lorsque l'expropriation partielle rend le reliquat d'un terrain, d'une maison ou d'une exploitation agricole ou commerciale impropre à son usage normal, le propriétaire peut exiger l'acquisition intégrale du bien.\nLes propriétaires de biens compris dans une déclaration d'utilité publique peuvent, un an après sa publication, mettre l'expropriant en demeure de les acquérir dans les deux ans. Demeurent en vigueur les articles L. 241-1 et L. 241-2 du code de l'expropriation antérieur."
+  },
+  {
+   "num": 9,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Contentieux de la déclaration d'utilité publique",
+   "texte": "Le délai de recours contre la déclaration d'utilité publique est de deux mois à compter de sa publication au Journal officiel ou au recueil des actes administratifs. La juridiction administrative statue dans un délai de six mois en premier et dernier ressort pour les infrastructures d'importance nationale, et de dix mois à chaque instance dans les autres cas. Le dépassement de ces délais ne dessaisit pas la juridiction."
+  },
+  {
+   "num": 10,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Engagement de financement",
+   "texte": "La déclaration d'utilité publique est accompagnée d'une estimation sommaire des acquisitions et d'un engagement de financement de l'autorité expropriante. Aucune ordonnance d'expropriation ne peut être demandée sans justification de crédits ou d'autorisations d'engagement couvrant les indemnités de la tranche concernée."
+  },
+  {
+   "num": 11,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Publication des déclarations d'utilité publique",
+   "texte": "Toutes les déclarations d'utilité publique, études d'incidences et cartes parcellaires sont publiées gratuitement en open data."
+  },
+  {
+   "num": 12,
+   "livre": "Livre I — Utilité publique et procédure d'expropriation",
+   "titre": "Immeubles insalubres ou menaçant ruine",
+   "texte": "Les immeubles ayant fait l'objet d'un arrêté de mise en sécurité ou de traitement de l'insalubrité pris en application de l'article 50 du Code de la construction et de l'urbanisme minimal, assorti d'une interdiction définitive d'habiter, ainsi que les copropriétés dont le juge a déclaré l'état de carence en application du même article, peuvent être expropriés selon une procédure accélérée devant le juge de l'expropriation. L'indemnité tient compte du coût des travaux prescrits et non exécutés. Par dérogation à l'article 2, le juge peut être saisi quinze jours après la notification de l'offre d'acquisition amiable. Au vu de l'arrêté ou de la décision du juge, le préfet déclare l'utilité publique et la cessibilité sans enquête préalable ; la date de référence mentionnée à l'article 14 est celle de cet arrêté ou de cette décision."
+  },
+  {
+   "num": 13,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Compétence du juge judiciaire",
+   "texte": "Le transfert de propriété et la fixation de l'indemnité d'expropriation relèvent de la compétence exclusive du juge judiciaire de l'expropriation, indépendant de l'administration. En cas d'annulation par une décision définitive du juge administratif de la déclaration d'utilité publique ou de l'arrêté de cessibilité, tout exproprié peut faire constater par le juge de l'expropriation que l'ordonnance portant transfert de propriété est dépourvue de base légale et demander son annulation, la restitution du bien ou, lorsque celle-ci est impossible, la réparation intégrale de son préjudice."
+  },
+  {
+   "num": 14,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Calcul de l'indemnité",
+   "texte": "L'indemnité couvre l'intégralité du préjudice direct, matériel et certain. Elle comprend : la valeur vénale du bien, estimée au jour du jugement d'après son usage effectif à la date de référence, fixée à un an avant l'ouverture de l'enquête publique ou, lorsque le bien est soumis à un droit de préemption, à la date de la dernière approbation, révision ou modification du document d'urbanisme délimitant la zone concernée, sans tenir compte des plus-values ou moins-values résultant de l'annonce du projet ; une indemnité de remploi, fixée par le juge d'après les frais de tous ordres normalement exposés pour acquérir un bien de même nature au même prix, en tenant compte des avantages fiscaux dont bénéficiera l'exproprié ; aucun remploi n'est dû si le bien était notoirement destiné à la vente, ou mis en vente dans les six mois précédant la déclaration d'utilité publique ; les frais de déménagement, de réinstallation et de perte d'exploitation justifiés. La qualification de terrain à bâtir est réservée aux terrains qui, à la date de référence, sont simultanément situés dans un secteur désigné comme constructible par un document d'urbanisme et effectivement desservis par une voie d'accès et par des réseaux d'eau potable, d'électricité et, le cas échéant, d'assainissement de capacité suffisante."
+  },
+  {
+   "num": 15,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Paiement ou consignation avant toute prise de possession",
+   "texte": "L'autorité expropriante ne peut prendre possession du bien qu'un mois après le paiement de l'indemnité ou, en cas d'obstacle au paiement, après sa consignation. L'occupant doit alors quitter les lieux. Toute prise de possession sans paiement ni consignation préalable est irrégulière et ouvre droit à réparation."
+  },
+  {
+   "num": 16,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Commissaire du gouvernement",
+   "texte": "Le commissaire du gouvernement présente un avis écrit sur la valeur des biens. Il est soumis au principe du contradictoire, dans les mêmes conditions de délai et d'accès aux pièces que les parties. Le propriétaire dispose d'un accès gratuit et intégral à la base des demandes de valeurs foncières."
+  },
+  {
+   "num": 17,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Indemnisation des locataires, commerçants et agriculteurs",
+   "texte": "Les locataires d'habitation, commerçants, artisans et exploitants agricoles évincés perçoivent directement une indemnité couvrant intégralement leur droit au bail, perte d'exploitation et frais de relogement ou réinstallation."
+  },
+  {
+   "num": 18,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Exonération fiscale de l'indemnité d'expropriation sous condition de remploi",
+   "texte": "L'indemnité d'expropriation est exonérée d'impôt sur la plus-value immobilière, dans les conditions fixées par le code général des impôts, lorsqu'elle est intégralement remployée, dans un délai de douze mois à compter de sa perception, à l'acquisition d'un ou plusieurs biens de même nature. Le propriétaire justifie du remploi auprès de l'administration fiscale dans les trois mois suivant l'expiration de ce délai ; à défaut de remploi, l'impôt dont il a été exonéré devient exigible, majoré de l'intérêt de retard."
+  },
+  {
+   "num": 19,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Intérêts en cas de retard de paiement",
+   "texte": "À défaut de paiement dans les trente jours suivant la décision définitive, l'indemnité porte automatiquement intérêt au taux légal majoré de cinq points."
+  },
+  {
+   "num": 20,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Frais de la procédure",
+   "texte": "L'expropriant supporte seul les dépens de première instance. Le juge condamne en outre la partie qu'il désigne à payer à l'autre, au titre des frais d'avocat et d'expertise non compris dans les dépens, la somme qu'il fixe en tenant compte de l'équité et de la situation économique de cette partie."
+  },
+  {
+   "num": 21,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Droit de rétrocession",
+   "texte": "Si les biens expropriés n'ont pas reçu, dans un délai de cinq ans à compter de l'ordonnance, la destination prévue par la déclaration d'utilité publique, ou cessent de la recevoir, l'ancien propriétaire ou ses ayants droit peuvent en demander la rétrocession. Cette demande est faite dans un délai de trente ans à compter de l'ordonnance, sauf renonciation après notification par l'expropriant. Le prix de rétrocession est fixé par le juge de l'expropriation, à défaut d'accord, et ne peut excéder l'indemnité perçue actualisée. En cas de décision administrative explicite ou implicite de rejet de la demande de rétrocession, le demandeur dispose d'un délai de deux mois à compter de sa notification pour saisir le tribunal judiciaire."
+  },
+  {
+   "num": 22,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Délai de jugement judiciaire et provision",
+   "texte": "Le juge de l'expropriation statue sur l'indemnité dans un délai de quatre-vingt-dix jours après sa saisine, porté à six mois en cas d'expertise. À l'expiration de ce délai, l'exproprié peut solliciter le versement d'une provision égale à l'offre de l'expropriant."
+  },
+  {
+   "num": 23,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Droit au relogement des occupants",
+   "texte": "Les occupants de bonne foi d'un logement évincés ont droit au relogement. Au moins deux propositions de logements décents, adaptés à leurs besoins et à leurs ressources, leur sont faites. Ils disposent d'un délai raisonnable pour quitter les lieux. Les articles L. 314-1 à L. 314-9 du code de l'urbanisme antérieur, maintenus par l'article 60 du Code de la construction et de l'urbanisme minimal, et les articles L. 423-1 à L. 423-5 du code de l'expropriation antérieur demeurent applicables."
+  },
+  {
+   "num": 24,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Procédure d'extrême urgence",
+   "texte": "Pour les ouvrages vitaux de défense nationale, d'énergie ou de transport déclarés d'extrême urgence par décret en Conseil d'État, la prise de possession rapide n'intervient qu'après versement préalable au propriétaire d'une indemnité provisionnelle égale à l'estimation intégrale du marché."
+  },
+  {
+   "num": 25,
+   "livre": "Livre II — Juge de l'expropriation et indemnisation",
+   "titre": "Servitudes équivalant à une dépossession",
+   "texte": "Toute servitude publique rendant un bien totalement inconstructible ou inexploitable contre sa destination antérieure ouvre droit à indemnisation ou rachat intégral. À défaut d'accord, l'indemnité ou le prix de rachat est fixé par le juge de l'expropriation."
+  },
+  {
+   "num": 26,
+   "livre": "Livre III — Dispositions diverses, transitoires et finales",
+   "titre": "Dématérialisation de la procédure",
+   "texte": "L'ensemble du dossier d'enquête, des offres amiables et des pièces judiciaires est accessible sur un portail numérique sécurisé. L'accès au dossier et le dépôt des pièces restent possibles sur support papier, en mairie et au greffe."
+  },
+  {
+   "num": 27,
+   "livre": "Livre III — Dispositions diverses, transitoires et finales",
+   "titre": "Abandon de la procédure",
+   "texte": "L'abandon d'une procédure d'expropriation après enquête ouvre droit à indemnisation du préjudice subi par le propriétaire dont le bien a été bloqué. À défaut d'accord, l'indemnité est fixée par le juge de l'expropriation."
+  },
+  {
+   "num": 28,
+   "livre": "Livre III — Dispositions diverses, transitoires et finales",
+   "titre": "Continuité des procédures judiciaires et ordonnances en cours",
+   "texte": "Les dispositions du présent code relatives à l'indemnisation s'appliquent aux indemnités non fixées par une décision passée en force de chose jugée à la date de son entrée en vigueur. Les ordonnances d'expropriation rendues antérieurement demeurent valables. Le délai prévu à l'article 7 court, pour les déclarations d'utilité publique en vigueur, à compter de l'entrée en vigueur du présent code, sans pouvoir excéder leur terme initial."
+  },
+  {
+   "num": 29,
+   "livre": "Livre III — Dispositions diverses, transitoires et finales",
+   "titre": "Procédures de participation du public",
+   "texte": "Aucun acte réglementaire ne peut instituer de procédure de participation du public autre que celles requises par le droit de l'Union européenne ou par l'article 7 de la Charte de l'environnement."
+  },
+  {
+   "num": 30,
+   "livre": "Livre III — Dispositions diverses, transitoires et finales",
+   "titre": "Cohérence avec le CG3P et le Code de l'urbanisme",
+   "texte": "Les acquisitions amiables et le droit de préemption sont régis par les articles 10 et 11 du Code général de la propriété des personnes publiques minimal et par l'article 11 du Code de la construction et de l'urbanisme minimal."
+  },
+  {
+   "num": 31,
+   "livre": "Livre III — Dispositions diverses, transitoires et finales",
+   "titre": "Registre annuel des expropriations",
+   "texte": "Un registre public open data recense chaque année le nombre d'expropriations prononcées, leur motif, les délais de paiement et les montants versés."
+  },
+  {
+   "num": 32,
+   "livre": "Livre III — Dispositions diverses, transitoires et finales",
+   "titre": "Motifs d'expropriation réservés à la loi",
+   "texte": "Seule la loi peut définir les motifs permettant de recourir à l'expropriation pour cause de nécessité publique."
+  },
+  {
+   "num": 33,
+   "livre": "Livre III — Dispositions diverses, transitoires et finales",
+   "titre": "Évaluation triennale",
+   "texte": "Tous les trois ans, un bilan public évalue la part des acquisitions réalisées à l'amiable et les délais effectifs d'indemnisation."
+  },
+  {
+   "num": 34,
+   "livre": "Livre III — Dispositions diverses, transitoires et finales",
+   "titre": "Abrogation du Code de l'expropriation antérieur et maintiens transitoires",
+   "texte": "Les dispositions législatives et réglementaires du code de l'expropriation pour cause d'utilité publique sont abrogées. Demeurent toutefois en vigueur, en tant qu'elles ne sont pas contraires au présent code et jusqu'à leur recodification par la loi, celles relatives : à l'ordonnance d'expropriation et à ses effets sur les droits réels et personnels, y compris la purge des hypothèques et privilèges et l'extinction des baux ; à la publicité foncière ; à la consignation des indemnités ; à la représentation des mineurs, des majeurs protégés et des indivisaires ; aux voies de recours devant le juge de l'expropriation. Demeurent aussi en vigueur les articles que les articles 8 et 23 maintiennent expressément. En appel devant la cour d'appel, l'appelant dépose ou adresse son mémoire et les pièces justificatives au greffe, à peine de caducité de la déclaration d'appel, dans un délai de trois mois à compter de celle-ci ; l'intimé et le commissaire du gouvernement disposent du même délai à compter de la notification du mémoire de l'appelant, à peine d'irrecevabilité. Une table de concordance est annexée au présent code."
+  },
+  {
+   "num": 35,
+   "livre": "Livre III — Dispositions diverses, transitoires et finales",
+   "titre": "Entrée en vigueur",
+   "texte": "Le présent code entre en vigueur douze mois après sa promulgation."
+  }
+ ],
+ "reglement": [
+  {
+   "num": 1,
+   "livre": "Livre I — Dispositions générales et principes",
+   "titre": "Textes d'application",
+   "texte": "1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire par un acte contraignant de l'Union européenne ou par les dispositions que les articles 8, 23 et 34 maintiennent et leurs textes d'application.\n2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.\n3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve des dispositions que l'article 34 maintient en vigueur."
+  },
+  {
+   "num": 2,
+   "livre": "Livre I — Dispositions générales et principes",
+   "titre": "Dématérialisation",
+   "texte": "Il est institué un guichet numérique unique national pour l'ensemble des procédures d'expropriation. Ce guichet permet le dépôt, la consultation et la notification des pièces par voie électronique sécurisée. L'accès au dossier et le dépôt des pièces restent possibles sur support papier en mairie et au greffe du juge de l'expropriation. Les délais de procédure sont décomptés en jours calendaires à compter de la réception électronique ou du dépôt papier. L'autorité expropriante assure l'accessibilité du guichet aux personnes en situation de handicap et aux personnes ne disposant pas d'un accès à internet."
+  },
+  {
+   "num": 3,
+   "livre": "Livre II — Déclaration d'utilité publique et enquête publique",
+   "titre": "Enquête publique",
+   "texte": "L'enquête publique prévue à l'article 5 du présent code est ouverte par arrêté de l'autorité compétente pour la durée fixée par cet article. Elle est conduite par un commissaire enquêteur ou une commission d'enquête que désigne le président du tribunal administratif. Elle se déroule par voie électronique sur le guichet numérique unique et sur support papier en mairie. Le dossier d'enquête comprend, lorsqu'elle est requise, l'étude d'incidence environnementale exigée par la directive 2011/92/UE du Parlement européen et du Conseil, sans recopie de ses annexes. Le public peut présenter ses observations par voie électronique ou écrite pendant toute la durée de l'enquête. Le commissaire enquêteur rend un rapport et des conclusions motivées. Ils sont publiés avec les réponses de l'autorité compétente sur le guichet numérique dans un délai de quinze jours après la clôture de l'enquête."
+  },
+  {
+   "num": 4,
+   "livre": "Livre II — Déclaration d'utilité publique et enquête publique",
+   "titre": "Notification individuelle des propriétaires concernés",
+   "texte": "Dès l'ouverture de l'enquête publique, chaque propriétaire, usufruitier et locataire commercial concerné reçoit une notification individuelle par lettre recommandée avec avis de réception et, le cas échéant, par voie électronique. Cette notification précise l'emprise exacte envisagée, la date d'ouverture et de clôture de l'enquête, les modalités de consultation du dossier et de présentation des observations. Elle mentionne les références cadastrales des parcelles concernées et l'estimation sommaire des acquisitions. En cas d'échec de la notification électronique, la notification papier fait foi. Lorsque le propriétaire est inconnu ou introuvable, ou que le bien est indivis sans mandataire, la notification est faite par affichage en mairie et par publication dans un journal d'annonces légales, conformément à l'article 6."
+  },
+  {
+   "num": 5,
+   "livre": "Livre II — Déclaration d'utilité publique et enquête publique",
+   "titre": "Modalités de constatation de la caducité de la déclaration d'utilité publique",
+   "texte": "L'autorité expropriante transmet au préfet, au moins six mois avant l'expiration du délai de validité de la déclaration d'utilité publique, un état d'avancement des acquisitions et des crédits engagés, à titre d'information. À l'expiration du délai prévu à l'article 7, décompté le cas échéant dans les conditions de l'article 28, le préfet constate la caducité de la déclaration par arrêté. L'arrêté est publié au recueil des actes administratifs et sur le guichet numérique unique dans un délai de quinze jours. La publication mentionne les références cadastrales des parcelles concernées et la date à laquelle la caducité a pris effet."
+  },
+  {
+   "num": 6,
+   "livre": "Livre II — Déclaration d'utilité publique et enquête publique",
+   "titre": "Pièces justificatives de l'engagement de financement",
+   "texte": "Le dossier de déclaration d'utilité publique comporte une estimation sommaire des acquisitions et une pièce justifiant les crédits ouverts ou les autorisations d'engagement disponibles. La demande d'ordonnance d'expropriation est accompagnée de cette pièce, à peine d'irrecevabilité. En cas d'abandon après l'enquête publique, l'autorité expropriante notifie sa décision au propriétaire dans un délai de quinze jours et lui adresse une proposition d'indemnité au titre de l'article 27 dans un délai de six mois ; à défaut d'accord, le juge de l'expropriation est saisi par la partie la plus diligente."
+  },
+  {
+   "num": 7,
+   "livre": "Livre II — Déclaration d'utilité publique et enquête publique",
+   "titre": "Modalités de notification et de publication des décisions contentieuses",
+   "texte": "La requête contre la déclaration d'utilité publique est déposée au greffe de la juridiction administrative, accompagnée de la pièce attestant de sa publication. Le greffe notifie la date d'audience aux parties au moins quinze jours avant celle-ci. La décision est notifiée aux parties et publiée sur le guichet numérique unique dans un délai de huit jours. En cas d'annulation définitive de la déclaration d'utilité publique ou de l'arrêté de cessibilité, le greffe transmet une copie de la décision au juge de l'expropriation et en informe chaque exproprié, qui peut exercer l'action prévue à l'article 13."
+  },
+  {
+   "num": 8,
+   "livre": "Livre III — Transfert de propriété et indemnisation",
+   "titre": "Modalités de transmission et de conservation de l'offre amiable",
+   "texte": "L'offre d'acquisition amiable est transmise par lettre recommandée avec avis de réception et, le cas échéant, par voie électronique. Elle est motivée par référence à au moins trois mutations comparables issues de la base des demandes de valeurs foncières, dont elle mentionne les références, ou, à défaut, à l'avis du service du domaine, joint à l'offre. La réponse du propriétaire peut être adressée par les mêmes voies. L'offre, la réponse et les pièces justificatives sont versées au dossier numérique unique dans un délai de huit jours. À défaut d'accord, l'autorité expropriante ne peut saisir le juge qu'à l'expiration du délai de deux mois prévu à l'article 2, sous réserve de l'article 12, par requête accompagnée du dossier."
+  },
+  {
+   "num": 9,
+   "livre": "Livre III — Transfert de propriété et indemnisation",
+   "titre": "Modalités de présentation et d'instruction de la demande de délaissement",
+   "texte": "La demande de délaissement est adressée à l'autorité expropriante par lettre recommandée avec avis de réception ou par voie électronique, accompagnée des pièces établissant l'impropriété du reliquat à son usage normal. L'autorité expropriante instruit la demande et notifie sa réponse motivée dans un délai de deux mois. À défaut d'accord, le dossier est transmis au juge de l'expropriation, qui statue dans un délai de quatre-vingt-dix jours. Les pièces sont versées au dossier numérique unique. L'indemnité est fixée selon les modalités prévues à l'article 14 du présent code."
+  },
+  {
+   "num": 10,
+   "livre": "Livre III — Transfert de propriété et indemnisation",
+   "titre": "Modalités de notification de l'ordonnance et de consignation de l'indemnité",
+   "texte": "L'ordonnance d'expropriation est notifiée aux parties par le greffe dans un délai de huit jours et publiée au service de la publicité foncière. La prise de possession est subordonnée à la production, par l'autorité expropriante, de la pièce attestant du versement effectif et intégral de l'indemnité ou de sa consignation. Elle n'intervient qu'un mois après ce paiement ou cette consignation, conformément à l'article 15. En cas d'extrême urgence, la prise de possession rapide est subordonnée au versement préalable d'une indemnité provisionnelle égale à l'estimation intégrale de la valeur de marché du bien, établie par une expertise, conformément à l'article 24. Les pièces sont versées au dossier numérique unique."
+  },
+  {
+   "num": 11,
+   "livre": "Livre III — Transfert de propriété et indemnisation",
+   "titre": "Modalités de calcul et de paiement de l'indemnité d'expropriation",
+   "texte": "L'indemnité est calculée d'après la valeur vénale du bien au jour du jugement, estimée selon son usage effectif à la date de référence définie à l'article 14. Le juge y ajoute l'indemnité de remploi prévue à cet article et la détaille dans son jugement. La somme demandée au titre des frais d'avocat et d'expertise de l'article 20 est présentée avec ses justificatifs. À défaut de paiement ou de consignation dans les trente jours suivant la décision définitive, l'indemnité porte automatiquement intérêt au taux légal majoré de cinq points."
+  },
+  {
+   "num": 12,
+   "livre": "Livre III — Transfert de propriété et indemnisation",
+   "titre": "Modalités de communication de l'avis du commissaire du gouvernement et d'accès au dossier",
+   "texte": "Le commissaire du gouvernement dépose son avis écrit au greffe et le verse au dossier numérique unique au moins quinze jours avant l'audience. Les parties peuvent consulter l'avis et l'ensemble des pièces du dossier au greffe et sur le guichet numérique unique. Le propriétaire accède gratuitement à la base des valeurs foncières selon les modalités techniques fixées par arrêté. Le juge statue dans un délai de quatre-vingt-dix jours après sa saisine, porté à six mois en cas d'expertise. À l'expiration de ce délai, l'exproprié peut solliciter une provision égale à l'offre de l'autorité expropriante."
+  },
+  {
+   "num": 13,
+   "livre": "Livre III — Transfert de propriété et indemnisation",
+   "titre": "Modalités de demande et d'instruction des indemnités des occupants évincés",
+   "texte": "La demande d'indemnité est adressée à l'autorité expropriante par lettre recommandée avec avis de réception ou par voie électronique, accompagnée des pièces justifiant le droit au bail, la perte d'exploitation et les frais de relogement ou de réinstallation. L'autorité expropriante notifie une offre motivée dans un délai de deux mois. À défaut d'accord, le dossier est transmis au juge de l'expropriation, qui statue dans un délai de quatre-vingt-dix jours. Les occupants de bonne foi d'un logement bénéficient d'un délai de libération fixé par l'ordonnance et d'au moins deux propositions de relogement, dans les conditions de l'article 23."
+  },
+  {
+   "num": 14,
+   "livre": "Livre III — Transfert de propriété et indemnisation",
+   "titre": "Modalités de la demande d'exonération pour remploi",
+   "texte": "Le propriétaire qui demande le bénéfice de l'exonération prévue à l'article 18 produit à l'administration fiscale les actes d'acquisition justifiant du remploi, dans le délai prévu à l'article 18. La demande est déposée selon le format électronique fixé par arrêté. L'administration fiscale publie annuellement les statistiques anonymisées des remplois réalisés, selon les modalités techniques fixées par arrêté."
+  },
+  {
+   "num": 15,
+   "livre": "Livre IV — Dispositions particulières et contentieux",
+   "titre": "Indemnité provisionnelle et demandes d'indemnisation des servitudes",
+   "texte": "Pour les ouvrages déclarés d'extrême urgence par décret en Conseil d'État en application de l'article 24, la prise de possession rapide est subordonnée à la production de la pièce attestant du versement préalable de l'indemnité provisionnelle égale à l'estimation intégrale de la valeur de marché du bien, établie par une expertise. L'indemnité définitive est fixée par le juge de l'expropriation dans les délais prévus à l'article 22. La demande d'indemnisation ou de rachat intégral prévue à l'article 25 est adressée à l'autorité bénéficiaire de la servitude, accompagnée des pièces établissant l'inconstructibilité ou l'inexploitabilité du bien. L'autorité dispose d'un délai de deux mois pour répondre. À défaut d'accord, le juge de l'expropriation, compétent en application de l'article 25, est saisi par la partie la plus diligente et statue dans les délais prévus à l'article 22."
+  },
+  {
+   "num": 16,
+   "livre": "Livre IV — Dispositions particulières et contentieux",
+   "titre": "Modalités de la procédure simplifiée d'expropriation pour péril imminent ou insalubrité",
+   "texte": "L'autorité expropriante notifie au propriétaire une offre d'acquisition dans un délai de quinze jours suivant l'arrêté de mise en sécurité ou de traitement de l'insalubrité assorti d'une interdiction définitive d'habiter, ou la décision déclarant l'état de carence, accompagnée de l'estimation sommaire du bien et motivée dans les conditions prévues à l'article 2. À défaut d'accord, l'autorité expropriante saisit le juge de l'expropriation à l'expiration du délai de quinze jours suivant la notification de l'offre prévu à l'article 12 ; le juge statue dans un délai de trente jours. L'indemnité est fixée selon les modalités prévues à l'article 14, déduction faite du coût des travaux prescrits et non exécutés, conformément à l'article 12. Les pièces sont versées au dossier numérique unique."
+  },
+  {
+   "num": 17,
+   "livre": "Livre IV — Dispositions particulières et contentieux",
+   "titre": "Modalités de présentation et d'instruction de la demande de rétrocession",
+   "texte": "La demande de rétrocession est adressée à l'autorité expropriante par lettre recommandée avec avis de réception ou par voie électronique, accompagnée des pièces établissant que les biens n'ont pas reçu la destination prévue par la déclaration d'utilité publique ou ont cessé de la recevoir. L'autorité expropriante dispose d'un délai de deux mois pour accepter ou refuser par décision motivée. En cas de rejet explicite ou implicite, le demandeur dispose d'un délai de deux mois à compter de sa notification pour saisir le tribunal judiciaire. Le prix de rétrocession est fixé, à défaut d'accord, par le juge de l'expropriation ; il ne peut excéder l'indemnité perçue actualisée."
+  },
+  {
+   "num": 18,
+   "livre": "Livre IV — Dispositions particulières et contentieux",
+   "titre": "Publication des données et bilan triennal",
+   "texte": "Les déclarations d'utilité publique, études d'incidences et cartes parcellaires sont publiées sur le guichet numérique unique dans un délai de quinze jours suivant leur adoption, dans un format ouvert et réutilisable conforme à la directive (UE) 2019/1024. Un registre annuel recense le nombre d'expropriations, leur motif, les délais de paiement et les montants versés. Tous les trois ans, un bilan évalue la part des acquisitions amiables et les délais effectifs d'indemnisation. Ce bilan est transmis au Parlement et publié sur le guichet numérique unique dans un délai de six mois suivant la fin de la période triennale."
+  },
+  {
+   "num": 19,
+   "livre": "Livre V — Dispositions finales et abrogatoires",
+   "titre": "Abrogation des dispositions réglementaires antérieures",
+   "texte": "Sont abrogées les dispositions réglementaires antérieures du code de l'expropriation pour cause d'utilité publique, sous réserve de celles que l'article 34 de la partie législative maintient en vigueur, qui demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, dans les conditions et jusqu'à la date que fixe cet article : dispositions relatives à l'ordonnance d'expropriation et à ses effets sur les droits réels et personnels, y compris la purge des hypothèques et privilèges et l'extinction des baux, à la publicité foncière, à la consignation des indemnités, à la représentation des mineurs, des majeurs protégés et des indivisaires et aux voies de recours devant le juge de l'expropriation, ainsi qu'aux articles que les articles 8 et 23 de la partie législative maintiennent. Les procédures en cours à la date d'entrée en vigueur du présent code sont régies par l'article 28."
+  },
+  {
+   "num": 20,
+   "livre": "Livre V — Dispositions finales et abrogatoires",
+   "titre": "Entrée en vigueur",
+   "texte": "La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit douze mois après sa promulgation, conformément à l'article 35. Elle s'applique aux procédures en cours dans les conditions prévues à l'article 28."
+  }
+ ]
+}

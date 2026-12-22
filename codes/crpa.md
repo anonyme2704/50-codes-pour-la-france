@@ -1,0 +1,439 @@
+# Code des relations entre le public et l'administration
+
+> Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
+
+
+## Partie législative
+
+
+### Livre I — Droits du public et démarches administratives
+
+
+**Article 1. Service du public**
+
+L'administration est au service exclusif du public et rend compte de son action, comme l'exige l'article 15 de la Déclaration des droits de l'homme et du citoyen de 1789. Elle agit avec célérité, loyauté, impartialité et économie de moyens. Lorsqu'elle dispose des données qui permettent de vérifier qu'une personne remplit les conditions d'une prestation, elle la lui verse d'office, sans demande annuelle. Le bénéficiaire est informé des données utilisées. Il peut les faire corriger ou refuser la prestation.
+
+
+**Article 2. Silence valant acceptation**
+
+I. — Le silence gardé trente jours par l'administration sur une demande complète vaut acceptation, sauf dans les cas du III ou si la loi fixe un autre délai ou un autre effet.
+
+II. — L'administration a quinze jours, ou le délai que fixe la loi, pour réclamer en une seule fois toutes les pièces manquantes exigées par un texte publié. À défaut, la demande est réputée complète. Le délai de trente jours court à compter de la réception des pièces. Une erreur d'unité ou de format ne rend pas une pièce manquante : le demandeur a dix jours pour la corriger, sans que le délai soit suspendu.
+
+III. — Le silence vaut rejet, au même terme, dans les seuls cas suivants :
+
+1° la demande ne vise pas une décision individuelle, n'entre dans aucune procédure prévue par un texte, ou constitue une réclamation ou un recours ;
+
+2° elle vise le paiement par une personne publique d'une somme qui n'est pas due de plein droit, une remise gracieuse ou une exonération dérogatoire ;
+
+3° elle vient d'un agent public et porte sur sa relation avec son employeur ;
+
+4° elle vise un contrat de la commande publique ou un titre soumis à mise en concurrence ;
+
+5° elle porte sur la communication d'un document administratif, dans le délai de l'article 16 ;
+
+6° la Constitution, un traité ou le droit de l'Union européenne interdit l'accord tacite, notamment lorsqu'il faut une évaluation environnementale ou Natura 2000, une participation du public ou une décision expresse ;
+
+7° elle porte sur la nationalité, l'entrée, le séjour ou l'asile ;
+
+8° elle porte sur des armes, des munitions, des explosifs, des matières ou installations nucléaires, des matériels de guerre ou le secret de la défense nationale ;
+
+9° elle vise à autoriser un médicament, un produit de santé ou phytopharmaceutique, ou une installation que la loi soumet à autorisation en raison d'un danger grave pour les personnes.
+
+IV. — Seule la loi peut ajouter une exception. Les décrets qui en prévoient sont abrogés.
+
+V. — Pour les étrangers, les procédures, délais et recours en matière d'entrée, de séjour, d'éloignement et de rétention relèvent du seul code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA).
+
+
+**Article 3. Pièces déjà détenues par l'administration**
+
+Conformément au règlement (UE) 2018/1724 établissant un portail numérique unique et le principe une fois pour toutes, une administration ne peut jamais exiger d'un citoyen ou d'une entreprise une pièce ou information déjà détenue par une autre administration publique. Toute demande de pièce redondante est nulle et ne suspend pas le délai de trente jours de l'article 2. Chaque usager dispose d'un dossier numérique unique. Il signale une seule fois un décès, un changement d'adresse ou un mariage ; tous les fichiers administratifs concernés sont mis à jour dans les quarante-huit heures. Les échanges de données entre administrations sont limités aux informations strictement nécessaires à la démarche. L'usager en est informé et peut voir quelles administrations ont consulté son dossier. Pour les procédures transfrontalières, ils s'effectuent dans les conditions de l'article 14 du règlement (UE) 2018/1724.
+
+
+**Article 4. Droit à l'erreur et petites créances**
+
+I. — Aucune amende, pénalité ou perte d'une prestation due ne frappe la personne qui méconnaît une règle pour la première fois en trois ans, ou commet de bonne foi une erreur matérielle, si elle régularise sa situation d'elle-même ou dans le délai que l'administration lui indique. C'est à l'administration de prouver la mauvaise foi ou la fraude. Toute sanction contraire est annulée et les sommes versées sont remboursées. Ce droit ne joue ni en cas de mauvaise foi ou de fraude, ni contre les sanctions exigées par le droit de l'Union européenne ou prévues par un contrat, ni en cas d'atteinte grave et effective à la santé publique, à la sécurité des personnes ou des biens ou à l'environnement.
+
+II. — Pour une créance publique inférieure à 500 euros, le créancier ne saisit un commissaire de justice qu'après une mise en demeure restée trente jours sans réponse. À défaut, les frais restent à sa charge.
+
+
+**Article 5. Rescrit administratif**
+
+I. — Toute personne ou entreprise peut demander à l'administration comment une règle s'applique à sa situation. La réponse écrite engage l'administration. Sans réponse sous trente jours, l'interprétation que le demandeur propose loyalement est réputée approuvée, pour la seule situation qu'il a exposée de bonne foi. L'administration peut y mettre fin pour l'avenir par décision motivée.
+
+II. — Une personne soumise à deux règles contradictoires peut saisir le préfet du département, en citant les deux règles et la solution qu'elle propose. Le préfet tranche en trois mois par une décision écrite et motivée, qui s'impose aux administrations. Sans décision dans ce délai, la solution proposée est acquise, sauf lorsque la sécurité des personnes est en jeu.
+
+III. — Ni une réponse, ni une décision, ni un silence ne peut écarter la Constitution, un traité, le droit de l'Union européenne ou une décision de justice, ni porter atteinte aux droits des tiers.
+
+
+**Article 6. Démarches en ligne et accueil des usagers**
+
+Toutes les démarches administratives sont accessibles en ligne 24 heures sur 24 sans format propriétaire, tout en garantissant un accueil téléphonique ou physique humain pour les personnes éloignées du numérique. Une personne lourdement handicapée n'est jamais tenue de se présenter en personne : la démarche se fait à distance, à son domicile ou par un représentant. Si le droit de l'Union européenne exige le recueil de ses empreintes ou de son image, l'administration y procède à domicile. Les droits liés à un handicap reconnu définitif sont accordés sans limitation de durée : aucun renouvellement ni nouveau justificatif médical n'est exigé.
+
+
+**Article 7. Accusé de réception automatique, attestation de décision tacite et droits des tiers**
+
+Toute demande génère un accusé de réception horodaté mentionnant la date d'acquisition de l'éventuelle décision tacite. À l'issue du délai, le portail délivre une attestation d'acceptation. Lorsque la décision est susceptible d'affecter des tiers, elle fait l'objet d'une publicité dans les conditions applicables à la décision expresse. Le délai de recours des tiers court à compter de cette publicité.
+
+
+**Article 8. Demande adressée à une administration incompétente**
+
+Lorsqu'une demande est adressée à une administration incompétente, celle-ci la transmet électroniquement sous quarante-huit heures à l'autorité compétente et en informe le demandeur. Le délai au terme duquel le silence vaut acceptation court à compter de sa réception par cette autorité.
+
+
+**Article 9. Langage clair**
+
+Toute décision, notification et démarche administrative est rédigée en langage clair et compréhensible ; les formulaires papier redondants sont supprimés.
+
+
+**Article 10. Motivation obligatoire, mentions substantielles et contradictoire préalable**
+
+I. — Toute décision individuelle défavorable, notamment un refus, une sanction ou un retrait de droit, est motivée en fait et en droit, sauf secret protégé par la loi. En cas d'urgence absolue, les motifs sont communiqués dans le mois de la demande de l'intéressé. La décision est précédée, à peine de nullité, d'une procédure contradictoire d'au moins quinze jours. Cette procédure ne s'applique pas lorsqu'il est statué sur une demande, en cas d'urgence ou de circonstances exceptionnelles, lorsqu'elle compromettrait l'ordre public ou la conduite des relations internationales, lorsqu'une loi organise une procédure contradictoire particulière, ni aux mesures d'éloignement ou de rétention régies par le code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA).
+
+II. — La décision porte la signature de son auteur, avec son prénom, son nom et sa qualité en caractères lisibles, à peine d'illégalité. Les décisions liées à la prévention du terrorisme, du trafic de stupéfiants ou des ingérences préservent l'anonymat du signataire.
+
+III. — La notification d'une décision individuelle mentionne les voies et délais de recours et la juridiction compétente, avec son adresse ; à défaut, les délais de recours ne sont pas opposables au destinataire.
+
+
+**Article 11. Attestation sur l'honneur et preuve de la nationalité par le titre d'identité**
+
+L'attestation sur l'honneur numérique remplace les justificatifs de domicile, copies certifiées conformes et formalités papier redondantes, sauf lorsque le droit de l'Union européenne ou la lutte contre le blanchiment et le financement du terrorisme exige un justificatif ou une identification électronique de niveau substantiel ou élevé au sens du règlement (UE) n° 910/2014. Toute fausse attestation est punie des peines prévues à l'article 52 du Code pénal minimal. Une carte nationale d'identité ou un passeport français en cours de validité prouve la nationalité française dans toute démarche administrative. Aucun autre justificatif de nationalité n'est demandé, sauf doute sérieux et motivé sur l'authenticité du titre ou fraude. Les règles de preuve de la nationalité devant le juge judiciaire ne sont pas modifiées.
+
+
+**Article 12. Non-rétroactivité des actes administratifs**
+
+Aucun acte administratif ne peut produire d'effet rétroactif défavorable, sauf lorsque la rétroactivité est exigée par la loi, par le droit de l'Union européenne ou par l'exécution d'une décision de justice.
+
+
+**Article 13. Retrait des décisions créatrices de droits**
+
+Une décision individuelle créatrice de droits ne peut être retirée que si elle est illégale et dans le délai de quatre mois suivant son édiction, sauf fraude du bénéficiaire ou obligation résultant du droit de l'Union européenne, notamment la récupération d'aides d'État illégales. L'administration peut en outre, sans condition de délai, abroger une décision dont les conditions ne sont plus remplies, retirer une subvention dont les conditions n'ont pas été respectées et, à la demande du bénéficiaire et sans nuire aux tiers, remplacer une décision par une plus favorable.
+
+
+**Article 14. Réparation des erreurs de l'administration**
+
+I. — L'administration répare de plein droit le préjudice direct et certain causé par ses erreurs, sans que la victime ait à prouver une faute. Elle répare de même celui causé par un retard fautif ou un refus manifestement illégal.
+
+II. — L'administration qui constate son erreur indemnise d'elle-même. Sinon, la victime saisit le médiateur de la simplification (article 32). Il fixe l'indemnité dans les trois mois et la personne publique la paie dans les trente jours. Elle peut saisir le juge dans les deux mois, sans que cela suspende le paiement.
+
+III. — La saisine du médiateur interrompt les délais de prescription et de recours. La victime peut toujours saisir le juge. Le présent article ne s'applique pas aux décisions de justice.
+
+
+### Livre II — Accès aux documents et aux données publiques
+
+
+**Article 15. Ouverture et réutilisation des données publiques**
+
+Conformément à la directive (UE) 2019/1024, toutes les données, bases de données, statistiques, ensembles de données de forte valeur et documents administratifs détenus par les organismes publics sont publiés par défaut en open data, dans des formats ouverts et lisibles par machine, gratuitement et librement réutilisables. Sont exclus les documents sur lesquels des tiers détiennent des droits de propriété intellectuelle ou le droit sui generis prévu par la directive 96/9/CE, ceux couverts par les secrets mentionnés à l'article 16 et ceux dont la publication porterait atteinte à la sécurité des systèmes d'information.
+
+
+**Article 16. Accès aux documents administratifs**
+
+Tout document administratif qui n'est pas publié en ligne est communiqué à toute personne qui le demande, dans un délai d'un mois. L'envoi par voie électronique d'un document disponible sous cette forme et la consultation sur place sont gratuits ; une copie sur un autre support n'est pas facturée au-delà de son coût. La communication est faite sous la seule réserve des secrets protégés par la loi (défense nationale, sûreté de l'État, sécurité publique et sécurité des personnes, relations extérieures, délibérations du Gouvernement, avis du Conseil d'État, procédures juridictionnelles et recherche des infractions, vie privée, secret médical, secret des affaires et autres secrets protégés par la loi). Le silence gardé pendant un mois vaut refus.
+
+
+**Article 17. Publication des codes sources et algorithmes**
+
+I. — Les codes sources des logiciels développés sur fonds publics et les règles définissant les traitements algorithmiques fondant des décisions individuelles sont publiés. Font exception les éléments dont la divulgation porterait atteinte à la sécurité des systèmes d'information, à la recherche des fraudes, aux secrets protégés par l'article 16 ou aux droits de tiers.
+
+II. — Toute décision individuelle fondée sur un traitement algorithmique en fait mention. Son destinataire reçoit, sur demande, une explication intelligible. Il dispose des droits prévus à l'article 22 du règlement (UE) 2016/679 et au règlement (UE) 2024/1689.
+
+
+**Article 18. Saisine préalable obligatoire de la Commission d'accès aux documents administratifs**
+
+Le demandeur à qui est opposé un refus de communication ou de réutilisation, même par le silence, saisit la Commission d'accès aux documents administratifs (CADA) dans les deux mois, avant tout recours devant le juge. La commission notifie son avis dans un délai d'un mois. Le silence gardé par l'administration pendant deux mois à compter de l'enregistrement de la saisine confirme le refus. Le demandeur peut alors saisir le juge administratif dans les deux mois. Demeurent en vigueur les articles L. 340-1 à L. 342-4 du code des relations entre le public et l'administration antérieur.
+
+
+**Article 19. Circulaires non publiées**
+
+Toute circulaire, instruction ministérielle, doctrine fiscale ou note de service non publiée gratuitement en texte intégral sur le portail officiel unique est absolument inopposable aux citoyens et aux entreprises.
+
+
+**Article 20. Opposabilité de la doctrine publiée**
+
+Toute personne peut opposer à l'administration l'interprétation d'une règle que celle-ci a publiée, même erronée, tant qu'elle n'a pas été modifiée et si la situation n'affecte pas des tiers. Cette garantie ne fait pas obstacle aux règles qui protègent directement la santé publique, la sécurité des personnes et des biens ou l'environnement.
+
+
+**Article 21. Publication des contrats, subventions et études**
+
+Tous les contrats de conseil, études commandées et subventions supérieures à 5 000 euros financés sur fonds publics sont publiés en texte intégral en open data sous quinze jours.
+
+
+**Article 22. Données personnelles et secret des affaires**
+
+La publication respecte le règlement (UE) 2016/679 et le secret des affaires. Les données à caractère personnel sont anonymisées. Les décisions de justice sont publiées après occultation des éléments permettant la réidentification des personnes.
+
+
+**Article 23. Gratuité de la réutilisation des données publiques**
+
+La réutilisation commerciale ou non commerciale des informations du secteur public est gratuite, aucune redevance marginale ne pouvant être facturée aux startups, chercheurs ou citoyens, sous réserve des exclusions de l'article 15.
+
+
+**Article 24. Interfaces d'accès aux données de forte valeur**
+
+Les ensembles de données de forte valeur (géospatial, entreprises, mobilité, météo, statistiques) sont mis à disposition gratuitement via des interfaces de programmation (API) ouvertes et documentées.
+
+
+**Article 25. Publication du droit en vigueur**
+
+L'intégralité des lois, règlements, conventions collectives et décisions de justice anonymisées est publiée gratuitement en open data dans un format structuré et mis à jour quotidiennement.
+
+
+### Livre III — Qualité de la réglementation et recours
+
+
+**Article 26. Compensation des nouvelles obligations réglementaires**
+
+I. — Un décret ou un arrêté qui crée une obligation abroge en même temps au moins deux dispositions de même rang et de charge au moins équivalente ; à défaut, il est illégal. Cette règle vaut pour les textes d'application des lois ; le Gouvernement l'observe aussi dans ses règlements autonomes.
+
+II. — Un projet de loi du Gouvernement, même d'habilitation, qui crée une obligation propose d'en abroger au moins deux de charge équivalente, ou explique pourquoi c'est impossible.
+
+III. — La règle ne s'oppose pas aux mesures qu'exigent la Constitution, un traité, le droit de l'Union européenne ou le juge. Elle ne limite pas le droit d'amendement et ne conditionne la validité d'une loi que si une loi organique le prévoit.
+
+
+**Article 27. Caducité des arrêtés et circulaires**
+
+Sauf disposition législative expresse ou transposition européenne impérative, tout arrêté réglementaire et toute circulaire deviennent automatiquement caducs au terme d'un délai de cinq ans s'ils ne sont pas expressément reconduits après évaluation publique. Les arrêtés de police ne sont pas concernés. Le présent article s'applique aux mesures réglementaires prises pour l'application d'une loi.
+
+
+**Article 28. Évaluation préalable des textes réglementaires**
+
+I. — Avant sa signature, tout décret ou arrêté qui crée une charge est évalué publiquement : coût annuel pour les ménages, les petites et moyennes entreprises et les collectivités, et effet sur la croissance.
+
+II. — Si cet effet est négatif, le texte n'est signé qu'avec une compensation au moins équivalente, chiffrée et publiée, sauf s'il est exigé par la Constitution, un traité, le droit de l'Union européenne ou le juge.
+
+III. — Sans l'évaluation ou la compensation exigée, le texte est illégal. Une évaluation insuffisante le rend illégal si elle a influencé son contenu ou privé le public d'une garantie.
+
+IV. — Les projets de loi du Gouvernement comportent les mêmes évaluation et compensation, dans les conditions de la loi organique. Le législateur n'est pas lié.
+
+
+**Article 29. Durée des commissions consultatives**
+
+Toute commission administrative consultative est dissoute de plein droit au bout de trois ans si la loi ne la reconduit pas au vu de son utilité mesurée. Ne sont pas concernées les commissions prévues par la Constitution, ni celles dont le droit de l'Union européenne, une loi organique ou un code exige l'avis ou la saisine, notamment le Conseil national d'évaluation des normes et la Commission d'accès aux documents administratifs.
+
+
+**Article 30. Consultation publique sur les décrets**
+
+Les projets de décrets à fort impact économique font l'objet d'une consultation numérique publique de quinze jours avec synthèse ouverte des observations.
+
+
+**Article 31. Dates d'entrée en vigueur**
+
+Hors urgence avérée et délai imposé par le droit de l'Union européenne, les nouvelles règles applicables aux entreprises n'entrent en vigueur qu'au 1er janvier ou au 1er juillet suivant un préavis minimal de trois mois.
+
+
+**Article 32. Recours préalable et médiateur**
+
+I. — Sauf disposition législative expresse, telle que l'article 18, tout recours administratif préalable est facultatif et n'empêche jamais la saisine directe du juge administratif.
+
+II. — Un médiateur de la simplification, nommé par décret pour six ans non renouvelables, exerce sa mission en toute indépendance. Il instruit les demandes d'indemnisation de l'article 14.
+
+III. — Toute personne dont le dossier n'a pas abouti depuis plus de cinq ans peut le saisir. Après avoir recueilli les observations de l'administration, il peut, dans les trois mois, valider le dossier par une décision motivée qui accorde le droit ou l'autorisation demandés et s'impose à l'administration. Il ne peut écarter une condition de fond fixée par la loi, un engagement international ou européen de la France ou une décision de justice, ni porter atteinte à la sécurité des personnes ou aux droits des tiers. Sa décision peut être contestée devant le juge administratif.
+
+
+**Article 33. Transaction et médiation des personnes publiques**
+
+Les personnes publiques peuvent librement transiger ou recourir à la médiation pour régler rapidement tout litige indemnitaire ou contractuel.
+
+
+**Article 34. Paiement des condamnations, intérêts moratoires et suspension des saisies**
+
+I. — Toute somme due en exécution d'une décision de justice est versée dans un délai de trente jours. Au-delà, le taux de l'intérêt légal est majoré de cinq points, et le mandatement ou l'ordonnancement d'office prévu à l'article 33 du Code général de la propriété des personnes publiques minimal est de droit.
+
+II. — Toute somme que l'État rembourse en retard porte de plein droit, sans demande, intérêts moratoires au taux de l'intérêt de retard applicable en matière fiscale. Le retard court à compter de la date à laquelle le remboursement est dû ou, à défaut, trente jours après qu'il a été demandé ou que l'erreur a été constatée. Les régimes plus favorables demeurent applicables.
+
+III. — La personne qui prouve avoir payé la somme réclamée suspend la saisie. La saisie ne reprend que si le créancier public établit, par une décision écrite et motivée susceptible de recours, que la somme reste due.
+
+
+**Article 35. Abrogation des règlements et contestation des normes**
+
+I. — Sur simple demande motivée de toute personne, l'administration abroge sous trente jours un règlement illégal ou devenu sans objet.
+
+II. — Toute personne peut contester une norme, une procédure ou un formulaire qu'elle juge inutile devant l'autorité de contestation des normes, rattachée au Premier ministre. L'administration a deux mois pour en prouver la nécessité. L'autorité statue dans les trois mois de sa saisine, par une décision motivée et publiée.
+
+III. — Si la nécessité n'est pas prouvée, l'auteur de l'arrêté, de la procédure ou du formulaire le supprime dans les deux mois. S'il s'agit d'un décret ou d'une loi, l'autorité propose son abrogation au Premier ministre, qui répond publiquement dans les trois mois. Ce qu'exigent la Constitution, un traité ou le droit de l'Union européenne est réputé nécessaire.
+
+
+**Article 36. Formalités sans fondement textuel**
+
+Conformément à l'article 5 de la Déclaration de 1789, nul agent public ne peut imposer une formalité, un délai ou une interdiction qui ne repose sur aucune disposition législative ou réglementaire publiée, sans préjudice des mesures de police administrative nécessaires, adaptées et proportionnées prises par une autorité compétente.
+
+
+### Livre IV — Champ d'application et dispositions finales
+
+
+**Article 37. Champ d'application et préfet**
+
+I. — Le présent code s'applique à l'État, aux collectivités territoriales, aux établissements publics, aux autorités administratives indépendantes, aux organismes de sécurité sociale et à tout organisme privé chargé d'un service public administratif.
+
+II. — Quand une démarche relève de plusieurs services ou établissements publics de l'État, le préfet de département est l'interlocuteur unique : il reçoit la demande, recueille les avis et répond une seule fois, sans allonger les délais.
+
+III. — Une autorisation préalable n'est exigée que si la loi ou le droit de l'Union européenne la prévoit, ou si un règlement la justifie par la sécurité des personnes. Dans les autres cas où un règlement en exige une, une déclaration suffit et le contrôle a lieu après coup.
+
+
+**Article 38. Libre administration des collectivités territoriales**
+
+Les collectivités territoriales organisent librement leurs services d'accueil et leurs outils numériques dans le respect des garanties minimales du présent code. Toute charge nouvelle en résultant pour les collectivités territoriales est compensée dans les conditions de l'article 72-2 de la Constitution.
+
+
+**Article 39. Continuité des procédures en cours**
+
+Le présent code s'applique aux demandes déposées à compter de son entrée en vigueur. Les demandes et procédures en cours demeurent régies par les dispositions antérieures. Toutefois, le III de l'article 32 s'applique aussi aux dossiers en cours à cette date.
+
+
+**Article 40. Transposition du droit de l'Union**
+
+I. — Un texte qui transpose ou applique le droit de l'Union européenne n'impose aucune obligation, formalité, seuil ou sanction au-delà de ce que ce droit exige.
+
+II. — Une exception suppose une justification écrite et publique, un avis du Conseil national d'évaluation des normes et un vote du Parlement. Le décret ou l'arrêté qui va au-delà sans y être autorisé par une loi votée dans ces conditions est illégal.
+
+III. — Le Gouvernement joint la justification et l'avis à tout projet de loi qui va au-delà. Le présent article ne lie pas le législateur.
+
+IV. — Aucun décret ni arrêté ne peut restreindre la gratuité des données publiques ni ajouter d'obstacle au portail numérique unique européen.
+
+
+**Article 41. Publication des délais de l'administration**
+
+Chaque administration publie mensuellement en open data ses délais médians de réponse, son taux d'accords tacites et son taux de satisfaction usagers.
+
+
+**Article 42. Évaluation de la charge administrative**
+
+Tous les trois ans, la Cour des comptes publie un bilan mesurable de la réduction nette du stock de normes réglementaires et du temps administratif économisé par les citoyens et entreprises.
+
+
+**Article 43. Primauté des garanties les plus favorables**
+
+Les garanties de délai, de pièces manquantes, de silence vaut accord, de rescrit, de droit à l'erreur, d'indemnisation et d'open data du présent code s'appliquent de plein droit dans tous les codes sectoriels, sauf dérogation législative expresse et sous réserve des exclusions prévues au III de l'article 2.
+
+
+**Article 44. Abrogation et codification**
+
+Les dispositions législatives du code des relations entre le public et l'administration contraires au présent code sont abrogées. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à procéder par ordonnance, dans un délai de douze mois, à la codification à droit constant des dispositions non contraires, assortie d'un tableau de concordance ; un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de sa publication. Jusqu'à cette codification, elles demeurent en vigueur.
+
+
+**Article 45. Entrée en vigueur**
+
+Le présent code entre en vigueur douze mois après sa promulgation.
+
+
+## Partie réglementaire
+
+
+### Livre I — Dispositions générales
+
+
+**Article R. 1. Encadrement et extinction des textes d'application**
+
+1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire ou par un acte contraignant de l'Union européenne.
+
+2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation, dans les conditions des articles 19 et 20.
+
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris avant cette date dans le répertoire numérique unique mentionné à l'article R. 10 et sous réserve des dispositions que l'article 44 maintient en vigueur. Les arrêtés et circulaires repris demeurent soumis à l'article 27.
+
+
+**Article R. 2. Modalités de notification des pièces manquantes et de naissance de la décision tacite**
+
+L'administration notifie en une seule fois la liste exhaustive des pièces manquantes dans un délai de quinze jours à compter de la réception de la demande, ou dans le délai que fixe la loi. Passé ce délai, le dossier est réputé complet. Une erreur d'unité ou un défaut de format est corrigé dans les dix jours de la demande de correction, sans suspension du délai d'instruction. L'accusé de réception mentionne la date à laquelle une décision tacite est susceptible de naître. Le portail délivre automatiquement, à l'issue du délai, une attestation d'acceptation téléchargeable. Les modalités de transmission électronique de ces documents et le format de l'attestation sont fixés par arrêté du ministre chargé de la simplification.
+
+
+**Article R. 3. Modalités de transmission interne en cas d'erreur de guichet**
+
+En cas d'erreur de guichet, l'administration saisie transmet la demande par voie électronique à l'autorité compétente dans un délai de quarante-huit heures et en informe le demandeur. Le portail numérique unique mentionné à l'article R. 10 assure la traçabilité de ces transmissions. Les modalités techniques de transmission, le format des accusés de réception et les conditions d'information du demandeur sont fixés par arrêté du ministre chargé du numérique.
+
+
+**Article R. 4. Modalités de régularisation et de réponse au rescrit**
+
+La régularisation prévue à l'article 4 peut être adressée par voie électronique ou par écrit. Toute demande de rescrit reçoit une réponse écrite motivée dans un délai de trente jours ; à défaut, l'interprétation proposée par le demandeur est réputée approuvée dans les conditions de l'article 5. La saisine du préfet au titre du rescrit de cohérence est faite en ligne ou par écrit ; elle cite les deux règles, expose la situation et propose une solution. Il en est accusé réception avec la date à laquelle le délai de trois mois expire. Les modalités de dépôt, de transmission et de conservation des demandes de rescrit et des réponses correspondantes sont fixées par arrêté du ministre chargé de la simplification.
+
+
+**Article R. 5. Modalités d'accès en ligne, d'accueil et de recueil de l'attestation sur l'honneur**
+
+Les démarches sont accessibles en ligne vingt-quatre heures sur vingt-quatre et sept jours sur sept, dans des formats ouverts et non propriétaires. Un accueil téléphonique ou physique humain est organisé pour les personnes éloignées du numérique. Les décisions et notifications sont rédigées en langage clair. Les modalités techniques de l'attestation sur l'honneur numérique, les formats de dépôt et les conditions d'accueil sont fixés par arrêté du ministre chargé du numérique.
+
+
+**Article R. 6. Modalités de la procédure contradictoire et de la motivation des décisions**
+
+La procédure contradictoire préalable à une décision individuelle défavorable, une sanction ou un retrait de droit, hors les exceptions prévues à l'article 10, comporte un délai de réponse d'au moins quinze jours. La décision est motivée en fait et en droit, sauf secret protégé par la loi. Les modalités de convocation, de communication du dossier, de computation des délais et de notification électronique sont fixées par arrêté du ministre chargé de la simplification.
+
+
+### Livre II — Accès aux documents et aux données publiques
+
+
+**Article R. 7. Publication des données et interfaces d'accès**
+
+Les données, bases de données, statistiques et documents administratifs sont publiés dans des formats ouverts et réutilisables conformément à la directive (UE) 2019/1024. Les ensembles de données de forte valeur sont mis à disposition gratuitement via des interfaces de programmation ouvertes et documentées. Les modalités techniques, les formats et les conditions d'accès aux interfaces sont ceux fixés par le règlement d'exécution (UE) 2023/138 de la Commission, sans recopie.
+
+
+**Article R. 8. Modalités de communication des documents administratifs**
+
+Tout document administratif non publié en ligne est communiqué dans un délai d'un mois, l'envoi par voie électronique d'un document disponible sous cette forme et la consultation sur place étant gratuits et une copie sur un autre support n'étant pas facturée au-delà de son coût, sous réserve des secrets protégés par la loi. Le silence gardé un mois vaut refus. La Commission d'accès aux documents administratifs est saisie dans les deux mois du refus, par lettre ou par voie électronique. Les modalités de demande, de transmission, de format et de conservation des documents communiqués sont fixées par arrêté du ministre chargé de la simplification.
+
+
+**Article R. 9. Modalités de publication des codes sources, des traitements algorithmiques et des contrats**
+
+Les codes sources des logiciels développés sur fonds publics et les règles des traitements algorithmiques fondant des décisions individuelles sont publiés, sous les réserves prévues à l'article 17. Les contrats de conseil, études et subventions supérieurs à 5 000 euros sont publiés en texte intégral en open data dans un délai de quinze jours. Les modalités de publication, d'anonymisation et de format sont fixées par arrêté du ministre chargé du numérique.
+
+
+**Article R. 10. Publication sur le portail officiel**
+
+Le portail numérique unique donne accès gratuitement à l'intégralité du droit en vigueur, consolidé et mis à jour quotidiennement, ainsi qu'aux circulaires et instructions publiées. Il comporte un répertoire numérique unique des actes réglementaires, circulaires et instructions applicables. Les modalités de publication, de consolidation, de mise à jour et de signalement des erreurs sont conformes au règlement (UE) 2018/1724 et fixées par arrêté du ministre chargé du numérique.
+
+
+**Article R. 11. Modalités de calcul et de publication des indicateurs de performance**
+
+Chaque administration publie mensuellement en open data ses délais médians de réponse, son taux d'accords tacites et son taux de satisfaction des usagers. Les modalités de calcul, de format, de périodicité et de publication de ces indicateurs sont définies par arrêté conjoint du ministre chargé du numérique et du ministre chargé de la simplification.
+
+
+### Livre III — Qualité de la réglementation
+
+
+**Article R. 12. Modalités d'évaluation, d'étude d'impact et de consultation numérique**
+
+Avant sa signature, tout décret ou arrêté qui crée une charge est accompagné d'une évaluation publique chiffrant son coût annuel pour les ménages, les petites et moyennes entreprises et les collectivités, et son effet sur la croissance. Si cet effet est négatif, le texte n'est signé qu'avec une compensation au moins équivalente, chiffrée et publiée, sauf s'il est exigé par la Constitution, un traité, le droit de l'Union européenne ou le juge. Les projets de décrets à fort impact économique font l'objet d'une consultation numérique publique de quinze jours, dont la synthèse est publiée en open data. Les modalités de calcul, de publication et de consultation sont fixées par arrêté du Premier ministre.
+
+
+**Article R. 13. Modalités d'évaluation de l'utilité des commissions consultatives**
+
+Les modalités d'évaluation de l'utilité des commissions administratives consultatives, notamment les indicateurs d'activité, de coût et de résultat, sont fixées par arrêté du Premier ministre. Les commissions transmettent annuellement les données nécessaires à cette évaluation selon un format et une périodicité définis par cet arrêté.
+
+
+**Article R. 14. Modalités de traitement des demandes d'abrogation et de traçabilité**
+
+Les demandes d'abrogation d'un règlement illégal ou devenu sans objet sont adressées par voie électronique ou par écrit. L'administration statue dans le délai de trente jours prévu à l'article 35. Les demandes d'abrogation et les décisions correspondantes sont tracées dans le répertoire numérique unique mentionné à l'article R. 10. La contestation d'une norme, d'une procédure ou d'un formulaire inutile est adressée en ligne ou par écrit à l'autorité de contestation des normes ; elle désigne le texte ou le formulaire visé. Les modalités de dépôt, d'instruction et de traçabilité sont fixées par arrêté du ministre chargé de la simplification.
+
+
+### Livre IV — Recours, responsabilité et exécution des décisions
+
+
+**Article R. 15. Modalités de médiation et de transaction**
+
+Les personnes publiques peuvent recourir à la médiation ou transiger pour régler rapidement tout litige indemnitaire ou contractuel, dans les conditions du droit commun. Les délais de médiation sont fixés par convention entre les parties et ne peuvent excéder trois mois, sauf accord contraire. La saisine du médiateur de la simplification est gratuite et peut être faite en ligne ; elle interrompt les délais de prescription et de recours dans les conditions de l'article 14. Les modalités de désignation du médiateur choisi par les parties, de convocation et de conclusion de la transaction sont fixées par arrêté du ministre chargé de la simplification.
+
+
+**Article R. 16. Modalités de paiement des condamnations et de majoration des intérêts**
+
+Toute somme due en exécution d'une décision de justice est versée dans un délai de trente jours ; au-delà, le taux de l'intérêt légal est majoré de cinq points et le mandatement ou l'ordonnancement d'office prévu à l'article 33 du Code général de la propriété des personnes publiques minimal est de droit. Les modalités de computation du délai, de calcul de la majoration et de mise en œuvre du mandatement d'office sont fixées par arrêté du ministre chargé du budget.
+
+
+### Livre V — Champ d'application, évaluation et dispositions finales
+
+
+**Article R. 17. Modalités d'application aux collectivités territoriales et compensation des charges**
+
+Les collectivités territoriales organisent librement leurs services d'accueil et leurs outils numériques dans le respect des garanties minimales du code. Les charges nouvelles résultant de l'application du code sont évaluées selon une méthode fixée par arrêté conjoint du ministre chargé des collectivités territoriales et du ministre chargé du budget ; leur compensation est fixée par la loi dans les conditions de l'article 72-2 de la Constitution.
+
+
+**Article R. 18. Modalités d'articulation avec les codes sectoriels**
+
+Les demandes déposées à compter de l'entrée en vigueur du code sont instruites selon ses dispositions ; les demandes et procédures en cours demeurent régies par les dispositions antérieures, le III de l'article 32 s'appliquant toutefois aux dossiers en cours. Les modalités de renvoi et d'information des usagers dans les codes sectoriels sont précisées par décret en Conseil d'État, sans préjudice de l'article 43.
+
+
+**Article R. 19. Abrogation des dispositions réglementaires antérieures et caducité**
+
+Sont abrogées, à compter de l'entrée en vigueur du présent code, les dispositions réglementaires (R., D. et A.) du code des relations entre le public et l'administration antérieur contraires au présent code. Les autres demeurent en vigueur jusqu'à la codification prévue à l'article 44. Le sort des arrêtés, instructions et circulaires est réglé par le 3 de l'article R. 1. Dans les textes réglementaires, les références aux dispositions abrogées s'entendent des articles correspondants du présent code.
+
+
+**Article R. 20. Entrée en vigueur et évaluation triennale**
+
+La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit douze mois après sa promulgation. Conformément à l'article 42, la Cour des comptes publie tous les trois ans un bilan mesurable de la réduction nette du stock de normes réglementaires et du temps administratif économisé par les citoyens et les entreprises.
