@@ -667,6 +667,71 @@
   "reserve": ""
  },
  {
+  "id": "T-5",
+  "code": "casf",
+  "articles": [
+   "L8"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Allocation suspendue tant que les pièces demandées ne sont pas produites.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 30/11/2026, n° 501378)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-6",
+  "code": "casf",
+  "articles": [
+   "L2"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Ressources prises en compte pour l'allocation sociale unique définies.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 25/11/2026, n° 498940)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-7",
+  "code": "casf",
+  "articles": [
+   "L12"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Prise en compte du patrimoine : revenu forfaitaire de 3 %, comme aujourd'hui.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 30/11/2026, n° 502199)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-8",
+  "code": "casf",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Retrait et suspension de l'agrément des assistants maternels.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (CAA de LYON, 26/11/2026, n° 26LY00465)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-9",
+  "code": "casf",
+  "articles": [
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Contrôle et fermeture des établissements accueillant des mineurs.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 20/11/2026, n° 516343)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-1",
   "code": "ceseda",
   "articles": [
@@ -989,6 +1054,84 @@
   "reserve": ""
  },
  {
+  "id": "T-16",
+  "code": "ceseda",
+  "articles": [
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Autorisation provisoire de séjour des parents d'un enfant malade.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (CAA de LYON, 03/12/2026, n° 25LY00598)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-17",
+  "code": "ceseda",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Conditions de renouvellement du titre salarié. Le retrait après six mois de chômage, connu par la presse, n'est pas écrit.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (CAA de LYON, 27/10/2026, n° 25LY02048)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-18",
+  "code": "ceseda",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Montant des ressources exigées pour le regroupement familial, avec examen individuel.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (CAA de NANCY, 13/11/2026, n° 25NC01599)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-19",
+  "code": "ceseda",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Autorisation provisoire de séjour pour l'étranger privé de titre mais non expulsable.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 04/12/2026, n° 519556)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-20",
+  "code": "ceseda",
+  "articles": [
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Refus des conditions d'accueil encadré ; vulnérabilité évaluée avant toute décision.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (CAA de NANTES, 27/11/2026, n° 25NT02618)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-21",
+  "code": "ceseda",
+  "articles": [
+   "L54"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Outre-mer : seules les adaptations de l'ancien code restent en vigueur.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (CAA de BORDEAUX, 19/11/2026, n° 26BX00607)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -1301,6 +1444,32 @@
   "reserve": ""
  },
  {
+  "id": "T-22",
+  "code": "cgct",
+  "articles": [
+   "L7"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Adjoints élus au scrutin de liste paritaire.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 16/12/2026, n° 517510)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-23",
+  "code": "cgct",
+  "articles": [
+   "L7"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Droit des élus à l'information et note de synthèse.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (CAA de NANTES, 10/11/2026, n° 25NT01007)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-35",
   "code": "cgfp",
   "articles": [
@@ -1481,6 +1650,19 @@
   "regle": "Avis du conseil de discipline avant toute sanction lourde d'un titulaire, rendu en un mois.",
   "source": "CGFP art. L. 532-5",
   "option": "Sanction sans avis d'un conseil de discipline.",
+  "reserve": ""
+ },
+ {
+  "id": "T-2",
+  "code": "cgfp",
+  "articles": [
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Temps de travail non mesuré des magistrats : dérogation de la directive 2003/88/CE écrite.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 14/12/2026, n° 495159)",
+  "option": "",
   "reserve": ""
  },
  {
@@ -4696,6 +4878,19 @@
   "regle": "",
   "source": "",
   "option": "Plan de remise à niveau de la police nationale, équipes dédiées outre-mer : loi de programmation et décisions du Gouvernement.",
+  "reserve": ""
+ },
+ {
+  "id": "T-10",
+  "code": "csi",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Responsabilité sans faute de l'État pour les dommages causés par les attroupements.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (CAA de VERSAILLES, 08/12/2026, n° 24VE03285)",
+  "option": "",
   "reserve": ""
  },
  {
@@ -8477,6 +8672,71 @@
   "reserve": ""
  },
  {
+  "id": "T-11",
+  "code": "secu",
+  "articles": [
+   "L45"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Contrôle : pas d'emport de documents sans accord de la personne contrôlée.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Cour de cassation, 24/09/2026, n° 24-14061)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-12",
+  "code": "secu",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Récupération des actes indûment facturés.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Cour de cassation, 13/05/2026, n° 24-10133)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-13",
+  "code": "secu",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Conventions des transports sanitaires et des taxis maintenues.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 27/11/2026, n° 510236)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-14",
+  "code": "secu",
+  "articles": [
+   "L49"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Remise ou réduction d'une dette sociale en cas de précarité.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Cour de cassation, 15/10/2026, n° 24-15050)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-15",
+  "code": "secu",
+  "articles": [
+   "L40"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "L'allocation d'éducation de l'enfant handicapé reste distincte.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 09/11/2026, n° 504535)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-67",
   "code": "transports",
   "articles": [
@@ -9356,6 +9616,45 @@
   "position": "",
   "regle": "Les articles sur les contributions de formation et d'apprentissage maintenus par le code de l'éducation sont exceptés de l'abrogation.",
   "source": "Code du travail, L. 6123-5 à L. 6123-13, L. 6131-1 à L. 6131-5, L. 6241-1, L. 6242-1, L. 6331-1 à L. 6333-8",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-1",
+  "code": "travail",
+  "articles": [
+   "L103"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Délégation spéciale des industries électriques et gazières maintenue.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Cour de cassation, 10/11/2026, n° 24-16289)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-3",
+  "code": "travail",
+  "articles": [
+   "L60"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Congés payés : l'action se prescrit par trois ans après la rupture, même sans information préalable.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (Cour de cassation, 16/09/2026, n° 25-15456)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-4",
+  "code": "travail",
+  "articles": [
+   "L38"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Dépassement de la durée quotidienne en cas d'urgence : information et contrôle de l'inspection du travail.",
+  "source": "Oubli repéré en testant le code sur une décision réelle (CAA de MARSEILLE, 04/12/2026, n° 25MA00269)",
   "option": "",
   "reserve": ""
  },

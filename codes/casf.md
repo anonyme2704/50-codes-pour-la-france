@@ -16,7 +16,7 @@ Conformément aux dixième et onzième alinéas du Préambule de 1946, la Nation
 
 **Article 2. Allocation sociale unique**
 
-L'ensemble des prestations nationales d'assistance non contributives (RSA, allocation de solidarité spécifique, aides personnelles au logement et prime d'activité) est fusionné en une Allocation sociale unique (ASU), versée mensuellement par un guichet numérique unique. L'ASU est calculée sur les ressources mensuelles du foyer déclarées à la source au titre du trimestre précédent. Le foyer s'entend du demandeur, de son conjoint, partenaire lié par un pacte civil de solidarité ou concubin, et des enfants à charge au sens de l'article 38 du Code de la sécurité sociale minimal. L'ASU comporte une composante logement, modulée selon la zone géographique et le loyer réellement acquitté, qui se substitue aux aides personnelles au logement ; la réduction de loyer de solidarité est maintenue. L'allocation de solidarité aux personnes âgées n'est pas fusionnée : elle reste distincte dans les conditions de l'article 39 du Code de la sécurité sociale minimal. Les adaptations aux collectivités régies par l'article 73 de la Constitution, dont Mayotte, sont fixées par décret en Conseil d'État.
+L'ensemble des prestations nationales d'assistance non contributives (RSA, allocation de solidarité spécifique, aides personnelles au logement et prime d'activité) est fusionné en une Allocation sociale unique (ASU), versée mensuellement par un guichet numérique unique. L'ASU est calculée sur les ressources mensuelles du foyer déclarées à la source au titre du trimestre précédent. Les ressources sont les revenus d'activité, de remplacement et du patrimoine de tous les membres du foyer, même lorsqu'ils ne sont pas déclarés à la source. Le produit de la vente de biens personnels n'en fait pas partie, sauf activité habituelle à caractère professionnel. Un décret en Conseil d'État fixe la liste des ressources exclues. Le foyer s'entend du demandeur, de son conjoint, partenaire lié par un pacte civil de solidarité ou concubin, et des enfants à charge au sens de l'article 38 du Code de la sécurité sociale minimal. L'ASU comporte une composante logement, modulée selon la zone géographique et le loyer réellement acquitté, qui se substitue aux aides personnelles au logement ; la réduction de loyer de solidarité est maintenue. L'allocation de solidarité aux personnes âgées n'est pas fusionnée : elle reste distincte dans les conditions de l'article 39 du Code de la sécurité sociale minimal. Les adaptations aux collectivités régies par l'article 73 de la Constitution, dont Mayotte, sont fixées par décret en Conseil d'État.
 
 
 **Article 3. Plafond de l'Allocation sociale unique**
@@ -54,7 +54,7 @@ Le financement de l'Allocation sociale unique est intégralement assuré par le 
 
 **Article 8. Versement de l'allocation et lutte contre la fraude**
 
-L'éligibilité et le montant de l'Allocation sociale unique sont vérifiés automatiquement par interconnexion sécurisée des données fiscales, sociales et de résidence effective en France. Le versement s'effectue exclusivement sur un compte bancaire domicilié dans l'espace SEPA, et toute fraude caractérisée entraîne la restitution intégrale majorée de la pénalité de 50 % prévue à l'article 45 du Code de la sécurité sociale minimal. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés et d'une analyse d'impact au sens de l'article 35 du règlement (UE) 2016/679, fixe les fichiers interconnectés, les catégories de données traitées, limitées aux seules ressources, à la composition du foyer et à la résidence, ainsi que les durées de conservation. Aucune décision défavorable ne peut être fondée exclusivement sur un traitement automatisé sans possibilité d'intervention humaine.
+L'éligibilité et le montant de l'Allocation sociale unique sont vérifiés automatiquement par interconnexion sécurisée des données fiscales, sociales et de résidence effective en France. Le versement s'effectue exclusivement sur un compte bancaire domicilié dans l'espace SEPA, et toute fraude caractérisée entraîne la restitution intégrale majorée de la pénalité de 50 % prévue à l'article 45 du Code de la sécurité sociale minimal. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés et d'une analyse d'impact au sens de l'article 35 du règlement (UE) 2016/679, fixe les fichiers interconnectés, les catégories de données traitées, limitées aux seules ressources, à la composition du foyer et à la résidence, ainsi que les durées de conservation. Aucune décision défavorable ne peut être fondée exclusivement sur un traitement automatisé sans possibilité d'intervention humaine. Sauf force majeure, la non-production, après mise en demeure motivée, des pièces ou renseignements nécessaires au contrôle des droits, qui ne peuvent être obtenus des administrations, entraîne la suspension du versement jusqu'à leur production.
 
 
 **Article 9. Hébergement d'urgence**
@@ -74,7 +74,7 @@ La création et le maintien d'un centre communal ou intercommunal d'action socia
 
 **Article 12. Prise en compte du patrimoine**
 
-Le calcul de l'Allocation sociale unique tient compte des actifs financiers et immobiliers non affectés à la résidence principale excédant un seuil fixé en loi de finances, la résidence principale demeurant intégralement exonérée.
+Le calcul de l'Allocation sociale unique tient compte des actifs financiers et immobiliers non affectés à la résidence principale excédant un seuil fixé en loi de finances, la résidence principale demeurant intégralement exonérée. Lorsqu'ils ne produisent pas de revenu, les actifs excédant ce seuil sont réputés en procurer un, égal à 3 % par an de leur valeur vénale. Les bénéfices non distribués d'une société ne sont pas une ressource ; les parts sont évaluées comme un capital.
 
 
 **Article 13. Droit à l'erreur, indus et dommages causés par un mineur**
@@ -97,7 +97,7 @@ Les parents choisissent librement le mode de garde de leur enfant. L'aide publiq
 
 **Article 16. Agrément des assistants maternels**
 
-L'agrément des assistants maternels est délivré sous trente jours sur critères objectifs de sécurité et de probité (B2/FIJAIS), vaut sur l'ensemble du territoire national sans nouvelle procédure en cas de déménagement, et s'accompagne d'une totale liberté tarifaire.
+L'agrément des assistants maternels est délivré sous trente jours sur critères objectifs de sécurité et de probité (B2/FIJAIS), vaut sur l'ensemble du territoire national sans nouvelle procédure en cas de déménagement, et s'accompagne d'une totale liberté tarifaire. L'agrément est retiré ou suspendu dans les conditions de l'article L. 421-6 du code antérieur, maintenu en vigueur, lorsque la sécurité, la santé ou l'épanouissement des enfants ne sont plus garantis.
 
 
 **Article 17. Allocations familiales à partir du deuxième enfant**
@@ -180,7 +180,7 @@ Pour les places habilitées à l'aide sociale, les tarifs d'hébergement sont fi
 
 **Article 32. Contrôle des établissements et lutte contre la maltraitance**
 
-Les établissements accueillant des personnes âgées ou handicapées font l'objet de contrôles sanitaires et de bientraitance inopinés. En cas de danger grave et immédiat pour la santé ou la sécurité des personnes accueillies, le préfet suspend l'exploitation par arrêté motivé pour une durée maximale de six mois. L'exploitant est entendu dans les huit jours suivant la suspension. L'arrêté peut faire l'objet du référé prévu à l'article 18 du Code de justice administrative minimal.
+Les établissements accueillant des personnes âgées ou handicapées font l'objet de contrôles sanitaires et de bientraitance inopinés. En cas de danger grave et immédiat pour la santé ou la sécurité des personnes accueillies, le préfet suspend l'exploitation par arrêté motivé pour une durée maximale de six mois. L'exploitant est entendu dans les huit jours suivant la suspension. L'arrêté peut faire l'objet du référé prévu à l'article 18 du Code de justice administrative minimal. Demeurent en vigueur les articles L. 312-1 et L. 313-10 du code antérieur, ainsi que ses articles L. 313-13 à L. 313-20 pour les établissements, services et lieux de vie autres que ceux mentionnés au premier alinéa et pour la cessation définitive d'activité de tous.
 
 
 **Article 33. Habitat inclusif et colocations de personnes âgées**
@@ -322,7 +322,7 @@ Demeurent en vigueur, jusqu'à leur codification dans le présent code, les disp
 
 7° au régime de responsabilité en cas de handicap non décelé pendant la grossesse à la suite d'une faute caractérisée (ancien article L. 114-5, alinéa 3) ;
 
-8° au contrôle des actes patrimoniaux et à l'interdiction de recevoir des libéralités faite aux professionnels et établissements accueillant une personne âgée, handicapée ou majeure protégée (ancien article L. 116-4). Demeurent en vigueur, avec leurs textes d'application, les dispositions antérieures que les articles 23, 29, 30, 31 et 37 maintiennent expressément. Demeurent en vigueur dans les mêmes conditions les dispositions relatives :
+8° au contrôle des actes patrimoniaux et à l'interdiction de recevoir des libéralités faite aux professionnels et établissements accueillant une personne âgée, handicapée ou majeure protégée (ancien article L. 116-4). Demeurent en vigueur, avec leurs textes d'application, les dispositions antérieures que les articles 23, 29, 30, 31, 32 et 37 maintiennent expressément. Demeurent en vigueur dans les mêmes conditions les dispositions relatives :
 
 9° aux missions du service de l'aide sociale à l'enfance, à l'admission des mineurs dans ce service et aux pupilles de l'État ;
 
