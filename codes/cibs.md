@@ -94,7 +94,7 @@ I. Sont exclus du champ de l'accise, conformément à l'article 2, paragraphe 4,
 
 **Article 17. Composante carbone**
 
-La composante carbone comprise dans les tarifs d'accise sur les carburants et les combustibles est maintenue à son niveau en vigueur. Elle ne fait pas l'objet d'une taxe ou d'une ligne distincte. Elle ne peut être relevée que par la loi de finances.
+La composante carbone comprise dans les tarifs d'accise sur les carburants et les combustibles est maintenue à son niveau en vigueur. Elle ne fait pas l'objet d'une taxe ou d'une ligne distincte. Elle ne peut être relevée que par la loi de finances. Toute hausse de la fiscalité environnementale respecte deux règles : son produit est intégralement rendu par une baisse égale d'autres prélèvements, ciblée en priorité sur les ménages et les entreprises qu'elle pénalise ; elle préserve la compétitivité des entreprises.
 
 
 **Article 18. Exonération de l'autoconsommation électrique et des énergies renouvelables**

@@ -98,6 +98,20 @@
   "texte": "Titre d'identité valide = preuve de nationalité dans toutes les démarches."
  },
  {
+  "id": "A15",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Politiques publiques évaluées par des experts indépendants de l'administration."
+ },
+ {
+  "id": "A16",
+  "theme": "Méthode et administration",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Données et systèmes publics hébergés sur des serveurs maîtrisés par la France."
+ },
+ {
   "id": "B1",
   "theme": "Fonction publique et État",
   "source": "O",
@@ -124,6 +138,20 @@
   "source": "O",
   "livre_noir": false,
   "texte": "Externaliser quand il y a concurrence."
+ },
+ {
+  "id": "B5",
+  "theme": "Fonction publique et État",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "75 % des effectifs publics au service effectif, 450 000 agents basculés des bureaux vers le terrain."
+ },
+ {
+  "id": "B6",
+  "theme": "Fonction publique et État",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Baisse de la dépense : 200 milliards d'euros documentés, objectif de 300 milliards ; huit points de PIB en dix ans."
  },
  {
   "id": "C1",
@@ -273,6 +301,13 @@
   "texte": "Compte épargne aléas agricole, plafonné à un an de chiffre d'affaires, défiscalisé à l'entrée et à la sortie."
  },
  {
+  "id": "D12",
+  "theme": "Fiscalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Fiscalité écologique à prélèvements constants, redistribuée aux perdants, sans nuire à la compétitivité."
+ },
+ {
   "id": "E1",
   "theme": "Travail",
   "source": "O",
@@ -336,6 +371,20 @@
   "texte": "Aides à l'embauche des allocataires du RSA de plus de deux ans. SMIC, syndicats, prud'hommes : position inconnue."
  },
  {
+  "id": "E10",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Âge limite de l'apprentissage abaissé, sans chiffre."
+ },
+ {
+  "id": "E11",
+  "theme": "Travail",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Emploi à domicile : plus de charges patronales au niveau du SMIC."
+ },
+ {
   "id": "F1",
   "theme": "Retraites et social",
   "source": "O",
@@ -369,6 +418,27 @@
   "source": "O",
   "livre_noir": true,
   "texte": "Fin du certificat annuel de non-remariage."
+ },
+ {
+  "id": "F6",
+  "theme": "Retraites et social",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Socle de pension minimale versé à tous dès 65 ans, sans condition ; agence centrale publique unique à la place de tous les organismes de retraite."
+ },
+ {
+  "id": "F7",
+  "theme": "Retraites et social",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Une partie de la capitalisation investie dans les entreprises françaises."
+ },
+ {
+  "id": "F8",
+  "theme": "Retraites et social",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Prestations non contributives aux étrangers après cinq ans de résidence régulière."
  },
  {
   "id": "G1",
@@ -462,6 +532,20 @@
   "texte": "Loi pluriannuelle de santé ; convergence tarifaire public-privé."
  },
  {
+  "id": "G14",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Une maison de santé pluridisciplinaire par canton ; communautés locales qui définissent les besoins et organisent les stages ; stages ouverts dans le public et le privé."
+ },
+ {
+  "id": "G15",
+  "theme": "Santé",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Consortium pharmaceutique européen, pôles de biotechnologie et de génomique."
+ },
+ {
   "id": "H1",
   "theme": "Drogues",
   "source": "",
@@ -518,6 +602,27 @@
   "texte": "Contrôle du hors contrat ; voile interdit à l'université ; pas de signes ostentatoires pour les accompagnateurs scolaires."
  },
  {
+  "id": "I7",
+  "theme": "École",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Corps unique d'enseignants contractuels recrutés sur concours national ; présence, formation continue et évaluation en contrepartie des 20 %."
+ },
+ {
+  "id": "I8",
+  "theme": "École",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Éveil (1 à 6 ans) confié aux communes, Éducation nationale recentrée sur les 6-16 ans."
+ },
+ {
+  "id": "I9",
+  "theme": "École",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Latin, grec et philosophie dès le primaire, éducation artistique, classes d'excellence, internats et externats d'excellence, bourses au mérite ; calendrier scolaire adapté localement."
+ },
+ {
   "id": "J1",
   "theme": "Immigration et nationalité",
   "source": "O/P",
@@ -567,6 +672,27 @@
   "texte": "Asile instruit dans les consulats ; dérogation européenne ; accord de 1968 dénoncé (hors loi)."
  },
  {
+  "id": "J8",
+  "theme": "Immigration et nationalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Primauté du droit national en matière migratoire inscrite dans la Constitution, référendum, sortie de la CEDH en dernier recours."
+ },
+ {
+  "id": "J9",
+  "theme": "Immigration et nationalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Rétorsion contre les pays non coopératifs : visas, transferts d'argent, aide au développement."
+ },
+ {
+  "id": "J10",
+  "theme": "Immigration et nationalité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Quotas limités aux secteurs en tension ; titres pour vie privée et familiale strictement limités."
+ },
+ {
   "id": "K1",
   "theme": "Justice pénale et sécurité",
   "source": "O/P",
@@ -614,6 +740,41 @@
   "source": "O",
   "livre_noir": false,
   "texte": "Frères musulmans interdits."
+ },
+ {
+  "id": "K8",
+  "theme": "Justice pénale et sécurité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Au moins 50 % des forces sur le terrain, préfets maîtres de leurs moyens, audit public annuel."
+ },
+ {
+  "id": "K9",
+  "theme": "Justice pénale et sécurité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Une sanction dès la première infraction ; travail d'intérêt général dès le premier acte."
+ },
+ {
+  "id": "K10",
+  "theme": "Justice pénale et sécurité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Police territoriale : corps ouvert, qualité d'officier et d'agent de police judiciaire, fonctions d'officier du ministère public."
+ },
+ {
+  "id": "K11",
+  "theme": "Justice pénale et sécurité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Justice : budget distinct de celui des prisons, plus de juges, de procureurs et de greffiers, spécialisation des juges."
+ },
+ {
+  "id": "K12",
+  "theme": "Justice pénale et sécurité",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Conseil supérieur de la magistrature transformé en Conseil supérieur de la justice."
  },
  {
   "id": "L1",
@@ -679,6 +840,20 @@
   "texte": "Suspension six mois des certificats d'économies d'énergie. Chasse : position inconnue."
  },
  {
+  "id": "L10",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Entreprise rurale réunissant production, énergie, transformation et tourisme ; application des normes agricoles adaptée localement."
+ },
+ {
+  "id": "L11",
+  "theme": "Environnement, énergie, agriculture, transports",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Transfert d'une part des charges sociales agricoles vers la valeur ajoutée."
+ },
+ {
   "id": "M1",
   "theme": "Entreprises, normes sectorielles",
   "source": "O",
@@ -712,5 +887,40 @@
   "source": "O/P",
   "livre_noir": false,
   "texte": "Article 11 élargi, référendum d'initiative populaire, article 55 révisé, septennat, contrôle constitutionnel restreint, provinces, principe de responsabilité : à placer dans une annexe constitutionnelle."
+ },
+ {
+  "id": "N2",
+  "theme": "Institutions (hors codes ordinaires)",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Bayeux : Constitution révisable directement par référendum."
+ },
+ {
+  "id": "N3",
+  "theme": "Institutions (hors codes ordinaires)",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Bayeux : contrôle de constitutionnalité limité à la lettre des articles ; préambule de 1946 et charte de l'environnement écartés ; censure surmontable par référendum."
+ },
+ {
+  "id": "N4",
+  "theme": "Institutions (hors codes ordinaires)",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Bayeux : nominations approuvées par l'Assemblée à la majorité qualifiée ; Sénat chargé d'évaluer les politiques publiques ; subsidiarité inscrite dans la Constitution."
+ },
+ {
+  "id": "N5",
+  "theme": "Institutions (hors codes ordinaires)",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Loi limitée aux principes fondamentaux, initiative parlementaire réservée."
+ },
+ {
+  "id": "N6",
+  "theme": "Institutions (hors codes ordinaires)",
+  "source": "O",
+  "livre_noir": false,
+  "texte": "Règle d'or limitant les déficits publics."
  }
 ]

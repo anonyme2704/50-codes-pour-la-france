@@ -510,11 +510,11 @@
    "L6"
   ],
   "type": "annexe",
-  "position": "F4",
+  "position": "F4, F8",
   "regle": "Le code écrit le droit actuel : titre de séjour de cinq ans autorisant à travailler pour les étrangers hors Union.",
   "source": "L. 262-4 CASF ; L. 816-1 CSS",
-  "option": "Dix ans de résidence régulière pour les prestations non contributives : révision du Préambule de 1946 probablement nécessaire.",
-  "reserve": "Les droits issus des directives 2004/38 et 2003/109 sont maintenus."
+  "option": "Cinq ans de résidence (programme) ou dix ans (presse) pour toutes les prestations non contributives : révision de la Constitution probablement nécessaire.",
+  "reserve": "Le Conseil constitutionnel a jugé disproportionnée une condition de cinq ans pour plusieurs prestations, dont l'aide au logement (CC 2024-6 RIP, 11 avril 2024) ; il l'avait admise pour le RSA (CC 2011-137 QPC)."
  },
  {
   "id": "1-43",
@@ -675,11 +675,11 @@
    "R7"
   ],
   "type": "aligne",
-  "position": "J1",
-  "regle": "Une loi fixe chaque année le nombre maximal de premiers titres par motif, hors asile, famille, étudiants et droit de l'Union.",
+  "position": "J1, J10",
+  "regle": "Une loi fixe chaque année le nombre maximal de premiers titres par motif ; objectif : division par huit ; travail limité aux métiers en tension.",
   "source": "art. 79 § 5 TFUE",
   "option": "",
-  "reserve": "La directive 2003/86 exclut un quota sur le regroupement familial ; une loi annuelle ne lie pas le législateur ; la réduction chiffrée des titres n'est pas écrite."
+  "reserve": "Regroupement familial, étudiants et asile restent hors quota : directives européennes et article 8 de la CEDH. L'objectif de division par huit paraît hors d'atteinte sans changer ces textes. Une loi annuelle ne lie pas le législateur."
  },
  {
   "id": "4-2",
@@ -930,6 +930,65 @@
   "reserve": ""
  },
  {
+  "id": "P-19",
+  "code": "ceseda",
+  "articles": [
+   "L11"
+  ],
+  "type": "aligne",
+  "position": "J10",
+  "regle": "Cas de délivrance de plein droit du titre Vie familiale limitatifs et vérifiés strictement.",
+  "source": "",
+  "option": "",
+  "reserve": "L'article 8 de la CEDH impose de garder le cinquième cas."
+ },
+ {
+  "id": "P-20",
+  "code": "ceseda",
+  "articles": [],
+  "type": "annexe",
+  "position": "J8",
+  "regle": "",
+  "source": "",
+  "option": "Inscrire dans la Constitution la primauté du droit national en matière migratoire, par référendum : révision constitutionnelle et conflit avec les traités européens.",
+  "reserve": ""
+ },
+ {
+  "id": "P-21",
+  "code": "ceseda",
+  "articles": [],
+  "type": "annexe",
+  "position": "J8",
+  "regle": "",
+  "source": "",
+  "option": "Sortir de la Convention européenne des droits de l'homme en dernier recours : dénonciation d'un traité ; l'appartenance à l'Union suppose en pratique le respect de ces droits.",
+  "reserve": ""
+ },
+ {
+  "id": "P-22",
+  "code": "ceseda",
+  "articles": [],
+  "type": "annexe",
+  "position": "J7",
+  "regle": "",
+  "source": "",
+  "option": "Dénoncer l'accord franco-algérien de 1968 : décision internationale, hors loi.",
+  "reserve": ""
+ },
+ {
+  "id": "P-23",
+  "code": "ceseda",
+  "articles": [
+   "L5"
+  ],
+  "type": "annexe",
+  "position": "J9",
+  "regle": "Visas nationaux et aides bilatérales restreints à l'égard des pays non coopératifs.",
+  "source": "",
+  "option": "Limiter aussi les transferts d'argent : la libre circulation des capitaux s'applique aussi aux pays tiers (article 63 du traité sur le fonctionnement de l'Union).",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -1103,7 +1162,7 @@
    "L26"
   ],
   "type": "aligne",
-  "position": "K4",
+  "position": "K4, K10",
   "regle": "Communes volontaires : accès aux fichiers et amendes forfaitaires par la police municipale.",
   "source": "",
   "option": "",
@@ -1231,6 +1290,17 @@
   "reserve": ""
  },
  {
+  "id": "P-33",
+  "code": "cgct",
+  "articles": [],
+  "type": "annexe",
+  "position": "N4",
+  "regle": "",
+  "source": "",
+  "option": "Faire de la subsidiarité une règle d'organisation constitutionnelle : article 72.",
+  "reserve": ""
+ },
+ {
   "id": "3-35",
   "code": "cgfp",
   "articles": [
@@ -1263,11 +1333,11 @@
    "L44"
   ],
   "type": "aligne",
-  "position": "B2",
-  "regle": "Trajectoire de 450 000 emplois administratifs en moins par non-remplacement, mise en oeuvre par les lois de finances.",
+  "position": "B2, B5",
+  "regle": "450 000 emplois administratifs en moins, par redéploiement vers le terrain et non-remplacement ; trois quarts des effectifs au service effectif.",
   "source": "",
   "option": "",
-  "reserve": "Ne lie pas les lois de finances futures ni les collectivités ; faisabilité du volume à chiffrer."
+  "reserve": "Le programme parle surtout de bascule vers le terrain, d'autres déclarations de suppressions : les deux voies sont écrites. Ne lie ni les lois de finances futures ni les collectivités."
  },
  {
   "id": "3-40",
@@ -2011,6 +2081,19 @@
   "reserve": "Les petites taxes sur les spectacles, la publicité, l'alimentation, la pêche, les engrais et certains produits industriels restent supprimées : recettes à compenser."
  },
  {
+  "id": "P-24",
+  "code": "cibs",
+  "articles": [
+   "L17"
+  ],
+  "type": "aligne",
+  "position": "D12",
+  "regle": "Hausse de fiscalité écologique compensée, redistribuée aux perdants et compatible avec la compétitivité.",
+  "source": "",
+  "option": "",
+  "reserve": "La règle ne lie pas les lois de finances futures."
+ },
+ {
   "id": "4-10",
   "code": "civil",
   "articles": [
@@ -2597,6 +2680,17 @@
   "reserve": ""
  },
  {
+  "id": "P-34",
+  "code": "cja",
+  "articles": [],
+  "type": "annexe",
+  "position": "N1",
+  "regle": "",
+  "source": "",
+  "option": "Faire arbitrer par référendum un blocage entre souveraineté nationale et règles européennes : article 11, et nouveau traité.",
+  "reserve": ""
+ },
+ {
   "id": "R-cjf-1",
   "code": "cjf",
   "articles": [
@@ -2621,6 +2715,28 @@
   "regle": "Prescription de cinq ans, dix ans pour la gestion de fait.",
   "source": "CJF L. 142-1-3",
   "option": "Report en cas de dissimulation jusqu'à douze ans.",
+  "reserve": ""
+ },
+ {
+  "id": "P-25",
+  "code": "cjf",
+  "articles": [],
+  "type": "budget",
+  "position": "B6",
+  "regle": "",
+  "source": "",
+  "option": "Baisse de la dépense publique de 200 à 300 milliards d'euros, sous 50 % du PIB : lois de finances et de programmation.",
+  "reserve": ""
+ },
+ {
+  "id": "P-26",
+  "code": "cjf",
+  "articles": [],
+  "type": "annexe",
+  "position": "N6",
+  "regle": "Seule la règle d'or locale est écrite.",
+  "source": "",
+  "option": "Limiter les déficits de l'État et de la sécurité sociale : révision de la Constitution (articles 34 et 47) ou loi organique.",
   "reserve": ""
  },
  {
@@ -2750,6 +2866,31 @@
   "regle": "Pas de sûreté, juridictions spécialisées à tous les stades, pas d'ordonnance pénale, sursis possible sur décision motivée, outre-mer.",
   "source": "CC 2002-461 DC ; CJPM L. 121-5 ; code de procédure pénale 495",
   "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "P-14",
+  "code": "cjpm",
+  "articles": [
+   "L35",
+   "R12"
+  ],
+  "type": "aligne",
+  "position": "K9",
+  "regle": "Travail d'intérêt général de principe dès le premier délit à partir de seize ans, réparation avant.",
+  "source": "",
+  "option": "",
+  "reserve": "L'accord du mineur est exigé (interdiction du travail forcé) ; la primauté de l'éducatif impose de laisser au juge une autre voie."
+ },
+ {
+  "id": "P-15",
+  "code": "cjpm",
+  "articles": [],
+  "type": "annexe",
+  "position": "K2",
+  "regle": "Jugement en audience unique, à titre exceptionnel.",
+  "source": "",
+  "option": "Comparution immédiate dès treize ans pour les cas graves : principe fondamental de la justice des mineurs, reconnu par le Conseil constitutionnel ; révision nécessaire.",
   "reserve": ""
  },
  {
@@ -2912,6 +3053,41 @@
   "regle": "Titres corrigés : Tribunal des conflits ; budget de la justice.",
   "source": "",
   "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "P-16",
+  "code": "coj",
+  "articles": [
+   "L31"
+  ],
+  "type": "aligne",
+  "position": "K11",
+  "regle": "Juges spécialisés durablement.",
+  "source": "",
+  "option": "",
+  "reserve": "Le statut des magistrats relève de la loi organique."
+ },
+ {
+  "id": "P-17",
+  "code": "coj",
+  "articles": [],
+  "type": "budget",
+  "position": "K11",
+  "regle": "",
+  "source": "",
+  "option": "Budget de la justice séparé de celui des prisons, plus de juges, de procureurs et de greffiers : lois de finances et de programmation.",
+  "reserve": ""
+ },
+ {
+  "id": "P-18",
+  "code": "coj",
+  "articles": [],
+  "type": "annexe",
+  "position": "K12",
+  "regle": "",
+  "source": "",
+  "option": "Transformer le Conseil supérieur de la magistrature en Conseil supérieur de la justice : article 65 de la Constitution.",
   "reserve": ""
  },
  {
@@ -4351,6 +4527,30 @@
   "reserve": ""
  },
  {
+  "id": "P-27",
+  "code": "crpa",
+  "articles": [
+   "L42"
+  ],
+  "type": "aligne",
+  "position": "A15",
+  "regle": "Politiques publiques évaluées par des experts indépendants.",
+  "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "P-28",
+  "code": "crpa",
+  "articles": [],
+  "type": "budget",
+  "position": "A16",
+  "regle": "",
+  "source": "",
+  "option": "Héberger les données et systèmes publics sur des serveurs maîtrisés : orientation du discours de Bayeux, sans mesure précise.",
+  "reserve": ""
+ },
+ {
   "id": "4-32",
   "code": "csi",
   "articles": [
@@ -4458,6 +4658,44 @@
   "regle": "Blocages en ligne : renvoi aux cas du code des communications électroniques, personnalité qualifiée à l'Arcom ; accès aux fichiers dans les communes conventionnées.",
   "source": "code des postes et communications électroniques minimal art. 24 ; cgct minimal art. 26",
   "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "P-9",
+  "code": "csi",
+  "articles": [
+   "L3"
+  ],
+  "type": "aligne",
+  "position": "K10",
+  "regle": "Police territoriale ouverte ; officiers et agents habilités personnellement à la police judiciaire, sous la direction du procureur.",
+  "source": "",
+  "option": "",
+  "reserve": "Le Conseil constitutionnel exige une formation équivalente et un contrôle direct de l'autorité judiciaire (CC 2011-625 DC, CC 2021-817 DC) : point très exposé."
+ },
+ {
+  "id": "P-10",
+  "code": "csi",
+  "articles": [
+   "L52",
+   "R7"
+  ],
+  "type": "aligne",
+  "position": "K8",
+  "regle": "Moitié des effectifs sur le terrain en cinq ans, moyens répartis par le préfet, audit public annuel.",
+  "source": "",
+  "option": "",
+  "reserve": "Un objectif chiffré ne crée pas d'obligation précise ; l'organisation des forces relève en partie du décret."
+ },
+ {
+  "id": "P-11",
+  "code": "csi",
+  "articles": [],
+  "type": "budget",
+  "position": "K8",
+  "regle": "",
+  "source": "",
+  "option": "Plan de remise à niveau de la police nationale, équipes dédiées outre-mer : loi de programmation et décisions du Gouvernement.",
   "reserve": ""
  },
  {
@@ -4583,8 +4821,8 @@
    "L15"
   ],
   "type": "aligne",
-  "position": "I3",
-  "regle": "Rémunération des nouveaux enseignants sous contrat augmentée de 20 % en cinq ans.",
+  "position": "I3, I7",
+  "regle": "Rémunération augmentée de 20 % en cinq ans pour les nouveaux enseignants et ceux qui acceptent les mêmes engagements.",
   "source": "",
   "option": "",
   "reserve": "L'engagement de crédits pluriannuels relève des lois de finances ; une loi de programmation peut le porter."
@@ -4598,7 +4836,7 @@
   ],
   "type": "aligne",
   "position": "I4",
-  "regle": "Certificat national de fin d'école primaire conditionnant l'entrée en sixième.",
+  "regle": "Certificat national de fin d'école primaire ; après une année supplémentaire, classe d'accompagnement spécifique au collège.",
   "source": "",
   "option": "",
   "reserve": ""
@@ -4718,12 +4956,12 @@
   "articles": [
    "L4"
   ],
-  "type": "droit_actuel",
-  "position": "",
-  "regle": "Instruction obligatoire de trois à seize ans.",
+  "type": "aligne",
+  "position": "I8",
+  "regle": "Éveil d'un à six ans confié aux communes ; Éducation nationale recentrée sur les 6-16 ans ; instruction toujours obligatoire dès trois ans.",
   "source": "C. éduc. L. 131-1",
   "option": "Instruction obligatoire à partir de six ans.",
-  "reserve": ""
+  "reserve": "Le programme ne supprime pas expressément l'obligation dès trois ans : elle est gardée. Compensation financière aux communes obligatoire."
  },
  {
   "id": "2-49",
@@ -4956,6 +5194,48 @@
   "reserve": ""
  },
  {
+  "id": "P-5",
+  "code": "education",
+  "articles": [
+   "L14",
+   "R10"
+  ],
+  "type": "aligne",
+  "position": "I2, I7",
+  "regle": "Enseignants contractuels recrutés sur concours national, choisis par le chef d'établissement parmi les lauréats.",
+  "source": "",
+  "option": "Recrutement direct sans concours.",
+  "reserve": "L'articulation entre concours national et choix de l'établissement est une interprétation."
+ },
+ {
+  "id": "P-6",
+  "code": "education",
+  "articles": [
+   "L16",
+   "L2",
+   "L20"
+  ],
+  "type": "aligne",
+  "position": "I9",
+  "regle": "Latin, grec et philosophie dès le primaire ; éducation artistique ; classes, internats et externats d'excellence ; bourses au mérite ; calendrier adapté localement.",
+  "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "P-7",
+  "code": "education",
+  "articles": [
+   "L38"
+  ],
+  "type": "droit_actuel",
+  "position": "E10",
+  "regle": "Apprentissage jusqu'à vingt-neuf ans.",
+  "source": "",
+  "option": "Abaisser l'âge limite, comme le veut le programme.",
+  "reserve": "Le programme ne donne aucun âge : le droit actuel est gardé en attendant."
+ },
+ {
   "id": "3-49",
   "code": "electoral",
   "articles": [
@@ -5119,6 +5399,50 @@
   "regle": "Appel au Conseil d'État et maintien des élus en fonctions.",
   "source": "C. élect. L. 250",
   "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "P-29",
+  "code": "electoral",
+  "articles": [],
+  "type": "annexe",
+  "position": "N2",
+  "regle": "",
+  "source": "",
+  "option": "Réviser la Constitution directement par référendum : article 89.",
+  "reserve": ""
+ },
+ {
+  "id": "P-30",
+  "code": "electoral",
+  "articles": [],
+  "type": "annexe",
+  "position": "N3",
+  "regle": "",
+  "source": "",
+  "option": "Limiter le contrôle de constitutionnalité à la lettre des articles, écarter le préambule de 1946 et la charte de l'environnement, permettre au peuple de surmonter une censure : révision de la Constitution.",
+  "reserve": ""
+ },
+ {
+  "id": "P-31",
+  "code": "electoral",
+  "articles": [],
+  "type": "annexe",
+  "position": "N4",
+  "regle": "",
+  "source": "",
+  "option": "Nominations approuvées par l'Assemblée à la majorité qualifiée ; Sénat chargé d'évaluer les politiques publiques : articles 13 et 24 de la Constitution.",
+  "reserve": ""
+ },
+ {
+  "id": "P-32",
+  "code": "electoral",
+  "articles": [],
+  "type": "annexe",
+  "position": "N5",
+  "regle": "",
+  "source": "",
+  "option": "Loi limitée aux principes fondamentaux et droit d'initiative réservé au Parlement : articles 34, 39 et 41 de la Constitution.",
   "reserve": ""
  },
  {
@@ -6179,6 +6503,19 @@
   "reserve": ""
  },
  {
+  "id": "P-13",
+  "code": "penal",
+  "articles": [
+   "L12"
+  ],
+  "type": "aligne",
+  "position": "K9",
+  "regle": "Une sanction dès la première infraction ; dispense de peine spécialement motivée.",
+  "source": "",
+  "option": "",
+  "reserve": "Le juge garde le choix de la peine (individualisation, article 8 de la Déclaration de 1789)."
+ },
+ {
   "id": "4-22",
   "code": "penitentiaire",
   "articles": [
@@ -6763,6 +7100,19 @@
   "reserve": ""
  },
  {
+  "id": "P-12",
+  "code": "proc_pen",
+  "articles": [
+   "L54"
+  ],
+  "type": "aligne",
+  "position": "K10",
+  "regle": "Un officier de la police territoriale peut exercer les fonctions du ministère public devant le tribunal de police.",
+  "source": "",
+  "option": "",
+  "reserve": "Le programme vise aussi les délits : la règle est limitée aux contraventions et au suivi des amendes forfaitaires, sous l'autorité du procureur."
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -7127,8 +7477,8 @@
    "L5"
   ],
   "type": "aligne",
-  "position": "L6",
-  "regle": "Statut unique d'entreprise rurale : une immatriculation et un identifiant.",
+  "position": "L6, L10",
+  "regle": "Entreprise rurale unique pouvant réunir production, énergie, transformation, tourisme et services au climat ; règles adaptées par le préfet.",
   "source": "",
   "option": "",
   "reserve": "Le statut n'unifie pas les régimes fiscaux et sociaux."
@@ -7347,8 +7697,8 @@
    "L53"
   ],
   "type": "aligne",
-  "position": "G2",
-  "regle": "Communautés soignantes facultatives à l'échelle de l'ancien canton.",
+  "position": "G2, G14",
+  "regle": "Communautés soignantes à l'échelle de l'ancien canton : besoins, stages, orientation de l'offre ; une maison de santé par canton comme objectif.",
   "source": "CSP L. 1434-12",
   "option": "",
   "reserve": ""
@@ -7376,8 +7726,8 @@
    "R11"
   ],
   "type": "aligne",
-  "position": "G5",
-  "regle": "Étudiants doublés d'ici 2030, exercice supervisé dès la 5e année, fin du PASS, de la LAS et de Parcoursup en santé.",
+  "position": "G5, G14",
+  "regle": "Étudiants doublés d'ici 2030, exercice supervisé dès la 5e année, stages ouverts dans le public et le privé, fin du PASS, de la LAS et de Parcoursup en santé.",
   "source": "",
   "option": "",
   "reserve": "Capacités de stage ; année de référence du doublement fixée à 2026."
@@ -7603,17 +7953,29 @@
   "reserve": ""
  },
  {
+  "id": "P-8",
+  "code": "sante",
+  "articles": [],
+  "type": "budget",
+  "position": "G15",
+  "regle": "",
+  "source": "",
+  "option": "Consortium pharmaceutique européen et pôles de biotechnologie : coopération européenne et politique industrielle, sans loi.",
+  "reserve": ""
+ },
+ {
   "id": "1-35",
   "code": "secu",
   "articles": [
+   "L25",
    "L26"
   ],
-  "type": "droit_actuel",
-  "position": "",
-  "regle": "Pension proportionnelle au salaire et à la durée ; départ à 65 ans, possible dès 62 ans avec décote.",
+  "type": "aligne",
+  "position": "F1, F6",
+  "regle": "Socle de pension identique pour tous à 65 ans, sans condition ; pension proportionnelle éteinte en huit tranches ; droits acquis garantis.",
   "source": "L. 161-17-2, L. 161-17-3, R. 173-3-2, R. 351-27, D. 351-1-4, L. 351-1-1 à L. 357-21 CSS",
-  "option": "Socle forfaitaire uniforme, montant et durée fixés par décret.",
-  "reserve": "La décote avant 65 ans quelle que soit la durée cotisée s'écarte du droit actuel (taux plein par la durée)."
+  "option": "Garder une pension proportionnelle avec départ possible dès 62 ans.",
+  "reserve": "Le montant du socle n'est pas donné par le programme : la loi de financement le fixe. Coût de la transition à chiffrer. Les départs anticipés actuels (carrières longues, handicap, inaptitude) sont conservés."
  },
  {
   "id": "1-36",
@@ -8061,6 +8423,57 @@
   "regle": "Contrôle limité à trois mois sous vingt salariés ; suspension d'aides d'un an au plus.",
   "source": "CSS art. L. 243-13",
   "option": "Contrôle limité à trois mois jusqu'à cinquante salariés.",
+  "reserve": ""
+ },
+ {
+  "id": "P-1",
+  "code": "secu",
+  "articles": [
+   "L28",
+   "L33"
+  ],
+  "type": "aligne",
+  "position": "F6",
+  "regle": "Une agence publique unique gère les retraites ; chacun choisit le placement de son compte.",
+  "source": "",
+  "option": "",
+  "reserve": "Le placement reste ouvert aux organismes européens (directive IORP II). Transfert des réserves des régimes complémentaires : propriété et indemnisation à vérifier."
+ },
+ {
+  "id": "P-2",
+  "code": "secu",
+  "articles": [
+   "L53"
+  ],
+  "type": "aligne",
+  "position": "E11",
+  "regle": "Pas de cotisations patronales au niveau du salaire minimum pour l'emploi à domicile.",
+  "source": "",
+  "option": "",
+  "reserve": "Le programme ne dit pas si l'exonération vaut pour la part au-dessus du SMIC ; coût à chiffrer."
+ },
+ {
+  "id": "P-3",
+  "code": "secu",
+  "articles": [
+   "L28"
+  ],
+  "type": "annexe",
+  "position": "F7",
+  "regle": "Placement dans le seul intérêt des épargnants.",
+  "source": "",
+  "option": "Réserver une part des placements aux entreprises françaises : se heurte à la libre circulation des capitaux (article 63 du traité sur le fonctionnement de l'Union) et à la directive IORP II.",
+  "reserve": ""
+ },
+ {
+  "id": "P-4",
+  "code": "secu",
+  "articles": [],
+  "type": "budget",
+  "position": "L11",
+  "regle": "",
+  "source": "",
+  "option": "Transférer une part des charges sociales agricoles vers la valeur ajoutée : assiette et taux ne sont pas précisés par le programme.",
   "reserve": ""
  },
  {

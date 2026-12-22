@@ -37,7 +37,7 @@ b = conc["bilan"]; tot = b["total"]; pc = lambda *k: f"{100 * sum(b.get(x, 0) fo
 FORCE = {"O": "officielle", "P": "presse", "A": "à vérifier"}; th = collections.OrderedDict()
 for p in pos: th.setdefault(p["theme"], []).append(p)
 val = {"DEPOT": DEPOT, "DATE_POS": DATE_POS, "NLOI": fr(tot), "NL": fr(sum(len(c["loi"]) for c in codes)), "NR": fr(sum(len(c["reglement"]) for c in codes)),
- "N_aligne": str(sum(r["type"] == "aligne" for r in choix)), "N_option": str(sum(bool(r["option"]) and r["type"] not in ("annexe", "presse") for r in choix)),
+ "N_aligne": str(sum(r["type"] == "aligne" for r in choix)), "N_option": str(sum(bool(r["option"]) and r["type"] not in ("annexe", "presse", "budget") for r in choix)),
  "P_repris": pc("repris"), "P_maint": pc("MAINTENU"), "P_abr": pc("ABROGE"),
  "LISTE": "".join(f"<h2>{e(d)}</h2><ul class=\"liste\">" + "".join(f"<li><a href=\"code.html?c={c['code']}\">{e(c['titre'])}</a> <span>{len(c['loi']) + len(c['reglement'])} articles</span></li>" for c in l) + "</ul>" for d, l in dom.items()),
  "POSITIONS": "".join(f"<h2>{e(t)}</h2>" + "".join(f"<div class=\"fiche\" id=\"{p['id']}\"><p><strong>{p['id']}</strong> {e(p['texte'])}</p><p class=\"doux petit\">" + (f"Source : {', '.join(FORCE[x] for x in re.findall('[OPA]', p['source']))}{', Livre noir' if p['livre_noir'] else ''}." if p["source"] else "Source non précisée.") + "</p></div>" for p in l) for t, l in th.items())}

@@ -297,9 +297,9 @@ IV. — Aucun décret ni arrêté ne peut restreindre la gratuité des données 
 Chaque administration publie mensuellement en open data ses délais médians de réponse, son taux d'accords tacites et son taux de satisfaction usagers.
 
 
-**Article 42. Évaluation de la charge administrative**
+**Article 42. Évaluation indépendante et réduction de la charge administrative**
 
-Tous les trois ans, la Cour des comptes publie un bilan mesurable de la réduction nette du stock de normes réglementaires et du temps administratif économisé par les citoyens et entreprises.
+Tous les trois ans, la Cour des comptes publie un bilan mesurable de la réduction nette du stock de normes réglementaires et du temps administratif économisé par les citoyens et entreprises. Les politiques publiques sont évaluées par des experts indépendants des administrations qui les conduisent ; ces évaluations sont publiées.
 
 
 **Article 43. Primauté des garanties les plus favorables**

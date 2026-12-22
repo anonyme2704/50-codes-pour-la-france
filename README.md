@@ -13,7 +13,8 @@ Une proposition citoyenne : réécrire les codes français en 50 textes courts e
 1. **Position publique connue :** le code l'écrit.
 2. **Aucune position connue :** le code garde le droit actuel, en plus simple. Les autres idées sont conservées à part, comme options.
 3. **Mesure qui exige de changer la Constitution, un traité ou une directive :** elle n'est pas dans les codes, mais en annexe.
-4. **Position connue seulement par la presse et qui change beaucoup le droit :** elle est signalée, sans être écrite.
+4. **Mesure qui relève du budget ou de l'action du Gouvernement :** elle est signalée en annexe.
+5. **Position connue seulement par la presse et qui change beaucoup le droit :** elle est signalée, sans être écrite.
 
 Chaque décision figure au registre des choix, avec sa raison, l'idée écartée et ses réserves.
 
@@ -22,7 +23,7 @@ Chaque décision figure au registre des choix, avec sa raison, l'idée écartée
 - **Une partie de l'ancien droit reste applicable par renvoi.** Environ un ancien article de loi sur quatre reste en vigueur en attendant d'être réécrit. La table de concordance dit ce que devient chacun.
 - **Les contrôles automatiques ont une portée étroite.** Ils vérifient la numérotation, les renvois et le registre. Ils ne disent pas si une règle est bonne, complète ou conforme à la Constitution.
 - **Certaines sources restent à vérifier.** C'est le cas de plusieurs lois qui ne sont dans aucun code, comme celle du 6 juillet 1989 sur les loyers. Le registre le signale.
-- **Le relevé des positions peut être dépassé.** Le programme présidentiel de David Lisnard n'était pas encore présenté à la date du relevé.
+- **Le relevé des positions peut être incomplet.** Il s'appuie sur le [programme de Nouvelle Énergie pour 2027](https://www.unenouvelleenergie.fr/notre-programme/), le Livre noir, les livrets et des déclarations, lus le 22 décembre 2026. Une position plus récente peut avoir changé.
 
 ## Contenu du dépôt
 

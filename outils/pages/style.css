@@ -22,7 +22,7 @@ button{font:inherit;cursor:pointer;border:1px solid var(--accent);background:var
 article{border-top:1px solid var(--trait);padding:20px 0 16px}article h3{margin:0 0 8px;font-size:1.12rem}article h3 .n{color:var(--accent);margin-right:8px}
 article .t p{font-family:Georgia,"Times New Roman",serif;font-size:1.05rem;line-height:1.62;margin:0 0 10px;max-width:70ch;overflow-wrap:break-word}
 .b{display:inline-block;font-size:.78rem;font-weight:600;padding:2px 9px;border-radius:4px;background:var(--gris);color:var(--encre)}
-.aligne{background:var(--accentf);color:var(--accent)}.presse,.annexe{background:var(--ocref);color:var(--ocre)}.ABROGE{background:var(--rougef);color:var(--rouge)}.MAINTENU,.REPRIS{background:var(--accentf);color:var(--accent)}
+.aligne{background:var(--accentf);color:var(--accent)}.presse,.annexe,.budget{background:var(--ocref);color:var(--ocre)}.ABROGE{background:var(--rougef);color:var(--rouge)}.MAINTENU,.REPRIS{background:var(--accentf);color:var(--accent)}
 details{margin:8px 0;font-size:.92rem}summary{cursor:pointer;color:var(--accent)}details div{background:var(--gris);border-radius:6px;padding:10px 14px;margin:8px 0;max-width:80ch}details div p{margin:4px 0}
 .fiche{border-top:1px solid var(--trait);padding:14px 0}.fiche p{margin:5px 0}
 .tab{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:720px;font-size:.9rem}th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--trait)}th{background:var(--gris)}

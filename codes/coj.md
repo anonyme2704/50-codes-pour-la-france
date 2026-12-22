@@ -185,7 +185,7 @@ Les justiciables aux ressources modestes bénéficient, dans les conditions de l
 
 **Article 31. Recrutement des magistrats**
 
-Les voies d'accès latérales à la magistrature sont élargies aux professionnels du droit expérimentés sur critères objectifs de compétence.
+Les voies d'accès latérales à la magistrature sont élargies aux professionnels du droit expérimentés sur critères objectifs de compétence. Dans les conditions fixées par la loi organique relative au statut de la magistrature, les juges peuvent se spécialiser durablement et faire carrière dans leur spécialité.
 
 
 **Article 32. Frais non compris dans les dépens**

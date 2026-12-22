@@ -4,6 +4,6 @@
 <script src="data/index.js"></script><script src="data/choix.js"></script><script src="commun.js"></script>
 <script>
 $('c').innerHTML+=INDEX.codes.map(x=>`<option value="${x.code}">${esc(x.titre)}</option>`).join('');
-function rendu(){const t=$('t').value,c=$('c').value,q=plat($('q').value.trim());const L=CHOIX.filter(r=>r.type!=='annexe'&&r.type!=='presse'&&(!c||r.code===c)&&(!t||(t==='option'||t==='reserve'?r[t]:r.type===t))&&(!q||q.split(/\s+/).every(w=>plat([r.regle,r.option,r.reserve,r.position].join(' ')).includes(w))));$('n').textContent=L.length+' choix';$('r').innerHTML=L.map(r=>fiche(r,true)).join('')}
+function rendu(){const t=$('t').value,c=$('c').value,q=plat($('q').value.trim());const L=CHOIX.filter(r=>r.type!=='annexe'&&r.type!=='budget'&&r.type!=='presse'&&(!c||r.code===c)&&(!t||(t==='option'||t==='reserve'?r[t]:r.type===t))&&(!q||q.split(/\s+/).every(w=>plat([r.regle,r.option,r.reserve,r.position].join(' ')).includes(w))));$('n').textContent=L.length+' choix';$('r').innerHTML=L.map(r=>fiche(r,true)).join('')}
 for(const i of['t','c','q'])$(i).oninput=rendu;rendu();
 </script>

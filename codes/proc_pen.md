@@ -285,7 +285,7 @@ Les débats devant toute juridiction pénale sont publics, oraux et contradictoi
 
 **Article 54. Tribunal de police pour les contraventions**
 
-Les contraventions contestées sont jugées rapidement à juge unique par le tribunal de police. Pour les contraventions dont la liste est fixée par décret en Conseil d'État, le paiement d'une amende forfaitaire éteint l'action publique ; à défaut de paiement ou de contestation dans les quarante-cinq jours, l'amende est majorée et recouvrée sur titre exécutoire du ministère public. Les procès-verbaux constatant les contraventions font foi jusqu'à preuve contraire.
+Les contraventions contestées sont jugées rapidement à juge unique par le tribunal de police. Pour les contraventions dont la liste est fixée par décret en Conseil d'État, le paiement d'une amende forfaitaire éteint l'action publique ; à défaut de paiement ou de contestation dans les quarante-cinq jours, l'amende est majorée et recouvrée sur titre exécutoire du ministère public. Les procès-verbaux constatant les contraventions font foi jusqu'à preuve contraire. Le procureur de la République peut désigner un officier de la police territoriale spécialement formé pour exercer, sous son autorité et selon ses instructions, les fonctions du ministère public devant le tribunal de police et pour le suivi des amendes forfaitaires.
 
 
 **Article 55. Tribunal correctionnel pour les délits**

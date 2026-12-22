@@ -1,6 +1,6 @@
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const plat=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/œ/g,'oe');
-const TYPES={aligne:'Position connue',droit_actuel:'Droit actuel',correction:'Correction',annexe:'Annexe : hors des codes',presse:'Position lue dans la presse, non écrite'};
+const TYPES={aligne:'Position connue',droit_actuel:'Droit actuel',correction:'Correction',annexe:'Annexe : hors des codes',presse:'Position lue dans la presse, non écrite',budget:'Budget ou action du Gouvernement'};
 const charge=(f)=>new Promise((ok,ko)=>{const s=document.createElement('script');s.src='data/'+f+'.js';s.onload=ok;s.onerror=()=>ko(new Error(f));document.head.append(s)});
 const art=(c,a)=>`<a href="code.html?c=${c}#${a}">${a[0]==='R'?'R. ':''}${a.slice(1)}</a>`;
 const arts=(c,l)=>l.length?(l.length>1?'Articles ':'Article ')+l.map(a=>art(c,a)).join(', '):'';
