@@ -41,7 +41,7 @@ Tout électeur peut consulter la liste électorale de sa commune. L'électeur co
 
 **Article 7. Probité des candidats et peine d'inéligibilité**
 
-Nul ne peut être candidat à un mandat électif s'il est privé du droit d'éligibilité par une décision juridictionnelle définitive prononcée en application de l'article 12 du Code pénal minimal. Demeure en vigueur l'article L. 118-4 du code électoral antérieur. Le présent article s'applique aux mandats parlementaires dans les conditions fixées par la loi organique.
+Nul ne peut être candidat à un mandat électif s'il est privé du droit d'éligibilité par une décision juridictionnelle définitive prononcée en application de l'article 12 du Code pénal minimal. Le présent article s'applique aux mandats parlementaires dans les conditions fixées par la loi organique.
 
 
 **Article 8. Déclaration de candidature**
@@ -74,7 +74,7 @@ L'élection du Président de la République, le nombre des députés et des sén
 
 **Article 13. Urne transparente, isoloir et titre d'identité**
 
-Dans toutes les communes, le vote s'effectue dans une urne transparente, après passage obligatoire par l'isoloir. Demeurent en vigueur les articles L. 62 et L. 64 du code électoral antérieur. Dans les communes de 1 000 habitants et plus, l'électeur présente en outre un titre d'identité dont la liste est fixée par arrêté ; à défaut, il n'est pas admis à voter.
+Dans toutes les communes, le vote s'effectue dans une urne transparente, après passage obligatoire par l'isoloir. Dans les communes de 1 000 habitants et plus, l'électeur présente en outre un titre d'identité dont la liste est fixée par arrêté ; à défaut, il n'est pas admis à voter.
 
 
 **Article 14. Vote blanc**
@@ -99,17 +99,17 @@ Le dépouillement est intégralement public, contrôlé par les assesseurs et sc
 
 **Article 18. Envoi de la propagande à tous les électeurs**
 
-Pour les élections où la loi le prévoit, une commission de propagande adresse à tous les électeurs, avant chaque tour, la circulaire et le bulletin de vote de chaque candidat ou liste. Les professions de foi sont aussi publiées sur un portail officiel. Demeurent en vigueur les articles L. 165 à L. 167, L. 212, L. 241, L. 308, L. 354, L. 355 et L. 376 du code électoral antérieur. Il en va de même des articles L. 51 et L. 330-6 du même code, relatifs à l'affichage électoral.
+Pour les élections où la loi le prévoit, une commission de propagande adresse à tous les électeurs, avant chaque tour, la circulaire et le bulletin de vote de chaque candidat ou liste, dans les conditions prévues à l'article 63. Les professions de foi sont aussi publiées sur un portail officiel.
 
 
 **Article 19. Bulletins de vote**
 
-Les bulletins de vote respectent un format standard unique simple et sont imprimés à coût maîtrisé. Demeurent en vigueur les articles L. 52-3 et L. 66 du code électoral antérieur, relatifs aux mentions interdites sur les bulletins et aux bulletins nuls.
+Les bulletins de vote respectent un format standard unique simple et sont imprimés à coût maîtrisé.
 
 
 **Article 20. Liberté d'expression en campagne**
 
-La liberté d'expression, de débat et de réunion politique est pleinement garantie. L'équité des temps de parole audiovisuelle s'applique durant la période officielle de campagne sans décompte permanent hors campagne. Demeure en vigueur l'article L. 48-2 du code électoral antérieur, qui interdit de porter à la connaissance du public un élément nouveau de polémique électorale sans que les adversaires puissent y répondre utilement avant la fin de la campagne. Le présent article s'applique sans préjudice des missions de l'Autorité de régulation de la communication audiovisuelle et numérique en matière de pluralisme, en application de l'article 13 de la loi n° 86-1067 du 30 septembre 1986. À partir de la veille du scrutin à zéro heure, il est interdit de distribuer des documents de propagande, d'en diffuser par voie électronique, d'appeler les électeurs en série ou de tenir une réunion électorale, sous peine de 3 750 euros d'amende.
+La liberté d'expression, de débat et de réunion politique est pleinement garantie. L'équité des temps de parole audiovisuelle s'applique durant la période officielle de campagne sans comptage bureaucratique permanent hors campagne. Le présent article s'applique sans préjudice des missions de l'Autorité de régulation de la communication audiovisuelle et numérique en matière de pluralisme, en application de l'article 13 de la loi n° 86-1067 du 30 septembre 1986. À partir de la veille du scrutin à zéro heure, il est interdit de distribuer des documents de propagande, d'en diffuser par voie électronique, d'appeler les électeurs en série ou de tenir une réunion électorale, sous peine de 3 750 euros d'amende.
 
 
 **Article 21. Publicité politique**
@@ -129,7 +129,7 @@ Il est interdit à tout État étranger et à toute personne morale, quelle que 
 
 **Article 24. Police du bureau de vote**
 
-Le président du bureau de vote assure la police et la neutralité absolue du bureau ; toute pression ou fraude dans le bureau est immédiatement constatée et sanctionnée. Les troubles, pressions ou violences commis dans le bureau de vote sont réprimés dans les conditions de l'article 33. Le président en dresse procès-verbal, transmis sans délai au procureur de la République. Les bureaux de vote sont présidés par le maire, les adjoints, les conseillers municipaux ou, à défaut, des électeurs désignés par le maire ; chacun comprend au moins deux assesseurs et un secrétaire, et chaque candidat ou liste a le droit de désigner un assesseur parmi les électeurs du département.
+Le président du bureau de vote assure la police et la neutralité absolue du bureau ; toute pression ou fraude dans le bureau est immédiatement constatée et sanctionnée. Les troubles, pressions ou violences commis dans le bureau de vote sont réprimés dans les conditions de l'article 33. Le président en dresse procès-verbal, transmis sans délai au procureur de la République.
 
 
 ### Livre III — Financement des campagnes et des partis
@@ -162,22 +162,22 @@ L'aide publique aux partis et groupements politiques comprend deux fractions. La
 
 **Article 30. Contrôle des comptes de campagne**
 
-Le contrôle des comptes porte sur la sincérité, le dépôt dans le délai prévu à l'article 27 et le respect du plafond. Il porte aussi sur le respect des articles L. 52-4 à L. 52-6 du code électoral antérieur, relatifs au mandataire financier et à son compte bancaire, qui demeurent en vigueur ; leur méconnaissance peut entraîner le rejet du compte. Le défaut de dépôt du compte de campagne dans ce délai ou son rejet entraîne la perte du droit au remboursement forfaitaire prévu à l'article 28 et la saisine du juge de l'élection. Celui-ci peut prononcer l'inéligibilité du candidat pour une durée maximale de trois ans en cas de volonté de fraude, de mauvaise foi ou de manquement d'une particulière gravité aux règles de financement, sous réserve des dispositions organiques applicables aux élections parlementaires mentionnées à l'article 12. La Commission nationale des comptes de campagne et des financements politiques, autorité administrative indépendante, approuve, rejette ou réforme les comptes, après procédure contradictoire, dans les six mois de leur dépôt ; à défaut, le compte est réputé approuvé.
+Le contrôle des comptes porte sur la sincérité, le dépôt dans le délai prévu à l'article 27 et le respect du plafond. Le défaut de dépôt du compte de campagne dans ce délai ou son rejet entraîne la perte du droit au remboursement forfaitaire prévu à l'article 28 et la saisine du juge de l'élection. Celui-ci peut prononcer l'inéligibilité du candidat pour une durée maximale de trois ans en cas de volonté de fraude, de mauvaise foi ou de manquement d'une particulière gravité aux règles de financement, sous réserve des dispositions organiques applicables aux élections parlementaires mentionnées à l'article 12. La Commission nationale des comptes de campagne et des financements politiques, autorité administrative indépendante, approuve, rejette ou réforme les comptes, après procédure contradictoire, dans les six mois de leur dépôt ; à défaut, le compte est réputé approuvé.
 
 
 **Article 31. Compte de dépôt et crédit aux candidats**
 
-Tout candidat ou liste régulièrement déclaré bénéficie du droit à l'ouverture d'un compte de dépôt, sur désignation de la Banque de France, et peut saisir le médiateur du crédit aux candidats et partis. L'intitulé du compte ouvert par le mandataire financier précise qu'il agit en cette qualité pour le candidat, nommément désigné.
+Tout candidat ou liste régulièrement déclaré bénéficie du droit à l'ouverture d'un compte de dépôt, sur désignation de la Banque de France, et peut saisir le médiateur du crédit aux candidats et partis.
 
 
 **Article 32. Moyens publics et campagne électorale**
 
-L'utilisation de fonds, locaux, personnels ou publications d'une personne publique pour promouvoir un candidat durant les six mois précédant le scrutin est strictement interdite. Ne sont pas visés l'usage des lieux ouverts à tous ni le prêt d'une salle accordé dans les mêmes conditions à tous les candidats.
+L'utilisation de fonds, locaux, personnels ou publications d'une personne publique pour promouvoir un candidat durant les six mois précédant le scrutin est strictement interdite.
 
 
 **Article 33. Sanctions pénales de la fraude électorale**
 
-I. Sont punis de deux ans d'emprisonnement et de 15 000 euros d'amende : l'achat ou la vente de suffrage, le vote multiple, l'usurpation d'identité électorale et les pressions ou troubles dans un bureau de vote. II. Sont punis de cinq ans d'emprisonnement et de 75 000 euros d'amende : la falsification de procès-verbal, l'introduction frauduleuse de bulletins, et toute infraction du I commise par un membre du bureau ou un agent public. III. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le fait de méconnaître l'article 23 ou, pour un candidat, de dépasser le plafond de l'article 25 ou d'accepter un don interdit par les articles 25 et 26. IV. Est punie de 75 000 euros d'amende la diffusion d'un sondage en méconnaissance de l'article 22, ou de résultats en méconnaissance de l'article 47. V. La juridiction peut prononcer la peine complémentaire d'inéligibilité, pour une durée maximale de cinq ans, en application de l'article 12 du Code pénal minimal. Demeure en vigueur l'article L. 118-4 du code électoral antérieur.
+I. Sont punis de deux ans d'emprisonnement et de 15 000 euros d'amende : l'achat ou la vente de suffrage, le vote multiple, l'usurpation d'identité électorale et les pressions ou troubles dans un bureau de vote. II. Sont punis de cinq ans d'emprisonnement et de 75 000 euros d'amende : la falsification de procès-verbal, l'introduction frauduleuse de bulletins, et toute infraction du I commise par un membre du bureau ou un agent public. III. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le fait de méconnaître l'article 23 ou, pour un candidat, de dépasser le plafond de l'article 25 ou d'accepter un don interdit par les articles 25 et 26. IV. Est punie de 75 000 euros d'amende la diffusion d'un sondage en méconnaissance de l'article 22, ou de résultats en méconnaissance de l'article 47. V. La juridiction peut prononcer la peine complémentaire d'inéligibilité, pour une durée maximale de cinq ans, en application de l'article 12 du Code pénal minimal.
 
 
 **Article 34. Dispositions transitoires et table de concordance**
@@ -230,7 +230,7 @@ Tout recours contre une élection municipale, départementale ou régionale est 
 
 **Article 43. Annulation des élections**
 
-Le juge de l'élection ne prononce l'annulation d'un scrutin que si une fraude ou une irrégularité caractérisée a été de nature à altérer la sincérité des résultats compte tenu de l'écart de voix et de ses effets sur la répartition des sièges.
+Le juge de l'élection ne prononce l'annulation d'un scrutin que si une fraude ou une irrégularité caractérisée a été de nature à altérer la sincérité des résultats compte tenu de l'écart de voix.
 
 
 **Article 44. Élections partielles**
@@ -288,12 +288,60 @@ Les règles d'organisation des conseils locaux relèvent du CGCT minimal et le c
 
 **Article 54. Abrogations et dispositions organiques maintenues**
 
-Les dispositions législatives et réglementaires du code électoral antérieur sont abrogées, à l'exception des dispositions de nature organique, qui demeurent en vigueur dans les conditions de l'article 12. Demeurent également en vigueur, en tant qu'elles ne sont pas contraires au présent code et jusqu'à leur recodification, les dispositions relatives à la convocation des électeurs, au dépôt et à l'enregistrement des candidatures, aux circonscriptions, à l'effectif et à l'attribution des sièges, au remplacement des élus, à la composition des collèges électoraux, aux inéligibilités et incompatibilités applicables aux mandats locaux, à l'élection des conseillers communautaires, à l'envoi de la propagande mentionné à l'article 18, à la Commission nationale des comptes de campagne et des financements politiques et à l'application outre-mer.
+Les dispositions législatives ordinaires et réglementaires du code électoral antérieur sont abrogées. Demeurent expressément en vigueur, dans les conditions de l'article 12, les dispositions de nature organique du code antérieur jusqu'à leur modification par loi organique.
 
 
 **Article 55. Entrée en vigueur**
 
 Le présent code entre en vigueur six mois après sa promulgation. Il ne s'applique pas aux scrutins dont le premier tour a lieu dans les douze mois suivant sa promulgation, qui demeurent régis par le droit antérieur. Les mandats en cours à la date de sa promulgation se poursuivent jusqu'à leur terme, sous réserve des dispositions organiques mentionnées à l'article 12.
+
+
+### Livre VI — Organisation des scrutins, mandats locaux, Sénat et outre-mer
+
+
+**Article 56. Convocation des électeurs et calendrier des opérations préparatoires**
+
+Les électeurs sont convoqués par décret publié au moins six semaines avant la date du scrutin pour les renouvellements généraux et cinq semaines pour les élections partielles, sous réserve des délais propres aux élections législatives et sénatoriales. Le scrutin a lieu un dimanche, sous réserve de l'article 47 ; le second tour, lorsqu'il est nécessaire, se tient le dimanche suivant. Un arrêté préfectoral fixe l'emplacement et les horaires d'ouverture des bureaux de vote.
+
+
+**Article 57. Déclaration, contrôle et enregistrement des candidatures**
+
+Nul ne peut être candidat dans plus d'une circonscription ou sur plus d'une liste pour un même scrutin. La déclaration de candidature, déposée conformément à l'article 8 avant la date limite fixée par décret, indique l'identité des candidats, de leurs remplaçants éventuels et, pour les scrutins de liste, le titre de la liste ainsi que l'ordre de présentation paritaire prévu à l'article 9 ; elle est accompagnée de l'acceptation signée de chaque candidat et des justificatifs d'éligibilité. Le représentant de l'État contrôle la recevabilité des candidatures, saisit le tribunal administratif en cas de doute sérieux sur l'éligibilité — lequel statue dans les trois jours — et arrête la liste définitive des candidats. Pour le second tour, les déclarations de candidature ou de fusion de listes sont déposées au plus tard le mardi suivant le premier tour à dix-huit heures. Le présent article s'applique sous réserve des dispositions organiques mentionnées à l'article 12.
+
+
+**Article 58. Éligibilité, inéligibilités, incompatibilités locales et manœuvres frauduleuses**
+
+Tout Français âgé de dix-huit ans révolus, satisfaisant aux obligations du service national et non privé de ses droits civiques est éligible aux mandats locaux, sous réserve de son attache dans la circonscription concernée et des dispositions organiques mentionnées à l'article 12. Ne peuvent être élus dans le ressort où ils exercent ou ont exercé récemment leurs fonctions les préfets, sous-préfets, magistrats, officiers généraux et supérieurs, fonctionnaires de police, comptables publics et cadres dirigeants de la collectivité concernée. Nul ne peut cumuler plus de deux mandats électoraux locaux parmi ceux de conseiller régional, conseiller départemental, conseiller de Paris ou conseiller municipal d'une commune de 3 500 habitants et plus, ni exercer un mandat local incompatible avec un emploi salarié de la même collectivité ; l'élu en situation d'incompatibilité dispose de trente jours pour opter, à défaut de quoi son mandat le plus ancien prend fin de plein droit. Saisi d'une contestation formée contre l'élection, le juge de l'élection peut déclarer inéligible, pour une durée maximale de trois ans, le candidat qui a accompli des manœuvres frauduleuses ayant eu pour objet ou pour effet de porter atteinte à la sincérité du scrutin.
+
+
+**Article 59. Circonscriptions, effectifs des assemblées, Paris-Lyon-Marseille et attribution des sièges**
+
+Les circonscriptions législatives, y compris celles des Français établis hors de France, les cantons, les sections électorales et les effectifs des conseils municipaux, départementaux, régionaux, métropolitains et de l'Assemblée de Corse sont déterminés par les tableaux annexés à la loi selon les critères démographiques de l'article 45. À Paris, Lyon et Marseille, les électeurs élisent dans chaque arrondissement ou secteur les conseillers d'arrondissement et les membres du conseil municipal ou du conseil de Paris selon les règles de scrutin de liste de l'article 37, avec répartition des sièges par secteur proportionnellement à la population ; à la métropole de Lyon, les conseillers métropolitains sont élus au suffrage universel direct par circonscription au scrutin de liste à deux tours. Dans tous les scrutins de liste, les sièges sont attribués aux candidats dans l'ordre de présentation sur chaque liste ou section départementale, les égalités de moyenne ou de voix bénéficiant à la liste présentant la moyenne d'âge la plus élevée ou, à défaut, au candidat le plus âgé.
+
+
+**Article 60. Élection des conseillers communautaires**
+
+Les représentants des communes au sein des organes délibérants des établissements publics de coopération intercommunale à fiscalité propre sont élus en même temps que les conseillers municipaux, pour la même durée et par le même bulletin de vote. Dans les communes soumises au scrutin de liste, la liste des candidats au conseil communautaire figure distinctement sur le bulletin, composée dans l'ordre de présentation de candidats issus de la liste municipale en respectant la parité ; les sièges sont répartis entre les listes selon les règles de l'article 37. Dans les communes où il n'est pas établi de liste distincte, les conseillers communautaires sont désignés dans l'ordre du tableau du conseil municipal. Le présent article s'applique sous réserve des dispositions organiques mentionnées à l'article 12.
+
+
+**Article 61. Collège électoral sénatorial et désignation des délégués**
+
+Dans chaque département, le collège électoral des sénateurs comprend les députés, les sénateurs, les conseillers régionaux élus dans le département, les conseillers départementaux et les délégués des conseils municipaux. Les conseils municipaux désignent leurs délégués et suppléants selon l'importance démographique de la commune : de un à quinze délégués dans les communes de moins de 9 000 habitants, tous les conseillers municipaux dans les communes de 9 000 habitants et plus, complétés par des délégués supplémentaires au-delà de 30 000 habitants à raison d'un par tranche de 800 habitants, élus à la représentation proportionnelle à la plus forte moyenne. Les électeurs sénatoriaux sont tenus de participer au scrutin, sauf motif légitime ; le tableau des électeurs sénatoriaux est arrêté par le préfet et contestable devant le tribunal administratif dans les trois jours. Le présent article s'applique sous réserve des dispositions organiques mentionnées à l'article 12.
+
+
+**Article 62. Remplacement des élus en cas de vacance**
+
+En cas de vacance d'un siège de conseiller municipal, communautaire, métropolitain, régional ou de l'Assemblée de Corse, le candidat venant immédiatement après le dernier élu sur la même liste ou section départementale est appelé à remplacer l'élu dont le siège est devenu vacant. Pour les conseillers départementaux, le remplaçant de même sexe élu en même temps que le titulaire lui succède. À défaut de suivant de liste ou de remplaçant disponible, ou lorsque le conseil municipal a perdu le tiers de ses membres, une élection partielle est organisée dans le délai de trois mois prévu à l'article 44, sauf dans l'année précédant le renouvellement général. Le remplacement des députés et des sénateurs demeure régi par les dispositions organiques mentionnées à l'article 12, sans préjudice des règles ordinaires de suppléance et d'élections partielles.
+
+
+**Article 63. Commissions de propagande et organisation de la CNCCFP**
+
+Pour chaque élection législative, sénatoriale, départementale, régionale, métropolitaine ou municipale dans les communes de 2 500 habitants et plus, une commission de propagande présidée par un magistrat assure, dans les conditions de l'article 18, la vérification de la conformité des circulaires et bulletins de vote ainsi que leur envoi à tous les électeurs et leur dépôt dans les bureaux de vote ; les dépenses correspondantes sont prises en charge par l'État pour les candidats ou listes atteignant le seuil de cinq pour cent des suffrages exprimés. La Commission nationale des comptes de campagne et des financements politiques, composée de neuf membres nommés pour cinq ans à parts égales parmi les membres du Conseil d'État, de la Cour de cassation et de la Cour des comptes, exerce le contrôle des comptes prévu à l'article 30 ; elle peut demander toute pièce justificative, entendre les candidats, saisir le juge de l'élection et transmettre au procureur de la République les faits susceptibles de constituer une infraction pénale.
+
+
+**Article 64. Application outre-mer, assemblées de Guyane et de Martinique et consultations locales**
+
+Le présent code s'applique dans les départements et régions d'outre-mer, en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon, sous réserve des adaptations tenant aux compétences et aux institutions propres à chaque collectivité ainsi que des dispositions organiques mentionnées à l'article 12. Les conseillers à l'assemblée de Guyane et à l'assemblée de Martinique sont élus pour six ans au suffrage universel direct au scrutin de liste à deux tours avec prime majoritaire et représentation proportionnelle, selon les seuils et les règles paritaires des articles 9 et 38. Les consultations locales prévues dans les collectivités régies par les articles 73 et 74 de la Constitution sont organisées selon les règles communes de campagne, de vote et de sincérité du présent code.
 
 
 ## Partie réglementaire

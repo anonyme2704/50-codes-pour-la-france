@@ -510,7 +510,7 @@ Les prêteurs et intermédiaires de crédit sont soumis à une procédure d'admi
 
 5. Le présent article ne s'applique pas au débiteur qui relève des procédures du livre VI du Code de commerce minimal.
 
-6. Demeurent en vigueur les articles L. 711-1 à L. 771-12 du code de la consommation antérieur et les textes pris pour leur application, qui précisent le présent article.
+6. Les modalités particulières du surendettement, la composition et le fonctionnement de la commission, les mesures imposées, la déchéance de la procédure et le fichier national des incidents de paiement sont régis par les articles 81 à 84 et, pour leurs mesures d'application, par décret en Conseil d'État.
 
 
 ### Livre V — Sécurité et conformité des produits
@@ -660,7 +660,7 @@ Les associations de consommateurs se constituent librement. Sont entités qualif
 
 **Article 77. Abrogation et entrée en vigueur**
 
-1. Les parties législative et réglementaire de l'ancien code de la consommation sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise. Demeurent aussi en vigueur les dispositions mentionnées aux articles 24, 32, 57, 59, 61, 69 et 70, soit les articles L. 215-1 à L. 215-4, L. 221-10, L. 241-3, L. 242-7, L. 313-40 à L. 313-45, L. 314-6 à L. 314-9, L. 413-1, L. 413-2, L. 441-2, L. 451-1-1 à L. 451-7, L. 454-6, L. 454-7, L. 611-1 à L. 616-3, L. 641-1 et L. 711-1 à L. 771-12, ainsi que les textes pris pour leur application. Pour l'application de ces dispositions maintenues, leurs renvois à des dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet ; à défaut, les dispositions visées restent applicables à cette seule fin, dans leur rédaction antérieure, lorsqu'elles définissent une notion, désignent une personne ou un organisme ou fixent une procédure ou un montant. Les renvois aux obligations et aux régimes que le présent code supprime sont sans effet. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes, qui signale les dispositions maintenues en vigueur.
+1. Les parties législative et réglementaire de l'ancien code de la consommation sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise. Demeurent aussi en vigueur les dispositions mentionnées aux articles 24, 32, 57, 59, 69 et 70, soit les articles L. 215-1 à L. 215-4, L. 221-10, L. 241-3, L. 242-7, L. 313-40 à L. 313-45, L. 314-6 à L. 314-9, L. 413-1, L. 413-2, L. 441-2, L. 451-1-1 à L. 451-7, L. 454-6, L. 454-7, L. 611-1 à L. 616-3 et L. 641-1, ainsi que les textes pris pour leur application. Pour l'application de ces dispositions maintenues, leurs renvois à des dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet ; à défaut, les dispositions visées restent applicables à cette seule fin, dans leur rédaction antérieure, lorsqu'elles définissent une notion, désignent une personne ou un organisme ou fixent une procédure ou un montant. Les renvois aux obligations et aux régimes que le présent code supprime sont sans effet. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes, qui signale les dispositions maintenues en vigueur.
 
 2. Le présent code entre en vigueur six mois après sa publication ; les contrats en cours restent soumis à la loi sous l'empire de laquelle ils ont été conclus, sauf pour les dispositions d'ordre public d'origine européenne.
 
@@ -672,6 +672,54 @@ Les associations de consommateurs se constituent librement. Sont entités qualif
 2. Les enquêtes, procédures de sanction administrative, médiations et actions de groupe engagées avant l'entrée en vigueur du présent code se poursuivent jusqu'à leur terme devant les autorités et juridictions compétentes.
 
 3. Le présent code s'applique de plein droit dans les collectivités régies par l'article 73 de la Constitution et, dans le respect de leurs compétences statutaires, dans les collectivités régies par les articles 74 et 77 de la Constitution.
+
+
+**Article 79. Accessibilité des produits et services aux personnes handicapées**
+
+1. Les produits et services énumérés à l'article 2 de la directive (UE) 2019/882, notamment les équipements informatiques grand public, les terminaux de paiement et de libre-service, les liseuses, les services bancaires aux consommateurs, y compris le crédit à la consommation et le crédit immobilier, ainsi que les services de commerce électronique, satisfont aux exigences d'accessibilité aux personnes handicapées prévues par cette directive, qui s'applique comme disposition du présent code.
+
+2. Les fabricants, importateurs, distributeurs et prestataires de services veillent à cette conformité et en justifient auprès de l'autorité mentionnée à l'article 66, sauf charge disproportionnée ou modification fondamentale dûment évaluée, documentée et notifiée ; les microentreprises fournissant des services sont dispensées de ces exigences dans les conditions de cette directive.
+
+3. L'autorité mentionnée à l'article 66 contrôle le respect du présent article avec les pouvoirs prévus aux articles 63 et 66 et sanctionne les manquements dans les conditions de l'article 68.
+
+
+**Article 80. Traitement par rayonnements ionisants des denrées alimentaires**
+
+Le traitement des denrées et ingrédients alimentaires par rayonnements ionisants ne peut être effectué que dans une unité d'irradiation agréée par l'autorité administrative compétente, conformément à la directive 1999/2/CE, qui s'applique comme disposition du présent code. L'agrément peut être suspendu ou retiré en cas de manquement aux conditions d'hygiène, de sécurité ou de traçabilité. Le fait de procéder à un traitement par ionisation sans agrément ou en violation d'une décision de suspension ou de retrait est puni de deux ans d'emprisonnement et de 150 000 euros d'amende.
+
+
+**Article 81. Surendettement : prêts sur gage, bailleurs et entrepreneur individuel**
+
+Pour l'application de l'article 61 :
+
+1° les dettes garanties par un prêt sur gage consenti par une caisse de crédit municipal demeurent soumises aux règles propres à ce prêt quant à la réalisation du gage ;
+
+2° les créances des bailleurs sont réglées prioritairement aux créances des établissements de crédit et des sociétés de financement, afin de prévenir la perte du logement ;
+
+3° l'entrepreneur individuel relevant de la loi n° 2022-172 du 14 février 2022 peut bénéficier de la procédure de surendettement pour ses seules dettes non professionnelles lorsque son patrimoine personnel est distinct et que la procédure collective ne s'étend pas à ce patrimoine, les juridictions et commissions assurant la coordination des procédures.
+
+
+**Article 82. Commission de surendettement, instruction et plan conventionnel**
+
+1. Chaque département dispose d'au moins une commission de surendettement des particuliers, présidée par le préfet et comprenant des représentants de l'État, de la Banque de France qui en assure le secrétariat, des établissements de crédit, des associations familiales ou de consommateurs et des personnes qualifiées en matière juridique et sociale.
+
+2. La commission instruit la demande, dresse l'état d'endettement du débiteur avec le concours des créanciers et des administrations, se prononce sur la recevabilité et fixe la part des ressources nécessaire aux dépenses courantes du ménage, qui ne peut être inférieure au montant forfaitaire du revenu de solidarité active.
+
+3. Lorsque le débiteur possède un bien immobilier ou qu'un accord est envisageable, la commission concilie les parties en vue d'un plan conventionnel de redressement d'une durée maximale de sept ans, pouvant être dépassée pour permettre le remboursement d'un prêt immobilier afin d'éviter la cession de la résidence principale. Un décret en Conseil d'État précise la composition et le fonctionnement de la commission.
+
+
+**Article 83. Mesures imposées, contestations et déchéance du surendettement**
+
+1. À défaut de plan conventionnel, la commission peut imposer tout ou partie des mesures de rééchelonnement, d'imputation prioritaire des paiements sur le capital, de réduction du taux d'intérêt, de suspension d'exigibilité des créances pour deux ans au plus ou d'effacement partiel, ainsi que l'effacement du solde d'un prêt immobilier après vente amiable ou forcée du logement. Les mesures imposées s'appliquent aux créanciers dont les créances ont été portées à la connaissance de la commission, sous réserve de leur contestation devant le juge des contentieux de la protection dans le délai fixé par décret ; le juge vérifie la validité et le montant des créances et arrête les mesures applicables.
+
+2. Est déchu du bénéfice de la procédure de surendettement le débiteur qui a sciemment fait de fausses déclarations, remis des documents inexacts, détourné ou dissimulé tout ou partie de ses biens, ou qui, sans autorisation, a aggravé son endettement ou accompli un acte de disposition étranger à la gestion normale de son patrimoine pendant la procédure. Les actes accomplis en violation des interdictions attachées à la recevabilité sont inopposables ou annulés par le juge à la demande de la commission ou d'un créancier.
+
+
+**Article 84. Fichier national des incidents de remboursement des crédits aux particuliers**
+
+1. La Banque de France gère un fichier national recensant les incidents de paiement caractérisés liés aux crédits accordés aux personnes physiques pour des besoins non professionnels ainsi que les mesures de traitement du surendettement et de rétablissement personnel. Les établissements de crédit, les sociétés de financement et les établissements de monnaie électronique ou de paiement délivrant des crédits déclarent ces incidents et consultent le fichier avant d'octroyer un crédit ou de renouveler un crédit renouvelable.
+
+2. La durée d'inscription au fichier ne peut excéder cinq ans pour les incidents de paiement, sept ans pour les plans conventionnels et mesures imposées, et cinq ans pour un rétablissement personnel ; la radiation intervient sans délai en cas de paiement intégral des sommes dues. Les données sont confidentielles ; leur divulgation ou leur consultation irrégulière est punie des peines réprimant le détournement de finalité d'un traitement de données à caractère personnel prévues par le code pénal. Un arrêté précise les modalités de collecte, de consultation et de radiation.
 
 
 ## Partie réglementaire

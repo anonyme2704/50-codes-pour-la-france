@@ -104,7 +104,7 @@ Le ministère public, exerçant ses poursuites de manière indépendante, les ma
 
 **Article 19. Voies de recours**
 
-Les arrêts de la chambre du contentieux sont susceptibles d'appel devant la Cour d'appel financière, dont la composition et l'organisation demeurent celles fixées par l'ordonnance n° 2022-408 du 23 mars 2022. Ils sont ensuite susceptibles de pourvoi en cassation devant le Conseil d'État. L'appel est suspensif.
+Les arrêts de la chambre du contentieux sont susceptibles d'appel devant la Cour d'appel financière, composée et organisée conformément à l'article 52. Ils sont ensuite susceptibles de pourvoi en cassation devant le Conseil d'État. L'appel est suspensif.
 
 
 **Article 20. Sanction de l'inexécution d'une décision de justice condamnant une personne publique**
@@ -235,7 +235,7 @@ Tous les échanges de pièces, observations et réponses s'effectuent sur une pl
 
 **Article 44. Abrogation de la partie législative du CJF antérieur**
 
-Sous réserve de l'article 47, les dispositions législatives du code des juridictions financières antérieur sont abrogées. Les dispositions de nature organique et réglementaire sont maintenues jusqu'à leur modification par les autorités compétentes.
+Les dispositions législatives ordinaires du code des juridictions financières antérieur sont abrogées. Les dispositions de nature organique et réglementaire demeurent en vigueur jusqu'à leur modification par les autorités compétentes.
 
 
 **Article 45. Entrée en vigueur**
@@ -250,7 +250,41 @@ Les dispositions du présent code qui affectent une matière réservée à la lo
 
 **Article 47. Concordance et renvois**
 
-I. Les références faites, dans les codes et lois en vigueur, aux dispositions abrogées du code des juridictions financières s'entendent comme faites aux dispositions du présent code qui ont le même objet. Le Premier ministre publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes. II. Demeurent en vigueur, jusqu'à leur codification dans le présent code, qui intervient dans un délai de dix-huit mois, et sans que l'expiration de ce délai les prive d'effet, les dispositions de l'ordonnance n° 2022-408 relatives aux justiciables, à la composition des formations de jugement, à la Cour d'appel financière et à la procédure de sanction.
+Les références faites, dans les codes et lois en vigueur, aux dispositions abrogées du code des juridictions financières s'entendent comme faites aux dispositions du présent code qui ont le même objet. Le Premier ministre publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
+
+
+### Livre II — Responsabilité financière réelle des gestionnaires publics
+
+
+**Article 48. Périmètre des justiciables et causes d'exonération complémentaires**
+
+Outre les personnes mentionnées à l'article 14, relèvent de la chambre du contentieux les dirigeants, représentants et agents des organismes privés financés majoritairement sur fonds publics ou soumis au contrôle des juridictions financières, ainsi que les élus locaux dans les seuls cas de gestion de fait, d'inexécution d'une décision de justice, d'ordre de réquisition ou d'octroi d'un avantage injustifié dans un intérêt personnel. Ne sont pas justiciables les personnes qui ne disposent d'aucun pouvoir de décision financière ni les administrateurs bénévoles d'associations n'exerçant pas de mandat de gestion. Est exonéré le justiciable qui justifie d'une délibération préalable de l'organe délibérant dûment informé, d'un ordre écrit préalable de son supérieur hiérarchique ou d'une autorité ministérielle, ou de circonstances constitutives de la force majeure ; dans les deux premiers cas, la responsabilité se reporte sur l'auteur de l'ordre ou de la délibération.
+
+
+**Article 49. Autres infractions financières et régime des sanctions**
+
+Engage également sa responsabilité financière tout justiciable qui :
+
+1° engage une dépense sans respecter les règles de contrôle budgétaire ou sans avoir qualité à cet effet ;
+
+2° omet sciemment de produire ses comptes ou fait obstacle à l'exercice du contrôle des juridictions financières ;
+
+3° par faute grave dans le contrôle ou la surveillance qu'il lui appartient d'exercer, permet la commission d'une infraction financière. L'amende est plafonnée à un mois de rémunération annuelle brute pour les infractions formelles des 1° et 2°, et à six mois pour les autres infractions, ou au double de la rémunération annuelle moyenne de référence lorsque l'auteur ne perçoit pas de rémunération publique. La juridiction tient compte de la gravité des faits, de leur éventuelle réitération et de la situation personnelle du justiciable ; elle peut prononcer une dispense de peine. Le recouvrement des amendes s'effectue comme en matière de créances de l'État.
+
+
+**Article 50. Organisation de la chambre du contentieux et procédure d'instruction**
+
+La chambre du contentieux de la Cour des comptes est composée paritairement de magistrats de la Cour des comptes et de magistrats des chambres régionales des comptes, nommés pour cinq ans ; elle siège en formation collégiale d'au moins cinq membres, ou en chambre plénière pour les affaires de principe. Saisi d'office ou sur déféré conformément à l'article 18, le procureur général décide soit le classement sans suite, soit l'ouverture d'une instruction par un réquisitoire introductif. L'instruction est conduite à charge et à décharge par un magistrat rapporteur qui dispose des pouvoirs d'investigation, de communication de pièces et d'audition de toute personne utile, sans que le secret professionnel ou bancaire puisse lui être opposé, sous réserve du secret de la défense nationale et du secret médical. La personne mise en cause a droit à l'assistance d'un conseil et à l'accès intégral au dossier.
+
+
+**Article 51. Audience, jugement et voies de rétractation**
+
+À l'issue de l'instruction, le procureur général décide soit le classement, soit le renvoi devant la chambre du contentieux. Les débats sont publics, sauf huis clos ordonné pour préserver l'ordre public, l'intimité de la vie privée ou un secret protégé par la loi ; la personne poursuivie ou son conseil a la parole en dernier. La chambre statue par arrêt motivé, notifié aux parties et au ministère public. Les arrêts peuvent faire l'objet d'un recours en révision en cas de découverte d'un élément nouveau de nature à remettre en cause la décision, ainsi que d'une rectification d'erreur matérielle. Un décret en Conseil d'État précise les délais et modalités de la procédure.
+
+
+**Article 52. Cour d'appel financière**
+
+La Cour d'appel financière est présidée par le premier président de la Cour des comptes et comprend, en nombre égal, quatre conseillers d'État, quatre conseillers maîtres à la Cour des comptes et deux personnalités qualifiées nommées pour cinq ans par décret. Elle siège en formation collégiale d'au moins cinq membres comprenant au moins un conseiller d'État et un conseiller maître ; aucun membre ayant connu de l'affaire en première instance ou au titre du contrôle ne peut siéger. Les fonctions du ministère public sont exercées par le procureur général près la Cour des comptes. L'appel, ouvert aux parties condamnées et au ministère public dans les deux mois de la notification, est suspensif et jugé selon les mêmes garanties de publicité, de contradiction et d'impartialité qu'en première instance ; l'arrêt peut faire l'objet d'un pourvoi en cassation devant le Conseil d'État.
 
 
 ## Partie réglementaire

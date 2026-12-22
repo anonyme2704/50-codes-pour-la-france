@@ -41,7 +41,7 @@ Conformément à l'article 57 de la directive (UE) 2018/1972, le déploiement de
 
 **Article 7. Déploiement des réseaux à très haut débit**
 
-Le déploiement des réseaux à très haute capacité, l'accès aux infrastructures physiques existantes, la coordination des travaux de génie civil, le guichet unique numérique, l'octroi tacite des autorisations de voirie et le pré-câblage fibre des immeubles neufs ou rénovés sont directement régis par le règlement (UE) 2024/1309, sans disposition réglementaire nationale supplémentaire.
+Le déploiement des réseaux à très haute capacité, l'accès aux infrastructures physiques existantes, la coordination des travaux de génie civil, le guichet unique numérique, l'octroi tacite des autorisations de voirie et le pré-câblage fibre des immeubles neufs ou rénovés sont directement régis par le règlement (UE) 2024/1309, sans surcouche réglementaire nationale.
 
 
 **Article 8. Partage d'infrastructures et de réseaux**
@@ -261,7 +261,7 @@ Toute entreprise ou utilisateur affecté par une décision de l'autorité de ré
 
 **Article 45. Sanctions**
 
-Après mise en demeure restée infructueuse, la formation restreinte de l'autorité de régulation peut prononcer une sanction pécuniaire, à l'issue d'une procédure contradictoire. Cette formation est composée de membres n'ayant pris part ni à la mise en demeure ni aux poursuites. La sanction tient compte de la gravité et de la durée du manquement, des avantages qui en ont été tirés et de la situation de l'entreprise. Elle est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou à 5 % en cas de récidive. Il y a récidive lorsqu'un manquement à la même obligation est commis dans les cinq ans suivant une sanction devenue définitive. Les dispositions pénales relatives aux défauts de déclaration ou de notification sont abrogées. Demeurent punis, outre les infractions prévues par le code pénal, le fait de méconnaître les obligations des articles 24, 28, 29 et 30 — notamment le refus ou le retard injustifié d'exécuter une réquisition judiciaire de communication de données d'identification ou une décision judiciaire de blocage de contenus illicites — ou des 2° et 3° de l'article 49, dans les conditions prévues par les dispositions pénales que maintient le 4° de cet article. Est puni de six mois d'emprisonnement et de 30 000 € d'amende le fait d'utiliser une fréquence sans l'autorisation requise, de brouiller un service autorisé, ou de céder ou d'utiliser un dispositif conçu à cette fin, hors les besoins de l'ordre public, de la défense et de la sécurité nationales et du service public de la justice.
+Après mise en demeure restée infructueuse, la formation restreinte de l'autorité de régulation peut prononcer une sanction pécuniaire, à l'issue d'une procédure contradictoire. Cette formation est composée de membres n'ayant pris part ni à la mise en demeure ni aux poursuites. La sanction tient compte de la gravité et de la durée du manquement, des avantages qui en ont été tirés et de la situation de l'entreprise. Elle est plafonnée à 3 % du chiffre d'affaires hors taxes du dernier exercice clos, ou à 5 % en cas de récidive. Il y a récidive lorsqu'un manquement à la même obligation est commis dans les cinq ans suivant une sanction devenue définitive. Les dispositions pénales relatives aux défauts de déclaration ou de notification sont abrogées. Demeurent punis, outre les infractions prévues par le code pénal, le fait de méconnaître les obligations des articles 24, 28, 29, 30, 53 et 54 — notamment le refus ou le retard injustifié d'exécuter une réquisition judiciaire de communication de données d'identification ou une décision judiciaire de blocage de contenus illicites — dans les conditions prévues à l'article 55. Est puni de six mois d'emprisonnement et de 30 000 € d'amende le fait d'utiliser une fréquence sans l'autorisation requise, de brouiller un service autorisé, ou de céder ou d'utiliser un dispositif conçu à cette fin, hors les besoins de l'ordre public, de la défense et de la sécurité nationales et du service public de la justice.
 
 
 **Article 46. Taxes administratives**
@@ -281,21 +281,7 @@ Aucune disposition réglementaire ne peut ajouter de formalité déclarative, de
 
 **Article 49. Abrogations et dispositions maintenues**
 
-Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. Demeurent en vigueur, jusqu'à leur recodification, les dispositions relatives :
-
-1° à l'Agence nationale des fréquences, à la répartition des bandes entre administrations et aux fréquences de défense et de sécurité ;
-
-2° aux servitudes radioélectriques et à la protection des câbles sous-marins ;
-
-3° à l'autorisation préalable des équipements de réseaux mobiles au titre de la défense et de la sécurité nationale, ainsi qu'aux obligations des opérateurs relatives à la défense, à la sécurité publique et aux interceptions légales ;
-
-4° aux sanctions pénales mentionnées à l'article 45 ;
-
-5° au régime d'attribution, de gestion, de suppression ou de transfert des noms de domaine des extensions nationales ainsi qu'à l'action en revendication y afférente (articles L. 45 à L. 45-8 du code abrogé) et à la procédure contradictoire d'enquête applicable aux servitudes prévues à l'article 9 ;
-
-6° au service universel postal (articles L. 1, L. 2 et L. 2-2 du code abrogé), en tant qu'elles ne sont pas contraires au présent code ;
-
-7° à l'envoi recommandé électronique (article L. 100 du code abrogé). Une table de concordance est publiée au Journal officiel. Demeurent également en vigueur les articles L. 130 à L. 135 du code antérieur relatifs à la composition, à la formation restreinte, aux garanties d'indépendance et au fonctionnement de l'Autorité de régulation.
+Sont abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code des postes et des communications électroniques en vigueur ainsi que toutes les dispositions réglementaires contraires ou redondantes. Les dispositions relatives aux missions de défense, de sécurité publique et d'interceptions légales des opérateurs relèvent du code de la défense et du code de la sécurité intérieure ; les règles relatives au service universel postal mentionnées à l'article 36 demeurent applicables en tant qu'elles ne sont pas contraires au présent code. Les modalités d'application des articles 9 et 52 à 56 sont précisées par décret en Conseil d'État. Une table de concordance est publiée au Journal officiel.
 
 
 **Article 50. Entrée en vigueur**
@@ -306,6 +292,42 @@ Le présent code entre en vigueur le premier jour du septième mois suivant sa p
 **Article 51. Coordination inter-codes**
 
 Les dispenses et droits prévus aux articles 6, 9 et 12 s'appliquent par dérogation au code de l'urbanisme, au code de la voirie routière et à la loi n° 65-557 du 10 juillet 1965, dans la limite des réserves qu'ils prévoient. Les missions de service public de La Poste prévues par la loi n° 90-568 du 2 juillet 1990, ainsi que par l'article L. 518-25 du code monétaire et financier, ne sont pas affectées par l'article 36.
+
+
+### Livre V — Régulateur, recours, fiscalité et dispositions transitoires
+
+
+**Article 52. Agence nationale des fréquences, fréquences de l'État et assignations satellitaires**
+
+Le Premier ministre arrête le tableau national de répartition des bandes de fréquences radioélectriques entre les administrations et autorités affectataires. Les fréquences affectées aux besoins de la défense et de la sécurité nationales sont gérées par les ministres compétents. L'Agence nationale des fréquences (ANFR), établissement public administratif de l'État, assure la planification, la gestion et le contrôle de l'utilisation du domaine public des fréquences, coordonne l'implantation des stations radioélectriques sur le territoire national, veille au respect des valeurs limites d'exposition du public aux champs électromagnétiques et contrôle la conformité des équipements radioélectriques. Elle prépare la position française dans les négociations internationales sur le spectre. L'exploitation d'une assignation de fréquence relative à un système satellitaire déclarée par la France auprès de l'Union internationale des télécommunications est soumise à autorisation du ministre chargé des communications électroniques, après avis de l'Agence nationale des fréquences, assortie de redevances et d'obligations de mise en service et de conformité internationale.
+
+
+**Article 53. Servitudes radioélectriques et protection des câbles sous-marins**
+
+Pour protéger les centres d'émission et de réception radioélectriques d'intérêt public, notamment ceux de la défense, de la sécurité nationale, de la navigation aérienne ou maritime et de la météorologie, contre les obstacles et les perturbations électromagnétiques, des servitudes d'utilité publique peuvent être instituées par décret en Conseil d'État après enquête publique. Elles peuvent interdire ou limiter les constructions, plantations ou équipements perturbateurs dans des zones délimitées ; les modifications ou suppressions imposées à des installations existantes ouvrent droit à une indemnité couvrant le préjudice direct, matériel et certain, fixée à défaut d'accord par le juge de l'expropriation. Les câbles sous-marins de communications électroniques atterrissant sur le territoire français ou traversant les eaux sous juridiction française sont protégés contre toute rupture ou détérioration volontaire ou par négligence. Les navires s'abstiennent de tout mouillage, chalutage ou opération dans les zones de protection signalées. Les infractions sont constatées par les officiers et agents de police judiciaire, les commandants des bâtiments de la marine nationale et les agents habilités de l'État ; leurs auteurs encourent les peines de l'article 55 et la réparation intégrale des dommages causés au câble ainsi qu'aux navires ayant sacrifié leurs ancres ou filets pour éviter de l'endommager.
+
+
+**Article 54. Autorisation des équipements de réseaux mobiles au titre de la défense et de la sécurité nationale**
+
+L'exploitation sur le territoire national, par un opérateur de réseau mobile, d'appareils radioélectriques ou de logiciels permettant de connecter des terminaux au réseau ou d'en assurer le fonctionnement, lorsque leur nature ou leurs fonctions sont susceptibles de porter atteinte à la permanence, à l'intégrité, à la sécurité ou à la disponibilité du réseau, est soumise à autorisation préalable du Premier ministre au titre de la défense et de la sécurité nationales. La décision, rendue dans un délai de deux mois, le silence valant rejet, tient compte du niveau de sécurité de l'équipement, de ses modalités de déploiement et du risque que l'opérateur ou son équipementier soit soumis au contrôle ou à l'influence d'un État tiers. L'autorisation peut être assortie de conditions ou limitée dans le temps ; son refus ou son non-renouvellement n'ouvre pas droit à indemnité. Les équipements déjà exploités sans autorisation peuvent faire l'objet d'une injonction de retrait ou de mise en conformité. Les manquements exposent aux sanctions pénales de l'article 55.
+
+
+**Article 55. Dispositions pénales des communications électroniques**
+
+Indépendamment des sanctions administratives de l'article 45 et des infractions prévues par le code pénal :
+
+1° est puni d'un an d'emprisonnement et de 75 000 € d'amende le fait de maintenir un réseau ou un service en violation d'une décision de suspension ou de retrait, de méconnaître les obligations de confidentialité, de conservation ou de communication de données des articles 28 à 30, ou de refuser d'exécuter une réquisition judiciaire ou une décision judiciaire de blocage prévue à l'article 24 ;
+
+2° est puni de cinq ans d'emprisonnement et de 300 000 € d'amende le fait d'exploiter un équipement de réseau mobile sans l'autorisation préalable prévue à l'article 54 ou en méconnaissance de ses conditions ou d'une injonction de retrait ;
+
+3° est puni de six mois d'emprisonnement et de 30 000 € d'amende le fait de porter atteinte par négligence ou maladresse à un câble sous-marin protégé, la peine étant portée à cinq ans d'emprisonnement et 75 000 € d'amende en cas de rupture ou détérioration volontaire ;
+
+4° est puni d'un an d'emprisonnement et de 15 000 € d'amende le fait de faire obstacle aux contrôles des agents habilités de l'autorité de régulation ou de l'Agence nationale des fréquences ou de refuser de communiquer les informations requises. Les personnes morales encourent les peines complémentaires prévues par le code pénal, notamment la confiscation des matériels ayant servi à commettre l'infraction. Les infractions sont constatées, outre par les officiers et agents de police judiciaire, par les fonctionnaires et agents assermentés de l'administration, de l'autorité de régulation et de l'Agence nationale des fréquences.
+
+
+**Article 56. Noms de domaine nationaux, envoi recommandé électronique et organisation de l'ARCEP**
+
+I. L'attribution et la gestion des noms de domaine correspondant aux territoires de la République sont confiées par le ministre chargé des communications électroniques, après appel public à candidatures, à un office d'enregistrement à but non lucratif. Les noms de domaine sont attribués dans l'intérêt général selon des règles transparentes et non discriminatoires au bénéfice de toute personne résidant ou établie dans l'Union européenne ou l'Espace économique européen. L'attribution ou le renouvellement peut être refusé, supprimé ou transféré lorsque le nom est susceptible de porter atteinte à l'ordre public, aux droits de propriété intellectuelle ou de la personnalité, ou au nom de la République, d'une collectivité territoriale ou d'une institution publique, sauf intérêt légitime et bonne foi du demandeur. II. L'envoi recommandé électronique est équivalent à l'envoi par lettre recommandée lorsqu'il satisfait aux exigences du règlement (UE) n° 910/2014 relatives aux services d'envoi recommandé électronique qualifiés, garantissant l'identification des parties, la preuve du dépôt et de la réception ainsi que l'intégrité de l'envoi ; à l'égard d'un non-professionnel, son usage requiert son consentement préalable. III. Le collège de l'Autorité de régulation des communications électroniques et des postes comprend sept membres nommés pour six ans non renouvelables (trois par décret, deux par le président de l'Assemblée nationale, deux par le président du Sénat), soumis à un régime strict d'incompatibilités et d'indépendance. Il siège en formation plénière, en formation de règlement des différends, de poursuite et d'instruction, et en formation restreinte de trois membres exclusivement chargée des sanctions de l'article 45. L'Autorité dispose de services placés sous l'autorité de son président, d'agents assermentés habilités aux enquêtes et d'un budget autonome soumis au contrôle de la Cour des comptes.
 
 
 ## Partie réglementaire

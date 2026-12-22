@@ -43,7 +43,7 @@
    "num": 7,
    "livre": "Livre I — Exécution des peines, détention, sécurité et discipline",
    "titre": "Fouilles et discipline",
-   "texte": "Les surveillants procèdent aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité. Les fouilles intégrales sont justifiées par la présomption d'une infraction ou par les risques que le comportement du détenu fait courir ; elles ne sont réalisées qu'en cas d'insuffisance des moyens de détection électronique. Leur nature et leur fréquence sont strictement adaptées à ces nécessités et à la personnalité de la personne détenue. Toute agression contre un agent ou un codétenu peut entraîner un placement préventif en quartier disciplinaire, dans les conditions de l'article 44, et donne lieu à poursuite pénale prioritaire."
+   "texte": "Les surveillants procèdent aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité. Les fouilles intégrales sont justifiées par la présomption d'une infraction ou par les risques que le comportement du détenu fait courir ; elles ne sont réalisées qu'en cas d'insuffisance des moyens de détection électronique. Toute agression contre un agent ou un codétenu peut entraîner un placement préventif en quartier disciplinaire, dans les conditions de l'article 44, et donne lieu à poursuite pénale prioritaire."
   },
   {
    "num": 8,
@@ -265,7 +265,7 @@
    "num": 44,
    "livre": "Livre IV — Budget et dispositions finales",
    "titre": "Procédure disciplinaire contradictoire",
-   "texte": "Aucune sanction disciplinaire ne peut être prononcée sans que le détenu ait été informé des faits reprochés et du droit qu'il a de se taire, et mis en mesure de présenter ses observations, assisté s'il le souhaite d'un avocat, devant une commission présidée par le chef d'établissement. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables ; la sanction de cellule disciplinaire ne peut excéder trente jours. Les sanctions sont proportionnées à la gravité des faits et à la personnalité de leur auteur, et susceptibles de recours devant le juge administratif. Un décret en Conseil d'État fixe la liste des fautes et des sanctions."
+   "texte": "Aucune sanction disciplinaire ne peut être prononcée sans que le détenu ait été informé des faits reprochés et mis en mesure de présenter ses observations, assisté s'il le souhaite d'un avocat, devant une commission présidée par le chef d'établissement. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables ; la sanction de cellule disciplinaire ne peut excéder trente jours. Les sanctions sont proportionnées à la gravité des faits et à la personnalité de leur auteur, et susceptibles de recours devant le juge administratif. Un décret en Conseil d'État fixe la liste des fautes et des sanctions."
   },
   {
    "num": 45,
@@ -295,13 +295,67 @@
    "num": 49,
    "livre": "Livre IV — Budget et dispositions finales",
    "titre": "Abrogation des dispositions contraires",
-   "texte": "Les dispositions contraires de la partie législative du code pénitentiaire antérieurement en vigueur sont abrogées et remplacées par les cinquante articles du présent code ; leur liste figure dans une table de concordance annexée. Les dispositions non abrogées relatives au statut des personnels, à l'écrou, aux droits des personnes détenues, aux voies de recours et à l'outre-mer demeurent en vigueur. Les dispositions réglementaires restent applicables jusqu'à leur modification, en tant qu'elles ne sont pas contraires au présent code."
+   "texte": "La partie législative du code pénitentiaire antérieurement en vigueur est abrogée et remplacée par les dispositions du présent code ; la table de concordance est annexée au présent code. Les dispositions réglementaires restent applicables jusqu'à leur modification, en tant qu'elles ne sont pas contraires au présent code."
   },
   {
    "num": 50,
    "livre": "Livre IV — Budget et dispositions finales",
    "titre": "Entrée en vigueur",
    "texte": "Le présent code entre en vigueur six mois après sa promulgation, sous réserve de l'article 43. Les décrets en Conseil d'État prévus aux articles 15, 19, 36 et 44 sont publiés avant cette date."
+  },
+  {
+   "num": 51,
+   "livre": "Livre V — Dispositions complémentaires et outre-mer",
+   "titre": "Principes du service public pénitentiaire et droits fondamentaux",
+   "texte": "L'administration pénitentiaire garantit à toute personne détenue le respect de sa dignité et de ses droits fondamentaux. L'exercice des droits civils, civiques et sociaux ne peut faire l'objet que des restrictions inhérentes à la détention, prévues par la loi et strictement proportionnées aux exigences de sécurité, de maintien du bon ordre et de prévention des infractions. L'administration met en œuvre des mesures de prévention du suicide et veille à la prise en charge adaptée des personnes vulnérables, notamment en situation de handicap ou de grossesse."
+  },
+  {
+   "num": 52,
+   "livre": "Livre V — Dispositions complémentaires et outre-mer",
+   "titre": "Acteurs, établissements, statut des personnels, réserve et contrôles",
+   "texte": "Le service public pénitentiaire est assuré par les établissements pénitentiaires (maisons d'arrêt et établissements pour peines) et les services pénitentiaires d'insertion et de probation, avec le concours des autres services publics et des associations habilitées. Les personnels de l'administration pénitentiaire sont assermentés, soumis à des règles de déontologie fixées par décret en Conseil d'État et relèvent d'un statut spécial comportant l'interdiction du droit de grève compensée par des garanties statutaires particulières ; ils peuvent requérir le concours de la force publique. Une réserve civile pénitentiaire, ouverte aux anciens personnels retraités volontaires, apporte son appui aux missions de l'administration. Outre les contrôles prévus à l'article 14, les députés, les sénateurs, les représentants au Parlement européen élus en France et les bâtonniers peuvent visiter à tout moment les établissements pénitentiaires."
+  },
+  {
+   "num": 53,
+   "livre": "Livre V — Dispositions complémentaires et outre-mer",
+   "titre": "Écrou, affectation, encellulement, mineurs et parcours d'exécution",
+   "texte": "Nul ne peut être incarcéré sans titre de détention régulier inscrit au registre d'écrou, ni retenu au-delà de l'expiration de ce titre. L'affectation et le transfèrement des personnes détenues sont décidés par l'administration pénitentiaire selon leur catégorie pénale, leur profil de dangerosité et leur parcours d'exécution de peine, sous réserve des nécessités de l'instruction judiciaire. Chaque arrivant bénéficie d'une évaluation pluridisciplinaire de sa situation pénale, sanitaire et sociale. Les mineurs détenus sont hébergés dans des établissements ou quartiers dédiés, strictement séparés des majeurs, bénéficient de l'encellulement individuel de nuit et d'un suivi éducatif permanent par la protection judiciaire de la jeunesse."
+  },
+  {
+   "num": 54,
+   "livre": "Livre V — Dispositions complémentaires et outre-mer",
+   "titre": "Sécurité, isolement administratif, usage de la force et régime disciplinaire",
+   "texte": "L'administration pénitentiaire assure la surveillance et le renseignement pénitentiaire nécessaires au maintien de l'ordre et à la prévention des évasions et des infractions ; la vidéosurveillance peut être déployée dans les espaces collectifs et, à titre exceptionnel et motivé pour prévenir un risque imminent de suicide ou d'évasion, en cellule de protection d'urgence. Les personnels ne font usage de la force et des moyens de contrainte qu'en cas d'absolue nécessité et de manière strictement proportionnée, notamment pour prévenir une évasion, repousser une violence ou maîtriser une résistance. Le placement à l'isolement administratif, par mesure de protection ou de sécurité, est décidé par décision motivée pour une durée maximale de trois mois, renouvelable après avis médical dans la limite fixée par décret en Conseil d'État, et susceptible de recours. Toute sanction disciplinaire prononcée dans les conditions de l'article 44 fait l'objet d'un suivi médical en cellule disciplinaire et d'un recours administratif préalable obligatoire avant la saisine du juge administratif."
+  },
+  {
+   "num": 55,
+   "livre": "Livre V — Dispositions complémentaires et outre-mer",
+   "titre": "Accès au droit, défense, hygiène, santé et protection sociale",
+   "texte": "Dès son arrivée, toute personne détenue reçoit information écrite de ses droits, du règlement intérieur et des voies de recours ; elle accède gratuitement à un point d'accès au droit, communique librement avec son avocat et bénéficie de l'aide juridictionnelle dans les conditions de droit commun. L'établissement garantit des conditions d'hygiène, de salubrité, d'alimentation équilibrée et au moins une heure de promenade quotidienne à l'air libre. La prise en charge sanitaire relève du service public hospitalier dans le respect absolu du secret médical et de la continuité des soins ; les personnes détenues sont affiliées à l'assurance maladie et maternité, couvertes contre les accidents du travail et acquièrent des droits à la retraite au titre du travail pénitentiaire. Les mères détenues peuvent conserver auprès d'elles leur enfant jusqu'à l'âge de dix-huit mois dans des locaux adaptés."
+  },
+  {
+   "num": 56,
+   "livre": "Livre V — Dispositions complémentaires et outre-mer",
+   "titre": "Biens, compte nominatif, liens extérieurs, vote et vie en détention",
+   "texte": "Les documents d'identité et effets personnels non autorisés en cellule sont conservés par l'établissement et restitués à la libération ; le compte nominatif comporte une part disponible, une part affectée aux parties civiles et un pécule de libération, et les personnes dépourvues de ressources suffisantes bénéficient d'une aide matérielle pour l'hygiène et la correspondance. Sous réserve des nécessités de sécurité et des articles 5 et 22, les personnes détenues maintiennent leurs liens familiaux par les parloirs, les unités de vie familiale, la correspondance écrite et le téléphone, les échanges avec l'avocat et les autorités judiciaires ou de contrôle n'étant ni lus ni écoutés. Elles accèdent aux aumôniers agréés, aux médias écrits et audiovisuels dans le respect du droit à l'image et de la vie privée, et exercent leur droit de vote par correspondance, procuration ou permission de sortir lorsqu'elles n'en ont pas été privées par décision judiciaire."
+  },
+  {
+   "num": 57,
+   "livre": "Livre V — Dispositions complémentaires et outre-mer",
+   "titre": "Contrat d'emploi pénitentiaire, enseignement et activités",
+   "texte": "Le contrat d'emploi pénitentiaire fixe les droits et obligations liés au travail en détention, la durée du travail, les repos, la rémunération minimale et les règles d'hygiène et de sécurité ; sa suspension ou sa résiliation intervient selon une procédure contradictoire et les litiges relèvent du juge administratif. En complément du travail, l'administration pénitentiaire organise avec l'éducation nationale, les régions et les partenaires habilités des actions d'enseignement scolaire et universitaire, de formation professionnelle et des activités culturelles et sportives."
+  },
+  {
+   "num": 58,
+   "livre": "Livre V — Dispositions complémentaires et outre-mer",
+   "titre": "Préparation de la sortie, levée d'écrou et suivi en milieu ouvert",
+   "texte": "Les services pénitentiaires d'insertion et de probation accompagnent les personnes détenues dans la préparation de leur sortie, l'accès au logement, à l'emploi, aux soins et aux droits sociaux, et instruisent les projets d'aménagement de peine (semi-liberté, placement à l'extérieur, surveillance électronique) et de permissions de sortir sous réserve des articles 11, 28 et 29. Lors de la levée d'écrou, la personne libérée reçoit ses documents d'identité, ses effets personnels, son pécule de libération et, si nécessaire, une aide au retour. En milieu ouvert, les services pénitentiaires d'insertion et de probation assurent le contrôle et l'accompagnement des personnes condamnées à une peine alternative, un travail d'intérêt général, un sursis probatoire, une libération conditionnelle ou un suivi socio-judiciaire, en lien avec l'autorité judiciaire, les collectivités et les associations habilitées."
+  },
+  {
+   "num": 59,
+   "livre": "Livre V — Dispositions complémentaires et outre-mer",
+   "titre": "Application outre-mer",
+   "texte": "Le présent code s'applique de plein droit en Guadeloupe, en Guyane, en Martinique, à La Réunion et à Mayotte, ainsi qu'à Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon, sous réserve des adaptations institutionnelles propres à chaque collectivité. Il est applicable en Polynésie française, en Nouvelle-Calédonie et dans les îles Wallis et Futuna pour les matières relevant de la compétence de l'État, les références aux autorités départementales, régionales et hospitalières s'entendant des autorités localement compétentes."
   }
  ],
  "reglement": [

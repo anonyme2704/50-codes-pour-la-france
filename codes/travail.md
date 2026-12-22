@@ -163,7 +163,7 @@ Lorsque le salarié ou le candidat présente devant le juge des faits laissant p
 
 2. Le blocage des accès et l'entrave au travail des salariés non grévistes sont illicites. Le salarié qui y participe personnellement commet une faute, qui peut être lourde.
 
-3. Dans les services publics mentionnés aux articles L. 2512-1 à L. 2512-5, maintenus par l'article 103, la grève est précédée d'un préavis de cinq jours francs déposé par une organisation syndicale représentative ; les parties négocient pendant ce délai et la grève tournante est interdite. Les règles de continuité propres à certains services, notamment les transports, restent applicables.
+3. Dans les services publics, dans les conditions de l'article 114, la grève est précédée d'un préavis de cinq jours francs déposé par une organisation syndicale représentative ; les parties négocient pendant ce délai et la grève tournante est interdite. Les règles de continuité propres à certains services, notamment les transports, restent applicables.
 
 
 **Article 16. Protection des données personnelles au travail**
@@ -363,7 +363,7 @@ Sauf pour un avertissement ou une sanction de même nature, le salarié est d'ab
 
 5. Sur justification, le salarié a droit à un congé payé comme du travail d'au moins : quatre jours pour son mariage ou son pacte civil de solidarité ; un jour pour le mariage d'un enfant ; trois jours pour l'arrivée d'un enfant placé en vue de son adoption ; douze jours pour le décès d'un enfant, ou quatorze si l'enfant avait moins de vingt-cinq ans ou était lui-même parent, ou pour le décès d'une personne de moins de vingt-cinq ans à sa charge ; trois jours pour le décès du conjoint, partenaire ou concubin, du père, de la mère, d'un beau-parent, d'un frère ou d'une sœur ; dix jours pour l'annonce d'un handicap, d'un cancer ou d'une pathologie chronique chez un enfant. Le décès d'un enfant de moins de vingt-cinq ans ouvre en outre un congé de deuil de huit jours.
 
-6. Les autres congés sont prévus par les dispositions maintenues à l'article 103, le contrat ou un accord collectif.
+6. Les autres congés familiaux et solidaires sont prévus à l'article 107, par le contrat ou par un accord collectif.
 
 
 ### Livre III — Temps de travail, repos et congés
@@ -735,7 +735,7 @@ L'autorité administrative destinataire de la notification prévue à l'article 
 
 2. Si le salarié n'est ni reclassé ni licencié un mois après l'examen médical, l'employeur reprend le paiement du salaire.
 
-3. Lorsque l'inaptitude a une origine professionnelle, l'indemnité de licenciement est doublée et s'ajoute à une indemnité égale au préavis, dans les conditions des dispositions maintenues à l'article 103.
+3. Lorsque l'inaptitude a une origine professionnelle, l'indemnité de licenciement est doublée et s'ajoute à une indemnité égale au préavis, dans les conditions de l'article 108.
 
 4. L'employeur ou le salarié peut contester l'avis d'inaptitude, les propositions ou les conclusions écrites du médecin du travail dans un délai de quinze jours à compter de leur notification, selon la procédure accélérée au fond devant le conseil de prud'hommes mentionné à l'article 98. Le juge peut désigner un médecin inspecteur du travail pour procéder à toute mesure d'instruction ; sa décision se substitue aux éléments contestés.
 
@@ -917,7 +917,7 @@ Dans les entreprises de moins de onze salariés, l'employeur et les salariés or
 
 2. Dans les entreprises où une organisation représentative a constitué une section syndicale, l'employeur engage au moins tous les quatre ans une négociation sur la rémunération, le temps de travail et le partage de la valeur, et une sur l'égalité professionnelle et la qualité de vie au travail. À partir de trois cents salariés, il négocie en outre sur la gestion des emplois et des parcours professionnels.
 
-3. Un accord peut aménager la périodicité et les thèmes dans les limites de la loi. Le manquement expose aux pénalités prévues par les dispositions maintenues à l'article 103.
+3. Un accord peut aménager la périodicité et les thèmes dans les limites de la loi. Le manquement expose aux pénalités prévues à l'article 113.
 
 
 **Article 95. Entrée en vigueur, dépôt et dénonciation des accords**
@@ -956,7 +956,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 **Article 99. Sanctions des manquements**
 
-1. Les manquements aux dispositions d'ordre public du présent code, y compris en matière d'égalité de rémunération, sont passibles des amendes administratives et civiles prévues à l'article 104, prononcées le cas échéant après la mise en demeure prévue à l'article 96. Seuls les faits énumérés à l'article 105, notamment ceux visés à l'article 9 de la directive 2009/52/CE, et les faits réprimés par les dispositions maintenues à l'article 103, paragraphe 4, constituent des infractions pénales.
+1. Les manquements aux dispositions d'ordre public du présent code, y compris en matière d'égalité de rémunération, sont passibles des amendes administratives et civiles prévues à l'article 104, prononcées le cas échéant après la mise en demeure prévue à l'article 96. Seuls les faits énumérés à l'article 105, notamment ceux visés à l'article 9 de la directive 2009/52/CE, et les infractions réprimées par les articles 114, 115 et 123, constituent des infractions pénales.
 
 2. L'employeur d'un ressortissant de pays tiers en séjour irrégulier lui verse les rémunérations dues, la relation de travail étant présumée, sauf preuve contraire, avoir duré au moins trois mois, ainsi que les cotisations sociales afférentes ; le donneur d'ordre dont cet employeur est le sous-traitant direct répond solidairement de ces sommes et des sanctions financières prononcées, sauf s'il a satisfait à son obligation de vigilance ; l'entrepreneur principal et tout sous-traitant intermédiaire en répondent également lorsqu'ils avaient connaissance de cet emploi.
 
@@ -984,12 +984,12 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 2. Le préjudice n'est jamais présumé : sa réparation suppose la preuve d'un dommage certain et de son lien avec le manquement, sous réserve des indemnités forfaitaires prévues par le présent code. Toutefois, la seule constatation d'une discrimination, d'un harcèlement, d'une inégalité de rémunération ou de représailles au sens des articles 7 à 13 ouvre droit à la réparation du préjudice moral ; la réparation de ces atteintes est intégrale et ne peut être limitée par un plafond fixé à l'avance.
 
-3. Hors la qualification de la relation de travail prévue à l'article 2, la transformation d'un contrat à durée déterminée ou d'une mission d'intérim en contrat à durée indéterminée, ou la reconnaissance d'un nombre d'heures de travail non convenu, n'est encourue que dans les cas prévus aux articles 24, 26, 27 et 29 ou par les dispositions maintenues à l'article 103, paragraphe 4.
+3. Hors la qualification de la relation de travail prévue à l'article 2, la transformation d'un contrat à durée déterminée ou d'une mission d'intérim en contrat à durée indéterminée, ou la reconnaissance d'un nombre d'heures de travail non convenu, n'est encourue que dans les cas prévus aux articles 24, 26, 27 et 29 ou par les articles 107 à 123.
 
 
 **Article 102. Conséquences civiles des manquements**
 
-1. Sauf disposition contraire du présent code ou d'un acte de l'Union, le manquement de l'employeur à une obligation du présent code n'entraîne que : a) l'exécution de l'obligation ou le paiement des sommes dues ; b) les conséquences propres prévues par l'article méconnu, telles que la nullité de l'article 66, la transformation du contrat prévue aux articles 24, 26, 27 et 29, les indemnités des articles 24, 26, 29, 64, 67, 68 et 69 ou celles des dispositions maintenues à l'article 103, paragraphe 4 ; c) la réparation du préjudice prouvé.
+1. Sauf disposition contraire du présent code ou d'un acte de l'Union, le manquement de l'employeur à une obligation du présent code n'entraîne que : a) l'exécution de l'obligation ou le paiement des sommes dues ; b) les conséquences propres prévues par l'article méconnu, telles que la nullité de l'article 66, la transformation du contrat prévue aux articles 24, 26, 27 et 29, les indemnités des articles 24, 26, 29, 64, 67, 68 et 69 ou celles prévues par les articles 107 à 123 ; c) la réparation du préjudice prouvé.
 
 2. Une irrégularité de forme ou de procédure n'entraîne ni la nullité de l'acte ni d'autre indemnité que la réparation du préjudice prouvé, dans la limite d'un mois de salaire, sauf lorsqu'elle porte sur une formalité exigée par le droit de l'Union, et sous réserve de l'article 66, g), et des articles 24, 26, 27 et 29.
 
@@ -998,7 +998,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 **Article 103. Abrogation de l'ancien code, dispositions maintenues, transferts et entrée en vigueur**
 
-1. À l'entrée en vigueur du présent code, les parties législative et réglementaire de l'ancien code du travail sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise, et des dispositions mentionnées au paragraphe 4.
+1. À l'entrée en vigueur du présent code, les parties législative et réglementaire de l'ancien code du travail sont abrogées, à l'exception des dispositions qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise, et de la disposition mentionnée au paragraphe 4.
 
 2. Les dispositions relatives à l'assurance chômage, à l'indemnisation des demandeurs d'emploi, aux services publics de l'emploi et à l'enseignement professionnel initial relèvent des régimes propres de protection sociale et d'éducation. Elles ne sont pas abrogées : elles sont transférées, avec les seules modifications de forme nécessaires et celles du présent paragraphe, dans le code de la sécurité sociale pour les trois premières et dans le code de l'éducation pour la dernière. L'allocation d'assurance chômage est dégressive avec la durée d'indemnisation, selon des paliers fixés par décret qui peuvent tenir compte de l'âge. Son versement est subordonné à la recherche effective d'un emploi et au suivi de la formation proposée au demandeur ; un refus sans motif légitime la réduit ou la supprime.
 
@@ -1006,7 +1006,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 3. Le présent code entre en vigueur douze mois après sa promulgation. Les contrats à durée déterminée et les missions d'intérim conclus, et les procédures de rupture engagées, avant cette date restent régis par les règles antérieures.
 
-4. Demeurent en vigueur, avec les dispositions réglementaires prises pour leur application, les sanctions qui s'y rapportent et leurs adaptations à l'outre-mer et à l'Alsace-Moselle, les articles suivants de l'ancien code : L. 1134-5 ; L. 1225-1 à L. 1225-72 ; L. 1226-1 à L. 1226-4-1 ; L. 1226-7 à L. 1226-24 ; L. 1232-1 à L. 1232-14 ; L. 1233-1 à L. 1233-90 ; L. 1234-9 ; L. 1235-1 à L. 1235-17 ; L. 1237-5 à L. 1237-16 ; L. 1242-1 à L. 1244-4 ; L. 1251-5 à L. 1251-37 ; L. 1253-1 à L. 1254-31 ; L. 1411-1 à L. 1462-1 ; L. 2121-1 à L. 2152-7 ; L. 2232-11 à L. 2232-29-2 ; L. 2241-1 à L. 2243-2 ; L. 2261-15 à L. 2261-34 ; L. 2311-1 à L. 2317-2 ; L. 2411-1 à L. 2437-1 ; L. 2512-1 à L. 2512-5 ; L. 3123-6 à L. 3123-31 ; L. 3132-1 à L. 3134-16 ; L. 3142-1 à L. 3142-27 ; L. 3142-89 à L. 3142-94-1 ; L. 3231-1 à L. 3232-9 ; L. 3261-1 à L. 3262-7 ; L. 3321-1 à L. 3326-2 ; L. 3423-1 à L. 3423-4 ; L. 4161-1 à L. 4163-22 ; L. 4621-1 à L. 4625-2 ; L. 5122-1 à L. 5122-5 ; L. 5132-1 à L. 5132-17 ; L. 5212-1 à L. 5214-5 ; L. 6123-5 à L. 6123-13 ; L. 6131-1 à L. 6131-5 ; L. 6241-1 à L. 6242-1 ; L. 6321-1 ; L. 6323-1 à L. 6323-41 ; L. 6331-1 à L. 6333-8 ; L. 7111-1 à L. 7124-35 ; L. 8114-1 ; L. 8231-1 à L. 8243-3 ; L. 8251-1 ; L. 8256-2 à L. 8256-8. Lorsqu'une de ces dispositions est contraire à un article du présent code, celui-ci l'emporte. Demeure en vigueur, pour les industries électriques et gazières, l'article R. 713-14 de l'ancien code du travail ; les comités centraux d'entreprise qu'il mentionne s'entendent des comités sociaux et économiques centraux.
+4. Les régimes complémentaires et particuliers précédemment maintenus par renvoi sont codifiés aux articles 107 à 123 du présent code ; leurs décrets d'application sont pris en Conseil d'État. Demeure en vigueur, pour les industries électriques et gazières, l'article R. 713-14 de l'ancien code du travail ; les comités centraux d'entreprise qu'il mentionne s'entendent des comités sociaux et économiques centraux.
 
 
 **Article 104. Amendes administratives et civiles**
@@ -1028,7 +1028,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 2. Est puni de trois ans d'emprisonnement et de 45 000 euros d'amende le travail dissimulé. Constitue un travail dissimulé le fait de se soustraire intentionnellement à la déclaration préalable à l'embauche, à la remise d'un bulletin de paie, à la déclaration des salaires et cotisations ou aux obligations d'immatriculation d'une activité à but lucratif, ou de mentionner sur le bulletin moins d'heures que celles accomplies, hors effet d'un accord d'aménagement du temps de travail.
 
-3. Est puni de cinq ans d'emprisonnement et de 30 000 euros d'amende, appliquée autant de fois qu'il y a d'étrangers concernés, le fait d'employer, pour quelque durée que ce soit, un étranger sans titre l'autorisant à travailler, notamment dans les circonstances de l'article 9 de la directive 2009/52/CE. Sont punis des mêmes peines l'embauche ou le maintien en service d'un tel étranger et le fait de recourir sciemment aux services de son employeur (articles L. 8251-1 et L. 8256-2 de l'ancien code, maintenus). Les peines sont portées à dix ans et 200 000 euros en bande organisée.
+3. Est puni de cinq ans d'emprisonnement et de 30 000 euros d'amende, appliquée autant de fois qu'il y a d'étrangers concernés, le fait d'employer, pour quelque durée que ce soit, un étranger sans titre l'autorisant à travailler, notamment dans les circonstances de l'article 9 de la directive 2009/52/CE. Sont punis des mêmes peines l'embauche ou le maintien en service d'un tel étranger et le fait de recourir sciemment aux services de son employeur (article 123). Les peines sont portées à dix ans et 200 000 euros en bande organisée.
 
 4. Le harcèlement moral au travail est puni de deux ans d'emprisonnement et de 30 000 euros d'amende.
 
@@ -1036,7 +1036,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 6. Les personnes morales encourent la responsabilité pénale prévue par le code pénal minimal ainsi que les peines d'exclusion prévues au paragraphe 4 de l'article 99.
 
-7. Les infractions prévues par les dispositions maintenues à l'article 103, paragraphe 4, notamment l'entrave au comité social et économique, l'obstacle à l'inspection du travail, le paiement d'un salaire inférieur au minimum et le licenciement irrégulier d'un salarié protégé, restent punies des peines qu'elles prévoient.
+7. Les infractions prévues aux articles 114, 115 et 123, notamment l'entrave au comité social et économique, le licenciement irrégulier d'un salarié protégé, l'obstacle à l'inspection du travail, le marchandage, le prêt illicite de main-d'œuvre et l'emploi d'étrangers sans titre, sont punies des peines fixées par ces articles ; le paiement d'un salaire inférieur au salaire minimum est puni par décret en Conseil d'État.
 
 
 **Article 106. Références au salaire minimum et à la durée légale**
@@ -1046,6 +1046,182 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 2. Pour le calcul des prestations, cotisations, exonérations, aides et seuils, la durée légale reste applicable même lorsqu'un accord d'entreprise fixe une autre durée de référence.
 
 3. Les renvois faits par d'autres textes aux dispositions abrogées de l'ancien code du travail s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé du travail publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
+
+
+### Livre VII — Dispositions complémentaires et régimes particuliers
+
+
+**Article 107. Prescription des discriminations, protection de la maternité, adoption et congés familiaux et solidaires**
+
+1. L'action en réparation du préjudice résultant d'une discrimination se prescrit par cinq ans à compter de la révélation de la discrimination. Les dommages et intérêts réparent l'entier préjudice résultant de la discrimination, pendant toute sa durée.
+
+2. Aucune candidate à un emploi ni aucune salariée n'est tenue de révéler son état de grossesse, sauf lorsqu'elle demande le bénéfice des protections légales. La salariée enceinte bénéficie d'autorisations d'absence rémunérées pour les examens médicaux obligatoires et les actes d'assistance médicale à la procréation ; son conjoint, partenaire ou concubin bénéficie d'autorisations d'absence pour trois de ces examens. Elle dispose d'une heure par jour pour allaiter son enfant pendant un an après la naissance. En cas de risque professionnel ou de travail de nuit incompatible avec la grossesse, l'employeur aménage le poste ou propose un reclassement sans baisse de rémunération ; à défaut, le contrat est suspendu avec garantie de rémunération. La salariée peut démissionner sans préavis pendant sa grossesse ou pour élever son enfant à l'issue du congé de maternité, avec priorité de réembauche d'un an.
+
+3. Le salarié auquel un enfant est confié en vue de son adoption bénéficie d'un congé d'adoption de seize semaines, porté à dix-huit semaines si l'adoption porte à trois ou plus le nombre d'enfants à charge et à vingt-deux semaines en cas d'adoptions multiples, partageable entre les deux parents adoptifs avec allongement de vingt-cinq jours, ou trente-deux en cas d'adoptions multiples. Il bénéficie de la même protection contre le licenciement que la salariée en congé de maternité.
+
+4. Tout salarié dont un enfant à charge est atteint d'une maladie, d'un handicap ou d'un accident graves nécessitant une présence soutenue et des soins contraignants a droit à un congé de présence parentale de trois cent dix jours ouvrés sur trois ans, renouvelable en cas de rechute ou de gravité persistante. Il bénéficie également d'un congé non rémunéré de trois jours par an en cas de maladie ou d'accident d'un enfant de moins de seize ans, porté à cinq jours si l'enfant a moins d'un an ou si le salarié assume la charge d'au moins trois enfants.
+
+5. Tout salarié a droit à un congé de solidarité familiale de trois mois, renouvelable une fois, pour accompagner un proche en fin de vie, ainsi qu'à un congé de proche aidant de trois mois, renouvelable dans la limite d'un an sur l'ensemble de la carrière, sans condition d'ancienneté. Un salarié peut, avec l'accord de l'employeur, renoncer anonymement et sans contrepartie à tout ou partie de ses jours de repos non pris, au-delà de vingt-quatre jours ouvrables de congé annuel, au bénéfice d'un collègue parent d'un enfant gravement malade ou décédé, ou proche aidant. Des congés non rémunérés sont en outre ouverts, dans les conditions fixées par décret, pour l'exercice de responsabilités associatives, de mandats mutualistes ou d'activités dans la réserve opérationnelle ou de sécurité civile.
+
+
+**Article 108. Accident du travail, maladie professionnelle et reclassement pour inaptitude**
+
+1. Le contrat de travail du salarié victime d'un accident du travail ou d'une maladie professionnelle est suspendu pendant la durée de l'arrêt de travail. La durée de cette suspension est prise en compte pour tous les avantages liés à l'ancienneté. Au cours de la suspension, l'employeur ne peut rompre le contrat que s'il justifie soit d'une faute grave du salarié, soit de son impossibilité de maintenir le contrat pour un motif étranger à l'accident ou à la maladie ; toute rupture contraire est nulle.
+
+2. À l'issue de la suspension, le salarié déclaré apte retrouve son emploi ou un emploi similaire assorti d'une rémunération au moins équivalente. S'il est déclaré inapte par le médecin du travail, l'employeur recherche un reclassement dans l'entreprise ou les entreprises du groupe sur le territoire national, après avis du comité social et économique, s'il existe, conformément à l'article 75. Pendant la recherche de reclassement consécutive à un accident du travail ou une maladie professionnelle, le salarié perçoit une indemnité temporaire d'inaptitude servie par la sécurité sociale.
+
+3. Lorsque l'inaptitude a une origine professionnelle, le licenciement pour impossibilité de reclassement ou refus d'un poste ouvre droit à une indemnité compensatrice égale à l'indemnité de préavis et à une indemnité spéciale de licenciement égale au double de l'indemnité prévue à l'article 64, sauf refus abusif par le salarié d'un reclassement approprié. Le salarié licencié en méconnaissance de l'obligation de reclassement ou de réintégration peut demander sa réintégration ; si l'une des parties la refuse, le juge lui accorde une indemnité au moins égale à six mois de salaire, cumulable avec les indemnités de rupture.
+
+4. Pour un contrat à durée déterminée, la suspension pour accident du travail ou maladie professionnelle ne fait pas obstacle à l'échéance du terme ; en cas d'inaptitude professionnelle non reclassée, la rupture anticipée ouvre droit à une indemnité au moins égale au double de l'indemnité légale de licenciement, sans préjudice de l'indemnité de fin de contrat.
+
+
+**Article 109. Licenciement personnel, contestation prud'homale, retraite et rupture conventionnelle**
+
+1. En complément des articles 61 à 67, la convocation à l'entretien préalable au licenciement mentionne la faculté pour le salarié de se faire assister et, en l'absence de représentants du personnel, l'adresse des services où la liste des conseillers du salarié est consultable. L'indemnité de licenciement de l'article 64 est calculée sur le douzième de la rémunération des douze derniers mois ou, si cela est plus favorable au salarié, sur le tiers des trois derniers mois.
+
+2. Devant le bureau de conciliation et d'orientation du conseil de prud'hommes, les parties peuvent mettre fin au litige relatif au licenciement par un accord prévoyant une indemnité forfaitaire fixée selon un barème réglementaire croissant avec l'ancienneté. En cas d'irrégularité de la procédure de licenciement seul, le juge accorde une indemnité qui ne peut excéder un mois de salaire.
+
+3. Lorsque le licenciement est jugé sans cause réelle et sérieuse dans une entreprise d'au moins onze salariés pour un salarié ayant au moins deux ans d'ancienneté, le juge ordonne d'office le remboursement par l'employeur aux organismes intéressés de tout ou partie des indemnités de chômage versées au salarié, dans la limite de six mois. Lorsque la nullité du licenciement est prononcée en application de l'article 66 et que le salarié ne demande pas sa réintégration, l'indemnité minimale à la charge de l'employeur est égale aux salaires des six derniers mois, sans plafond.
+
+4. Les modalités de la mise à la retraite, du départ volontaire à la retraite et de la rupture conventionnelle homologuée s'appliquent conformément aux articles 63 et 69. La rupture conventionnelle individuelle ne peut être conclue pour contourner les garanties du licenciement économique ou d'un plan de sauvegarde de l'emploi.
+
+
+**Article 110. Motif économique, reclassement, accompagnement et revitalisation**
+
+1. Constitue un licenciement pour motif économique celui effectué par un employeur pour un ou plusieurs motifs non inhérents à la personne du salarié, résultant d'une suppression ou transformation d'emploi ou d'une modification refusée d'un élément essentiel du contrat, consécutives notamment à des difficultés économiques, à des mutations technologiques, à une réorganisation nécessaire à la sauvegarde de la compétitivité ou à la cessation d'activité de l'entreprise. Les difficultés économiques sont caractérisées soit par l'évolution significative d'au moins un indicateur économique, soit par une baisse des commandes ou du chiffre d'affaires sur une durée au moins égale à un trimestre sous onze salariés, deux trimestres de onze à quarante-neuf, trois trimestres de cinquante à deux cent quatre-vingt-dix-neuf et quatre trimestres à partir de trois cents salariés, appréciées au niveau de l'entreprise ou du secteur d'activité du groupe sur le territoire national.
+
+2. Le licenciement économique ne peut intervenir qu'après que tous les efforts de formation et d'adaptation ont été réalisés et que le reclassement du salarié sur un emploi disponible relevant de la même catégorie ou d'une catégorie équivalente, ou à défaut inférieure avec son accord, sur le territoire national dans l'entreprise ou le groupe, s'est révélé impossible. Les critères fixant l'ordre des licenciements, définis par accord ou à défaut par l'employeur après avis du comité social et économique, tiennent compte notamment des charges de famille, de l'ancienneté, des difficultés de réinsertion et des qualités professionnelles.
+
+3. Le salarié licencié pour motif économique bénéficie d'une priorité de réembauche pendant un an s'il en fait la demande. Dans les entreprises de moins de mille salariés, l'employeur propose à chaque salarié un contrat de sécurisation professionnelle financé avec l'opérateur public de l'emploi. Dans les entreprises ou groupes d'au moins mille salariés, il propose un congé de reclassement de quatre à douze mois rémunéré au moins à 65 % de la rémunération brute antérieure au-delà du préavis, et recherche un repreneur en cas de projet de fermeture d'établissement, avec information du comité social et économique et de l'autorité administrative.
+
+4. Lorsque des licenciements économiques d'ampleur dans une entreprise d'au moins mille salariés affectent l'équilibre d'un bassin d'emploi, l'entreprise conclut avec le préfet une convention de revitalisation contribuant à la création d'activités et au développement des emplois, dont la contribution financière est comprise entre deux et quatre fois la valeur mensuelle du salaire minimum par emploi supprimé.
+
+
+**Article 111. Contrats à durée déterminée, travail temporaire, groupements d'employeurs et portage salarial**
+
+1. En complément des articles 26, 27 et 29, il est interdit de conclure un contrat à durée déterminée ou un contrat de travail temporaire pour remplacer un salarié gréviste, pour effectuer des travaux particulièrement dangereux fixés par décret ou, pour accroissement temporaire d'activité, dans les six mois suivant un licenciement économique sur les postes concernés, sauf exceptions légales. Le contrat écrit est transmis au salarié dans les deux jours ouvrables suivant l'embauche ; sa méconnaissance ouvre droit à une indemnité d'au plus un mois de salaire. Le salarié en contrat à durée déterminée et le salarié temporaire bénéficient de la même rémunération et des mêmes droits collectifs que les salariés permanents à qualification et poste équivalents.
+
+2. L'entreprise de travail temporaire justifie d'une garantie financière assurant le paiement des salaires et cotisations en cas de défaillance, à défaut de laquelle l'entreprise utilisatrice lui est substituée. Un contrat de mise à disposition écrit est conclu entre l'entreprise de travail temporaire et l'entreprise utilisatrice. Le terme de la mission peut être aménagé dans la limite d'un jour pour cinq jours de travail.
+
+3. Des personnes physiques ou morales peuvent constituer un groupement d'employeurs à but non lucratif afin de mettre des salariés liés au groupement par un contrat de travail à la disposition de ses membres et de leur apporter aide et conseil en matière d'emploi. Les membres du groupement sont solidairement responsables de ses dettes à l'égard des salariés et des organismes créanciers de cotisations. Les salariés du groupement bénéficient de l'égalité de traitement avec les salariés des entreprises utilisatrices.
+
+4. Le portage salarial désigne la relation contractuelle organisée entre une entreprise de portage salarial, une personne portée disposant d'une expertise, d'une qualification et d'une autonomie lui permettant de rechercher ses clients, et une entreprise cliente. Il ne peut être recouru au portage salarial que pour des tâches occasionnelles ne relevant pas de l'activité normale et permanente de l'entreprise cliente ou pour une prestation ponctuelle nécessitant une expertise absente en interne, pour une durée maximale de trente-six mois par prestation. L'entreprise de portage justifie d'une garantie financière, établit un compte d'activité mensuel et assure au salarié porté une rémunération minimale fixée par accord de branche étendu ou, à défaut, égale à 75 % du plafond mensuel de la sécurité sociale pour une activité à temps plein.
+
+
+**Article 112. Syndicats professionnels, représentativité et exercice du droit syndical**
+
+1. Les syndicats professionnels ont exclusivement pour objet l'étude et la défense des droits ainsi que des intérêts matériels et moraux, collectifs et individuels, des personnes mentionnées dans leurs statuts. Ils déposent leurs statuts en mairie, jouissent de la personnalité civile et peuvent ester en justice pour la défense de l'intérêt collectif de la profession. Ils établissent des comptes annuels certifiés et publiés au-delà des seuils fixés par décret.
+
+2. La représentativité des organisations syndicales est déterminée d'après les critères cumulatifs suivants : le respect des valeurs républicaines, l'indépendance, la transparence financière, une ancienneté minimale de deux ans dans le champ professionnel et géographique, l'audience électorale établie au premier tour des élections professionnelles à hauteur d'au moins 10 % des suffrages exprimés dans l'entreprise et 8 % au niveau de la branche et au niveau national et interprofessionnel, l'influence caractérisée par l'activité et l'expérience, ainsi que les effectifs d'adhérents et les cotisations.
+
+3. La représentativité des organisations professionnelles d'employeurs est déterminée selon des critères cumulatifs analogues, dont une audience mesurée tous les quatre ans à hauteur d'au moins 8 % de l'ensemble des entreprises adhérant aux organisations candidates ou de leurs salariés dans le champ de la branche ou au niveau national.
+
+4. Dans toute entreprise, chaque syndicat représentatif, affilié à une organisation représentative nationale ou remplissant les critères d'ancienneté, d'indépendance et de valeurs républicaines peut constituer une section syndicale qui dispose de panneaux d'affichage, de la liberté de diffusion de tracts et, selon l'effectif, d'un local. Dans les entreprises d'au moins cinquante salariés, un syndicat représentatif désigne un délégué syndical parmi les candidats ayant recueilli au moins 10 % des suffrages au premier tour ; un syndicat non représentatif ayant constitué une section peut désigner un représentant de section syndicale. Chaque salarié a droit, dans la limite de douze jours par an, à un congé de formation économique, sociale, environnementale et syndicale avec maintien de salaire.
+
+
+**Article 113. Négociation collective, accords de performance et extension des conventions de branche**
+
+1. En complément des articles 92 à 95, les accords d'entreprise peuvent définir la méthode de négociation ou répondre aux nécessités liées au fonctionnement de l'entreprise, en vue de préserver ou de développer l'emploi, par un accord de performance collective aménageant la durée du travail, la rémunération dans le respect des minima hiérarchiques et du salaire minimum, ou la mobilité professionnelle ou géographique ; ses stipulations se substituent de plein droit aux clauses contraires du contrat de travail, le refus du salarié constituant un motif spécifique de licenciement ouvrant droit à l'abondement de son compte personnel de formation.
+
+2. Les négociations obligatoires de branche portent notamment sur les salaires minima, les classifications, l'égalité professionnelle, la qualité de vie au travail, l'épargne salariale et la gestion prévisionnelle des emplois et des compétences. En entreprise, le défaut d'engagement de la négociation obligatoire prévue à l'article 94 expose l'employeur à une pénalité prononcée par l'autorité administrative dans la limite de 10 % des exonérations de cotisations ou, pour l'égalité professionnelle, de 1 % des rémunérations.
+
+3. L'extension d'une convention ou d'un accord de branche par arrêté ministériel requiert la négociation en commission paritaire permanente de négociation et d'interprétation et la présence des clauses obligatoires prévues par la loi, dont des stipulations spécifiques adaptées aux entreprises de moins de cinquante salariés ou la justification de leur absence. Le ministre peut exclure de l'extension les clauses contraires à la loi ou portant une atteinte excessive à la libre concurrence, ou élargir une convention à un secteur ou territoire dépourvu de couverture conventionnelle. Les branches professionnelles de faible effectif ou activité conventionnelle réduite peuvent être fusionnées par arrêté ministériel après avis de la commission nationale compétente.
+
+
+**Article 114. Fonctionnement du comité social et économique, comité européen et grève dans les services publics**
+
+1. En complément des articles 85 à 89, le comité social et économique dans les entreprises d'au moins cinquante salariés adopte un règlement intérieur, se réunit au moins six fois par an sur convocation de l'employeur, établit des procès-verbaux et dispose d'un droit d'alerte économique, social et en cas d'atteinte aux droits des personnes ou de danger grave et imminent. Une commission santé, sécurité et conditions de travail est créée au sein du comité dans les entreprises et établissements d'au moins trois cents salariés ainsi que dans les installations nucléaires et les sites industriels à risques majeurs. Dans les entreprises d'au moins cinquante salariés comportant plusieurs établissements distincts, un comité d'établissement est mis en place dans chacun d'eux ainsi qu'un comité central d'entreprise. Les budgets de fonctionnement et des activités sociales et culturelles font l'objet d'une comptabilité distincte.
+
+2. Le fait d'apporter une entrave à la constitution, à la libre désignation des membres ou au fonctionnement régulier du comité social et économique est puni d'un an d'emprisonnement et de 7 500 euros d'amende ; l'entrave au seul fonctionnement est punie de 7 500 euros d'amende.
+
+3. En complément de l'article 90, un comité d'entreprise européen ou une procédure d'information et de consultation transnationale est institué dans les entreprises et groupes d'entreprises d'au moins mille salariés dans les États membres de l'Espace économique européen comportant au moins cent cinquante salariés dans au moins deux États. L'implication des salariés est assurée par accord ou dispositions de référence lors de la constitution d'une société européenne, d'une société coopérative européenne ou d'une opération transfrontalière de fusion, transformation ou scission.
+
+4. Dans les services publics mentionnés à l'article 15, le préavis de grève de cinq jours francs est déposé par une organisation syndicale représentative auprès de l'autorité hiérarchique ou de la direction ; il précise les motifs, le lieu, la date, l'heure et la durée de la grève envisagée. Les arrêts de travail par échelonnement successif ou roulement concerté sont interdits. L'absence de service fait donne lieu à une retenue de rémunération proportionnelle à la durée de l'arrêt de travail, dans les conditions propres au secteur.
+
+
+**Article 115. Statut et protection des représentants du personnel et salariés protégés**
+
+1. Bénéficient de la protection prévue à l'article 88 contre le licenciement, la rupture conventionnelle, la rupture anticipée ou le non-renouvellement d'un contrat à durée déterminée, ainsi que le transfert partiel d'entreprise : les délégués syndicaux, les membres élus titulaires et suppléants et représentants syndicaux au comité social et économique, les représentants de proximité, les représentants de section syndicale, les salariés mandatés pour négocier un accord, les représentants des salariés en procédure collective, les membres du comité d'entreprise européen, les conseillers du salarié, les conseillers prud'hommes, les défenseurs syndicaux et les salariés médecins du travail.
+
+2. La protection s'applique également aux candidats aux élections professionnelles et aux salariés ayant demandé l'organisation des élections pendant six mois, ainsi qu'aux anciens titulaires de mandats pendant six mois après la fin du mandat, ou douze mois pour les anciens délégués syndicaux ayant exercé leur fonction au moins un an.
+
+3. L'autorisation préalable de l'inspecteur du travail est demandée après consultation du comité social et économique lorsqu'elle est requise. L'inspecteur procède à une enquête contradictoire et statue dans un délai de deux mois en vérifiant la régularité de la procédure, la réalité du motif invoqué et l'absence de lien avec le mandat. En cas de faute grave, l'employeur peut prononcer une mise à pied conservatoire immédiate en saisissant sans délai l'inspecteur.
+
+4. L'annulation définitive de l'autorisation de licenciement ouvre droit, à la demande du salarié dans les deux mois, à sa réintégration dans son emploi ou un emploi équivalent et au paiement d'une indemnité correspondant à la totalité du préjudice subi entre le licenciement et la réintégration ou l'expiration du délai de demande. Le licenciement ou le transfert d'un salarié protégé sans autorisation administrative est puni d'un an d'emprisonnement et de 3 750 euros d'amende.
+
+
+**Article 116. Temps partiel, repos dominical, jours fériés et droit local d'Alsace-Moselle**
+
+1. En complément de l'article 28, le contrat de travail à temps partiel est écrit et mentionne la qualification, la rémunération, la durée hebdomadaire ou mensuelle et sa répartition entre les jours de la semaine ou les semaines du mois, ainsi que les limites des heures complémentaires. Toute modification de la répartition des horaires est notifiée au moins sept jours ouvrés à l'avance, sauf accord collectif fixant un délai d'au moins trois jours avec contreparties. Un accord de branche étendu peut permettre de porter temporairement la durée du travail par avenant de complément d'heures. Le salarié à temps partiel bénéficie d'une priorité pour l'attribution d'un emploi à temps complet ou d'une durée plus longue disponible dans l'entreprise.
+
+2. En complément de l'article 42, les dérogations permanentes au repos dominical s'appliquent de plein droit aux établissements dont le fonctionnement ou l'ouverture est rendu nécessaire par les contraintes de la production, de l'activité ou des besoins du public, fixés par décret. Des dérogations peuvent également résulter d'un accord collectif pour les équipes de suppléance ou le travail en continu, de la localisation dans une zone touristique internationale, une zone touristique, une zone commerciale ou une gare à affluence exceptionnelle, d'une autorisation préfectorale temporaire ou d'une décision du maire dans la limite de douze dimanches par an. Les commerces de détail alimentaires peuvent ouvrir le dimanche jusqu'à treize heures.
+
+3. Dans les départements de la Moselle, du Bas-Rhin et du Haut-Rhin, les règles propres du droit local relatives au repos dominical, à la fermeture des établissements commerciaux et aux jours fériés supplémentaires du Vendredi Saint et du 26 décembre demeurent applicables.
+
+
+**Article 117. Salaire minimum de croissance, rémunération mensuelle minimale et adaptations outre-mer**
+
+1. En complément de l'article 51, le salaire minimum de croissance assure aux salariés dont les rémunérations sont les plus faibles la garantie de leur pouvoir d'achat et une participation au développement économique de la Nation. Est interdite toute clause d'une convention, d'un accord collectif ou d'un contrat de travail comportant une indexation des salaires sur le salaire minimum de croissance ou une référence à celui-ci en vue de la fixation ou de la révision des salaires.
+
+2. Tout salarié à temps plein dont l'horaire est réduit en deçà de la durée légale bénéficie, dans les conditions fixées par décret, d'une rémunération mensuelle minimale égale au produit du salaire minimum horaire par le nombre d'heures correspondant à la durée légale pour le mois considéré, au moyen le cas échéant d'une allocation complémentaire.
+
+3. Le salaire minimum de croissance s'applique dans les départements et régions d'outre-mer ainsi qu'à Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon ; son montant à Mayotte suit les modalités légales de convergence fixées par décret.
+
+
+**Article 118. Frais de transport, titres-restaurant et participation aux résultats**
+
+1. L'employeur prend en charge au moins 50 % du prix des titres d'abonnements souscrits par ses salariés pour leurs déplacements entre leur résidence habituelle et leur lieu de travail au moyen de transports publics de personnes ou de services publics de location de vélos. Il peut également prendre en charge tout ou partie des frais de carburant, d'alimentation de véhicules électriques ou hybrides, ou attribuer un forfait mobilités durables pour les déplacements en modes alternatifs, selon des modalités fixées par accord ou décision unilatérale après consultation du comité social et économique.
+
+2. L'employeur peut remettre aux salariés des titres-restaurant, sous forme papier ou dématérialisée, émis par des opérateurs habilités et utilisés pour l'achat d'un repas ou de préparations alimentaires. La contribution patronale est comprise entre 50 % et 60 % de la valeur libératoire du titre et bénéficie de l'exonération fiscale et sociale dans les limites légales.
+
+3. En complément de l'article 53, la réserve spéciale de participation est constituée après clôture des comptes de chaque exercice selon la formule légale fondée sur le bénéfice net diminué de 5 % des capitaux propres, pondéré par le rapport des salaires à la valeur ajoutée, ou selon une formule conventionnelle offrant des avantages au moins équivalents. Elle est répartie entre les salariés proportionnellement aux salaires perçus, ou pour partie uniformément ou selon la durée de présence, dans la limite de plafonds réglementaires. Chaque salarié peut demander le versement immédiat de tout ou partie de sa quote-part ; à défaut, les sommes sont affectées sur un plan d'épargne salariale et demeurent indisponibles pendant cinq ans, sauf cas de déblocage anticipé fixés par décret. Les sommes ainsi affectées bénéficient des exonérations fiscales et sociales prévues par la loi.
+
+
+**Article 119. Prévention des risques professionnels, compte professionnel de prévention et mise sur le marché**
+
+1. L'employeur déclare chaque année les salariés exposés, au-delà des seuils fixés par décret, aux facteurs de risques professionnels liés à un environnement physique agressif ou à certains rythmes de travail (activités en milieu hyperbare, températures extrêmes, bruit, travail de nuit, travail en équipes successives alternantes et travail répétitif). Cette exposition alimente un compte professionnel de prévention en points, utilisables par le salarié pour financer une formation de reconversion, un projet de transition professionnelle, un passage à temps partiel sans perte de rémunération ou une majoration de durée d'assurance pour la retraite. Les entreprises d'au moins cinquante salariés dont la sinistralité ou la proportion de salariés exposés excède les seuils réglementaires négocient un accord ou établissent un plan de prévention.
+
+2. Les équipements de travail, machines, équipements de protection individuelle, ainsi que les substances et mélanges chimiques dangereux ne peuvent être mis sur le marché, importés, vendus ou mis en service que s'ils satisfont aux exigences essentielles de santé et de sécurité et aux procédures d'évaluation de la conformité et de marquage prévues par les directives et règlements de l'Union européenne. L'autorité administrative assure la surveillance du marché et peut ordonner la mise en conformité, le retrait ou le rappel des produits non conformes.
+
+3. Les services de prévention et de santé au travail, autonomes ou interentreprises, agréés et certifiés, assurent de manière exclusive une mission de prévention des atteintes à la santé du fait du travail, le conseil aux employeurs et aux salariés et le suivi individuel de l'état de santé prévu à l'article 83, comprenant notamment une visite de mi-carrière et, pour les salariés exposés à des risques particuliers, une visite de fin de carrière. Les médecins du travail exercent leurs fonctions en toute indépendance. Les services interentreprises sont administrés paritairement par des représentants des employeurs et des salariés.
+
+
+**Article 120. Activité partielle, insertion par l'activité économique et emploi des travailleurs handicapés**
+
+1. Les salariés placés en position d'activité partielle en raison de la fermeture temporaire de tout ou partie de leur établissement ou de la réduction de l'horaire habituel de travail en deçà de la durée légale, sur autorisation de l'autorité administrative, reçoivent de leur employeur une indemnité horaire correspondant à une fraction de leur rémunération antérieure fixée par décret, sans pouvoir être inférieure au salaire minimum horaire net. L'employeur perçoit en contrepartie une allocation financée par l'État et l'organisme gestionnaire de l'assurance chômage. Un dispositif d'activité partielle de longue durée peut être mis en place par accord collectif en cas de réduction durable d'activité, en contrepartie d'engagements en matière d'emploi et de formation.
+
+2. L'insertion par l'activité économique permet à des personnes sans emploi rencontrant des difficultés sociales et professionnelles particulières de bénéficier de contrats de travail à durée déterminée d'insertion et d'un accompagnement renforcé au sein d'entreprises d'insertion, d'entreprises de travail temporaire d'insertion, d'associations intermédiaires ou d'ateliers et chantiers d'insertion conventionnés par l'État.
+
+3. En complément de l'article 8, l'obligation d'emploi de 6 % de travailleurs handicapés dans les entreprises d'au moins vingt salariés bénéficie aux personnes reconnues travailleurs handicapés, aux victimes d'accidents du travail ou de maladies professionnelles titulaires d'une rente, aux titulaires d'une pension d'invalidité, aux bénéficiaires de l'allocation aux adultes handicapés et aux titulaires de la carte mobilité inclusion portant la mention invalidité. L'employeur déclare chaque année sa situation par la déclaration sociale nominative et s'acquitte de son obligation par l'emploi direct, par l'application d'un accord agréé en faveur de l'emploi des travailleurs handicapés ou par le versement d'une contribution annuelle, réduite à hauteur d'une fraction des dépenses de sous-traitance auprès des entreprises adaptées, des établissements et services d'accompagnement par le travail ou de travailleurs indépendants handicapés. Les entreprises adaptées agréées par l'État emploient majoritairement des travailleurs handicapés dans les conditions du marché du travail avec le soutien d'aides publiques.
+
+
+**Article 121. Formation professionnelle, certification, compte personnel de formation et financement**
+
+1. La politique de formation professionnelle et d'apprentissage concourt à la qualification et à l'évolution professionnelle tout au long de la vie. L'établissement public France Compétences assure la régulation de la qualité et du financement, répartit les fonds mutualisés, recommande les niveaux de prise en charge des contrats d'apprentissage et tient le répertoire national des certifications professionnelles et le répertoire spécifique, qui recensent les diplômes, titres et certifications reconnus sur le marché du travail.
+
+2. En complément de l'article 25, l'employeur assure l'adaptation des salariés à leur poste et met en œuvre un plan de développement des compétences. Chaque personne active dispose, dès son entrée sur le marché du travail et jusqu'à sa retraite, d'un compte personnel de formation alimenté en euros chaque année dans la limite d'un plafond fixé par décret, majoré pour les salariés peu qualifiés et les travailleurs handicapés. Le titulaire mobilise librement son compte pour financer des formations certifiantes, bilans de compétences, actions de validation des acquis de l'expérience ou aides à la création d'entreprise, le cas échéant avec des abondements de l'employeur, de la branche ou de l'État, et dans le cadre d'un projet de transition professionnelle permettant un congé dédié à une reconversion.
+
+3. Les employeurs acquittent une contribution unique à la formation professionnelle et à l'alternance, recouvrée par les organismes de recouvrement de la sécurité sociale et complétée le cas échéant par la contribution dédiée aux contrats à durée déterminée, dans les conditions prévues par l'article 40 du code de l'éducation minimal. Des opérateurs de compétences agréés par l'État financent les contrats d'apprentissage et de professionnalisation selon les niveaux déterminés par les branches et appuient le développement des compétences dans les entreprises de moins de cinquante salariés.
+
+
+**Article 122. Journalistes professionnels, artistes, mannequins et emploi des enfants dans le spectacle**
+
+1. Est journaliste professionnel toute personne qui a pour activité principale, régulière et rétribuée l'exercice de sa profession dans une ou plusieurs entreprises de presse, publications ou agences de presse et qui en tire le principal de ses ressources ; une carte d'identité professionnelle lui est délivrée par une commission paritaire. Toute convention par laquelle une entreprise de presse s'assure, moyennant rémunération, le concours d'un journaliste professionnel est présumée être un contrat de travail. En cas de licenciement, sauf faute grave ou fautes répétées, le journaliste perçoit une indemnité égale à un mois de salaire par année d'ancienneté, plafonnée à quinze mois au-delà desquels statue une commission arbitrale. Il bénéficie de la même indemnité s'il rompt le contrat en cas de cession du journal, de cessation de la publication ou de changement notable dans le caractère ou l'orientation du journal portant atteinte à son honneur, à sa réputation ou à ses intérêts moraux.
+
+2. Tout contrat par lequel une personne s'assure, moyennant rémunération, le concours d'un artiste du spectacle ou d'un mannequin en vue de sa production ou de sa présentation au public est présumé être un contrat de travail, sauf pour l'artiste ou le mannequin exerçant comme prestataire établi et inscrit dans un État membre de l'Espace économique européen. L'exercice de l'activité d'entrepreneur de spectacles vivants est soumis à déclaration préalable ; l'exploitation d'une agence de mannequins est soumise à licence et garantie financière, et la rémunération due au mannequin pour l'exploitation de son image relève du régime légal spécifique.
+
+3. L'emploi ou l'engagement d'un enfant de moins de seize ans dans une entreprise de spectacle, de cinéma, de radiophonie, de télévision, d'enregistrement sonore, de mannequinat, de publicité ou pour la diffusion commerciale d'enregistrements audiovisuels sur une plateforme en ligne est subordonné à une autorisation individuelle préalable du préfet, délivrée après avis d'une commission compétente, ou à l'agrément de l'agence. L'autorisation veille à la santé, à la sécurité, à la moralité et à la scolarité de l'enfant. Une part majoritaire de sa rémunération est consignée à la Caisse des dépôts et consignations jusqu'à sa majorité.
+
+
+**Article 123. Juridiction prud'homale, obstacle au contrôle et lutte contre le travail illégal**
+
+1. En complément de l'article 98, le conseil de prud'hommes est une juridiction paritaire composée de conseillers salariés et employeurs nommés pour quatre ans sur proposition des organisations syndicales et professionnelles représentatives, répartis en cinq sections (encadrement, industrie, commerce, agriculture, activités diverses) et soumis à une formation initiale obligatoire et à des règles déontologiques. Il comprend un bureau de conciliation et d'orientation, un bureau de jugement et une formation de référé compétente pour ordonner toute mesure urgente ou qui ne se heurte à aucune contestation sérieuse. Les parties peuvent être assistées ou représentées notamment par un défenseur syndical inscrit sur une liste arrêtée par l'autorité administrative, un salarié ou employeur de la même branche, leur conjoint ou un avocat.
+
+2. Le fait de faire obstacle à l'accomplissement des devoirs d'un agent de contrôle de l'inspection du travail est puni d'un an d'emprisonnement et de 37 500 euros d'amende.
+
+3. Le marchandage, défini comme toute opération à but lucratif de fourniture de main-d'œuvre qui a pour effet de causer un préjudice au salarié ou d'éluder l'application de la loi ou d'une convention collective, ainsi que toute opération à but lucratif ayant pour objet exclusif le prêt de main-d'œuvre en dehors du travail temporaire, du portage salarial, des groupements d'employeurs et des autres cas autorisés par la loi, sont interdits. Le prêt de main-d'œuvre à but non lucratif entre entreprises est autorisé avec l'accord du salarié, une convention de mise à disposition précisant le coût facturé à l'euro près et la consultation du comité social et économique. Le marchandage et le prêt illicite de main-d'œuvre sont punis de deux ans d'emprisonnement et de 30 000 euros d'amende, peines portées à cinq ans et 75 000 euros lorsque l'infraction est commise à l'égard de plusieurs personnes ou d'une personne vulnérable, et à dix ans et 100 000 euros en bande organisée.
+
+4. En complément des articles 19, 99 et 105, l'emploi d'un étranger non muni d'un titre l'autorisant à exercer une activité salariée en France, ainsi que le recours sciemment aux services de son employeur, sont punis de cinq ans d'emprisonnement et de 30 000 euros d'amende par étranger concerné, portés à dix ans et 200 000 euros en bande organisée. Les juridictions peuvent en outre prononcer les peines complémentaires d'interdiction d'exercer, d'exclusion des marchés publics pour cinq ans au plus, de confiscation, d'affichage ou de diffusion de la décision et de fermeture administrative ou judiciaire d'établissement.
 
 
 ## Partie réglementaire

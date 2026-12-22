@@ -19,7 +19,7 @@
    "num": 3,
    "livre": "Livre I — Statut, contrat et recrutement",
    "titre": "Versants, corps et cadres d'emplois",
-   "texte": "La séparation en trois versants (État, Territoriale, Hospitalière) et le cloisonnement en corps, cadres d'emplois et grades sont remplacés pour les nouveaux recrutements par une classification simple par métiers et niveaux de responsabilité, favorisant la mobilité fluide entre secteur public et secteur privé."
+   "texte": "La séparation bureaucratique en trois versants (État, Territoriale, Hospitalière) et le cloisonnement en corps, cadres d'emplois et grades sont remplacés pour les nouveaux recrutements par une classification simple par métiers et niveaux de responsabilité, favorisant la mobilité fluide entre secteur public et secteur privé."
   },
   {
    "num": 4,
@@ -97,7 +97,7 @@
    "num": 16,
    "livre": "Livre II — Droits et obligations des agents",
    "titre": "Droits et moyens des syndicats",
-   "texte": "Les organisations syndicales de la fonction publique perçoivent les cotisations de leurs adhérents et peuvent recevoir des subventions publiques dans les conditions prévues par la loi. Sous réserve des nécessités du service, leurs représentants bénéficient d'autorisations d'absence, d'un crédit de temps syndical, de décharges d'activité de service, de mises à disposition, de locaux et d'un congé de formation syndicale. Ils participent à la négociation collective. Demeure en vigueur l'article L. 113-2 du code général de la fonction publique antérieur. Demeurent en vigueur les articles L. 211-1 à L. 227-4 du code général de la fonction publique antérieur ; l'instance prévue à l'article 36 tient lieu des comités qu'ils mentionnent."
+   "texte": "Les organisations syndicales de la fonction publique perçoivent les cotisations de leurs adhérents et peuvent recevoir des subventions publiques dans les conditions prévues par la loi. Sous réserve des nécessités du service, leurs représentants bénéficient d'autorisations d'absence, d'un crédit de temps syndical, de décharges d'activité de service, de mises à disposition, de locaux et d'un congé de formation syndicale. Ils participent à la négociation collective. Ces droits, moyens et négociations s'exercent dans les conditions prévues à l'article 52 ; l'instance prévue à l'article 36 tient lieu des comités consultatifs."
   },
   {
    "num": 17,
@@ -163,7 +163,7 @@
    "num": 27,
    "livre": "Livre III — Temps de travail, rémunération et conditions de travail",
    "titre": "Santé et sécurité au travail",
-   "texte": "Les employeurs publics assurent la santé et la sécurité de leurs agents conformément à la directive 89/391/CEE, les comités d'hygiène faisant double emploi étant supprimés."
+   "texte": "Les employeurs publics assurent la santé et la sécurité de leurs agents conformément à la directive 89/391/CEE, les comités d'hygiène bureaucratiques redondants étant supprimés."
   },
   {
    "num": 28,
@@ -175,7 +175,7 @@
    "num": 29,
    "livre": "Livre III — Temps de travail, rémunération et conditions de travail",
    "titre": "Primes, indemnité de résidence et garantie du pouvoir d'achat",
-   "texte": "L'ensemble des primes catégorielles, indemnités de résidence et mécanismes automatiques de garantie du pouvoir d'achat (GIPA) est fusionné dans la rémunération transparente de l'article 22."
+   "texte": "L'ensemble des primes catégorielles opaques, indemnités de résidence obsolètes et mécanismes automatiques de garantie du pouvoir d'achat (GIPA) est fusionné dans la rémunération transparente de l'article 22."
   },
   {
    "num": 30,
@@ -205,13 +205,13 @@
    "num": 34,
    "livre": "Livre IV — Fin de fonctions, mobilité et collectivités territoriales",
    "titre": "Libre administration des collectivités territoriales (Art. 72 Const.)",
-   "texte": "Conformément à l'article 72 de la Constitution, chaque collectivité territoriale recrute librement ses personnels sous contrat de droit commun, fixe leurs rémunérations et leur temps de travail dans les limites du présent code, et choisit librement d'externaliser au secteur privé toute mission non régalienne. En cas d'externalisation d'une activité à un opérateur privé, les contrats des agents affectés à cette activité sont transférés au repreneur avec maintien de leurs droits, dans les conditions de l'article 56 du Code du travail minimal transposant la directive 2001/23/CE. Lorsque l'activité d'une personne publique est transférée à une autre, celle-ci propose aux agents contractuels de droit public un contrat reprenant les clauses substantielles du précédent, notamment la rémunération ; les services accomplis sont repris."
+   "texte": "Conformément à l'article 72 de la Constitution, chaque collectivité territoriale recrute librement ses personnels sous contrat de droit commun, fixe leurs rémunérations et leur temps de travail dans les limites du présent code, et choisit librement d'externaliser au secteur privé toute mission non régalienne. En cas d'externalisation d'une activité à un opérateur privé, les contrats des agents affectés à cette activité sont transférés au repreneur avec maintien de leurs droits, dans les conditions de l'article 56 du Code du travail minimal transposant la directive 2001/23/CE."
   },
   {
    "num": 35,
    "livre": "Livre IV — Fin de fonctions, mobilité et collectivités territoriales",
    "titre": "Centre national de la fonction publique territoriale et centres de gestion",
-   "texte": "Les collectivités territoriales et leurs établissements publics versent au Centre national de la fonction publique territoriale (CNFPT) une cotisation obligatoire d'au plus 0,9 % de la masse des rémunérations, outre les majorations prévues par la loi. Les collectivités et établissements affiliés à un centre de gestion lui versent, pour ses missions obligatoires, une cotisation d'au plus 0,8 %. Le CNFPT et les centres de gestion exercent leurs missions obligatoires. Demeurent en vigueur les articles L. 451-1 à L. 452-48 du code général de la fonction publique antérieur."
+   "texte": "Les collectivités territoriales et leurs établissements publics versent au Centre national de la fonction publique territoriale (CNFPT) une cotisation obligatoire d'au plus 0,9 % de la masse des rémunérations, outre les majorations prévues par la loi. Les collectivités et établissements affiliés à un centre de gestion lui versent, pour ses missions obligatoires, une cotisation d'au plus 0,8 %. Le CNFPT et les centres de gestion exercent leurs missions obligatoires dans les conditions prévues à l'article 53."
   },
   {
    "num": 36,
@@ -229,7 +229,7 @@
    "num": 38,
    "livre": "Livre IV — Fin de fonctions, mobilité et collectivités territoriales",
    "titre": "Fonctionnaire dont l'emploi est supprimé",
-   "texte": "Dans la fonction publique de l'État, le fonctionnaire dont l'emploi est supprimé est affecté dans un autre emploi, au besoin en surnombre provisoire. Dans la fonction publique territoriale, à défaut d'emploi, il est maintenu en surnombre pendant un an, puis pris en charge par le CNFPT ou le centre de gestion. Dans la fonction publique hospitalière, il est accompagné et reclassé. Demeurent en vigueur les articles L. 541-1 à L. 544-24 du code général de la fonction publique antérieur."
+   "texte": "Dans la fonction publique de l'État, le fonctionnaire dont l'emploi est supprimé est affecté dans un autre emploi, au besoin en surnombre provisoire. Dans la fonction publique territoriale, à défaut d'emploi, il est maintenu en surnombre pendant un an, puis pris en charge par le CNFPT ou le centre de gestion. Dans la fonction publique hospitalière, il est accompagné et reclassé. Ces garanties s'exercent dans les conditions prévues à l'article 57."
   },
   {
    "num": 39,
@@ -289,13 +289,13 @@
    "num": 48,
    "livre": "Livre V — Discipline, recours, finances et dispositions finales",
    "titre": "Continuité du CNFPT et des centres de gestion",
-   "texte": "Le CNFPT et les centres de gestion conservent leur personnalité morale, leurs personnels, leurs biens et leurs missions. Les textes réglementaires pris pour l'application des articles maintenus par les articles 4, 12, 16, 32, 35 et 38 demeurent en vigueur."
+   "texte": "Le CNFPT et les centres de gestion conservent leur personnalité morale, leurs personnels, leurs biens et leurs missions. Les textes réglementaires pris pour l'application des articles 4, 12, 16, 32, 35, 38 et 52 à 60 demeurent en vigueur en tant qu'ils ne sont pas contraires au présent code."
   },
   {
    "num": 49,
    "livre": "Livre V — Discipline, recours, finances et dispositions finales",
    "titre": "Abrogation du code antérieur",
-   "texte": "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires, sous réserve de l'article 51, des articles maintenus par les articles 4, 12, 16, 32, 35 et 38 et de leurs textes d'application, du maintien du recours subrogatoire des personnes publiques contre les tiers responsables et sans préjudice des dispositions de nature organique."
+   "texte": "Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles des parties législative et réglementaire du Code général de la fonction publique en vigueur ainsi que l'ensemble des décrets statutaires particuliers contraires, sous réserve de l'article 51, des articles maintenus par les articles 4, 12 et 32 et de leurs textes d'application, du maintien du recours subrogatoire des personnes publiques contre les tiers responsables et sans préjudice des dispositions de nature organique."
   },
   {
    "num": 50,
@@ -307,7 +307,61 @@
    "num": 51,
    "livre": "Livre V — Discipline, recours, finances et dispositions finales",
    "titre": "Régime transitoire des fonctionnaires titulaires",
-   "texte": "I. Les fonctionnaires titulaires à la date d'entrée en vigueur du présent code demeurent régis, pour les positions statutaires, les congés, le temps partiel, la mobilité, le reclassement et la discipline, par les dispositions du code général de la fonction publique et de leurs statuts particuliers dans leur rédaction antérieure, en tant qu'elles ne sont pas contraires aux articles 21 à 23, 32 et 42. II. Les droits à pension acquis avant la date de convergence mentionnée à l'article 31 restent liquidés selon le code des pensions civiles et militaires de retraite et les règles de la CNRACL, dont les régimes sont maintenus en extinction. L'article 31 ne s'applique qu'aux périodes postérieures. III. Un décret en Conseil d'État fixe, dans un délai de six mois, la classification par métiers et niveaux prévue à l'article 3 et les équivalences avec les corps et grades antérieurs. IV. Le recours subrogatoire des personnes publiques contre le tiers responsable en cas d'accident, de décès, d'infirmité ou d'atteinte causé à leurs agents demeure expressément régi par les dispositions de l'ordonnance n° 59-76 du 7 janvier 1959 et des anciens articles L. 825-1 à L. 825-8 du code général de la fonction publique, y compris pour les instances en cours à la date d'entrée en vigueur du présent code. Demeurent en vigueur, pour tous les fonctionnaires, y compris les stagiaires et ceux recrutés après cette date, les articles L. 822-1 à L. 822-30 du code général de la fonction publique antérieur."
+   "texte": "I. Les fonctionnaires titulaires à la date d'entrée en vigueur du présent code sont régis, pour les réorganisations, les positions statutaires, la discipline, la suppression d'emploi, les congés, la santé et le reclassement, par les articles 54 à 60 du présent code et, pour les seules règles de gestion propres à leurs corps ou cadres d'emplois non contraires au présent code, par leurs statuts particuliers dans leur rédaction antérieure. II. Les droits à pension acquis avant la date de convergence mentionnée à l'article 31 restent liquidés selon le code des pensions civiles et militaires de retraite et les règles de la CNRACL, dont les régimes sont maintenus en extinction. L'article 31 ne s'applique qu'aux périodes postérieures. III. Un décret en Conseil d'État fixe, dans un délai de six mois, la classification par métiers et niveaux prévue à l'article 3 et les équivalences avec les corps et grades antérieurs. IV. Le recours subrogatoire des personnes publiques contre le tiers responsable en cas d'accident, de décès, d'infirmité ou d'atteinte causé à leurs agents demeure expressément régi par les dispositions de l'ordonnance n° 59-76 du 7 janvier 1959 et des anciens articles L. 825-1 à L. 825-8 du code général de la fonction publique, y compris pour les instances en cours à la date d'entrée en vigueur du présent code."
+  },
+  {
+   "num": 52,
+   "livre": "Livre VI — Droits syndicaux, organismes territoriaux et gestion des titulaires",
+   "titre": "Droit syndical, moyens syndicaux et négociation collective",
+   "texte": "Les agents publics peuvent librement créer des organisations syndicales, y adhérer et y exercer des mandats. Les syndicats régulièrement constitués peuvent ester en justice. La représentativité syndicale s'apprécie au regard des résultats obtenus aux élections de l'instance unique prévue à l'article 36. Sous réserve des nécessités du service, les organisations syndicales disposent de locaux, de moyens d'affichage et de communication, d'heures d'information syndicale, d'autorisations spéciales d'absence, d'un crédit de temps syndical réparti selon leur représentativité, de décharges d'activité de service, de mises à disposition et d'un congé pour formation syndicale de douze jours ouvrables par an ; leurs représentants bénéficient du maintien de leur rémunération et d'une protection contre toute mesure discriminatoire. Les organisations syndicales représentatives peuvent conclure avec l'employeur public des accords collectifs majoritaires, valides lorsqu'ils sont signés par des organisations ayant recueilli plus de 50 % des suffrages exprimés, portant sur l'organisation du travail, les conditions de travail, la formation, l'égalité professionnelle ou l'action sociale."
+  },
+  {
+   "num": 53,
+   "livre": "Livre VI — Droits syndicaux, organismes territoriaux et gestion des titulaires",
+   "titre": "Organisation et missions du CNFPT et des centres de gestion",
+   "texte": "Le Centre national de la fonction publique territoriale (CNFPT), établissement public national à caractère administratif administré par un conseil paritaire d'élus locaux et de représentants du personnel, organise la formation d'intégration, de professionnalisation et de perfectionnement des agents territoriaux ainsi que les concours d'accès aux cadres d'emplois supérieurs ; il est financé par la cotisation prévue à l'article 35. Les centres de gestion départementaux ou interdépartementaux, administrés par des élus locaux, regroupent obligatoirement les collectivités et établissements employant moins de trois cent cinquante agents et volontairement les autres ; ils assurent la publicité des vacances d'emplois, l'organisation des concours et examens, le reclassement et la prise en charge des fonctionnaires privés d'emploi, la médecine préventive et le conseil statutaire, financés par la cotisation prévue à l'article 35 et par des conventions pour leurs missions facultatives."
+  },
+  {
+   "num": 54,
+   "livre": "Livre VI — Droits syndicaux, organismes territoriaux et gestion des titulaires",
+   "titre": "Réorganisations de services, restructurations et mobilité accompagnée",
+   "texte": "En cas de restructuration, de réorganisation ou de transfert de service au sein de l'État, d'une collectivité territoriale ou d'un établissement public, y compris outre-mer, les fonctionnaires titulaires concernés bénéficient d'un accompagnement personnalisé comprenant une priorité d'affectation sur un emploi correspondant à leur grade, un congé de transition professionnelle pouvant atteindre un an pour suivre une formation qualifiante, une indemnité de départ volontaire ou une mise à disposition auprès d'un organisme public ou privé pour une durée maximale d'un an. En cas de transfert d'activité entre personnes publiques, les agents sont transférés avec maintien de leur rémunération antérieure."
+  },
+  {
+   "num": 55,
+   "livre": "Livre VI — Droits syndicaux, organismes territoriaux et gestion des titulaires",
+   "titre": "Positions statutaires et mobilité des fonctionnaires titulaires",
+   "texte": "Tout fonctionnaire titulaire est placé dans l'une des positions statutaires suivantes : l'activité, incluant la mise à disposition auprès d'une autre administration ou d'un organisme d'intérêt général ; le détachement dans un autre emploi public, pour l'exercice d'un mandat électif ou auprès d'un organisme remplissant une mission d'intérêt général, avec maintien des droits à avancement et à retraite et réintégration de droit à l'expiration du détachement ; la disponibilité, prononcée d'office pour raison de santé, de droit pour motif familial ou sur demande pour convenances personnelles dans la limite de dix ans sur l'ensemble de la carrière, sans rémunération et avec conservation des droits à avancement pendant cinq ans en cas d'activité professionnelle ; le congé parental, sans rémunération, jusqu'au troisième anniversaire de l'enfant ou dans les trois ans suivant une adoption. L'intégration directe dans un autre corps ou cadre d'emplois est ouverte sans détachement préalable."
+  },
+  {
+   "num": 56,
+   "livre": "Livre VI — Droits syndicaux, organismes territoriaux et gestion des titulaires",
+   "titre": "Discipline des fonctionnaires titulaires : sanctions et suspension",
+   "texte": "Les sanctions disciplinaires applicables aux fonctionnaires titulaires sont réparties en quatre groupes : premier groupe (avertissement, blâme, exclusion temporaire de fonctions jusqu'à trois jours), deuxième groupe (radiation du tableau d'avancement, abaissement d'échelon, exclusion temporaire de quatre à quinze jours, déplacement d'office), troisième groupe (rétrogradation, exclusion temporaire de seize jours à deux ans) et quatrième groupe (mise à la retraite d'office, révocation). La procédure contradictoire, l'avis du conseil de discipline et la prescription de trois ans sont régis par l'article 42. En cas de faute grave ou d'infraction pénale, l'autorité employeur peut suspendre immédiatement l'agent avec maintien de son traitement pour une durée maximale de quatre mois, sauf poursuites pénales en cours, et saisit sans délai le conseil de discipline."
+  },
+  {
+   "num": 57,
+   "livre": "Livre VI — Droits syndicaux, organismes territoriaux et gestion des titulaires",
+   "titre": "Perte et suppression d'emploi des fonctionnaires titulaires",
+   "texte": "Lorsque l'emploi d'un fonctionnaire titulaire est supprimé, l'employeur recherche son affectation sur un autre emploi correspondant à son grade. Dans la fonction publique de l'État, l'agent est maintenu en surnombre provisoire jusqu'à sa réaffectation ou sa reconversion. Dans la fonction publique territoriale, il est maintenu en surnombre pendant un an puis pris en charge par le CNFPT ou le centre de gestion, moyennant une contribution dégressive de la collectivité d'origine ; la rémunération de l'agent pris en charge diminue de 10 % par an à compter de la deuxième année jusqu'à extinction au terme de dix ans, et le refus de trois offres d'emploi fermes et précises entraîne son licenciement ou son admission à la retraite. Dans la fonction publique hospitalière, l'agent bénéficie d'une priorité de recrutement, d'un accompagnement au reclassement et, à défaut, d'une indemnité de départ."
+  },
+  {
+   "num": 58,
+   "livre": "Livre VI — Droits syndicaux, organismes territoriaux et gestion des titulaires",
+   "titre": "Congés, autorisations d'absence, congés civiques et outre-mer",
+   "texte": "Outre les congés annuels et familiaux prévus aux articles 21 et 28, les fonctionnaires titulaires bénéficient, sous réserve des nécessités du service, des autorisations spéciales d'absence liées à la parentalité, aux événements familiaux et aux mandats électifs ou syndicaux, des congés civiques pour réserve opérationnelle militaire, sécurité civile, réserve sanitaire ou engagement associatif, du congé de solidarité familiale, du congé de proche aidant, du congé de présence parentale, du compte épargne-temps et du don de jours de repos au profit d'un collègue parent d'un enfant gravement malade ou proche aidant. Les fonctionnaires originaires d'outre-mer affectés en métropole conservent le bénéfice du congé bonifié dans les conditions fixées par décret en Conseil d'État."
+  },
+  {
+   "num": 59,
+   "livre": "Livre VI — Droits syndicaux, organismes territoriaux et gestion des titulaires",
+   "titre": "Congés pour raison de santé, accidents de service et maladies professionnelles",
+   "texte": "Le fonctionnaire titulaire atteint d'une maladie dûment constatée a droit au congé de maladie ordinaire d'une durée maximale d'un an (plein traitement pendant trois mois sous réserve du jour de carence prévu à l'article 23, puis demi-traitement pendant neuf mois), au congé de longue maladie d'une durée maximale de trois ans (plein traitement un an, demi-traitement deux ans) ou au congé de longue durée pour affection grave d'une durée maximale de cinq ans (plein traitement trois ans, demi-traitement deux ans). En cas d'accident de service, d'accident de trajet ou de maladie professionnelle imputable au service, il bénéficie d'un congé pour invalidité temporaire imputable au service avec maintien intégral du traitement et prise en charge des frais médicaux jusqu'à guérison, consolidation ou mise à la retraite pour invalidité. Il peut reprendre ses fonctions à temps partiel thérapeutique sur avis médical."
+  },
+  {
+   "num": 60,
+   "livre": "Livre VI — Droits syndicaux, organismes territoriaux et gestion des titulaires",
+   "titre": "Inaptitude physique et reclassement des fonctionnaires titulaires",
+   "texte": "Lorsque l'état de santé d'un fonctionnaire titulaire ne lui permet plus d'exercer ses fonctions, l'employeur aménage son poste de travail ou lui propose un reclassement dans un autre emploi compatible avec son état physique, au besoin dans un autre corps, cadre d'emplois ou métier. L'agent reconnu inapte bénéficie d'une période de préparation au reclassement d'une durée maximale d'un an avec maintien de son traitement, incluant formation, bilan de compétences et périodes d'observation. En cas d'impossibilité de reclassement ou de refus de l'agent, celui-ci est admis à la retraite pour invalidité ou, à défaut de droit à pension, licencié pour inaptitude physique dans les conditions de l'article 32."
   }
  ],
  "reglement": [

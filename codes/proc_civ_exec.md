@@ -239,7 +239,7 @@ Le ministère de l'intérieur et le ministère de la justice publient chaque tri
 
 **Article 42. Publicité des ventes forcées**
 
-Les publicités légales de ventes forcées et d'enchères s'effectuent exclusivement sur le portail national numérique gratuit.
+Les publicités légales de ventes forcées et d'enchères s'effectuent exclusivement sur le portail national numérique gratuit, mettant fin aux annonces papier coûteuses dans la presse locale.
 
 
 **Article 43. Transition des procédures d'exécution en cours**

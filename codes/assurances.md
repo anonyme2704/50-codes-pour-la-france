@@ -35,7 +35,7 @@ Avant la conclusion d'un contrat d'assurance non-vie avec un consommateur, le di
 
 **Article 5. Durée et résiliation du contrat**
 
-La durée du contrat et sa reconduction sont fixées par les parties. L'assuré peut résilier le contrat à l'expiration d'un délai d'un an, puis à chaque échéance annuelle, avec un préavis de deux mois. Le particulier peut, après un an, résilier à tout moment, sans frais ni pénalité, les contrats tacitement reconductibles des catégories fixées par décret en Conseil d'État, notamment l'automobile et l'habitation ; la résiliation prend effet un mois après réception de sa notification et le trop-perçu est remboursé dans les trente jours. La résiliation peut être notifiée par voie électronique. Demeurent en vigueur les articles L. 113-12 à L. 113-16 du code des assurances antérieur et leurs textes d'application.
+La durée du contrat et sa reconduction sont fixées par les parties. L'assuré peut résilier le contrat à l'expiration d'un délai d'un an, puis à chaque échéance annuelle, avec un préavis de deux mois. Le particulier peut, après un an, résilier à tout moment, sans frais ni pénalité, les contrats tacitement reconductibles des catégories fixées par décret en Conseil d'État, notamment l'automobile et l'habitation ; la résiliation prend effet un mois après réception de sa notification et le trop-perçu est remboursé dans les trente jours. La résiliation peut être notifiée par voie électronique. Les modalités d'information à l'échéance, de résiliation infra-annuelle et de changement de situation sont précisées à l'article 53.
 
 
 **Article 6. Paiement de la prime et suspension de garantie**
@@ -66,12 +66,12 @@ Dans les assurances de responsabilité rendues obligatoires par le Livre II, le 
 
 3. Le preneur d'un contrat comportant une valeur de rachat peut en demander à tout moment le rachat total ou partiel ; la somme lui est versée dans un délai de deux mois, au-delà duquel elle porte intérêt au taux légal. Les assurances temporaires en cas de décès, les rentes en cours de service et les contrats dont les prestations sont liées à la cessation d'activité professionnelle ne sont pas rachetables, sauf stipulation contraire pour ces derniers. Si le preneur cesse de payer les primes, les garanties sont réduites selon les modalités prévues au contrat.
 
-4. Le capital ou la rente payable au décès de l'assuré à un bénéficiaire déterminé ne fait pas partie de sa succession. L'assurance en cas de décès couvre le décès résultant de l'aide à mourir prévue à l'article 8 du Code de la santé publique minimal. Demeurent en vigueur les articles L. 132-2 à L. 132-5 et L. 132-7 à L. 132-14 du code des assurances antérieur, relatifs au consentement de l'assuré, à l'interdiction d'assurer le décès d'un mineur de douze ans ou d'un majeur en tutelle, au suicide, au bénéficiaire, à la recherche des bénéficiaires et aux droits des héritiers et des créanciers.
+4. Le capital ou la rente payable au décès de l'assuré à un bénéficiaire déterminé ne fait pas partie de sa succession. L'assurance en cas de décès couvre le décès résultant de l'aide à mourir prévue à l'article 8 du Code de la santé publique minimal. Les règles relatives au consentement de l'assuré, à l'interdiction d'assurer le décès d'un mineur de douze ans ou d'un majeur en tutelle, au suicide, au bénéficiaire, à la recherche des bénéficiaires et aux droits des héritiers et des créanciers sont fixées à l'article 58.
 
 
 **Article 11. Liberté de choix de l'assurance emprunteur**
 
-Lorsque le prêteur exige une assurance en garantie d'un crédit immobilier, il accepte, en application de l'article 12, paragraphe 4, de la directive 2014/17/UE, tout contrat d'un autre assureur présentant un niveau de garantie équivalent. Il ne peut, à ce titre, ni modifier le taux d'intérêt du prêt ni percevoir de frais. Aucune information sur la santé ni aucun examen médical ne peut être demandé lorsque la part assurée par personne n'excède pas 200 000 euros et que le prêt est remboursé avant les soixante ans de l'emprunteur. Demeure en vigueur l'article L. 113-2-1 du code des assurances antérieur.
+Lorsque le prêteur exige une assurance en garantie d'un crédit immobilier, il accepte, en application de l'article 12, paragraphe 4, de la directive 2014/17/UE, tout contrat d'un autre assureur présentant un niveau de garantie équivalent. Il ne peut, à ce titre, ni modifier le taux d'intérêt du prêt ni percevoir de frais. Aucune information sur la santé ni aucun examen médical ne peut être demandé lorsque la part assurée par personne n'excède pas 200 000 euros et que le prêt est remboursé avant les soixante ans de l'emprunteur, dans les conditions prévues à l'article 53.
 
 
 **Article 12. Grands risques professionnels et coassurance**
@@ -81,7 +81,7 @@ Les contrats portant sur des grands risques au sens de l'article 13, point 27, d
 
 **Article 13. Prescription**
 
-Toutes actions dérivant d'un contrat d'assurance se prescrivent par deux ans à compter de l'événement qui y donne naissance. Le délai est de cinq ans pour les dommages causés par la sécheresse et reconnus comme catastrophe naturelle. Il est de dix ans en assurance sur la vie lorsque le bénéficiaire n'est pas le souscripteur et en assurance contre les accidents corporels pour les ayants droit de l'assuré décédé, sans excéder trente ans à compter du décès pour le bénéficiaire d'une assurance sur la vie. Le contrat ne peut ni modifier ces délais ni ajouter des causes de suspension ou d'interruption. Outre les causes ordinaires d'interruption, la prescription est interrompue par toute demande d'indemnisation adressée par écrit, y compris par voie électronique, à l'assureur ou à son intermédiaire. Demeure en vigueur l'article L. 114-1 du code des assurances antérieur.
+Toutes actions dérivant d'un contrat d'assurance se prescrivent par deux ans à compter de l'événement qui y donne naissance. Le délai est de cinq ans pour les dommages causés par la sécheresse et reconnus comme catastrophe naturelle. Il est de dix ans en assurance sur la vie lorsque le bénéficiaire n'est pas le souscripteur et en assurance contre les accidents corporels pour les ayants droit de l'assuré décédé, sans excéder trente ans à compter du décès pour le bénéficiaire d'une assurance sur la vie. Le contrat ne peut ni modifier ces délais ni ajouter des causes de suspension ou d'interruption. Outre les causes ordinaires d'interruption, la prescription est interrompue par toute demande d'indemnisation adressée par écrit, y compris par voie électronique, à l'assureur ou à son intermédiaire. Le point de départ du délai est précisé à l'article 53.
 
 
 **Article 14. Assurances collectives et de groupe**
@@ -114,27 +114,27 @@ Nul n'est tenu de souscrire un contrat d'assurance hors les cas prévus par la l
 
 3. Le paragraphe 2 s'applique à toute victime d'un accident de la circulation survenu en France. À défaut d'offre dans le délai, ou en cas d'offre manifestement insuffisante, le montant de l'indemnité allouée produit de plein droit intérêt au double du taux de l'intérêt légal. Ces intérêts courent de l'expiration du délai jusqu'au jour de l'offre ou du jugement devenu définitif.
 
-4. En cas d'atteinte à la personne, une offre est faite dans les huit mois de l'accident, à titre provisionnel si l'état de la victime n'est pas consolidé. Demeurent en vigueur les articles L. 211-9 à L. 211-25 du code des assurances antérieur, relatifs à cette offre, à l'information de la victime, à la transaction et à sa dénonciation.
+4. En cas d'atteinte à la personne, une offre est faite dans les huit mois de l'accident, à titre provisionnel si l'état de la victime n'est pas consolidé, dans les conditions de procédure, d'information et de transaction prévues à l'article 54.
 
 
 **Article 18. Fonds de garantie automobile**
 
-Un organisme indépendant garantit l'indemnisation des victimes d'accidents de la circulation causés par un véhicule non identifié ou non assuré (article 10 de la directive 2009/103/CE) ainsi que l'indemnisation des personnes lésées en cas d'insolvabilité de l'assureur automobile (articles 10 bis et 25 bis issus de la directive (UE) 2021/2118). Le fonds de garantie des assurances obligatoires de dommages (FGAO) intervient à titre subsidiaire pour les dommages corporels et, dans les conditions de l'article 10 de la directive 2009/103/CE, pour les dommages matériels résultant d'accidents de la circulation survenus en France. Toute victime ou ses ayants droit peuvent saisir directement le fonds par voie électronique ou postale, celui-ci étant subrogé dans les droits de la victime contre le responsable de l'accident. La demande est adressée au fonds, à peine de forclusion sauf impossibilité d'agir prouvée, dans les trois ans de l'accident si le responsable est inconnu et dans l'année de la transaction ou de la décision définitive s'il est connu ; la victime conclut un accord ou agit en justice dans les cinq ans de l'accident. Ces délais courent du jour où l'intéressé a eu connaissance du dommage ou de son aggravation.
+Un organisme indépendant garantit l'indemnisation des victimes d'accidents de la circulation causés par un véhicule non identifié ou non assuré (article 10 de la directive 2009/103/CE) ainsi que l'indemnisation des personnes lésées en cas d'insolvabilité de l'assureur automobile (articles 10 bis et 25 bis issus de la directive (UE) 2021/2118). Le fonds de garantie des assurances obligatoires de dommages (FGAO) intervient à titre subsidiaire pour les dommages corporels et, dans les conditions de l'article 10 de la directive 2009/103/CE, pour les dommages matériels résultant d'accidents de la circulation survenus en France. Toute victime ou ses ayants droit peuvent saisir directement le fonds par voie électronique ou postale, celui-ci étant subrogé dans les droits de la victime contre le responsable de l'accident.
 
 
 **Article 19. Bureau central de tarification**
 
-Toute personne tenue de s'assurer pour l'usage d'un véhicule ou en qualité de locataire, qui se voit opposer un refus, peut saisir un bureau central de tarification. Il fixe la prime moyennant laquelle l'assureur sollicité est tenu de la garantir. Le professionnel de santé peut le saisir après deux refus d'assurance de responsabilité médicale. Demeurent en vigueur les articles L. 212-1, L. 215-1, L. 215-2, L. 243-4 et L. 252-1 du code des assurances antérieur.
+Toute personne tenue de s'assurer pour l'usage d'un véhicule ou en qualité de locataire, qui se voit opposer un refus, peut saisir un bureau central de tarification. Il fixe la prime moyennant laquelle l'assureur sollicité est tenu de la garantir. Le professionnel de santé peut le saisir après deux refus d'assurance de responsabilité médicale. Les modalités de saisine et de décision du bureau sont fixées à l'article 57.
 
 
 **Article 20. Garantie obligatoire des catastrophes naturelles**
 
-Tout contrat couvrant l'incendie ou d'autres dommages à des biens situés en France, ou les dommages à un véhicule terrestre à moteur, comprend la garantie contre les effets des catastrophes naturelles, dans les conditions et exclusions prévues par la loi. Elle est financée par une surprime dont le taux unique par catégorie de contrat est fixé par arrêté : 20 % de la prime pour les contrats de dommages aux biens et 9 % des primes vol et incendie pour les véhicules. La Caisse centrale de réassurance peut réassurer ces risques avec la garantie de l'État. Demeurent en vigueur les articles L. 125-1 à L. 125-6, L. 431-9 et A. 125-1 à A. 125-6 du code des assurances antérieur et leurs textes d'application. Les contrats couvrant l'incendie de biens ou les dommages aux véhicules couvrent aussi les dommages causés par un attentat ou un acte de terrorisme ; ceux des particuliers couvrent les catastrophes technologiques. Demeurent en vigueur les articles L. 126-2 et L. 128-1 à L. 128-4 du même code.
+Tout contrat couvrant l'incendie ou d'autres dommages à des biens situés en France, ou les dommages à un véhicule terrestre à moteur, comprend la garantie contre les effets des catastrophes naturelles, dans les conditions et exclusions prévues par la loi. Elle est financée par une surprime dont le taux unique par catégorie de contrat est fixé par arrêté : 20 % de la prime pour les contrats de dommages aux biens et 9 % des primes vol et incendie pour les véhicules. La Caisse centrale de réassurance peut réassurer ces risques avec la garantie de l'État. Les contrats couvrant l'incendie de biens ou les dommages aux véhicules couvrent aussi les dommages causés par un attentat ou un acte de terrorisme ; ceux des particuliers couvrent les catastrophes technologiques. Ces régimes sont précisés à l'article 55.
 
 
 **Article 21. Assurance décennale et assurance de dommages-ouvrage**
 
-Tout constructeur professionnel soumis à la responsabilité décennale prévue à l'article 37 du Code de la construction et de l'urbanisme minimal justifie, à l'ouverture du chantier, d'une assurance couvrant cette responsabilité. Toute personne, y compris un particulier, qui fait réaliser des travaux de construction en qualité de propriétaire, de vendeur ou de mandataire du propriétaire souscrit avant l'ouverture du chantier une assurance de dommages-ouvrage, qui paie les réparations de nature décennale sans recherche préalable des responsabilités. Sont dispensées les personnes que la loi en exempte. Demeurent en vigueur les articles L. 241-1 à L. 243-8 du code des assurances antérieur et leurs textes d'application.
+Tout constructeur professionnel soumis à la responsabilité décennale prévue à l'article 37 du Code de la construction et de l'urbanisme minimal justifie, à l'ouverture du chantier, d'une assurance couvrant cette responsabilité. Toute personne, y compris un particulier, qui fait réaliser des travaux de construction en qualité de propriétaire, de vendeur ou de mandataire du propriétaire souscrit avant l'ouverture du chantier une assurance de dommages-ouvrage, qui paie les réparations de nature décennale sans recherche préalable des responsabilités. Sont dispensées les personnes que la loi en exempte. Les exceptions, délais de règlement et sanctions de l'assurance construction sont fixés à l'article 56.
 
 
 **Article 22. Financement du fonds de garantie automobile**
@@ -157,7 +157,7 @@ Conformément aux articles 200 et 201 de la directive 2009/138/CE, tout contrat 
 
 **Article 25. Agrément des entreprises d'assurance**
 
-L'accès aux activités d'assurance et de réassurance est subordonné à un agrément administratif unique délivré par l'autorité de contrôle dans les conditions des articles 14 à 25 de la directive 2009/138/CE. Toute entreprise agréée dans un autre État membre de l'Espace économique européen exerce librement son activité en France en libre établissement ou en libre prestation de services sans agrément national supplémentaire. Pratiquer des opérations d'assurance sans agrément est puni de trois ans d'emprisonnement et de 75 000 euros d'amende. Les sociétés d'assurance mutuelles restent régies, pour leur constitution et leur administration, par les articles L. 322-26-1 à L. 322-26-9 du code des assurances antérieur, maintenus en vigueur.
+L'accès aux activités d'assurance et de réassurance est subordonné à un agrément administratif unique délivré par l'autorité de contrôle dans les conditions des articles 14 à 25 de la directive 2009/138/CE. Toute entreprise agréée dans un autre État membre de l'Espace économique européen exerce librement son activité en France en libre établissement ou en libre prestation de services sans agrément national supplémentaire. Pratiquer des opérations d'assurance sans agrément est puni de trois ans d'emprisonnement et de 75 000 euros d'amende. Les sociétés d'assurance mutuelles sont régies, pour leur constitution et leur administration, par l'article 60.
 
 
 **Article 26. Règles prudentielles européennes**
@@ -251,7 +251,7 @@ Lorsqu'un produit d'assurance est proposé conjointement avec un bien ou un serv
 
 **Article 42. Gouvernance des produits et produits d'investissement**
 
-La gouvernance des produits d'assurance et la distribution des produits d'investissement fondés sur l'assurance sont exclusivement régies par les articles 25 à 30 de la directive (UE) 2016/97 et ses règlements délégués européens, sans disposition réglementaire nationale supplémentaire.
+La gouvernance des produits d'assurance et la distribution des produits d'investissement fondés sur l'assurance sont exclusivement régies par les articles 25 à 30 de la directive (UE) 2016/97 et ses règlements délégués européens, sans surcouche réglementaire nationale.
 
 
 **Article 43. Médiation des litiges d'assurance**
@@ -300,7 +300,7 @@ Aucune disposition transposant un acte de l'Union européenne non reprise au pr�
 
 **Article 50. Abrogation de l'ancien code des assurances et entrée en vigueur**
 
-1. À l'entrée en vigueur du présent code, l'ancien code des assurances est abrogé, sous réserve des articles 45, 49 et 51 et des dispositions que les articles 2, 5, 10, 11, 13, 17, 19, 20, 21 et 25 maintiennent en vigueur.
+1. À l'entrée en vigueur du présent code, l'ancien code des assurances est abrogé, sous réserve des articles 45, 49 et 51 et des seuls textes réglementaires d'application nécessaires à la mise en œuvre des articles 2, 20 et 53 à 61 jusqu'à l'entrée en vigueur des décrets pris en application du présent code.
 
 2. Le présent code entre en vigueur douze mois après sa promulgation.
 
@@ -309,7 +309,7 @@ Aucune disposition transposant un acte de l'Union européenne non reprise au pr�
 
 1. Les références faites par d'autres codes ou lois à des dispositions de l'ancien code des assurances s'entendent des dispositions correspondantes du présent code. À défaut de disposition correspondante, la disposition visée demeure en vigueur pour les besoins de ce renvoi jusqu'à sa codification dédiée. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de l'économie publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
 
-2. Le bureau central de tarification exerce la mission prévue à l'article 19. Le registre unique des intermédiaires (ORIAS) tient le registre prévu à l'article 36. Ces deux organismes ainsi que le fonds de garantie des assurances obligatoires de dommages, chargé de la mission prévue à l'article 18, sont maintenus dans leur statut actuel. Il en va de même du fonds de garantie des assurances de personnes et du fonds de garantie des victimes des actes de terrorisme et d'autres infractions, qui demeurent régis, y compris pour leurs ressources, par les dispositions antérieures.
+2. Le bureau central de tarification exerce la mission prévue à l'article 19. Le registre unique des intermédiaires (ORIAS) tient le registre prévu à l'article 36. Ces deux organismes ainsi que le fonds de garantie des assurances obligatoires de dommages, chargé de la mission prévue à l'article 18, sont maintenus dans leur statut actuel. Il en va de même du fonds de garantie des assurances de personnes et du fonds de garantie des victimes des actes de terrorisme et d'autres infractions, régis par l'article 61.
 
 3. Les sommes dues au titre des contrats d'assurance sur la vie non réclamées sont, à l'issue d'un délai de dix ans à compter de la connaissance du décès, déposées à la Caisse des dépôts et consignations. Elles y sont tenues à la disposition des bénéficiaires pendant vingt ans.
 
@@ -317,6 +317,86 @@ Aucune disposition transposant un acte de l'Union européenne non reprise au pr�
 **Article 52. Contrats conclus à distance**
 
 Le consommateur qui conclut un contrat d'assurance à distance dispose d'un délai de renonciation de quatorze jours calendaires révolus, sans motif ni pénalité. Ce délai est de trente jours pour l'assurance sur la vie (article 10). Les informations précontractuelles lui sont fournies sur support durable, conformément à la directive 2002/65/CE, puis aux dispositions de la directive (UE) 2023/2673 à compter de leur date d'application.
+
+
+### Livre V — Clauses de fermeture, sanctions et abrogation
+
+
+**Article 53. Aggravation du risque, résiliation infra-annuelle et prescription**
+
+1. En cours de contrat, l'assuré déclare dans les quinze jours les circonstances nouvelles qui aggravent les risques ou en créent de nouveaux. L'assureur peut alors soit résilier le contrat avec un préavis de dix jours, soit proposer un nouveau tarif ; si l'assuré ne l'accepte pas dans les trente jours, l'assureur peut résilier le contrat. En cas de diminution du risque, l'assuré a droit à une diminution de prime et peut résilier si l'assureur refuse.
+
+2. Pour les contrats à tacite reconduction couvrant des personnes physiques hors activité professionnelle, l'assureur rappelle la date limite de résiliation au plus tard quinze jours avant celle-ci ; à défaut, l'assuré peut résilier à tout moment sans pénalité. Lorsque le contrat peut être conclu par voie électronique, la résiliation est ouverte selon une fonctionnalité simple et directe. L'assuré peut également résilier dans les trois mois en cas de changement de domicile, de situation matrimoniale, de profession ou de cessation définitive d'activité modifiant le risque.
+
+3. Aucune information relative à l'état de santé ni aucun examen médical ne peut être sollicité pour l'assurance emprunteur immobilier lorsque la part assurée par personne n'excède pas 200 000 euros et que le terme du prêt est antérieur au soixantième anniversaire de l'assuré.
+
+4. Le délai de prescription prévu à l'article 13 ne court, en cas de réticence ou de déclaration inexacte, que du jour où l'assureur en a eu connaissance, en cas de sinistre, que du jour où les intéressés en ont eu connaissance, et, en cas d'action d'un tiers, que du jour où ce tiers a exercé une action en justice contre l'assuré ou a été indemnisé par lui.
+
+
+**Article 54. Procédure d'offre aux victimes d'accidents et organismes d'information automobile**
+
+1. En cas d'accident de la circulation ayant entraîné une atteinte à la personne, l'assureur informe la victime, dès sa première correspondance, de son droit d'obtenir copie du procès-verbal d'enquête et de se faire assister d'un avocat et d'un médecin de son choix. Il présente une offre provisionnelle dans les huit mois de l'accident si l'état de la victime n'est pas consolidé, puis une offre définitive couvrant tous les postes de préjudice dans les cinq mois suivant la date à laquelle il est informé de la consolidation. La victime peut dénoncer la transaction dans les quinze jours de sa conclusion ; le paiement intervient dans les quarante-cinq jours.
+
+2. L'organisme d'information et l'organisme d'indemnisation désignés en application de la directive 2009/103/CE permettent aux victimes d'identifier l'assureur du véhicule impliqué et d'obtenir l'indemnisation des accidents survenus dans un autre État membre. Le fichier des véhicules assurés recense les contrats de responsabilité civile automobile des véhicules immatriculés en France et est accessible aux forces de l'ordre et aux organismes habilités.
+
+
+**Article 55. Catastrophes naturelles, attentats, catastrophes technologiques et réassurance publique**
+
+1. L'état de catastrophe naturelle est constaté par arrêté interministériel précisant les communes et périodes concernées. L'assuré dispose de trente jours à compter de la publication de l'arrêté pour déclarer son sinistre ; l'assureur verse une provision dans les deux mois et l'indemnité définitive dans le mois suivant l'accord ou la décision de justice. La garantie couvre les dommages matériels directs non assurables ainsi que les frais de relogement d'urgence pour la résidence principale, sous déduction des franchises fixées par arrêté.
+
+2. Les contrats couvrant l'incendie de biens situés en France ou les dommages aux véhicules terrestres à moteur garantissent les dommages matériels directs causés par un attentat ou un acte de terrorisme sur le territoire national, nonobstant toute clause contraire. En cas de catastrophe technologique constatée par arrêté, les contrats de dommages des particuliers assurent la réparation intégrale des dommages immobiliers et mobiliers sans franchise ni plafond, l'assureur étant subrogé contre les responsables.
+
+3. La Caisse centrale de réassurance est habilitée à pratiquer, avec la garantie de l'État, les opérations de réassurance des risques de catastrophes naturelles, d'attentats et de risques exceptionnels, ainsi que la compensation des risques d'assurance construction.
+
+
+**Article 56. Régime de l'assurance construction et sanctions**
+
+1. L'obligation d'assurance décennale et de dommages-ouvrage prévue à l'article 21 ne s'applique pas aux ouvrages d'infrastructure maritime, lacustre, fluviale, routière, portuaire, aéroportuaire, ferroviaire, de traitement de résidus urbains ou de réseaux, sauf lorsqu'ils sont l'accessoire d'un ouvrage soumis à l'obligation. Les contrats comportent de plein droit les clauses types légales garantissant la réparation des désordres de nature décennale ; aucun plafond de garantie n'est opposable pour les ouvrages d'habitation.
+
+2. En assurance de dommages-ouvrage, l'assureur notifie sa décision sur le principe de la garantie dans les soixante jours de la réception de la déclaration de sinistre et présente une offre d'indemnisation dans les quatre-vingt-dix jours. À défaut, l'assuré peut engager les dépenses nécessaires après notification à l'assureur et l'indemnité est majorée de plein droit d'un intérêt égal au double du taux de l'intérêt légal.
+
+3. Le non-respect de l'obligation d'assurance par un constructeur professionnel ou un maître d'ouvrage professionnel est puni de six mois d'emprisonnement et de 75 000 euros d'amende ; cette sanction pénale ne s'applique pas à la personne physique construisant un logement pour elle-même ou sa famille.
+
+
+**Article 57. Bureau central de tarification et assurance de responsabilité médicale**
+
+1. Lorsque le souscripteur soumis à l'obligation d'assurance responsabilité civile automobile, risques locatifs, construction ou catastrophes naturelles essuie un refus de garantie — auquel est assimilé le silence gardé pendant quinze jours, ou quarante-cinq jours en construction — ou après deux refus en responsabilité médicale, le Bureau central de tarification fixe la prime et, le cas échéant, la franchise moyennant lesquelles l'entreprise d'assurance sollicitée est tenue de garantir le risque. Tout assureur qui maintient son refus après décision du Bureau encourt le retrait de son agrément par l'ACPR.
+
+2. Les professionnels de santé exerçant à titre libéral, les établissements de santé et les producteurs de produits de santé demeurent tenus de souscrire l'assurance de responsabilité civile professionnelle prévue par le code de la santé publique, dans les conditions et plafonds fixés par ce code.
+
+
+**Article 58. Assurance sur la vie : protections de l'assuré, bénéficiaire et héritiers**
+
+1. L'assurance en cas de décès contractée sur la tête d'un tiers est nulle sans son consentement écrit mentionnant la somme assurée. Il est interdit de contracter une assurance en cas de décès sur la tête d'un mineur de moins de douze ans ou d'un majeur en tutelle.
+
+2. L'assurance en cas de décès est de nul effet si l'assuré se donne volontairement la mort au cours de la première année du contrat, sauf pour les contrats garantissant un prêt immobilier dans la limite du plafond réglementaire ; le décès résultant de l'aide à mourir prévue par la loi reste couvert.
+
+3. Le souscripteur désigne librement le ou les bénéficiaires et peut modifier cette désignation jusqu'à son acceptation avec son accord. Le capital ou la rente payables à un bénéficiaire déterminé ne sont soumis ni au rapport à succession ni à la réduction pour atteinte à la réserve héréditaire, sauf primes manifestement exagérées eu égard aux facultés du souscripteur ; ils ne peuvent être réclamés par les créanciers du contractant. L'assureur s'informe chaque année du décès éventuel des assurés auprès du répertoire national d'identification des personnes physiques et recherche activement les bénéficiaires.
+
+
+**Article 59. Contrôle prudentiel Solvabilité II, groupes, pays tiers et retraite professionnelle**
+
+1. L'ACPR contrôle les entreprises d'assurance directe, les entreprises de réassurance, les groupes d'assurance et les fonds de retraite professionnelle supplémentaire établis en France. L'agrément est délivré par branche dans les conditions de la directive 2009/138/CE ; les entreprises agréées dans l'Espace économique européen exercent en libre établissement ou en libre prestation de services après notification entre autorités de contrôle.
+
+2. L'ouverture d'une succursale en France par une entreprise d'un pays tiers est subordonnée à un agrément spécial, à la désignation d'un mandataire général et à la détention d'actifs couvrant les engagements conformément aux articles 162 à 171 de la directive 2009/138/CE. Les décisions d'assainissement et de liquidation prises dans l'État membre d'origine produisent de plein droit leurs effets en France.
+
+3. Les groupes d'assurance sont soumis à un contrôle prudentiel de groupe portant sur la solvabilité de groupe, la concentration des risques, les transactions intragroupe et la gouvernance, exercé en coopération au sein des collèges de contrôleurs conformément aux articles 212 à 266 de la directive 2009/138/CE.
+
+4. Les fonds de retraite professionnelle supplémentaire et les institutions de retraite professionnelle transfrontalières relèvent d'un régime prudentiel spécifique conforme à la directive (UE) 2016/2341, sous le contrôle de l'ACPR.
+
+
+**Article 60. Sociétés d'assurance mutuelles et passeport européen des intermédiaires**
+
+1. Les sociétés d'assurance mutuelles ont un objet non commercial. Elles assurent les risques apportés par leurs sociétaires moyennant des cotisations fixes ou variables, sans rémunération du capital, et sont administrées par un conseil d'administration ou un directoire et un conseil de surveillance élus par l'assemblée générale des sociétaires. Leur fonds d'établissement minimal et leurs règles statutaires d'administration sont précisés par décret en Conseil d'État.
+
+2. Tout intermédiaire d'assurance ou de réassurance immatriculé au registre unique (article 36) qui souhaite exercer en libre prestation de services ou en libre établissement dans un autre État membre de l'Espace économique européen le notifie à l'ORIAS, qui transmet l'information dans le délai d'un mois à l'autorité de l'État membre d'accueil conformément aux articles 4 et 6 de la directive (UE) 2016/97. L'ACPR coopère avec les autorités d'origine des intermédiaires européens exerçant en France.
+
+
+**Article 61. Fonds de garantie des assurances obligatoires et des victimes d'actes de terrorisme**
+
+1. Le Fonds de garantie des assurances obligatoires de dommages, personne morale de droit privé placée sous le contrôle de l'État, indemnise les victimes d'accidents de la circulation (article 18), les victimes d'accidents de chasse dont l'auteur est inconnu ou non assuré, ainsi que les maîtres d'ouvrage lésés par la défaillance d'un assureur dommages-ouvrage. Il est administré par un conseil d'administration paritaire et financé par la contribution prévue à l'article 22 ainsi que par ses recours subrogatoires contre les responsables.
+
+2. Le Fonds de garantie des victimes des actes de terrorisme et d'autres infractions, doté de la personnalité civile, assure la réparation intégrale des dommages corporels subis par les victimes d'actes de terrorisme commis sur le territoire national ou de nationalité française à l'étranger, ainsi que le paiement des indemnités allouées aux victimes d'infractions par les commissions compétentes. Il est financé par la contribution prélevée sur les contrats d'assurance de biens dans les conditions fixées par la loi et subrogé dans les droits des victimes contre les responsables.
 
 
 ## Partie réglementaire

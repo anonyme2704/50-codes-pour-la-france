@@ -109,7 +109,7 @@
    "num": 18,
    "livre": "Livre II — Accès aux documents et aux données publiques",
    "titre": "Saisine préalable obligatoire de la Commission d'accès aux documents administratifs",
-   "texte": "Le demandeur à qui est opposé un refus de communication ou de réutilisation, même par le silence, saisit la Commission d'accès aux documents administratifs (CADA) dans les deux mois, avant tout recours devant le juge. La commission notifie son avis dans un délai d'un mois. Le silence gardé par l'administration pendant deux mois à compter de l'enregistrement de la saisine confirme le refus. Le demandeur peut alors saisir le juge administratif dans les deux mois. Demeurent en vigueur les articles L. 340-1 à L. 342-4 du code des relations entre le public et l'administration antérieur."
+   "texte": "Le demandeur à qui est opposé un refus de communication ou de réutilisation, même par le silence, saisit la Commission d'accès aux documents administratifs (CADA) dans les deux mois, avant tout recours devant le juge. La commission notifie son avis dans un délai d'un mois. Le silence gardé par l'administration pendant deux mois à compter de l'enregistrement de la saisine confirme le refus. Le demandeur peut alors saisir le juge administratif dans les deux mois."
   },
   {
    "num": 19,
@@ -265,13 +265,61 @@
    "num": 44,
    "livre": "Livre IV — Champ d'application et dispositions finales",
    "titre": "Abrogation et codification",
-   "texte": "Les dispositions législatives du code des relations entre le public et l'administration contraires au présent code sont abrogées. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à procéder par ordonnance, dans un délai de douze mois, à la codification à droit constant des dispositions non contraires, assortie d'un tableau de concordance ; un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de sa publication. Jusqu'à cette codification, elles demeurent en vigueur."
+   "texte": "Les dispositions législatives du code des relations entre le public et l'administration antérieurement en vigueur sont abrogées et remplacées par les cinquante-trois articles du présent code. Le Gouvernement est autorisé, dans les conditions de l'article 38 de la Constitution, à procéder par ordonnance, dans un délai de douze mois, à la mise à jour des renvois dans les autres codes et lois selon le tableau de concordance annexé à la présente loi ; un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de sa publication."
   },
   {
    "num": 45,
    "livre": "Livre IV — Champ d'application et dispositions finales",
    "titre": "Entrée en vigueur",
    "texte": "Le présent code entre en vigueur douze mois après sa promulgation."
+  },
+  {
+   "num": 46,
+   "livre": "Livre V — Dispositions complémentaires de droit commun et outre-mer",
+   "titre": "Échanges avec l'administration : identification, saisine électronique, pièces et fraude",
+   "texte": "I. — Toute personne a droit de connaître le prénom, le nom, la qualité et l'adresse administrative de l'agent chargé d'instruire sa demande, sauf motif de sécurité publique ou de sécurité des personnes. L'usager peut se faire représenter ou assister par un mandataire de son choix.\nII. — Sans préjudice des articles 2, 3, 6 et 11, toute demande ou déclaration peut être adressée par voie électronique ; le respect des délais impartis à l'usager s'apprécie à la date d'envoi, attestée par l'horodatage électronique ou le cachet postal.\nIII. — Les administrations s'échangent directement les données et pièces nécessaires à l'instruction des demandes et vérifient, par tout moyen proportionné, l'exactitude des déclarations afin de prévenir et sanctionner la fraude documentaire."
+  },
+  {
+   "num": 47,
+   "livre": "Livre V — Dispositions complémentaires de droit commun et outre-mer",
+   "titre": "Garanties du contradictoire, droit à régularisation, consultations et enquêtes publiques",
+   "texte": "I. — Dans le cadre de la procédure contradictoire prévue à l'article 10, la personne concernée peut présenter des observations écrites et, sur sa demande, des observations orales ; elle peut se faire assister par un conseil ou représenter par un mandataire de son choix.\nII. — En complément de l'article 4, toute personne peut demander à l'administration de contrôler la conformité de sa situation au regard d'une règle déterminée ; les conclusions expresses de ce contrôle sont opposables à l'administration tant que la situation et le droit demeurent inchangés.\nIII. — Lorsque la loi ou le règlement prévoit la consultation d'une commission administrative, celle-ci délibère collégialement dans le respect du quorum et de l'impartialité ; son avis est réputé rendu à défaut de réponse dans le délai fixé.\nIV. — En complément de l'article 30, les décisions ayant une incidence notable sur l'environnement ou l'aménagement donnent lieu, dans les cas prévus par la loi, à une participation du public par voie électronique, à une consultation locale ou à une enquête publique conduite par un commissaire enquêteur indépendant."
+  },
+  {
+   "num": 48,
+   "livre": "Livre V — Dispositions complémentaires de droit commun et outre-mer",
+   "titre": "Forme, publication, entrée en vigueur et garanties des décisions implicites",
+   "texte": "I. — En complément de l'article 10, doivent également être motivées les décisions individuelles qui dérogent aux règles générales fixées par la loi ou le règlement. Les actes pris par traitement automatisé sont dispensés de signature manuscrite dès lors qu'ils mentionnent le service émetteur et permettent l'identification de l'autorité compétente.\nII. — Les lois et actes réglementaires de l'État sont publiés au Journal officiel ; sauf date différée, les actes réglementaires entrent en vigueur le lendemain de leur publication et les décisions individuelles à compter de leur notification.\nIII. — En complément des articles 2 et 7, une décision implicite de rejet n'est pas illégale du seul fait qu'elle n'est pas motivée ; toutefois, sur demande présentée dans le délai du recours contentieux, les motifs sont communiqués dans le mois, ce qui proroge le délai de recours. À la demande de l'intéressé, l'administration délivre une attestation de décision implicite d'acceptation."
+  },
+  {
+   "num": 49,
+   "livre": "Livre V — Dispositions complémentaires de droit commun et outre-mer",
+   "titre": "Sortie de vigueur, abrogation, retrait et mesures transitoires",
+   "texte": "I. — L'abrogation d'un acte administratif en fait disparaître les effets pour l'avenir ; son retrait le fait disparaître dès son origine.\nII. — Sans préjudice des articles 13 et 35, un acte réglementaire ou un acte non réglementaire non créateur de droits peut être abrogé ou modifié à tout moment pour tout motif ; il ne peut être retiré que s'il est illégal et dans le délai de quatre mois suivant son édiction, sauf fraude ou demande du bénéficiaire.\nIII. — Lorsque l'édiction d'une réglementation nouvelle porte une atteinte excessive à des situations juridiques ou contractuelles régulièrement constituées, l'autorité administrative édicte les mesures transitoires nécessaires."
+  },
+  {
+   "num": 50,
+   "livre": "Livre V — Dispositions complémentaires de droit commun et outre-mer",
+   "titre": "Régime d'accès aux documents administratifs et réutilisation des informations publiques",
+   "texte": "I. — Sans préjudice des articles 15, 16, 22 et 23, constituent des documents administratifs tous les documents produits ou reçus, dans le cadre de leur mission de service public, par les administrations mentionnées à l'article 37, quels que soient leur forme et leur support. Le droit à communication ne s'applique qu'aux documents achevés ; il ne concerne pas les documents préparatoires à une décision tant qu'elle est en cours d'élaboration, et l'administration n'est pas tenue de donner suite aux demandes abusives. L'administration qui ne détient pas le document transmet la demande à l'autorité compétente et en avise le demandeur.\nII. — Lorsqu'un document comporte des mentions couvertes par un secret protégé par la loi, celles-ci sont occultées ou disjointes avant communication. Toute personne a accès aux documents la concernant, sous réserve du secret médical exercé par l'intermédiaire d'un médecin si elle le souhaite. Les archives publiques demeurent régies par le code du patrimoine.\nIII. — La réutilisation des informations publiques s'effectue librement, le cas échéant selon une licence type gratuite ; aucun droit d'exclusivité ne peut être accordé, sauf motif d'intérêt général réexaminé périodiquement. Toute réutilisation illicite peut être sanctionnée par une amende prononcée par la Commission d'accès aux documents administratifs."
+  },
+  {
+   "num": 51,
+   "livre": "Livre V — Dispositions complémentaires de droit commun et outre-mer",
+   "titre": "Personne responsable de l'accès aux documents, CADA et Commission supérieure de codification",
+   "texte": "I. — Les administrations désignent, dans les conditions fixées par décret, une personne responsable de l'accès aux documents administratifs et des questions relatives à la réutilisation des informations publiques, chargée de réceptionner les demandes et d'assurer la liaison avec la Commission d'accès aux documents administratifs.\nII. — La Commission d'accès aux documents administratifs est une autorité administrative indépendante présidée par un conseiller d'État et composée de magistrats de l'ordre administratif, judiciaire et financier, de parlementaires, d'élus locaux et de personnalités qualifiées. Elle rend un avis dans le cadre de la saisine préalable prévue à l'article 18, conseille les administrations, prononce les sanctions prévues à l'article 50 et publie un rapport annuel.\nIII. — La Commission supérieure de codification veille à la simplification, à la clarification et à la cohérence des codes législatifs et réglementaires."
+  },
+  {
+   "num": 52,
+   "livre": "Livre V — Dispositions complémentaires de droit commun et outre-mer",
+   "titre": "Recours administratifs, médiation, transaction, Défenseur des droits et arbitrage",
+   "texte": "I. — En complément de l'article 32, toute décision administrative peut faire l'objet, dans le délai du recours contentieux, d'un recours gracieux devant son auteur ou d'un recours hiérarchique devant son supérieur, qui proroge une seule fois ce délai. Lorsqu'un recours administratif préalable obligatoire est institué par la loi, la décision prise sur ce recours se substitue à la décision initiale.\nII. — En complément de l'article 33, le recours à la médiation interrompt les délais de prescription et de recours contentieux ; la transaction met fin à une contestation née ou prévient une contestation à naître dans les conditions du code civil.\nIII. — Le Défenseur des droits peut être saisi dans les conditions prévues par la loi organique qui le régit. Les personnes publiques ne peuvent recourir à l'arbitrage que dans les cas expressément prévus par la loi ou les engagements internationaux."
+  },
+  {
+   "num": 53,
+   "livre": "Livre V — Dispositions complémentaires de droit commun et outre-mer",
+   "titre": "Application outre-mer",
+   "texte": "I. — Le présent code s'applique de plein droit en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Mayotte, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon, sous réserve des compétences propres de chaque collectivité.\nII. — Il s'applique en Nouvelle-Calédonie, en Polynésie française, dans les îles Wallis et Futuna et dans les Terres australes et antarctiques françaises aux administrations de l'État et à leurs établissements publics, ainsi qu'aux autres organismes chargés d'une mission de service public administratif relevant de la compétence de l'État, avec les adaptations fixées par décret en Conseil d'État."
   }
  ],
  "reglement": [

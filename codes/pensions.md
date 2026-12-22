@@ -11,7 +11,7 @@
 
 **Article 1. Égalité devant la retraite et droits acquis**
 
-Conformément au principe constitutionnel d'égalité devant les charges publiques et à la sécurité juridique, tous les nouveaux agents publics civils et marins convergent vers le régime universel de retraite du Code de la sécurité sociale minimal, tandis que tous les droits déjà liquidés ou acquis avant l'entrée en vigueur du présent code sont intégralement garantis.
+Conformément au principe constitutionnel d'égalité devant les charges publiques et à la sécurité juridique, tous les nouveaux agents publics civils et marins convergent vers le régime universel de retraite du Code de la sécurité sociale minimal, tandis que tous les droits déjà liquidés ou acquis avant l'entrée en vigueur du présent code sont intégralement sanctuarisés.
 
 
 **Article 2. Calcul des pensions civiles et droits acquis**
@@ -21,7 +21,7 @@ Pour les agents publics civils, les droits à retraite acquis au titre des servi
 
 **Article 3. Épargne retraite par capitalisation des agents publics**
 
-Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public. L'employeur public y verse chaque mois une contribution égale à 5 % des primes et indemnités perçues par l'agent, dans la limite de 20 % de son traitement indiciaire brut ; l'agent peut y effectuer des versements volontaires. Les droits inscrits au compte sont acquis dès le premier versement et sont transférables sans frais, à la demande du titulaire, dans un délai de deux mois. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire. Pour les agents civils et les marins relevant du régime universel, cette contribution est remplacée, à compter de la date de convergence prévue à l'article 45, par la cotisation prévue à l'article 27 du Code de la sécurité sociale minimal.
+Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP). L'employeur public y verse chaque mois une contribution égale à 5 % des primes et indemnités perçues par l'agent, dans la limite de 20 % de son traitement indiciaire brut ; l'agent peut y effectuer des versements volontaires. Les droits inscrits au compte sont acquis dès le premier versement et sont transférables sans frais, à la demande du titulaire, dans un délai de deux mois. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire. Pour les agents civils et les marins relevant du régime universel, cette contribution est remplacée, à compter de la date de convergence prévue à l'article 45, par la cotisation prévue à l'article 27 du Code de la sécurité sociale minimal.
 
 
 **Article 4. Cotisations de l'État employeur**
@@ -115,7 +115,7 @@ Les titulaires d'une pension militaire d'invalidité bénéficient gratuitement 
 
 **Article 20. Conjoints survivants et pupilles de la Nation**
 
-Les conjoints survivants et enfants adoptés comme pupilles de la Nation bénéficient immédiatement d'une pension de réversion majorée, d'une bourse d'études intégrale et d'un accompagnement dédié. Demeurent en vigueur, avec leurs textes d'application, les dispositions du code des pensions militaires d'invalidité et des victimes de la guerre antérieur relatives aux victimes civiles de guerre (L. 113-1 à L. 113-14), aux pensions des conjoints et partenaires survivants, des orphelins et des ascendants (L. 141-1 à L. 152-1), à l'adoption des pupilles de la Nation (L. 411-1 à L. 411-11) et aux mentions « Mort pour la France » et autres mentions sur les actes de décès (L. 511-1 à L. 515-1).
+Les conjoints survivants et enfants adoptés comme pupilles de la Nation bénéficient immédiatement d'une pension de réversion majorée, d'une bourse d'études intégrale et d'un accompagnement dédié. Les droits des victimes civiles de guerre, des conjoints et partenaires survivants, des orphelins et des ascendants, l'adoption des pupilles de la Nation et les mentions à l'état civil sont régis par les articles 49 à 52.
 
 
 **Article 21. Victimes du terrorisme et agents morts en service**
@@ -241,7 +241,7 @@ Les règles statutaires des militaires relèvent du Code de la défense minimal 
 
 **Article 44. Abrogation des anciens codes de pensions**
 
-Les articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les articles du Code des pensions civiles et militaires de retraite et les articles du Code des pensions de retraite des marins sont abrogés, sous réserve des articles 6, 20 et 46, et remplacés par les quarante-six articles du présent code.
+Les articles du Code des pensions militaires d'invalidité et des victimes de la guerre, les articles du Code des pensions civiles et militaires de retraite et les articles du Code des pensions de retraite des marins sont abrogés, sous réserve des articles 6 et 46, et remplacés par les cinquante-deux articles du présent code.
 
 
 **Article 45. Entrée en vigueur**
@@ -255,7 +255,37 @@ I. Constituent des droits acquis :
 
 1° les pensions liquidées ;
 
-2° les droits correspondant aux services et bonifications accomplis avant la date mentionnée à l'article 45. II. Les dispositions abrogées par l'article 44 restent applicables, dans leur rédaction en vigueur à la veille de leur abrogation, à la liquidation et au service des droits mentionnés au I ; elles restent également applicables aux situations régies par les articles 11 et 41. Toutefois, la revalorisation des pensions de retraite peut être limitée ou suspendue dans les conditions de l'article 24 du Code de la sécurité sociale minimal. III. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé des pensions publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
+2° les droits correspondant aux services et bonifications accomplis avant la date mentionnée à l'article 45. II. Les droits mentionnés au I ainsi que les situations régies par les articles 11, 16 et 41 sont liquidés et servis selon les règles posées aux articles 47 et 48 et les modalités d'application fixées par décret en Conseil d'État, sans réduction des droits acquis. Toutefois, la revalorisation des pensions de retraite peut être limitée ou suspendue dans les conditions de l'article 24 du Code de la sécurité sociale minimal. III. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé des pensions publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
+
+
+**Article 47. Constitution, liquidation, invalidité et réversion des pensions civiles et militaires (droits acquis et statut militaire)**
+
+Pour les droits acquis mentionnés à l'article 46 ainsi que pour les militaires relevant de l'article 16, le droit à pension de retraite s'acquiert après deux années de services effectifs pour les fonctionnaires civils, dix-sept années pour les militaires non-officiers et vingt-sept années pour les officiers, ou sans condition de durée en cas de radiation pour invalidité. La pension est liquidée en fonction des services et bonifications retenus, à raison d'un pourcentage du dernier traitement indiciaire ou de la dernière solde détenus depuis six mois au moins, dans la limite de 75 % portés au plus à 80 % avec les bonifications, affecté le cas échéant d'une décote, d'une surcote ou du minimum garanti. Le fonctionnaire ou le militaire radié pour invalidité perçoit une pension proportionnelle à ses services, majorée, lorsque l'invalidité résulte du service, d'une rente viagère d'invalidité cumulable dans la limite du dernier traitement ou de la dernière solde. En cas de décès, le conjoint survivant perçoit la pension de réversion prévue à l'article 9 et chaque orphelin perçoit, jusqu'à vingt et un ans ou sans limite d'âge en cas d'infirmité permanente, une pension égale à 10 % de celle du défunt dans la limite globale de celle-ci. Les retenues pour pension, les règles de jouissance immédiate ou différée, de cession et de saisie sont précisées par décret en Conseil d'État.
+
+
+**Article 48. Exonération de contribution patronale pour les navires de commerce**
+
+Les armateurs exploitant des navires de commerce battant pavillon français affectés à des activités de transport ou de services maritimes soumises à une concurrence internationale directe bénéficient, pour les marins embarqués relevant de l'article 11, d'une exonération des contributions patronales dues au titre de l'assurance vieillesse des marins. Le bénéfice de cette exonération est subordonné au respect des obligations sociales et fiscales de l'armateur et des règles européennes relatives aux aides d'État au transport maritime, dans des conditions fixées par décret en Conseil d'État.
+
+
+**Article 49. Droit à pension des victimes civiles de guerre et d'actes de terrorisme**
+
+Les personnes de nationalité française victimes de faits de guerre, d'engins explosifs de guerre ou d'actes de terrorisme, ainsi que les ressortissants étrangers victimes d'actes de terrorisme commis sur le territoire national ou à l'encontre d'intérêts français, bénéficient d'une pension d'invalidité lorsqu'elles subissent une infirmité ou l'aggravation d'une infirmité atteignant le seuil fixé à l'article 17. La pension est liquidée selon le barème et les règles applicables aux pensions militaires d'invalidité ; elle ouvre droit aux soins et appareillages gratuits prévus à l'article 19 et à la réparation complémentaire prévue par les lois relatives à l'indemnisation des victimes.
+
+
+**Article 50. Pensions des conjoints et partenaires survivants, des orphelins et des ascendants**
+
+Ouvrent droit à pension de réversion le conjoint ou le partenaire lié par un pacte civil de solidarité survivant d'un militaire ou d'une victime civile décédé des suites d'une blessure ou d'une maladie imputable au service ou au fait de guerre, ou titulaire au jour de son décès d'une pension d'invalidité d'un taux d'au moins 60 %, sous réserve des conditions de durée d'union ou d'existence d'enfant fixées par décret en Conseil d'État. Les orphelins bénéficient d'une pension propre jusqu'à l'âge de vingt et un ans, ou sans limite d'âge en cas d'infirmité incurable les mettant dans l'impossibilité de gagner leur vie ; à défaut ou en complément, les ascendants remplissant les conditions d'âge et de ressources perçoivent une allocation annuelle. Le taux de la pension peut être majoré en raison des charges de famille ou de la modicité des ressources ; les demandes sont instruites dans les conditions des articles 18 et 30.
+
+
+**Article 51. Adoption et protection des pupilles de la Nation**
+
+La France adopte les orphelins et les enfants de militaires, de victimes civiles de guerre, de victimes d'actes de terrorisme ou d'agents publics décédés ou atteints d'une incapacité les mettant hors d'état de pourvoir à leurs besoins à la suite d'un fait de guerre, d'un acte de terrorisme ou d'un service commandé. La qualité de pupille de la Nation est prononcée par le tribunal judiciaire, sur demande formée par le représentant légal ou par l'intéressé jusqu'à l'âge de vingt et un ans. Elle ouvre droit à la protection morale et matérielle de la Nation, aux bourses d'études et à l'accompagnement assurés par l'Office national des combattants et des victimes de guerre mentionnés aux articles 20 et 25.
+
+
+**Article 52. Mentions « Mort pour la France » et autres mentions à l'état civil**
+
+La mention « Mort pour la France » est attribuée par le ministre chargé des anciens combattants aux militaires et aux civils tués à l'ennemi ou décédés de blessures ou de maladies contractées en opération de guerre ou en captivité. Selon les mêmes modalités, sont attribuées les mentions « Mort en déportation », « Mort pour le service de la Nation » pour les militaires ou agents publics tués en service commandé ou du fait de leurs fonctions, et « Mort pour le service de la République » pour les personnes décédées en accomplissant un acte de dévouement dans un intérêt public ou pour sauver la vie d'une ou plusieurs personnes. Chaque mention est portée en marge de l'acte de décès sur avis favorable du ministre compétent ; la demande d'attribution est imprescriptible.
 
 
 ## Partie réglementaire

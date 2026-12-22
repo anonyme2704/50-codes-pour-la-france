@@ -7,7 +7,7 @@
    "num": 1,
    "livre": "Livre I — Principes, signalisation et police de la circulation",
    "titre": "Liberté d'aller et venir et sécurité routière",
-   "texte": "La liberté de circuler sur l'ensemble du réseau routier public est un droit fondamental. Les dispositions du présent code ont pour seul objet la sécurité des usagers et la fluidité de la circulation."
+   "texte": "La liberté de circuler sur l'ensemble du réseau routier public est un droit fondamental. Les dispositions du présent code ont pour seul objet la sécurité des usagers et la fluidité de la circulation, à l'exclusion de toute restriction punitive ou idéologique."
   },
   {
    "num": 2,
@@ -229,7 +229,7 @@
    "num": 38,
    "livre": "Livre III — Permis de conduire et formation",
    "titre": "Formation à la conduite en établissement agréé",
-   "texte": "L'enseignement payant de la conduite n'est dispensé que par un établissement ou une association agréés, sur contrat écrit précédé d'une évaluation du candidat. Pour la catégorie B, la formation en établissement comporte au moins vingt heures de conduite, treize sur véhicule à boîte automatique. Le candidat peut aussi apprendre avec un accompagnateur non rémunéré et se présenter en candidat libre. Les articles L. 212-1 à L. 213-9 du code de la route antérieur demeurent en vigueur."
+   "texte": "L'enseignement payant de la conduite n'est dispensé que par un établissement ou une association agréés, sur contrat écrit précédé d'une évaluation du candidat. Pour la catégorie B, la formation en établissement comporte au moins vingt heures de conduite, treize sur véhicule à boîte automatique. Le candidat peut aussi apprendre avec un accompagnateur non rémunéré et se présenter en candidat libre. L'autorisation d'enseigner et l'agrément des établissements sont régis par les articles 93 et 94."
   },
   {
    "num": 39,
@@ -301,7 +301,7 @@
    "num": 50,
    "livre": "Livre IV — Véhicules, homologation et contrôle technique",
    "titre": "Poids et dimensions des véhicules lourds",
-   "texte": "Conformément à la directive 96/53/CE, les dimensions maximales (largeur 2,55 m, hauteur 4 m) et poids maximaux autorisés des véhicules de transport de marchandises et autocars (jusqu'à 40 tonnes en trafic international et 44 tonnes en trafic national ou combiné) s'appliquent directement sans exigence nationale supplémentaire."
+   "texte": "Conformément à la directive 96/53/CE, les dimensions maximales (largeur 2,55 m, hauteur 4 m) et poids maximaux autorisés des véhicules de transport de marchandises et autocars (jusqu'à 40 tonnes en trafic international et 44 tonnes en trafic national ou combiné) s'appliquent directement sans surcharge bureaucratique."
   },
   {
    "num": 51,
@@ -319,7 +319,7 @@
    "num": 53,
    "livre": "Livre IV — Véhicules, homologation et contrôle technique",
    "titre": "Équipements obligatoires à bord",
-   "texte": "L'obligation de détenir un éthylotest ou tout équipement non exigé par le droit européen est abrogée ; seuls le gilet de haute visibilité et le triangle de présignalisation demeurent requis dans les véhicules à quatre roues. Le présent article s'applique sans préjudice des équipements exigés par le règlement (UE) 2019/2144."
+   "texte": "L'obligation de détenir un éthylotest ou tout équipement gadget non exigé par le droit européen est abrogée ; seuls le gilet de haute visibilité et le triangle de présignalisation demeurent requis dans les véhicules à quatre roues. Le présent article s'applique sans préjudice des équipements exigés par le règlement (UE) 2019/2144."
   },
   {
    "num": 54,
@@ -535,7 +535,7 @@
    "num": 89,
    "livre": "Livre VI — Transition, sécurité juridique et abrogation",
    "titre": "Abrogations",
-   "texte": "Les articles du Code de la route antérieurement en vigueur sont abrogés et remplacés par les quatre-vingt-douze articles du présent code, à l'exception de ceux que les articles 38 et 39 maintiennent en vigueur."
+   "texte": "Les articles du Code de la route antérieurement en vigueur sont abrogés et remplacés par les quatre-vingt-quatorze articles du présent code, à l'exception de ceux que l'article 39 maintient en vigueur."
   },
   {
    "num": 90,
@@ -554,6 +554,18 @@
    "livre": "Livre VI — Transition, sécurité juridique et abrogation",
    "titre": "Dispositions transitoires et coordination inter-codes",
    "texte": "I. Les procédures engagées et les infractions commises avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures, sous réserve de l'article 2 du Code pénal minimal ; les retraits et reconstitutions de points acquis restent valables. II. Les dispositions réglementaires prises en application du code abrogé demeurent en vigueur jusqu'à leur remplacement, dans la mesure où elles ne sont pas contraires au présent code. III. Les renvois au Code des transports minimal et au Code des assurances minimal s'entendent, jusqu'à l'entrée en vigueur de ces codes, des dispositions en vigueur du code des transports et du code des assurances."
+  },
+  {
+   "num": 93,
+   "livre": "Livre VI — Transition, sécurité juridique et abrogation",
+   "titre": "Autorisation d'enseigner la conduite et d'animer les stages",
+   "texte": "L'enseignement à titre onéreux de la conduite des véhicules à moteur et de la sécurité routière, ainsi que l'animation des stages de sensibilisation à la sécurité routière, sont subordonnés à une autorisation délivrée par le préfet pour cinq ans, renouvelable. Cette autorisation exige un titre ou diplôme professionnel reconnu, l'aptitude médicale et l'absence de condamnation inscrite au bulletin n° 2 du casier judiciaire incompatible avec l'exercice de la profession. Elle peut être suspendue en urgence pour six mois au plus ou retirée lorsque ces conditions cessent d'être remplies ou en cas de manquement grave à la sécurité ou à la probité. Le fait d'enseigner la conduite ou d'animer un stage sans autorisation valide est puni d'un an d'emprisonnement et de 15 000 euros d'amende."
+  },
+  {
+   "num": 94,
+   "livre": "Livre VI — Transition, sécurité juridique et abrogation",
+   "titre": "Agrément des établissements d'enseignement, contrats et contrôles",
+   "texte": "I. L'exploitation d'un établissement d'enseignement de la conduite ou d'une association agréée est subordonnée à un agrément délivré par le préfet pour cinq ans, sur justification de la capacité de gestion, de l'honorabilité de l'exploitant et de moyens pédagogiques conformes, sans obligation de local commercial pour les enseignants indépendants mentionnés à l'article 46. L'agrément peut être suspendu ou retiré en cas de manquement grave ou de perte des conditions requises ; l'exploitation sans agrément est punie d'un an d'emprisonnement et de 15 000 euros d'amende. II. La formation fait l'objet d'un contrat écrit conforme à un contrat type, précédé d'une évaluation du niveau du candidat. Aucuns frais ne peuvent être exigés pour la restitution du dossier au candidat, son transfert vers un autre établissement ou sa présentation à l'examen, hors accompagnement effectif à l'épreuve. Les établissements justifient d'une garantie financière couvrant le remboursement des prestations non consommées en cas de défaillance. III. Les agents habilités par l'État contrôlent le respect des présentes dispositions dans les établissements et lors des leçons de conduite."
   }
  ],
  "reglement": [

@@ -295,7 +295,7 @@
    "num": 49,
    "livre": "Livre V — Budget, sanctions et dispositions finales",
    "titre": "Abrogations",
-   "texte": "Les articles du Code du patrimoine antérieurement en vigueur sont abrogés et remplacés par les cinquante-deux articles du présent code, à l'exception de ceux que les articles 3, 6, 7, 10, 13, 15, 17, 18, 29 et 32 maintiennent en vigueur."
+   "texte": "Les articles du Code du patrimoine antérieurement en vigueur sont abrogés et remplacés par les cinquante-quatre articles du présent code, à l'exception de ceux que les articles 3, 6, 7, 10, 13, 15, 17, 18, 29 et 32 maintiennent en vigueur."
   },
   {
    "num": 50,
@@ -314,6 +314,18 @@
    "livre": "Livre V — Budget, sanctions et dispositions finales",
    "titre": "Continuité et transition",
    "texte": "L'Institut national de recherches archéologiques préventives et les autres organismes créés par des dispositions abrogées sont maintenus ; ils sont régis par le présent code et par leurs statuts. Les classements et inscriptions au titre des monuments historiques en vigueur sont maintenus, sous réserve de l'article 7. Les demandes pendantes à la date d'entrée en vigueur sont instruites selon le présent code, sauf option expresse du demandeur pour le régime antérieur."
+  },
+  {
+   "num": 53,
+   "livre": "Livre V — Budget, sécurité juridique et abrogation",
+   "titre": "Centre des monuments nationaux et Cité de l'architecture et du patrimoine",
+   "texte": "I. Le Centre des monuments nationaux est un établissement public national à caractère administratif placé sous la tutelle du ministre chargé de la culture. Il a pour mission d'entretenir, de conserver et de restaurer les monuments nationaux et leurs collections dont il a la garde, de les ouvrir au public, d'en favoriser la connaissance et de contribuer à l'éducation artistique et culturelle. Il peut, par convention, assurer la gestion et la mise en valeur de monuments appartenant à des collectivités territoriales ou à des personnes privées. Ses ressources comprennent les droits d'entrée, les redevances domaniales, les produits de ses activités culturelles et commerciales, les subventions publiques, le mécénat, les dons et les legs. II. La Cité de l'architecture et du patrimoine est un établissement public national à caractère industriel et commercial placé sous la tutelle du ministre chargé de la culture. Elle a pour mission de promouvoir la connaissance du patrimoine architectural et de l'architecture contemporaine en France et à l'étranger, d'assurer la formation et le perfectionnement des professionnels de la conservation du patrimoine et de gérer le musée des Monuments français, ainsi que ses archives et sa bibliothèque spécialisée. Ses ressources comprennent les subventions publiques, les droits d'entrée et de formation, les produits de ses activités, le mécénat, les dons et les legs."
+  },
+  {
+   "num": 54,
+   "livre": "Livre V — Budget, sécurité juridique et abrogation",
+   "titre": "Fondation du patrimoine",
+   "texte": "La Fondation du patrimoine est une personne morale de droit privé à but non lucratif reconnue d'utilité publique, soumise au contrôle de l'État. Elle a pour but de promouvoir la connaissance, la conservation et la mise en valeur du patrimoine national, en particulier du patrimoine de proximité non protégé, et de soutenir les travaux de restauration par le mécénat populaire, les souscriptions publiques et la délivrance d'un label ouvrant droit aux avantages fiscaux prévus par la loi de finances. Elle peut acquérir, à l'amiable, par don ou legs ou, à défaut, par expropriation, des biens patrimoniaux menacés en vue de leur cession à des personnes qui s'engagent à les restaurer et à les entretenir. Elle est administrée par un conseil d'administration comprenant des représentants des fondateurs, de l'État, des collectivités territoriales et des personnalités qualifiées. Ses ressources comprennent les revenus de sa dotation, les dons, legs, souscriptions, cotisations, concours du mécénat et subventions publiques."
   }
  ],
  "reglement": [

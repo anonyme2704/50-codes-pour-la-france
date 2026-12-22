@@ -144,7 +144,7 @@ Les attestations écrites ou électroniques signées, les auditions enregistrée
 
 **Article 27. Référé**
 
-En cas d'urgence, de trouble manifestement illicite ou de dommage imminent, le juge des référés ordonne sous quinze jours — et sous quarante-huit heures en cas d'extrême urgence — toute mesure conservatoire, de remise en état, d'expulsion de squatteurs ou de provision. En cas d'urgence, il ordonne les mesures qui ne se heurtent à aucune contestation sérieuse ou que justifie l'existence d'un différend. Même sans urgence, il peut accorder une provision ou ordonner l'exécution d'une obligation qui n'est pas sérieusement contestable.
+En cas d'urgence, de trouble manifestement illicite ou de dommage imminent, le juge des référés ordonne sous quinze jours — et sous quarante-huit heures en cas d'extrême urgence — toute mesure conservatoire, de remise en état, d'expulsion de squatteurs ou de provision.
 
 
 **Article 28. Procédure de proximité**

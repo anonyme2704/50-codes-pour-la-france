@@ -119,7 +119,7 @@ Tout contrat de complémentaire santé présente ses remboursements en exemples 
 
 **Article 22. Prévoyance, dépendance et retraite supplémentaire**
 
-Les mutuelles agréées peuvent proposer des contrats de prévoyance et de dépendance ainsi que des produits paneuropéens d'épargne-retraite individuelle, dans les conditions du règlement (UE) 2019/1238. L'activité de retraite professionnelle supplémentaire est exercée par une mutuelle ou une union de retraite professionnelle supplémentaire. Celle-ci est spécialement agréée par l'Autorité de contrôle prudentiel et de résolution selon le régime transposant la directive (UE) 2016/2341. La majoration de l'État sur la rente mutualiste du combattant reste régie par les articles L. 222-1 et L. 222-2 du code de la mutualité antérieur, maintenus en vigueur.
+Les mutuelles agréées peuvent proposer des contrats de prévoyance et de dépendance ainsi que des produits paneuropéens d'épargne-retraite individuelle, dans les conditions du règlement (UE) 2019/1238. L'activité de retraite professionnelle supplémentaire est exercée par une mutuelle ou une union de retraite professionnelle supplémentaire. Celle-ci est spécialement agréée par l'Autorité de contrôle prudentiel et de résolution selon le régime transposant la directive (UE) 2016/2341. La rente mutualiste du combattant est régie par l'article 43.
 
 
 **Article 23. Réseaux de soins**
@@ -207,7 +207,7 @@ Les mutuelles d'entraide bénévoles de proximité bénéficient d'une comptabil
 
 **Article 39. Abrogation du code antérieur**
 
-Sous réserve des articles 22 et 42, les articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-deux articles du présent code. Les instances contentieuses et litiges contractuels engagés avant la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur règlement définitif.
+Sous réserve de l'article 42, les articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-trois articles du présent code. Les instances contentieuses et litiges contractuels engagés avant la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur règlement définitif.
 
 
 **Article 40. Entrée en vigueur**
@@ -223,6 +223,14 @@ I. En matière de frais de santé, les mutuelles ne peuvent recueillir aucune in
 **Article 42. Coordination avec les autres codes**
 
 I. Dans tous les textes législatifs et réglementaires, les références au code de la mutualité antérieur s'entendent des dispositions correspondantes du présent code ou, à défaut, du Code des assurances minimal. II. Jusqu'à l'entrée en vigueur du code minimal auquel renvoient les articles 2, 11, 15 et 37, les dispositions antérieures correspondantes du code de la mutualité ou du code des assurances demeurent applicables. III. Les établissements et services mutualistes conservent leurs autorisations en cours jusqu'à leur terme, et les litiges, médiations et procédures contentieuses en cours à la date d'entrée en vigueur du présent code se poursuivent selon les règles antérieurement applicables.
+
+
+### Livre III — Contrôle prudentiel, transition et abrogation
+
+
+**Article 43. Rente mutualiste du combattant**
+
+Les anciens combattants et victimes de guerre, les militaires titulaires de la carte du combattant ou du titre de reconnaissance de la Nation, ainsi que leurs conjoints survivants et orphelins, peuvent constituer auprès d'une mutuelle ou d'une union agréée une rente viagère bénéficiant d'une majoration versée par l'État. Le taux de cette majoration, compris entre 12,5 % et 60 % selon la génération du feu et la date d'attribution du titre, ainsi que le plafond annuel de rente majorable, indexé sur le point d'indice des pensions militaires d'invalidité, sont fixés par décret en Conseil d'État. Dans la limite de ce plafond, la rente majorée est insaisissable et incessible et bénéficie du régime fiscal prévu par le code général des impôts.
 
 
 ## Partie réglementaire

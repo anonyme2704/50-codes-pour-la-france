@@ -36,7 +36,7 @@ Les décisions relatives aux renseignements tarifaires contraignants (RTC) et re
 
 **Article 6. Représentation en douane**
 
-Toute entreprise peut effectuer elle-même ses déclarations en douane ou désigner librement un représentant en douane établi dans l'Union européenne sans quota ni agrément national.
+Toute entreprise peut effectuer elle-même ses déclarations en douane ou désigner librement un représentant en douane établi dans l'Union européenne sans quota ni agrément corporatiste national.
 
 
 **Article 7. Autoliquidation de la TVA à l'importation**
@@ -79,12 +79,12 @@ L'administration met gratuitement à disposition des particuliers et TPE un calc
 
 **Article 14. Lutte contre les trafics**
 
-L'action opérationnelle de l'administration des douanes est concentrée en priorité sur la lutte contre les trafics de stupéfiants, d'armes, d'explosifs, d'espèces protégées, de produits dangereux et de marchandises de contrebande organisée. Pour les délits de l'article 46, ils peuvent recourir à la surveillance, aux livraisons surveillées, à l'infiltration et aux enquêtes numériques, sous le contrôle du procureur de la République ou du juge. Demeurent en vigueur à ce titre, par dérogation à l'article 44, les articles L. 427-1 à L. 427-37 du code des douanes antérieur ; leurs renvois aux anciens délits visent ceux de l'article 46.
+L'action opérationnelle de l'administration des douanes est concentrée en priorité sur la lutte contre les trafics de stupéfiants, d'armes, d'explosifs, d'espèces protégées, de produits dangereux et de marchandises de contrebande organisée. Pour les délits de l'article 46, les agents des douanes peuvent recourir à la surveillance, aux livraisons surveillées, à l'infiltration et aux enquêtes numériques, sous le contrôle du procureur de la République ou du juge, dans les conditions prévues à l'article 51.
 
 
 **Article 15. Contrôle de l'argent liquide aux frontières externes**
 
-Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale de déclaration de capitaux aux frontières intra-européennes est abrogée. Dans les cas prévus à l'article 7 de ce règlement, l'administration des douanes peut retenir l'argent liquide par décision motivée, pour une durée de trente jours au plus, prolongeable par le procureur de la République, après évaluation de sa nécessité et de sa proportionnalité, jusqu'à quatre-vingt-dix jours au total ; le porteur et le propriétaire des sommes peuvent contester la décision devant le juge des libertés et de la détention dans un délai de quinze jours à compter de sa notification et l'argent est restitué dès que la retenue cesse. Le manquement intentionnel à l'obligation de déclaration est puni d'une amende au plus égale à 50 % du montant de l'argent liquide non déclaré.
+Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale redondante de déclaration de capitaux aux frontières intra-européennes est abrogée. Dans les cas prévus à l'article 7 de ce règlement, l'administration des douanes peut retenir l'argent liquide par décision motivée, pour une durée de trente jours au plus, prolongeable par le procureur de la République, après évaluation de sa nécessité et de sa proportionnalité, jusqu'à quatre-vingt-dix jours au total ; le porteur et le propriétaire des sommes peuvent contester la décision devant le juge des libertés et de la détention dans un délai de quinze jours à compter de sa notification et l'argent est restitué dès que la retenue cesse. Le manquement intentionnel à l'obligation de déclaration est puni d'une amende au plus égale à 50 % du montant de l'argent liquide non déclaré.
 
 
 **Article 16. Retenue des marchandises soupçonnées de contrefaçon**
@@ -129,7 +129,7 @@ Les marchandises confisquées par décision judiciaire définitive sont détruit
 
 **Article 24. Protection des agents des douanes dans l'exercice de leurs missions**
 
-Les agents des douanes bénéficient de la protection fonctionnelle de l'État et d'équipements adaptés dans l'exercice de leurs missions de contrôle et de lutte contre la criminalité organisée. Ils sont munis d'une commission d'emploi. Ils peuvent porter des armes et en faire usage, ou être dispensés de s'identifier par leur nom, dans les conditions des articles L. 411-1 à L. 411-12 du code des douanes antérieur, qui demeurent en vigueur par dérogation à l'article 44.
+Les agents des douanes bénéficient de la protection fonctionnelle de l'État et d'équipements adaptés dans l'exercice de leurs missions de contrôle et de lutte contre la criminalité organisée. Ils prêtent serment, sont munis d'une commission d'emploi, peuvent porter des armes et en faire usage, et peuvent être dispensés de s'identifier par leur nom dans les conditions prévues à l'article 49.
 
 
 ### Livre III — Contrôles, garanties et sanctions
@@ -143,7 +143,7 @@ II. — Ailleurs, sur la voie publique, dans les lieux attenants accessibles au 
 
 III. — La visite d'une personne peut comporter une palpation et la fouille de ses vêtements et bagages, jamais une fouille intégrale. La visite d'un véhicule a lieu en présence de son conducteur ou de son propriétaire, ou à défaut d'un témoin étranger à l'administration des douanes. L'immobilisation ne dure que le temps strictement nécessaire. Au-delà de quatre heures, le procureur de la République est informé, sauf dans les cas prévus par la loi. Un procès-verbal est établi à la demande de la personne ou lorsque la visite a lieu en son absence.
 
-IV. — Demeurent en vigueur, pour les zones, les conditions et les modalités de ces visites, les articles L. 122-1 à L. 122-3, qui définissent le rayon des douanes, et L. 422-1 à L. 422-22 du code des douanes antérieur, par dérogation à l'article 44.
+IV. — Le rayon des douanes est défini à l'article 48 et les modalités complémentaires de visite des marchandises, moyens de transport, personnes et navires sont fixées à l'article 50.
 
 
 **Article 26. Visites domiciliaires**
@@ -163,7 +163,7 @@ Lorsqu'un opérateur de bonne foi rectifie spontanément, ou à la première dem
 
 **Article 29. Proportionnalité des sanctions**
 
-Conformément à l'article 42 du règlement (UE) n° 952/2013 et à l'article 8 de la Déclaration de 1789, les sanctions douanières sont strictement proportionnées aux droits éludés et à la gravité de la faute ; les amendes multiples de la valeur de la marchandise pour simple irrégularité formelle sont abrogées. Les manquements non intentionnels aux obligations déclaratives sont punis d'une amende au plus égale au double des droits éludés. Lorsqu'aucun droit n'est éludé, l'amende est comprise entre 150 € et 1 500 € par déclaration. Ces amendes sont prononcées par l'administration des douanes, après la procédure contradictoire de l'article 9, et contestées dans les conditions de l'article 32.
+Conformément à l'article 42 du règlement (UE) n° 952/2013 et à l'article 8 de la Déclaration de 1789, les sanctions douanières sont strictement proportionnées aux droits éludés et à la gravité de la faute ; les amendes confiscatoires multiples de la valeur de la marchandise pour simple irrégularité formelle sont abrogées. Les manquements non intentionnels aux obligations déclaratives sont punis d'une amende au plus égale au double des droits éludés. Lorsqu'aucun droit n'est éludé, l'amende est comprise entre 150 € et 1 500 € par déclaration. Ces amendes sont prononcées par l'administration des douanes, après la procédure contradictoire de l'article 9, et contestées dans les conditions de l'article 32.
 
 
 **Article 30. Peines d'emprisonnement et confiscation des avoirs**
@@ -211,7 +211,7 @@ Les moyens de l'administration des douanes et l'ensemble des droits et recettes 
 
 **Article 38. Recouvrement des taxes intérieures**
 
-Le recouvrement de l'ensemble des taxes intérieures non douanières est unifié au sein de l'administration fiscale unique.
+Le recouvrement de l'ensemble des taxes intérieures non douanières est unifié au sein de l'administration fiscale unique afin de recentrer les douanes sur le contrôle des flux et des frontières.
 
 
 **Article 39. Continuité des agréments OEA et régimes particuliers en cours**
@@ -241,7 +241,7 @@ Les règles relatives à la TVA relèvent du Code général des impôts minimal 
 
 **Article 44. Abrogation du code antérieur**
 
-Sous réserve des articles 12 et 47 et des articles que les articles 14, 24 et 25 du présent code, ou un autre code minimal, maintiennent en vigueur, les dispositions législatives du code des douanes antérieurement en vigueur sont abrogées.
+Sous réserve des articles 12 et 47 et des dispositions qu'un autre code minimal maintient en vigueur, les dispositions législatives du code des douanes antérieurement en vigueur sont abrogées.
 
 
 **Article 45. Entrée en vigueur**
@@ -257,6 +257,29 @@ I. Constitue un délit douanier, puni de trois ans d'emprisonnement et d'une ame
 **Article 47. Dispositions transitoires et continuité des missions**
 
 I. Les infractions commises avant l'entrée en vigueur du présent code demeurent poursuivies, jugées et exécutées selon les dispositions antérieures, lorsque les faits restent incriminés par le présent code. La sanction appliquée ne peut toutefois excéder celle prévue par le présent code. II. Les procédures de contrôle, de recouvrement et de contentieux en cours, les actes régulièrement accomplis et les transactions conclues conservent leurs effets. III. Les missions exercées par l'administration des douanes en vertu d'autres codes ou lois sont maintenues jusqu'à leur réattribution expresse par la loi.
+
+
+### Livre IV — Budget, gouvernance et abrogation
+
+
+**Article 48. Rayon des douanes**
+
+Le rayon des douanes comprend une zone maritime et une zone terrestre. La zone maritime s'étend entre le littoral et une limite extérieure située en mer à vingt-quatre milles marins des lignes de base. La zone terrestre s'étend entre le littoral ou les frontières terrestres et une ligne tracée à vingt kilomètres en deçà, pouvant être portée jusqu'à quarante kilomètres dans les zones où la surveillance le justifie par arrêté du ministre chargé des douanes. Un décret en Conseil d'État précise le tracé du rayon et les conditions d'exercice des contrôles qui y sont attachés.
+
+
+**Article 49. Statut, serment, anonymat et usage des armes des agents des douanes**
+
+I. Les agents des douanes prêtent serment devant le tribunal judiciaire avant d'exercer leurs fonctions ; ils sont porteurs de leur commission d'emploi, qu'ils présentent à toute réquisition. II. Lorsque la révélation de leur identité est susceptible de mettre en danger leur vie, leur intégrité physique ou celles de leurs proches, ils peuvent être autorisés par leur hiérarchie à s'identifier par un numéro d'immatriculation administratif dans les actes de procédure et témoignages, sous le contrôle de l'autorité judiciaire. III. Dans l'exercice de leurs fonctions, les agents des douanes peuvent porter des armes et en faire usage en cas d'absolue nécessité et de manière strictement proportionnée, notamment en cas de légitime défense, de violences graves exercées contre eux ou pour immobiliser des moyens de transport dont les conducteurs n'obtempèrent pas à l'ordre d'arrêt et exposent directement des personnes à un risque d'atteinte à leur vie ou à leur intégrité physique. Ils peuvent également faire usage de dispositifs d'immobilisation matérielle des véhicules.
+
+
+**Article 50. Modalités des visites de marchandises, moyens de transport, personnes et navires**
+
+I. En complément de l'article 25, les agents des douanes peuvent exiger l'arrêt de tout moyen de transport, faire ouvrir les compartiments, bagages et colis, procéder au prélèvement d'échantillons et accéder aux locaux et lieux à usage professionnel, à l'exclusion des parties affectées au domicile privé, entre huit heures et vingt heures ou durant les heures d'ouverture ou d'activité. II. La visite des personnes s'effectue dans des conditions garantissant leur dignité ; le dépistage médical interne d'une personne soupçonnée de transporter des stupéfiants dissimulés dans son organisme ne peut être pratiqué qu'avec son consentement exprès ou, à défaut, sur autorisation du président du tribunal judiciaire ou d'un juge délégué, par un médecin. III. Les agents des douanes peuvent visiter les navires et embarcations présents dans la zone maritime du rayon des douanes ou dans les ports et rades, accéder aux cales et cabines à l'exclusion des locaux affectés exclusivement à un usage d'habitation privée sauf autorisation du juge des libertés et de la détention, et exiger la présentation des documents de bord. Ils peuvent également contrôler les envois postaux et de fret express, y compris par examen radioscopique, dans le respect du secret des correspondances.
+
+
+**Article 51. Techniques spéciales d'enquête douanière**
+
+I. Pour la recherche et la constatation des délits mentionnés à l'article 46, les agents des douanes spécialement habilités peuvent, après information ou autorisation préalable du procureur de la République selon la nature de la mesure, procéder à la surveillance de personnes soupçonnées et à des livraisons surveillées de marchandises illicites ou de fonds d'origine frauduleuse, y compris en différant l'interpellation ou la saisie. II. Sur autorisation écrite et motivée du procureur de la République ou du juge d'instruction, et pour une durée limitée renouvelable, des agents des douanes spécialement habilités peuvent conduire des opérations d'infiltration sous identité d'emprunt, acquérir, détenir ou transporter des marchandises illicites dans le seul cadre de l'enquête, ou participer sous pseudonyme à des échanges électroniques afin de constater les infractions commises par un moyen de communication électronique, sans jamais provoquer la commission d'une infraction. III. Ces agents peuvent également recourir, sur autorisation judiciaire lorsque la mesure porte atteinte à la vie privée, à la géolocalisation, à la captation d'images ou de données techniques et à la coopération opérationnelle avec les autorités étrangères compétentes. Les actes accomplis sont versés au dossier de la procédure dans le respect des droits de la défense.
 
 
 ## Partie réglementaire

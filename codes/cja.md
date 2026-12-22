@@ -21,7 +21,7 @@ Un membre du Conseil d'État ayant participé à l'élaboration ou à l'examen c
 
 **Article 3. Publicité des audiences et motivation des décisions**
 
-Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret. Les jugements mentionnent le nom des juges qui les ont rendus.
+Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret.
 
 
 **Article 4. Gratuité de la saisine et assistance d'avocat**
@@ -94,7 +94,7 @@ En matière d'urbanisme et d'environnement, et sauf délai différent fixé par 
 
 **Article 17. Référé-liberté**
 
-Le juge des référés ordonne, sur demande justifiée par l'urgence, dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique, ou un organisme privé chargé d'un service public, porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures.
+Le juge des référés ordonne dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures.
 
 
 **Article 18. Référé-suspension**
@@ -147,7 +147,7 @@ Sauf disposition législative expresse, aucun recours administratif préalable o
 
 **Article 27. Injonction et astreinte**
 
-Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation. En cas d'inexécution d'une décision, il peut aussi prononcer une astreinte. Il peut décider qu'une part de l'astreinte liquidée ne sera pas versée au requérant ; cette part est affectée au budget de l'État ou, lorsque l'État est débiteur, à une personne publique ou à un organisme d'intérêt général en lien avec le litige.
+Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation.
 
 
 **Article 28. Paiement des condamnations des personnes publiques**
@@ -192,7 +192,7 @@ Un tribunal peut solliciter l'avis du Conseil d'État sur une question de droit 
 
 **Article 36. Expertises**
 
-Toute expertise ordonnée par le juge administratif comporte un délai maximal de quatre mois et un plafond d'honoraires transparent.
+Toute expertise ordonnée par le juge administratif comporte un délai couperet maximal de quatre mois et un plafond d'honoraires transparent.
 
 
 **Article 37. Recours à l'arbitrage**
@@ -245,12 +245,40 @@ Le présent code entre en vigueur six mois après sa promulgation.
 
 **Article 46. Réserve organique et statutaire**
 
-Le présent code ne déroge pas aux dispositions de l'ordonnance n° 58-1067 du 7 novembre 1958 relatives à la question prioritaire de constitutionnalité, aux règles relatives au Tribunal des conflits ni aux garanties statutaires des membres du Conseil d'État et des magistrats des tribunaux administratifs et des cours administratives d'appel, qui demeurent régies par les textes qui leur sont propres.
+Le présent code ne déroge pas aux dispositions de l'ordonnance n° 58-1067 du 7 novembre 1958 relatives à la question prioritaire de constitutionnalité ni aux règles propres au Tribunal des conflits. Les garanties statutaires des membres du Conseil d'État et des magistrats des tribunaux administratifs et des cours administratives d'appel sont fixées par les articles 48 à 52 du présent code et, pour les mesures d'application, par décret en Conseil d'État.
 
 
 **Article 47. Mesures d'application, concordance et outre-mer**
 
 Un décret en Conseil d'État fixe les règles de compétence, la composition des formations de jugement, l'instruction, la notification et l'exécution, les contentieux fiscal et électoral, les référés spéciaux et l'expertise. Les dispositions législatives particulières à ces contentieux qui figurent dans d'autres codes sont maintenues. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet ; le ministre de la justice publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative. Le présent code s'applique outre-mer, sous réserve des statuts organiques de la Nouvelle-Calédonie, de la Polynésie française et des collectivités régies par l'article 74 de la Constitution. Demeurent en vigueur les articles L. 77-10-1, L. 77-12-1 à L. 77-12-5, L. 112-1 à L. 112-6 et L. 773-1 à L. 773-11 du code de justice administrative antérieur (actions collectives, avis du Conseil d'État, secret en matière de terrorisme et de renseignement).
+
+
+### Livre IV — Gouvernance, transition et abrogation
+
+
+**Article 48. Serment des membres du Conseil d'État et des magistrats administratifs**
+
+Avant d'entrer en fonctions, tout membre du Conseil d'État et tout magistrat des tribunaux administratifs et des cours administratives d'appel prête serment, devant la juridiction à laquelle il est affecté ou devant le vice-président du Conseil d'État, d'exercer ses fonctions en toute indépendance, probité et impartialité, de garder le secret des délibérations et de se conduire en tout avec honneur et dignité.
+
+
+**Article 49. Conseillers d'État et maîtres des requêtes en service extraordinaire**
+
+Des personnalités qualifiées dans les différents domaines de l'activité nationale peuvent être nommées conseillers d'État en service extraordinaire pour exercer des fonctions consultatives, pour une durée de cinq ans non renouvelable immédiatement, ou des fonctions juridictionnelles dans les limites fixées par décret en Conseil d'État. Des maîtres des requêtes en service extraordinaire peuvent également être nommés dans les mêmes conditions pour une durée déterminée. Ils sont soumis aux mêmes obligations de déontologie, d'impartialité et de secret que les membres permanents du Conseil d'État.
+
+
+**Article 50. Statut, nomination et discipline des membres du Conseil d'État**
+
+Les membres du Conseil d'État sont nommés par décret du Président de la République, en conseil des ministres pour les conseillers d'État, selon des voies d'accès garantissant la diversité des parcours, après avis du vice-président du Conseil d'État. Ils sont soumis au statut général des fonctionnaires sous réserve des règles propres au corps, notamment en matière de mobilité, d'avancement, d'incompatibilités, de limite d'âge et d'honorariat. Les sanctions disciplinaires sont prononcées par l'autorité investie du pouvoir de nomination après avis de la commission supérieure du Conseil d'État, garantissant le caractère contradictoire et les droits de la défense. Un décret en Conseil d'État précise les conditions de nomination, d'avancement et de discipline.
+
+
+**Article 51. Statut, grades, incompatibilités, nomination et discipline des magistrats administratifs**
+
+Les magistrats des tribunaux administratifs et des cours administratives d'appel forment un corps régi par le statut général des fonctionnaires sous réserve des garanties d'indépendance et d'inamovibilité prévues par le présent code ; ils ne peuvent recevoir, sans leur consentement, une affectation nouvelle, même en avancement. Le corps comprend les grades de conseiller, premier conseiller et président. L'exercice de leurs fonctions est incompatible avec tout mandat parlementaire ou mandat électif local dans le ressort de la juridiction, ainsi qu'avec toute activité professionnelle ou publique de nature à porter atteinte à leur indépendance ou à leur impartialité ; ils résident dans le ressort de leur juridiction, sauf dérogation. Ils sont nommés par décret du Président de la République sur proposition du Conseil supérieur des tribunaux administratifs et cours administratives d'appel, qui statue également sur leur avancement, leurs mutations, leur détachement, leurs limites d'âge et, en formation disciplinaire, sur toute sanction dans le respect des droits de la défense.
+
+
+**Article 52. Conseil supérieur des tribunaux administratifs et cours administratives d'appel**
+
+Le Conseil supérieur des tribunaux administratifs et cours administratives d'appel est présidé par le vice-président du Conseil d'État et comprend des membres de droit, des représentants élus des magistrats administratifs et des personnalités qualifiées indépendantes nommées par le Président de la République, le président de l'Assemblée nationale et le président du Sénat. Il exerce seul les attributions de proposition en matière de nomination, d'affectation, de promotion et de discipline des magistrats administratifs et est consulté sur toute question relative au statut, à l'organisation et au fonctionnement des tribunaux administratifs et des cours administratives d'appel. Un décret en Conseil d'État fixe les modalités d'élection et de fonctionnement du Conseil supérieur.
 
 
 ## Partie réglementaire

@@ -7,19 +7,19 @@
    "num": 1,
    "livre": "Livre I — Dispositions générales",
    "titre": "Champ d'application et consentement à l'impôt",
-   "texte": "Le présent code régit les accises harmonisées par le droit de l'Union européenne sur les produits énergétiques, l'électricité, l'alcool, les boissons alcooliques et les tabacs manufacturés. Les autres impositions sur les biens et services sont abrogées dans les conditions de l'article 44, à l'exception de celles que les articles 2, 3, 4, 30 et 44 du présent code, ou un autre code minimal, maintiennent en vigueur, de la TVA, de l'octroi de mer (article 37), du prélèvement sur les jeux (article 35) et des impositions des collectivités territoriales régies par leur code propre."
+   "texte": "Le présent code régit les accises harmonisées par le droit de l'Union européenne sur les produits énergétiques, l'électricité, l'alcool, les boissons alcooliques et les tabacs manufacturés, ainsi que les impositions sectorielles codifiées aux articles 2, 3 et 48 à 58. Les autres impositions sur les biens et services sont abrogées dans les conditions de l'article 44, à l'exception de celles que les articles 4, 30 et 44 du présent code, ou un autre code minimal, maintiennent en vigueur, de la TVA, de l'octroi de mer (article 37), du prélèvement sur les jeux (article 35) et des impositions des collectivités territoriales régies par leur code propre."
   },
   {
    "num": 2,
    "livre": "Livre I — Dispositions générales",
    "titre": "Malus automobile et taxes sur les véhicules",
-   "texte": "L'immatriculation des véhicules de tourisme reste soumise à la taxe sur les émissions de dioxyde de carbone et à la taxe sur la masse (malus au poids), ainsi qu'aux autres taxes d'immatriculation. Les entreprises qui utilisent des véhicules à des fins économiques restent soumises aux taxes annuelles sur ces véhicules. Demeurent en vigueur les articles L. 411-1 à L. 421-167 du code des impositions sur les biens et services antérieur, avec les règles de son livre Ier et de recouvrement nécessaires à leur application."
+   "texte": "L'immatriculation des véhicules de tourisme reste soumise à la taxe sur les émissions de dioxyde de carbone et à la taxe sur la masse (malus au poids), ainsi qu'aux autres taxes d'immatriculation. Les entreprises qui utilisent des véhicules à des fins économiques restent soumises aux taxes annuelles sur ces véhicules. Ces impositions sont régies par les règles communes des articles 48 à 50 et par l'article 55."
   },
   {
    "num": 3,
    "livre": "Livre I — Dispositions générales",
    "titre": "Taxe sur le transport aérien de passagers",
-   "texte": "Les billets d'avion restent soumis à la taxe sur le transport aérien de passagers, qui comprend les tarifs de l'aviation civile, de solidarité, de sûreté et de sécurité et de péréquation aéroportuaire. Demeurent en vigueur les articles L. 422-1 à L. 422-40 du code des impositions sur les biens et services antérieur, avec les règles de son livre Ier et de recouvrement nécessaires à leur application."
+   "texte": "Les billets d'avion restent soumis à la taxe sur le transport aérien de passagers, qui comprend les tarifs de l'aviation civile, de solidarité, de sûreté et de sécurité et de péréquation aéroportuaire. Elle est régie par l'article 56 et par les règles communes des articles 48 à 50."
   },
   {
    "num": 4,
@@ -91,7 +91,7 @@
    "num": 15,
    "livre": "Livre II — Régime général d'accise et énergie",
    "titre": "Tarifs de l'accise sur les énergies et l'électricité",
-   "texte": "Les tarifs d'accise sur les produits énergétiques et l'électricité, leurs tarifs réduits et particuliers et les exonérations sont ceux du code des impositions sur les biens et services antérieur. Demeurent en vigueur à ce titre ses articles L. 312-1 à L. 312-107, avec les règles auxquelles ils renvoient, sous réserve des articles 16 à 20 et 38. Par mégawattheure, le tarif normal est notamment de 60,75 euros pour les gazoles et de 77,647 euros pour les essences. Au 1er août 2026, il est de 24,69 euros pour l'électricité des ménages, de 20,42 euros pour celle des entreprises et de 10,73 euros pour les combustibles autres que les gaz de pétrole liquéfiés. Les tarifs ne peuvent être inférieurs aux niveaux minima de taxation fixés à l'annexe I de la directive 2003/96/CE."
+   "texte": "Les tarifs d'accise sur les produits énergétiques et l'électricité, leurs tarifs réduits et particuliers et les exonérations sont régis par l'article 52, sous réserve des articles 16 à 20 et 38. Par mégawattheure, le tarif normal est notamment de 60,75 euros pour les gazoles et de 77,647 euros pour les essences. Au 1er août 2026, il est de 24,69 euros pour l'électricité des ménages, de 20,42 euros pour celle des entreprises et de 10,73 euros pour les combustibles autres que les gaz de pétrole liquéfiés. Les tarifs ne peuvent être inférieurs aux niveaux minima de taxation fixés à l'annexe I de la directive 2003/96/CE."
   },
   {
    "num": 16,
@@ -115,7 +115,7 @@
    "num": 19,
    "livre": "Livre II — Régime général d'accise et énergie",
    "titre": "Carburants agricoles, forestiers et maritimes",
-   "texte": "Les produits énergétiques consommés pour la navigation maritime à des fins économiques, dont la pêche, relèvent du tarif prévu à l'article L. 312-55 du code des impositions sur les biens et services antérieur ; la navigation de plaisance privée en est exclue. Les travaux agricoles et forestiers bénéficient de tarifs réduits, par mégawattheure, de 3,86 euros pour le gazole, 0,167 euro pour le fioul lourd, 0,712 euro pour le gaz de pétrole liquéfié et 0,54 euro pour le gaz naturel. Ces régimes sont ceux des articles L. 312-55, L. 312-60 et L. 312-61 du même code, qui demeurent en vigueur."
+   "texte": "Les produits énergétiques consommés pour la navigation maritime à des fins économiques, dont la pêche, sont exonérés d'accise ; la navigation de plaisance privée en est exclue. Les travaux agricoles et forestiers bénéficient de tarifs réduits, par mégawattheure, de 3,86 euros pour le gazole, 0,167 euro pour le fioul lourd, 0,712 euro pour le gaz de pétrole liquéfié et 0,54 euro pour le gaz naturel. Ces régimes s'appliquent dans les conditions prévues à l'article 52 et par la directive 2003/96/CE."
   },
   {
    "num": 20,
@@ -157,19 +157,19 @@
    "num": 26,
    "livre": "Livre II — Régime général d'accise et énergie",
    "titre": "Capsules représentatives de droits",
-   "texte": "L'obligation nationale d'apposer des capsules représentatives de droits (CRD) sur les bouteilles de vin et spiritueux est supprimée au profit de la traçabilité électronique. La preuve de l'acquittement des droits en circulation est apportée par le document électronique de suivi ou par l'enregistrement dans le registre de l'entrepositaire."
+   "texte": "L'obligation nationale archaïque d'apposer des capsules représentatives de droits (CRD) sur les bouteilles de vin et spiritueux est supprimée au profit de la traçabilité électronique. La preuve de l'acquittement des droits en circulation est apportée par le document électronique de suivi ou par l'enregistrement dans le registre de l'entrepositaire."
   },
   {
    "num": 27,
    "livre": "Livre III — Alcools, tabacs et lutte contre la contrebande",
    "titre": "Accises sur les alcools et les boissons alcooliques",
-   "texte": "Les vins, bières, autres boissons fermentées, produits intermédiaires et alcools sont soumis à l'accise. Les catégories, tarifs, tarifs réduits, exonérations et régimes d'outre-mer sont ceux du droit en vigueur. Par hectolitre, le tarif de base fixé en 2022, depuis actualisé, est de 3,92 euros pour les vins tranquilles et de 9,70 euros pour les vins mousseux. Les petites brasseries indépendantes produisant au plus 200 000 hectolitres par an bénéficient d'un tarif réduit de 50 %. Demeurent en vigueur les articles L. 313-1 à L. 313-44-1 du code des impositions sur les biens et services antérieur, sous réserve des articles 34 et 38."
+   "texte": "Les vins, bières, autres boissons fermentées, produits intermédiaires et alcools sont soumis à l'accise. Les catégories, tarifs, tarifs réduits, exonérations et régimes d'outre-mer sont régis par l'article 53, sous réserve des articles 34 et 38. Par hectolitre, le tarif de base fixé en 2022, depuis actualisé, est de 3,92 euros pour les vins tranquilles et de 9,70 euros pour les vins mousseux. Les petites brasseries indépendantes produisant au plus 200 000 hectolitres par an bénéficient d'un tarif réduit de 50 %."
   },
   {
    "num": 28,
    "livre": "Livre III — Alcools, tabacs et lutte contre la contrebande",
    "titre": "Accises sur les tabacs",
-   "texte": "Les droits d'accise sur les tabacs manufacturés respectent les minima européens et sont fixés en loi de finances de manière à limiter l'écart de prix alimentant la contrebande et les réseaux criminels. Ces tarifs respectent les minima de la directive 2011/64/UE, notamment, pour les cigarettes, 60 % du prix moyen pondéré de vente au détail et au moins 90 euros par 1 000 unités. La vente au détail des tabacs manufacturés reste un monopole de l'État, confié aux débitants de tabac. Demeurent en vigueur, sous réserve de l'article 38, les articles L. 314-1 à L. 314-36-1 du code des impositions sur les biens et services antérieur et les articles L. 3512-14-1 à L. 3512-14-20 du code de la santé publique."
+   "texte": "Les droits d'accise sur les tabacs manufacturés respectent les minima européens et sont fixés en loi de finances de manière à limiter l'écart de prix alimentant la contrebande et les réseaux criminels. Ces tarifs respectent les minima de la directive 2011/64/UE, notamment, pour les cigarettes, 60 % du prix moyen pondéré de vente au détail et au moins 90 euros par 1 000 unités. La vente au détail des tabacs manufacturés reste un monopole de l'État, confié aux débitants de tabac. L'assiette, les tarifs et les obligations des opérateurs sont régis par l'article 53, sous réserve de l'article 38, sans préjudice des règles de santé publique applicables à la distribution du tabac."
   },
   {
    "num": 29,
@@ -265,7 +265,7 @@
    "num": 44,
    "livre": "Livre IV — Outre-mer, transition et abrogation",
    "titre": "Abrogation du CIBS antérieur et dispositions maintenues",
-   "texte": "Les articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés, à l'exception de ceux que les articles 2, 3, 15, 19, 27, 28 et 30 du présent code, ou un autre code minimal, maintiennent en vigueur et des règles auxquelles ces dispositions renvoient. Demeurent également en vigueur, avec les règles nécessaires à leur application, les articles L. 321-1 à L. 322-82 (réseaux, capacité électrique et installations nucléaires), L. 421-168 à L. 421-263 (permis de conduire, autoroutes et poids lourds), L. 422-41 à L. 422-57 (fret et nuisances sonores aériennes), L. 423-1 à L. 423-63 (navigation), L. 425-1 à L. 425-20 (infrastructures de longue distance), L. 433-1 à L. 433-105 (installations nucléaires et déchets), L. 451-1 à L. 451-5 et L. 453-1 à L. 453-83 (communications et services numériques) et L. 455-1 à L. 455-56 (cinéma, sport et audiovisuel). Une table de concordance est publiée au Journal officiel en même temps que le présent code. Par exception, les dispositions de ce code relatives à la taxe sur la valeur ajoutée demeurent en vigueur jusqu'à l'entrée en vigueur du Code général des impôts minimal, qui les abroge sous réserve des dispositions transitoires qu'il prévoit."
+   "texte": "Les articles de la partie législative du code des impositions sur les biens et services, issue de l'ordonnance n° 2021-1843 du 22 décembre 2021, sont abrogés. Leurs règles maintenues sont désormais codifiées dans le présent code, notamment aux articles 2, 3, 15, 19, 27, 28 et 48 à 58. Demeurent en vigueur les dispositions extérieures à ce code expressément maintenues aux articles 4, 30, 35 et 37. Une table de concordance est publiée au Journal officiel en même temps que le présent code. Par exception, les dispositions de ce code relatives à la taxe sur la valeur ajoutée demeurent en vigueur jusqu'à l'entrée en vigueur du Code général des impôts minimal, qui les abroge sous réserve des dispositions transitoires qu'il prévoit."
   },
   {
    "num": 45,
@@ -284,6 +284,72 @@
    "livre": "Livre IV — Outre-mer, transition et abrogation",
    "titre": "Procédure, contrôle et sanctions",
    "texte": "Jusqu'à l'entrée en vigueur des codes auxquels renvoient les articles 21, 36, 41 et 43, le contrôle, le recouvrement, le contentieux et les sanctions administratives des accises sont régis par le livre des procédures fiscales et par le code des douanes en vigueur. Les garanties prévues à l'article 36 s'y appliquent."
+  },
+  {
+   "num": 48,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Champ territorial, compétences et définitions communes",
+   "texte": "Le présent code s'applique sur le territoire de la France métropolitaine, y compris la Corse, et dans les collectivités régies par l'article 73 de la Constitution, ainsi que dans les eaux territoriales, sur le plateau continental et dans la zone économique exclusive lorsque l'imposition porte sur des activités maritimes ou énergétiques. Les adaptations territoriales propres à la Corse et aux collectivités d'outre-mer s'appliquent selon chaque imposition, dans le respect du droit de l'Union européenne. L'assiette, le contrôle et le recouvrement relèvent de l'administration fiscale, sans préjudice des compétences douanières aux frontières et de celles des collectivités territoriales pour les impositions qui leur sont affectées."
+  },
+  {
+   "num": 49,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Fait générateur, assiette, exigibilité et suspension de droits",
+   "texte": "Le fait générateur est l'événement qui fait naître l'imposition, notamment la livraison, la consommation, la mise en circulation, la prestation ou l'exploitation d'une installation ; l'exigibilité est la date à laquelle l'administration peut en réclamer le paiement. Le montant dû résulte de l'application du tarif ou du barème en vigueur à la date du fait générateur aux quantités, volumes, puissances, émissions ou valeurs constatés, sans indexation automatique conformément à l'article 38. Les produits peuvent être fabriqués, transformés, détenus ou acheminés en suspension d'imposition sous contrôle fiscal jusqu'à leur mise à la consommation, leur exportation ou leur affectation à un usage exonéré."
+  },
+  {
+   "num": 50,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Redevables, déclaration, paiement et solidarité",
+   "texte": "Est redevable la personne qui réalise l'opération imposable, met le produit à la consommation, exploite l'installation ou sollicite la formalité génératrice de l'imposition ; les personnes qui participent sciemment à une opération irrégulière sont solidairement tenues au paiement des droits. Les impositions sont constatées par déclaration dématérialisée mensuelle, trimestrielle ou annuelle selon leur nature et acquittées spontanément par voie électronique lors du dépôt. À défaut de règle spécifique, les modalités de déclaration, de comptabilité matières, de paiement, de remboursement et de recouvrement suivent celles de la taxe sur la valeur ajoutée."
+  },
+  {
+   "num": 51,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Régime général d'accise : statuts, circulation et exonérations",
+   "texte": "En complément des articles 12 à 14, les opérateurs manipulant des produits soumis à accise en suspension de droits ou en droits acquittés exercent sous statut d'entrepositaire agréé, de destinataire enregistré, d'expéditeur enregistré ou d'opérateur certifié, conformément à la directive (UE) 2020/262. Toute circulation intra-européenne donne lieu à un document électronique de suivi et à la tenue d'une comptabilité matières par entrepôt. Sont exonérés les produits exportés hors de l'Union européenne, livrés aux représentations diplomatiques ou organismes internationaux ou destinés à l'avitaillement des navires et aéronefs commerciaux ; les droits grevant des produits détruits sous contrôle ou indûment acquittés sont remboursés selon l'article 23."
+  },
+  {
+   "num": 52,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Accise sur les énergies : catégories, tarifs particuliers et régimes d'usage",
+   "texte": "L'accise sur les énergies s'applique à l'électricité, aux gaz naturels, aux charbons et aux produits énergétiques utilisés comme carburant ou combustible. Outre les tarifs normaux de l'article 15 et les régimes des articles 16 à 20, bénéficient de tarifs réduits ou d'exonérations, dans les limites de la directive 2003/96/CE : le transport routier de marchandises par poids lourds, le transport collectif de voyageurs, les taxis, les travaux agricoles et forestiers, la navigation maritime et fluviale professionnelle, la production d'électricité, les centres de données électro-intensifs et les installations soumises au système d'échange de quotas d'émission. Les majorations ou réfactions applicables en Corse et outre-mer résultent de la loi de finances ou des délibérations régionales prises dans les limites légales."
+  },
+  {
+   "num": 53,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Accises sur les alcools et sur les tabacs manufacturés",
+   "texte": "I. L'accise sur les alcools porte sur les bières, vins tranquilles et mousseux, autres boissons fermentées, produits intermédiaires et alcools purs, assise sur le volume ou l'alcool pur contenu, avec tarifs réduits pour les petites brasseries, petits producteurs indépendants et rhums traditionnels d'outre-mer et exonération des alcools dénaturés (article 34) ou employés dans l'alimentation et les arômes. II. L'accise sur les tabacs porte sur les cigarettes, cigares, cigarillos, tabacs à rouler et autres tabacs, selon un taux proportionnel au prix homologué de vente au détail et un tarif spécifique par unité ou par masse, assortis d'un minimum de perception fixé en loi de finances. III. Les prix de vente au détail du tabac sont homologués par arrêté et uniformes sur le territoire continental, sous réserve des régimes propres à la Corse et à l'outre-mer."
+  },
+  {
+   "num": 54,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Taxes sur les réseaux énergétiques, le nucléaire et les activités polluantes",
+   "texte": "I. Sont perçues aux tarifs votés en loi de finances : la contribution tarifaire d'acheminement sur les réseaux d'électricité et de gaz naturel, les taxes sur les ouvrages hydroélectriques et le mécanisme de capacité électrique, ainsi que les taxes annuelles sur les installations nucléaires de base, le stockage et le traitement des déchets radioactifs et la diffusion technologique. II. La taxe générale sur les activités polluantes s'applique à la réception de déchets en installation de stockage ou de traitement thermique, aux émissions polluantes industrielles, aux lessives et aux matériaux d'extraction. Elle est déclarée et acquittée par l'exploitant ou le metteur sur le marché selon le barème fixé par le Parlement."
+  },
+  {
+   "num": 55,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Mobilités routières : immatriculation, permis, autoroutes et poids lourds",
+   "texte": "I. En complément du malus et des taxes annuelles sur les véhicules des entreprises mentionnés à l'article 2, la délivrance des certificats d'immatriculation donne lieu à la taxe fixe, à la taxe régionale votée par chaque conseil régional selon la puissance administrative et à la taxe pour le développement de la formation professionnelle dans les transports ; les véhicules zéro émission bénéficient des exonérations légales. II. Sont également perçues aux tarifs fixés en loi de finances : la taxe régionale sur les permis de conduire lorsqu'elle est instituée, la taxe sur l'aménagement du territoire due par les concessionnaires d'autoroutes à raison des kilomètres parcourus, ainsi que la taxe annuelle sur les véhicules lourds de transport de marchandises et les contributions poids lourds instituées sur certaines voies par les collectivités compétentes. III. Les taxes d'immatriculation sont liquidées et acquittées par voie dématérialisée lors de la demande de certificat."
+  },
+  {
+   "num": 56,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Transport aérien : passagers, fret et nuisances sonores",
+   "texte": "I. La taxe sur le transport aérien de passagers mentionnée à l'article 3 est due par les transporteurs aériens pour chaque passager embarqué en France, hors correspondances et personnels en service ; ses tarifs d'aviation civile, de solidarité, de sûreté et sécurité et de péréquation aéroportuaire sont modulés selon la destination, la classe et la catégorie d'aérodrome par la loi de finances. II. L'embarquement aérien de fret et de courrier est soumis à la taxe sur le transport aérien de marchandises. Les décollages d'aéronefs d'une masse maximale égale ou supérieure à deux tonnes sur les principaux aérodromes donnent lieu à la taxe sur les nuisances sonores aériennes, modulée selon le groupe acoustique, l'horaire et l'aérodrome, et affectée à l'insonorisation des riverains."
+  },
+  {
+   "num": 57,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Navigation maritime, plaisance et infrastructures de transport de longue distance",
+   "texte": "I. La navigation maritime donne lieu :\n1° à la taxe annuelle sur les engins maritimes à usage personnel, applicable aux navires de plaisance d'au moins sept mètres ou d'une puissance administrative d'au moins vingt-deux chevaux ainsi qu'aux véhicules nautiques à moteur d'au moins quatre-vingt-dix kilowatts, selon leur longueur et leur puissance ;\n2° au droit sur la délivrance des titres de conduite des bateaux de plaisance ;\n3° à la taxe sur les passagers maritimes embarqués vers des espaces naturels protégés. II. L'exploitation d'infrastructures de transport de longue distance dont les revenus annuels d'exploitation excèdent 120 millions d'euros et dont la rentabilité dépasse le seuil légal est soumise à la taxe annuelle assise sur la fraction de ces revenus supérieure à ce seuil, au taux fixé en loi de finances."
+  },
+  {
+   "num": 58,
+   "livre": "Livre V — Règles communes, accises détaillées et impositions sectorielles codifiées",
+   "titre": "Communications électroniques, services numériques, audiovisuel, cinéma et sport",
+   "texte": "I. Sont perçues selon les assiettes et tarifs votés en loi de finances : la taxe sur les services fournis par les opérateurs de communications électroniques au-delà de la franchise légale, les taxes sur les services de télévision et sur la diffusion en vidéo physique ou à la demande, ainsi que la taxe sur certains services numériques d'intermédiation et de publicité ciblée en ligne, due au taux de 3 % par les groupes dépassant 750 millions d'euros de chiffre d'affaires mondial et 25 millions d'euros en France. II. Sont également perçues la taxe sur les entrées en salles de spectacles cinématographiques, la taxe sur la cession des droits de diffusion audiovisuelle de manifestations sportives et les taxes liées à l'utilisation des fréquences radioélectriques, selon les règles communes des articles 48 à 50."
   }
  ],
  "reglement": [

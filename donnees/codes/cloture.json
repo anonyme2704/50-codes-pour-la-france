@@ -13,7 +13,7 @@
    "num": 2,
    "livre": "Livre I — Communes de Nouvelle-Calédonie",
    "titre": "Droit applicable aux communes de Nouvelle-Calédonie",
-   "texte": "Le code des communes de la Nouvelle-Calédonie demeure applicable, sous réserve des articles 3 à 8 du présent code. Les dispositions de ce code contraires aux articles 3 à 8 sont abrogées. La loi portant le présent code est adoptée après consultation du congrès de la Nouvelle-Calédonie, conformément à l'article 90 de la loi organique précitée."
+   "texte": "Les communes de Nouvelle-Calédonie sont régies par le présent livre et par les articles 39 à 45 du présent code, dans le respect des compétences de l'État. La loi portant le présent code est adoptée après consultation du congrès de la Nouvelle-Calédonie, conformément à l'article 90 de la loi organique n° 99-209 du 19 mars 1999."
   },
   {
    "num": 3,
@@ -97,13 +97,13 @@
    "num": 16,
    "livre": "Livre III — Architectes, aviation, monnaie, Mayotte et marine marchande",
    "titre": "Déontologie des architectes",
-   "texte": "L'architecte exerce sa profession avec compétence, indépendance, probité et respect de la sécurité des ouvrages et des intérêts de son client. Il respecte le code de déontologie des architectes."
+   "texte": "L'architecte exerce sa profession avec compétence, indépendance, probité et respect de la sécurité des ouvrages et des intérêts de son client. Il respecte les règles de déontologie prévues à l'article 46."
   },
   {
    "num": 17,
    "livre": "Livre III — Architectes, aviation, monnaie, Mayotte et marine marchande",
    "titre": "Honoraires et publicité des architectes",
-   "texte": "Les honoraires d'architecture sont librement convenus par contrat écrit. La publicité et l'information sur les tarifs et les réalisations sont libres dans le respect de la loi, notamment l'interdiction des pratiques trompeuses, et du code de déontologie des architectes."
+   "texte": "Les honoraires d'architecture sont librement convenus par contrat écrit. La publicité et l'information sur les tarifs et les réalisations sont libres dans le respect de la loi, notamment l'interdiction des pratiques trompeuses, et des règles de déontologie prévues à l'article 46."
   },
   {
    "num": 18,
@@ -121,7 +121,7 @@
    "num": 20,
    "livre": "Livre III — Architectes, aviation, monnaie, Mayotte et marine marchande",
    "titre": "Tableau de l'Ordre des architectes et discipline",
-   "texte": "1. Pour exercer la profession d'architecte et en porter le titre, l'inscription au tableau régional de l'Ordre des architectes est obligatoire, sans préjudice de la libre prestation de services prévue à l'article 18. L'inscription est subordonnée au diplôme ou à la reconnaissance prévue à cet article et à l'assurance prévue à l'article 19. L'inscrit verse une cotisation à l'Ordre.\n2. L'Ordre exerce la discipline. Ses chambres de discipline sanctionnent les manquements aux lois, au code de déontologie et aux règles professionnelles, après une procédure contradictoire. Les sanctions sont l'avertissement, le blâme, la suspension ou la radiation. Elles peuvent être contestées en appel puis devant le juge, dans les conditions de la loi n° 77-2 du 3 janvier 1977 sur l'architecture."
+   "texte": "1. Pour exercer la profession d'architecte et en porter le titre, l'inscription au tableau régional de l'Ordre des architectes est obligatoire, sans préjudice de la libre prestation de services prévue à l'article 18. L'inscription est subordonnée au diplôme ou à la reconnaissance prévue à cet article et à l'assurance prévue à l'article 19. L'inscrit verse une cotisation à l'Ordre.\n2. L'Ordre exerce la discipline. Ses chambres de discipline sanctionnent les manquements aux lois, aux règles de déontologie prévues à l'article 46 et aux règles professionnelles, après une procédure contradictoire. Les sanctions sont l'avertissement, le blâme, la suspension ou la radiation. Elles peuvent être contestées en appel puis devant le juge, dans les conditions de la loi n° 77-2 du 3 janvier 1977 sur l'architecture."
   },
   {
    "num": 21,
@@ -205,7 +205,7 @@
    "num": 34,
    "livre": "Livre IV — Abrogations et dispositions finales",
    "titre": "Abrogation des codes",
-   "texte": "Sont abrogés à la date d'entrée en vigueur du présent code : le Code de la Légion d'honneur, de la Médaille militaire et de l'Ordre national du Mérite, les dispositions du Code de l'aviation civile non reprises au code des transports, le Code des instruments monétaires et des médailles, le Code du domaine de l'État à Mayotte et le Code disciplinaire et pénal de la marine marchande. Cette abrogation n'affecte en rien l'application sans discontinuité des dispositions législatives et réglementaires relatives à la sécurité aérienne, aux aérodromes et au personnel navigant reprises dans le Code des transports minimal, ni celle des textes réglementaires correspondants, qui demeurent applicables jusqu'à leur abrogation expresse. Par exception, les articles L. 121-2 à L. 122-15 du code de l'aviation civile, relatifs à l'immatriculation, aux hypothèques et aux privilèges des aéronefs, demeurent en vigueur jusqu'à leur reprise dans le code des transports."
+   "texte": "Sont abrogés à la date d'entrée en vigueur du présent code : le Code des communes de la Nouvelle-Calédonie (en tant qu'il relève de la compétence de l'État), le Code de la Légion d'honneur, de la Médaille militaire et de l'Ordre national du Mérite, le Code de déontologie des architectes, les dispositions du Code de l'aviation civile non reprises au code des transports, le Code des instruments monétaires et des médailles, le Code du domaine de l'État à Mayotte et le Code disciplinaire et pénal de la marine marchande. Cette abrogation n'affecte en rien l'application sans discontinuité des dispositions législatives et réglementaires relatives à la sécurité aérienne, aux aérodromes et au personnel navigant reprises dans le Code des transports minimal, ni celle des textes réglementaires correspondants, qui demeurent applicables jusqu'à leur abrogation expresse."
   },
   {
    "num": 35,
@@ -217,7 +217,7 @@
    "num": 36,
    "livre": "Livre IV — Abrogations et dispositions finales",
    "titre": "Maintien de l'Ordre des architectes",
-   "texte": "L'Ordre des architectes, son conseil national et ses conseils régionaux sont maintenus. Les dispositions de la loi n° 77-2 du 3 janvier 1977 sur l'architecture relatives à l'Ordre, au tableau et à la discipline, les textes pris pour leur application et le code de déontologie des architectes demeurent en vigueur. Lorsqu'une de ces dispositions est contraire au présent code, celui-ci l'emporte."
+   "texte": "L'Ordre des architectes, son conseil national et ses conseils régionaux sont maintenus. Les dispositions de la loi n° 77-2 du 3 janvier 1977 sur l'architecture relatives à l'Ordre, au tableau et à la discipline et les textes pris pour leur application demeurent en vigueur, à l'exception du code de déontologie des architectes, auquel se substituent les articles 16 à 20 et 46 du présent code. Lorsqu'une de ces dispositions est contraire au présent code, celui-ci l'emporte."
   },
   {
    "num": 37,
@@ -230,6 +230,60 @@
    "livre": "Livre IV — Abrogations et dispositions finales",
    "titre": "Dispositions communes à l'ensemble des codes minimaux",
    "texte": "I. Dans tout texte législatif ou réglementaire, y compris les codes minimaux, la référence à une disposition abrogée par un code minimal s'entend comme faite à la disposition d'un code minimal qui a le même objet. À défaut de disposition ayant le même objet, la disposition abrogée demeure en vigueur pour les seuls besoins du texte qui s'y réfère, y compris lorsqu'elle définit une notion, une procédure ou une peine. Il n'en va pas ainsi lorsqu'un code minimal supprime, par une disposition autre que son article d'abrogation générale, la règle, l'autorisation, le prélèvement, l'organisme ou l'infraction en cause : la référence est alors sans effet. II. Tant qu'un code minimal n'est pas entré en vigueur, les renvois que lui font les autres codes minimaux s'entendent comme faits aux dispositions en vigueur qu'il remplace. III. Les dispositions antérieures qu'un code minimal maintient expressément en vigueur le demeurent nonobstant l'abrogation prononcée par un autre article ou par un autre code minimal. IV. Les dispositions antérieures nécessaires à l'application d'un acte contraignant de l'Union européenne ou d'un engagement international de la France, et non reprises par un code minimal, demeurent en vigueur jusqu'à l'intervention des textes qui les remplacent, même au-delà du terme fixé par un code minimal et nonobstant le V. V. En cas de contrariété entre deux codes minimaux, la disposition propre à une matière prévaut sur la disposition générale, sous réserve de l'article 43 du Code des relations entre le public et l'administration minimal. VI. Les dispositions d'un code minimal dont aucune date d'entrée en vigueur n'est fixée entrent en vigueur six mois après sa promulgation. VII. Le présent article s'applique dès le lendemain de la publication du présent code. Il ne déroge pas aux dispositions de nature organique."
+  },
+  {
+   "num": 39,
+   "livre": "Livre V — Dispositions complémentaires recodifiées (Nouvelle-Calédonie, Architectes & Aéronefs)",
+   "titre": "Communes de Nouvelle-Calédonie : nom, limites territoriales, fusions, sections et communes associées",
+   "texte": "En Nouvelle-Calédonie, le changement de nom d'une commune est décidé par décret après avis du conseil municipal et du gouvernement de la Nouvelle-Calédonie. Les modifications de limites territoriales, créations et fusions de communes sont prononcées par le haut-commissaire après consultation des conseils municipaux intéressés, enquête publique et, en cas de fusion, consultation des électeurs. Les sections de commune conservent la propriété de leurs biens et droits propres, gérés par le conseil municipal ou, le cas échéant, une commission syndicale. Les communes associées issues d'une fusion conservent un maire délégué, une annexe de la mairie et une section électorale propres."
+  },
+  {
+   "num": 40,
+   "livre": "Livre V — Dispositions complémentaires recodifiées (Nouvelle-Calédonie, Architectes & Aéronefs)",
+   "titre": "Communes de Nouvelle-Calédonie : fonctionnement du conseil municipal et contrôle de légalité",
+   "texte": "En Nouvelle-Calédonie, le conseil municipal se réunit au moins une fois par trimestre et sur demande motivée d'un tiers de ses membres ou du haut-commissaire. Les convocations mentionnent l'ordre du jour et sont adressées par écrit dans le délai légal ; le conseil ne délibère valablement qu'à la majorité de ses membres en exercice. Les séances sont publiques, sauf huis clos décidé par le conseil. Le conseil peut déléguer au maire certaines attributions de gestion courante. Les délibérations, arrêtés et conventions sont exécutoires de plein droit dès leur publication ou notification et leur transmission au haut-commissaire, qui peut les déférer au tribunal administratif dans un délai de deux mois."
+  },
+  {
+   "num": 41,
+   "livre": "Livre V — Dispositions complémentaires recodifiées (Nouvelle-Calédonie, Architectes & Aéronefs)",
+   "titre": "Communes de Nouvelle-Calédonie : maire, adjoints, statut des élus et participation",
+   "texte": "En Nouvelle-Calédonie, le conseil municipal élit le maire et les adjoints parmi ses membres au scrutin secret. Le maire peut déléguer une partie de ses fonctions à un ou plusieurs adjoints sous sa surveillance et sa responsabilité. Les élus municipaux bénéficient d'autorisations d'absence, d'un crédit d'heures, d'un droit à la formation, d'indemnités de fonction plafonnées selon la population communale et de la protection fonctionnelle de la commune contre les violences, outrages ou poursuites subis à l'occasion de leur mandat. Les habitants ont accès aux actes communaux et peuvent être consultés sur les décisions relevant de la compétence municipale."
+  },
+  {
+   "num": 42,
+   "livre": "Livre V — Dispositions complémentaires recodifiées (Nouvelle-Calédonie, Architectes & Aéronefs)",
+   "titre": "Communes de Nouvelle-Calédonie : police municipale et responsabilité",
+   "texte": "En Nouvelle-Calédonie, la police municipale assurée par le maire a pour objet le bon ordre, la sûreté, la sécurité et la salubrité publiques, notamment la sûreté de la circulation sur les voies publiques, la tranquillité publique, le maintien du bon ordre dans les rassemblements, la police des funérailles et des lieux de sépulture et la prévention des calamités. En cas de carence constatée et après mise en demeure restée sans effet, le haut-commissaire peut se substituer au maire. Les agents de police municipale sont agréés par le haut-commissaire et le procureur de la République et assermentés. La commune répond des dommages résultant de ses mesures de police ou de sa carence, sans préjudice de la responsabilité de l'État pour les dommages causés par des attroupements ou rassemblements."
+  },
+  {
+   "num": 43,
+   "livre": "Livre V — Dispositions complémentaires recodifiées (Nouvelle-Calédonie, Architectes & Aéronefs)",
+   "titre": "Communes de Nouvelle-Calédonie : organisation de la coopération intercommunale",
+   "texte": "En Nouvelle-Calédonie, les communes peuvent conclure des ententes ou créer des syndicats de communes et des syndicats mixtes, autorisés par arrêté du haut-commissaire après délibérations concordantes des conseils municipaux. Chaque syndicat est administré par un comité de délégués élus par les communes membres et exerce les compétences définies par ses statuts. Ses ressources proviennent des contributions budgétaires des membres, des redevances pour services rendus et des subventions. Le retrait d'une commune s'exerce librement moyennant le préavis de douze mois prévu à l'article 4 et donne lieu à une répartition équitable de l'actif et du passif."
+  },
+  {
+   "num": 44,
+   "livre": "Livre V — Dispositions complémentaires recodifiées (Nouvelle-Calédonie, Architectes & Aéronefs)",
+   "titre": "Communes de Nouvelle-Calédonie : finances, fiscalité et comptabilité communales",
+   "texte": "En Nouvelle-Calédonie, le budget primitif et le compte administratif de la commune sont votés chaque année par le conseil municipal dans les délais légaux et dans le respect de l'équilibre réel prévu à l'article 5. Sont obligatoires les dépenses nécessaires au paiement des dettes exigibles, à la rémunération du personnel, à l'entretien des bâtiments et voies communaux et aux contributions prévues par la loi. Les recettes comprennent les centimes additionnels et taxes autorisés par la Nouvelle-Calédonie, les produits du domaine, les redevances, les emprunts et les dotations de l'État et du fonds intercommunal de péréquation. Les fonctions d'ordonnateur et de comptable public sont séparées. À défaut de vote dans les délais, de vote en équilibre ou d'inscription d'une dépense obligatoire, le haut-commissaire règle le budget après avis de la chambre territoriale des comptes."
+  },
+  {
+   "num": 45,
+   "livre": "Livre V — Dispositions complémentaires recodifiées (Nouvelle-Calédonie, Architectes & Aéronefs)",
+   "titre": "Communes de Nouvelle-Calédonie : biens, services communaux, aides et personnel",
+   "texte": "En Nouvelle-Calédonie, le conseil municipal gère le domaine public et privé communal, accepte les dons et legs, décide des acquisitions, aliénations, voiries et cimetières communaux. La commune peut exploiter des services publics administratifs, industriels ou commerciaux en régie, concession ou délégation, les services industriels et commerciaux devant être équilibrés en recettes et en dépenses. Les interventions économiques communales s'exercent dans le respect des compétences de la Nouvelle-Calédonie et des provinces. Les emplois communaux sont créés par délibération du conseil municipal ; le personnel communal est régi par les règles statutaires territoriales applicables en Nouvelle-Calédonie."
+  },
+  {
+   "num": 46,
+   "livre": "Livre V — Dispositions complémentaires recodifiées (Nouvelle-Calédonie, Architectes & Aéronefs)",
+   "titre": "Règles de déontologie professionnelle des architectes",
+   "texte": "L'architecte remplit une mission d'intérêt public de conception, de direction des travaux, de conseil et d'assistance au maître d'ouvrage. Il exerce personnellement sa profession avec indépendance, compétence, probité, loyauté et respect du secret professionnel, et s'interdit tout acte de nature à compromettre son indépendance ou à créer un conflit d'intérêts non déclaré. Toute mission donne lieu à un contrat écrit préalable précisant son étendue, ses délais et la rémunération convenue ; l'architecte assure son devoir de conseil, vérifie la conformité des travaux à son projet et rend compte de sa mission. Entre confrères, il observe les règles de confraternité, s'abstient de tout plagiat ou dénigrement et respecte les droits de propriété intellectuelle. Les sociétés d'architecture et leurs associés sont soumis aux mêmes devoirs déontologiques et au contrôle disciplinaire de l'Ordre prévu à l'article 20."
+  },
+  {
+   "num": 47,
+   "livre": "Livre V — Dispositions complémentaires recodifiées (Nouvelle-Calédonie, Architectes & Aéronefs)",
+   "titre": "Immatriculation, hypothèques et privilèges sur les aéronefs",
+   "texte": "Tout aéronef civil immatriculé en France est inscrit sur un registre national d'immatriculation tenu par le ministre chargé de l'aviation civile ; l'inscription vaut titre de propriété et confère la nationalité française. Tout acte translatif ou constitutif de propriété ou d'hypothèque sur un aéronef — portant sur la cellule, les moteurs, les équipements et les pièces de rechange — est constaté par écrit et inscrit au registre pour être opposable aux tiers ; l'inscription conserve l'hypothèque pendant dix ans renouvelables. Sont seuls privilégiés, par préférence aux hypothèques, les frais de justice exposés pour la vente de l'aéronef, les rémunérations dues pour son sauvetage et les frais indispensables à sa conservation. La saisie conservatoire ou exécutoire et la vente forcée d'un aéronef s'opèrent sous le contrôle du juge judiciaire."
   }
  ],
  "reglement": [

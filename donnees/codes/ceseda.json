@@ -19,7 +19,7 @@
    "num": 3,
    "livre": "Livre I — Frontières, visas et circulation",
    "titre": "Conditions d'entrée et refus d'entrée",
-   "texte": "Tout ressortissant de pays tiers présente un document de voyage valide, le visa requis et des justificatifs de séjour et de ressources. En l'absence de ces conditions ou en cas de signalement SIS, l'entrée est immédiatement refusée avec réacheminement sans délai. L'interdiction administrative du territoire reste régie par les articles L. 321-1 à L. 323-2 du code antérieur, qui demeurent en vigueur."
+   "texte": "Tout ressortissant de pays tiers présente un document de voyage valide, le visa requis et des justificatifs de séjour et de ressources. En l'absence de ces conditions ou en cas de signalement SIS, l'entrée est immédiatement refusée avec réacheminement sans délai. L'interdiction administrative du territoire est régie par l'article 60."
   },
   {
    "num": 4,
@@ -253,7 +253,7 @@
    "num": 42,
    "livre": "Livre IV — Éloignement, rétention et contentieux",
    "titre": "Vérification du droit au séjour, retenue et relevé d'empreintes",
-   "texte": "Tout étranger justifie de son droit de circuler et de séjourner lors des contrôles prévus aux articles L. 812-1 et L. 812-2 du code antérieur. S'il ne le peut pas, un officier de police judiciaire peut le retenir le temps strictement nécessaire à la vérification, sans excéder vingt-quatre heures. Le procureur de la République est informé dès le début de la retenue et peut y mettre fin. L'étranger est informé, dans une langue qu'il comprend, de ses droits à un interprète, un avocat et un médecin, et de celui de prévenir un proche et les autorités consulaires. Les articles L. 812-1 à L. 813-16 du code antérieur demeurent en vigueur. Tout étranger faisant l'objet d'une mesure d'éloignement se soumet au relevé de ses empreintes digitales et de sa photographie aux fins d'identification consulaire ; le refus est puni d'un an d'emprisonnement et de 3 750 euros d'amende."
+   "texte": "Tout étranger justifie de son droit de circuler et de séjourner lors des contrôles prévus à l'article 61. S'il ne le peut pas, un officier de police judiciaire peut le retenir le temps strictement nécessaire à la vérification, sans excéder vingt-quatre heures. Le procureur de la République est informé dès le début de la retenue et peut y mettre fin. L'étranger est informé, dans une langue qu'il comprend, de ses droits à un interprète, un avocat et un médecin, et de celui de prévenir un proche et les autorités consulaires. Tout étranger faisant l'objet d'une mesure d'éloignement se soumet au relevé de ses empreintes digitales et de sa photographie aux fins d'identification consulaire ; le refus est puni d'un an d'emprisonnement et de 3 750 euros d'amende."
   },
   {
    "num": 43,
@@ -325,7 +325,7 @@
    "num": 54,
    "livre": "Livre V — Dispositions diverses, transitoires et finales",
    "titre": "Abrogations et dispositions maintenues",
-   "texte": "Les articles du Code de l'entrée et du séjour des étrangers et du droit d'asile antérieurement en vigueur sont, sous réserve des dispositions maintenues par le présent article, abrogés et remplacés par les cinquante-sept articles du présent code. Les mesures réglementaires d'application, notamment la liste des métiers prévue à l'article 13, le niveau de langue prévu aux articles 16 et 17 et les mesures d'application des articles 21 et 52, sont fixées par décret en Conseil d'État. Demeurent toutefois en vigueur, en tant qu'elles ne sont pas contraires au présent code, les dispositions qui instituent et organisent l'Office français de l'immigration et de l'intégration, l'Office français de protection des réfugiés et apatrides et la Cour nationale du droit d'asile. Demeurent en vigueur les articles L. 321-1 à L. 323-2 et L. 812-1 à L. 813-16 du code antérieur. Demeurent également en vigueur les seules dispositions d'adaptation du code antérieur propres à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie."
+   "texte": "Les articles du Code de l'entrée et du séjour des étrangers et du droit d'asile antérieurement en vigueur sont abrogés et remplacés par les soixante-trois articles du présent code. Les mesures réglementaires d'application, notamment la liste des métiers prévue à l'article 13, le niveau de langue prévu aux articles 16 et 17 et les mesures d'application des articles 21, 52 et 58 à 63, sont fixées par décret en Conseil d'État."
   },
   {
    "num": 55,
@@ -344,6 +344,42 @@
    "livre": "Livre V — Dispositions diverses, transitoires et finales",
    "titre": "Dispositions transitoires",
    "texte": "I. Les demandes de titre et d'asile, les décisions d'éloignement ainsi que les instances juridictionnelles en cours à la date d'entrée en vigueur demeurent régies par les dispositions antérieures jusqu'à leur terme. II. À leur renouvellement, les titres en cours sont convertis de plein droit dans la catégorie correspondante de l'article 11, selon une table de concordance fixée par décret en Conseil d'État. III. Les références au code antérieur figurant dans d'autres codes et lois s'entendent des dispositions correspondantes du présent code."
+  },
+  {
+   "num": 58,
+   "livre": "Livre V — Budget, débureaucratisation, transition et abrogation",
+   "titre": "Office français de l'immigration et de l'intégration et Office français de protection des réfugiés et apatrides",
+   "texte": "L'Office français de l'immigration et de l'intégration, établissement public administratif de l'État, assure l'accueil et l'accompagnement des étrangers légalement admis, l'avis médical prévu à l'article 21, l'évaluation de vulnérabilité et la gestion des conditions matérielles d'accueil des demandeurs d'asile, ainsi que la mise en œuvre de l'aide au retour prévue à l'article 44. L'Office français de protection des réfugiés et apatrides, établissement public administratif doté de la personnalité civile et de l'autonomie financière et administrative, reconnaît la qualité de réfugié, accorde la protection subsidiaire et reconnaît le statut d'apatride en toute indépendance ; il ne reçoit aucune instruction dans l'exercice de ses missions de protection et exerce la protection juridique et administrative des personnes protégées ainsi que la délivrance des actes d'état civil les concernant. Un décret en Conseil d'État fixe l'organisation et le fonctionnement de ces établissements."
+  },
+  {
+   "num": 59,
+   "livre": "Livre V — Budget, débureaucratisation, transition et abrogation",
+   "titre": "Cour nationale du droit d'asile",
+   "texte": "La Cour nationale du droit d'asile est une juridiction administrative spécialisée statuant en premier et dernier ressort, sous réserve du pourvoi en cassation devant le Conseil d'État, sur les recours formés contre les décisions de l'Office français de protection des réfugiés et apatrides mentionnées aux articles 27 et 31. Elle statue à juge unique dans les conditions de l'article 27, ou en formation collégiale lorsque la difficulté ou l'importance de l'affaire le justifie, composée d'un magistrat président, d'une personnalité qualifiée nommée par le vice-président du Conseil d'État et d'une personnalité nommée sur avis conforme du Haut-Commissaire des Nations unies pour les réfugiés ; elle peut se réunir en grande formation pour assurer l'unité de sa jurisprudence. Son siège, ses chambres territoriales, le statut de ses membres et ses règles de procédure sont fixés par décret en Conseil d'État."
+  },
+  {
+   "num": 60,
+   "livre": "Livre V — Budget, débureaucratisation, transition et abrogation",
+   "titre": "Interdiction administrative du territoire",
+   "texte": "Tout étranger ne résidant pas habituellement en France et ne se trouvant pas sur le territoire national peut faire l'objet d'une interdiction administrative du territoire prononcée par décision écrite et motivée du ministre de l'intérieur lorsque sa présence en France constituerait une menace grave pour l'ordre public, la sécurité intérieure ou les relations internationales de la France ; pour les citoyens de l'Union européenne et les membres de leur famille, cette menace doit en outre être réelle, actuelle et suffisamment grave au regard d'un intérêt fondamental de la société. L'interdiction entraîne le refus d'entrée ou, si l'étranger pénètre sur le territoire, sa reconduite d'office à la frontière. La décision est réexaminée au moins tous les cinq ans ; l'étranger peut en demander l'abrogation à tout moment et la contester devant le juge administratif dans les conditions de l'article 38."
+  },
+  {
+   "num": 61,
+   "livre": "Livre V — Budget, débureaucratisation, transition et abrogation",
+   "titre": "Contrôles des titres et retenue pour vérification du droit au séjour",
+   "texte": "En dehors de tout contrôle d'identité, les personnes de nationalité étrangère présentent les pièces ou documents sous le couvert desquels elles sont autorisées à circuler ou à séjourner en France à toute réquisition des officiers de police judiciaire et, sur l'ordre et sous la responsabilité de ceux-ci, des agents de police judiciaire, lorsque des éléments objectifs déduits de circonstances extérieures à la personne même de l'intéressé sont de nature à faire apparaître sa qualité d'étranger. Si, à l'occasion d'un contrôle d'identité ou de ce contrôle, l'étranger n'est pas en mesure de justifier de son droit au séjour, l'officier de police judiciaire peut le retenir aux fins de vérification dans les conditions de l'article 42, pour une durée maximale de vingt-quatre heures, sous le contrôle du procureur de la République qui peut y mettre fin à tout moment. Il est dressé un procès-verbal mentionnant les motifs, la durée, les droits notifiés et les suites données ; à l'issue de la retenue, l'étranger est remis en liberté, placé en rétention ou assigné à résidence conformément aux articles 36 et 39."
+  },
+  {
+   "num": 62,
+   "livre": "Livre V — Budget, débureaucratisation, transition et abrogation",
+   "titre": "Régime de la protection temporaire et du statut d'apatride",
+   "texte": "En application de l'article 56, la protection temporaire déclenchée par décision du Conseil de l'Union européenne ouvre droit à une autorisation provisoire de séjour renouvelable pendant toute la durée fixée par cette décision, à l'autorisation de travailler, à l'hébergement ou à une allocation d'accueil ainsi qu'à la prise en charge des frais de santé, sous réserve des clauses d'exclusion prévues par la directive 2001/55/CE. La demande de reconnaissance du statut d'apatride est instruite par l'Office français de protection des réfugiés et apatrides selon les critères de la Convention de New York du 28 septembre 1954 ; le bénéficiaire reconnu reçoit un titre de séjour pluriannuel de quatre ans, un document de voyage et le bénéfice de la réunification familiale dans les conditions de l'article 34."
+  },
+  {
+   "num": 63,
+   "livre": "Livre V — Budget, débureaucratisation, transition et abrogation",
+   "titre": "Dispositions applicables dans les collectivités d'outre-mer et en Nouvelle-Calédonie",
+   "texte": "Le présent code est applicable de plein droit à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon, sous réserve des adaptations tenant au fait que ces collectivités ne font pas partie de l'espace Schengen et que les titres qui y sont délivrés n'autorisent le séjour que sur le territoire de la collectivité concernée. Sous réserve des compétences exercées par les autorités locales, les dispositions du présent code relatives à l'entrée, au séjour, à l'asile, à l'éloignement, aux contrôles et aux sanctions sont applicables dans les îles Wallis et Futuna, en Polynésie française, en Nouvelle-Calédonie et dans les Terres australes et antarctiques françaises, avec les adaptations nécessaires tenant aux compétences des représentants de l'État, à l'organisation juridictionnelle locale et au caractère territorial des titres délivrés. Les modalités d'application et d'adaptation prévues au présent article sont fixées par décret en Conseil d'État."
   }
  ],
  "reglement": [

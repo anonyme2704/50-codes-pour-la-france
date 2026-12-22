@@ -157,7 +157,7 @@ Tout dommage immobilier avéré causé par une exploitation minière est intégr
 
 **Article 29. Prévention des risques d'après-mine**
 
-Les servitudes d'après-mine sont strictement limitées aux zones présentant un aléa géotechnique mesuré et actualisé tous les cinq ans. La surveillance et la prévention des risques après l'arrêt des mines reviennent à l'État, sans limite de durée ; les biens gravement menacés peuvent être expropriés contre indemnité. Demeurent en vigueur les articles L. 174-1 à L. 174-12 du code antérieur.
+Les servitudes d'après-mine sont strictement limitées aux zones présentant un aléa géotechnique mesuré et actualisé tous les cinq ans. La surveillance et la prévention des risques après l'arrêt des mines reviennent à l'État, sans limite de durée ; les biens gravement menacés peuvent être expropriés contre indemnité, dans les conditions prévues à l'article 47.
 
 
 **Article 30. Police des mines**
@@ -200,7 +200,7 @@ Les redevances minières sont exclusivement fixées par la loi, plafonnées pour
 
 **Article 37. Adaptation outre-mer**
 
-Les départements et régions d'outre-mer bénéficient de l'intégralité du produit local de la redevance minière et peuvent adapter les modalités d'instruction locale dans le respect du présent code. Le présent code s'applique sans préjudice des dispositions particulières à la Guyane et des compétences de la Nouvelle-Calédonie et de la Polynésie française régies par leurs lois organiques statutaires. En Guyane, le schéma départemental d'orientation minière et les règles de lutte contre l'orpaillage illégal demeurent en vigueur (articles L. 621-1 à L. 621-28 du code antérieur).
+Les départements et régions d'outre-mer bénéficient de l'intégralité du produit local de la redevance minière et peuvent adapter les modalités d'instruction locale dans le respect du présent code. Le présent code s'applique sans préjudice des dispositions particulières à la Guyane prévues à l'article 49 et des compétences de la Nouvelle-Calédonie et de la Polynésie française régies par leurs lois organiques statutaires.
 
 
 **Article 38. Continuité des titres miniers et concessions en cours**
@@ -235,7 +235,7 @@ Toutes les demandes de titres, déclarations géothermiques et suivis s'effectue
 
 **Article 44. Abrogation intégrale des articles du Code minier antérieur**
 
-Les articles du Code minier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code, sous réserve des articles 1er, 4, 22, 28, 29, 32, 37 et 46.
+Les articles du Code minier antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-neuf articles du présent code, sous réserve des articles 1er, 4, 22, 28, 32 et 46.
 
 
 **Article 45. Entrée en vigueur et décret d'application**
@@ -245,15 +245,25 @@ Le présent code entre en vigueur six mois après sa promulgation. Un décret en
 
 **Article 46. Maintien transitoire des régimes d'après-mine et des droits acquis**
 
-Demeurent en vigueur jusqu'à leur remplacement par un décret en Conseil d'État, et au plus tard pendant trois ans :
+Les plans de prévention des risques miniers et servitudes approuvés, les autorisations et prescriptions individuelles relatives aux stockages souterrains ainsi que les droits et obligations des titulaires de titres en cours avant l'entrée en vigueur du présent code demeurent pleinement valables et sont régis, pour l'avenir, par les articles 29, 38, 47 et 48. Les dispositions assurant la transposition des directives de l'Union européenne non reprises dans le présent code, notamment les directives 92/91/CEE, 2006/21/CE et 2009/31/CE, demeurent en vigueur, sans limite de durée, jusqu'à leur reprise par la loi ou, pour celles de nature réglementaire, par décret en Conseil d'État. Le premier contrôle quinquennal prévu à l'article 29 intervient au plus tard cinq ans après l'entrée en vigueur du présent code.
 
-1° les servitudes et plans de prévention des risques miniers approuvés ;
 
-2° la substitution de l'État aux exploitants disparus ou défaillants, ainsi que les missions de surveillance et de prévention de l'après-mine ;
+### Livre IV — Fiscalité, outre-mer, transition et abrogation
 
-3° les autorisations et prescriptions relatives aux stockages souterrains ;
 
-4° les droits et obligations des titulaires de titres en cours. Les dispositions assurant la transposition des directives de l'Union européenne non reprises dans le présent code, notamment les directives 92/91/CEE, 2006/21/CE et 2009/31/CE, demeurent en vigueur, sans limite de durée, jusqu'à leur reprise par la loi ou, pour celles de nature réglementaire, par décret en Conseil d'État. Le premier contrôle quinquennal prévu à l'article 29 intervient au plus tard cinq ans après l'entrée en vigueur du présent code.
+**Article 47. Prévention des risques miniers, après-mine et reconversion des sites d'hydrocarbures**
+
+L'État assure, sans limite de durée, la surveillance et la prévention des risques miniers résiduels (affaissements, effondrements, émissions de gaz de mine, pollution ou remontée des eaux) après l'arrêt définitif des travaux, avec le concours d'organismes techniques spécialisés. Lorsque l'exploitant est disparu ou défaillant, l'État se substitue à lui pour exécuter les travaux de mise en sécurité, installer les équipements de surveillance et indemniser les dommages, avec action récursoire contre le responsable ou ses ayants droit. L'État élabore et révise, dans les conditions prévues pour les plans de prévention des risques naturels du code de l'environnement, des plans de prévention des risques miniers valant servitudes d'utilité publique, délimitant les zones exposées aux aléas géotechniques mesurés et actualisés tous les cinq ans conformément à l'article 29. Lorsqu'un bien exposé à un risque minier menace gravement la sécurité des personnes et que les moyens de sauvegarde et de protection s'avèrent plus coûteux que l'expropriation, l'État peut déclarer d'utilité publique son expropriation ; l'indemnité est calculée sans tenir compte de l'existence du risque. Les collectivités territoriales sont informées des risques identifiés et les documents d'urbanisme sont mis à jour en conséquence. Cinq ans avant le terme d'une concession d'hydrocarbures, son titulaire remet à l'autorité administrative un dossier présentant le potentiel de reconversion des installations et du sous-sol, notamment vers la géothermie ou le stockage souterrain, afin d'en préparer la valorisation ou la remise en état définitive.
+
+
+**Article 48. Stockages souterrains : travaux, sécurité, surveillance et police**
+
+Les travaux de recherche, de création, d'essais, d'aménagement, d'exploitation et d'arrêt d'un stockage souterrain de gaz naturel, d'hydrocarbures liquides ou liquéfiés, de produits chimiques à destination industrielle, d'hydrogène ou de dioxyde de carbone sont soumis à autorisation ou déclaration auprès du préfet dans le cadre de l'article 17, assortie de prescriptions techniques garantissant l'étanchéité du réservoir, la sécurité publique, la protection des eaux souterraines et la préservation de l'environnement. Un périmètre de protection peut être institué par décret autour du stockage afin d'interdire ou de réglementer tous travaux souterrains susceptibles d'en compromettre l'intégrité ou la sécurité ; les servitudes qui en résultent ouvrent droit à indemnisation du préjudice direct, matériel et certain, fixée à défaut d'accord par le juge judiciaire. Le préfet exerce la police et la surveillance administrative des stockages souterrains pendant leur exploitation et lors de leur arrêt définitif ; il peut prescrire à tout moment les mesures de sécurité ou de surveillance nécessaires, mettre en demeure l'exploitant, suspendre les travaux ou faire exécuter d'office les mesures urgentes aux frais de l'exploitant en cas de danger grave. L'exploitant déclare l'arrêt définitif des travaux, assure la mise en sécurité et la surveillance post-fermeture prévues par l'autorisation et ne transfère la responsabilité à l'État pour le stockage géologique de dioxyde de carbone qu'une fois démontrée la stabilité permanente du site conformément à la directive 2009/31/CE.
+
+
+**Article 49. Guyane : schéma départemental d'orientation minière et lutte contre l'orpaillage illégal**
+
+En Guyane, le schéma départemental d'orientation minière, élaboré par le préfet en concertation avec la collectivité territoriale de Guyane, les communes et les acteurs locaux puis approuvé par décret en Conseil d'État, définit les conditions générales d'implantation des exploitations minières et délimite les zones interdites à toute prospection et exploitation, celles soumises à contraintes environnementales renforcées et celles ouvertes à l'activité minière durable. Les titres et autorisations miniers doivent être compatibles avec ce schéma. Le préfet peut délivrer des autorisations de recherches et des autorisations d'exploitation de petite taille sur le domaine privé de l'État, compatibles avec le schéma et assorties d'une garantie financière de réhabilitation. L'usage du mercure dans les exploitations aurifères est interdit. La détention, le transport, la vente et l'utilisation en Guyane de mercure, de concasseurs ou de matériels spécifiquement destinés à l'orpaillage sont soumis à déclaration ou récépissé préfectoral. Les officiers et agents de police judiciaire, les militaires de la gendarmerie, les agents des douanes, les agents de l'Office national des forêts et les inspecteurs de l'environnement habilités constatent les infractions d'orpaillage illégal, saisissent les produits et matériels et peuvent, sur autorisation du procureur de la République, procéder à la destruction sur place des matériels insusceptibles d'usage licite ou impossibles à évacuer conformément à l'article 23. Les sanctions pénales de l'article 32 s'appliquent.
 
 
 ## Partie réglementaire

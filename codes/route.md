@@ -11,7 +11,7 @@
 
 **Article 1. Liberté d'aller et venir et sécurité routière**
 
-La liberté de circuler sur l'ensemble du réseau routier public est un droit fondamental. Les dispositions du présent code ont pour seul objet la sécurité des usagers et la fluidité de la circulation.
+La liberté de circuler sur l'ensemble du réseau routier public est un droit fondamental. Les dispositions du présent code ont pour seul objet la sécurité des usagers et la fluidité de la circulation, à l'exclusion de toute restriction punitive ou idéologique.
 
 
 **Article 2. Champ d'application sur toutes les voies ouvertes à la circulation publique**
@@ -202,7 +202,7 @@ Conformément à la directive 2006/126/CE, le permis de conduire est délivré s
 
 **Article 38. Formation à la conduite en établissement agréé**
 
-L'enseignement payant de la conduite n'est dispensé que par un établissement ou une association agréés, sur contrat écrit précédé d'une évaluation du candidat. Pour la catégorie B, la formation en établissement comporte au moins vingt heures de conduite, treize sur véhicule à boîte automatique. Le candidat peut aussi apprendre avec un accompagnateur non rémunéré et se présenter en candidat libre. Les articles L. 212-1 à L. 213-9 du code de la route antérieur demeurent en vigueur.
+L'enseignement payant de la conduite n'est dispensé que par un établissement ou une association agréés, sur contrat écrit précédé d'une évaluation du candidat. Pour la catégorie B, la formation en établissement comporte au moins vingt heures de conduite, treize sur véhicule à boîte automatique. Le candidat peut aussi apprendre avec un accompagnateur non rémunéré et se présenter en candidat libre. L'autorisation d'enseigner et l'agrément des établissements sont régis par les articles 93 et 94.
 
 
 **Article 39. Examens du permis de conduire**
@@ -265,7 +265,7 @@ Conformément au règlement (UE) 2018/858, la réception par type des véhicules
 
 **Article 50. Poids et dimensions des véhicules lourds**
 
-Conformément à la directive 96/53/CE, les dimensions maximales (largeur 2,55 m, hauteur 4 m) et poids maximaux autorisés des véhicules de transport de marchandises et autocars (jusqu'à 40 tonnes en trafic international et 44 tonnes en trafic national ou combiné) s'appliquent directement sans exigence nationale supplémentaire.
+Conformément à la directive 96/53/CE, les dimensions maximales (largeur 2,55 m, hauteur 4 m) et poids maximaux autorisés des véhicules de transport de marchandises et autocars (jusqu'à 40 tonnes en trafic international et 44 tonnes en trafic national ou combiné) s'appliquent directement sans surcharge bureaucratique.
 
 
 **Article 51. Équipements essentiels de sécurité, freinage, pneumatiques et plaques**
@@ -280,7 +280,7 @@ Tout chargement transporté sur un véhicule ou une remorque est solidement arri
 
 **Article 53. Équipements obligatoires à bord**
 
-L'obligation de détenir un éthylotest ou tout équipement non exigé par le droit européen est abrogée ; seuls le gilet de haute visibilité et le triangle de présignalisation demeurent requis dans les véhicules à quatre roues. Le présent article s'applique sans préjudice des équipements exigés par le règlement (UE) 2019/2144.
+L'obligation de détenir un éthylotest ou tout équipement gadget non exigé par le droit européen est abrogée ; seuls le gilet de haute visibilité et le triangle de présignalisation demeurent requis dans les véhicules à quatre roues. Le présent article s'applique sans préjudice des équipements exigés par le règlement (UE) 2019/2144.
 
 
 **Article 54. Contrôle technique**
@@ -466,7 +466,7 @@ Les spécifications graphiques et dimensionnelles des panneaux et marquages rout
 
 **Article 89. Abrogations**
 
-Les articles du Code de la route antérieurement en vigueur sont abrogés et remplacés par les quatre-vingt-douze articles du présent code, à l'exception de ceux que les articles 38 et 39 maintiennent en vigueur.
+Les articles du Code de la route antérieurement en vigueur sont abrogés et remplacés par les quatre-vingt-quatorze articles du présent code, à l'exception de ceux que l'article 39 maintient en vigueur.
 
 
 **Article 90. Entrée en vigueur**
@@ -482,6 +482,16 @@ I. Le système national des permis de conduire enregistre les titres, les points
 **Article 92. Dispositions transitoires et coordination inter-codes**
 
 I. Les procédures engagées et les infractions commises avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures, sous réserve de l'article 2 du Code pénal minimal ; les retraits et reconstitutions de points acquis restent valables. II. Les dispositions réglementaires prises en application du code abrogé demeurent en vigueur jusqu'à leur remplacement, dans la mesure où elles ne sont pas contraires au présent code. III. Les renvois au Code des transports minimal et au Code des assurances minimal s'entendent, jusqu'à l'entrée en vigueur de ces codes, des dispositions en vigueur du code des transports et du code des assurances.
+
+
+**Article 93. Autorisation d'enseigner la conduite et d'animer les stages**
+
+L'enseignement à titre onéreux de la conduite des véhicules à moteur et de la sécurité routière, ainsi que l'animation des stages de sensibilisation à la sécurité routière, sont subordonnés à une autorisation délivrée par le préfet pour cinq ans, renouvelable. Cette autorisation exige un titre ou diplôme professionnel reconnu, l'aptitude médicale et l'absence de condamnation inscrite au bulletin n° 2 du casier judiciaire incompatible avec l'exercice de la profession. Elle peut être suspendue en urgence pour six mois au plus ou retirée lorsque ces conditions cessent d'être remplies ou en cas de manquement grave à la sécurité ou à la probité. Le fait d'enseigner la conduite ou d'animer un stage sans autorisation valide est puni d'un an d'emprisonnement et de 15 000 euros d'amende.
+
+
+**Article 94. Agrément des établissements d'enseignement, contrats et contrôles**
+
+I. L'exploitation d'un établissement d'enseignement de la conduite ou d'une association agréée est subordonnée à un agrément délivré par le préfet pour cinq ans, sur justification de la capacité de gestion, de l'honorabilité de l'exploitant et de moyens pédagogiques conformes, sans obligation de local commercial pour les enseignants indépendants mentionnés à l'article 46. L'agrément peut être suspendu ou retiré en cas de manquement grave ou de perte des conditions requises ; l'exploitation sans agrément est punie d'un an d'emprisonnement et de 15 000 euros d'amende. II. La formation fait l'objet d'un contrat écrit conforme à un contrat type, précédé d'une évaluation du niveau du candidat. Aucuns frais ne peuvent être exigés pour la restitution du dossier au candidat, son transfert vers un autre établissement ou sa présentation à l'examen, hors accompagnement effectif à l'épreuve. Les établissements justifient d'une garantie financière couvrant le remboursement des prestations non consommées en cas de défaillance. III. Les agents habilités par l'État contrôlent le respect des présentes dispositions dans les établissements et lors des leçons de conduite.
 
 
 ## Partie réglementaire

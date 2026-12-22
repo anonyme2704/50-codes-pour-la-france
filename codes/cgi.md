@@ -41,7 +41,7 @@ Les traitements, salaires, pensions et bénéfices professionnels individuels (c
 
 **Article 5. Imposition des revenus du capital**
 
-Les dividendes, intérêts et plus-values mobilières des personnes physiques sont soumis à l'impôt sur le revenu au taux forfaitaire de 12,8 %, ou, sur option globale, au barème de l'article 3. S'y ajoutent la contribution sociale généralisée au taux de 10,6 %, ramené à 9,2 % pour l'assurance-vie et certains produits d'épargne, la contribution au remboursement de la dette sociale au taux de 0,5 % et le prélèvement de solidarité de 7,5 %, soit 31,4 % au total dans le cas général. Le contribuable n'a pas à déclarer les intérêts dont le total annuel pour son foyer ne dépasse pas 50 euros ; les prélèvements opérés à la source sur ces intérêts restent acquis. Demeurent en vigueur les articles 108 à 110, 112 à 115 quinquies, 116, 117 quater, 125 A, 125-0 A, 150-0 A à 150-0 F, 157, 158 et 200 A du code général des impôts antérieur, qui fixent l'assiette, les exonérations et les abattements. Demeurent de même en vigueur les articles 111 et 111 bis du même code, relatifs notamment aux rémunérations et avantages occultes.
+Les dividendes, intérêts et plus-values mobilières des personnes physiques sont soumis à l'impôt sur le revenu au taux forfaitaire de 12,8 %, ou, sur option globale, au barème de l'article 3. S'y ajoutent la contribution sociale généralisée au taux de 10,6 %, ramené à 9,2 % pour l'assurance-vie et certains produits d'épargne, la contribution au remboursement de la dette sociale au taux de 0,5 % et le prélèvement de solidarité de 7,5 %, soit 31,4 % au total dans le cas général. Le contribuable n'a pas à déclarer les intérêts dont le total annuel pour son foyer ne dépasse pas 50 euros ; les prélèvements opérés à la source sur ces intérêts restent acquis. Demeurent en vigueur les articles 117 quater, 125 A, 125-0 A, 150-0 A à 150-0 F, 157, 158 et 200 A du code général des impôts antérieur, qui fixent l'assiette, les exonérations et les abattements.
 
 
 **Article 6. Plus-values immobilières**
@@ -84,7 +84,7 @@ La personne domiciliée en France pendant au moins six des dix dernières année
 
 **Article 13. Taux de l'impôt sur les sociétés**
 
-Les bénéfices nets réalisés en France par les sociétés de capitaux sont soumis à l'impôt sur les sociétés au taux normal de 20 % au plus : une part nationale de 15 % et une part locale de 0 à 5 %, votée dans les conditions de l'article 39. Le total des deux parts ne dépasse jamais 20 % du bénéfice, sous réserve de l'impôt complémentaire de l'article 21. L'impôt est également dû par les autres personnes mentionnées à l'article 206 du code général des impôts antérieur, qui demeure en vigueur. Les sociétés dont le chiffre d'affaires n'excède pas 10 millions d'euros et dont le capital, entièrement libéré, est détenu à 75 % au moins par des personnes physiques ou par des sociétés remplissant elles-mêmes ces conditions bénéficient d'un taux total de 15 %, sans part locale, sur la fraction de bénéfice ne dépassant pas 42 500 euros par an. Toute contribution sociale additionnelle ou surtaxe exceptionnelle sur l'impôt sur les sociétés est abrogée. Le bénéfice net est le résultat comptable de l'exercice, corrigé des seules règles prévues par le présent code. Seules sont déductibles les charges engagées dans l'intérêt de l'entreprise. Celle-ci justifie la réalité et le montant des charges qu'elle déduit et des dettes qu'elle inscrit à son passif.
+Les bénéfices nets réalisés en France par les sociétés de capitaux sont soumis à l'impôt sur les sociétés au taux normal de 20 % au plus : une part nationale de 15 % et une part locale de 0 à 5 %, votée dans les conditions de l'article 39. Le total des deux parts ne dépasse jamais 20 % du bénéfice, sous réserve de l'impôt complémentaire de l'article 21. L'impôt est également dû par les autres personnes mentionnées à l'article 206 du code général des impôts antérieur, qui demeure en vigueur. Les sociétés dont le chiffre d'affaires n'excède pas 10 millions d'euros et dont le capital, entièrement libéré, est détenu à 75 % au moins par des personnes physiques ou par des sociétés remplissant elles-mêmes ces conditions bénéficient d'un taux total de 15 %, sans part locale, sur la fraction de bénéfice ne dépassant pas 42 500 euros par an. Toute contribution sociale additionnelle ou surtaxe exceptionnelle sur l'impôt sur les sociétés est abrogée. Le bénéfice net est le résultat comptable de l'exercice, corrigé des seules règles prévues par le présent code.
 
 
 **Article 14. Amortissement des investissements**
@@ -235,9 +235,9 @@ Conformément à l'article 72-2 de la Constitution, les collectivités territori
 
 **Article 38. Impôts locaux sur les logements et ordures ménagères**
 
-La taxe foncière sur les propriétés bâties et non bâties est assise sur une valeur locative simplifiée actualisée tous les trois ans à partir des prix de marché observés par secteur, dont le taux communal est voté librement chaque année dans un plafond fixé par la loi de finances. La valeur locative est le produit de la surface du bien par la valeur locative annuelle moyenne constatée au mètre carré dans le secteur pour la même catégorie de biens. Les secteurs et ces valeurs moyennes sont arrêtés, après avis des commissions communales ou intercommunales des impôts directs, par la commission départementale des valeurs locatives, dans les conditions des articles 1650 à 1650 B du code général des impôts antérieur, qui demeurent en vigueur ; ses décisions sont publiées et peuvent être contestées devant le juge administratif. La taxe est due pour l'année entière par le propriétaire ou l'usufruitier au 1er janvier. En sont exonérés les immeubles publics affectés à un service public et non productifs de revenus, ainsi que les édifices affectés à l'exercice du culte. Les autres exonérations, dégrèvements et abattements sont maintenus, notamment pour les bâtiments agricoles, les logements neufs pendant deux ans, les titulaires de l'allocation de solidarité aux personnes âgées ou de l'allocation supplémentaire d'invalidité et les personnes de plus de soixante-quinze ans aux revenus modestes. Demeurent en vigueur à ce titre les articles 1382 à 1391 E, 1393 à 1398 A et 1417 du code général des impôts antérieur.
+La taxe foncière sur les propriétés bâties et non bâties est assise sur une valeur locative simplifiée actualisée tous les trois ans à partir des prix de marché observés par secteur, dont le taux communal est voté librement chaque année dans un plafond fixé par la loi de finances. La valeur locative est le produit de la surface du bien par la valeur locative annuelle moyenne constatée au mètre carré dans le secteur pour la même catégorie de biens. La taxe est due pour l'année entière par le propriétaire ou l'usufruitier au 1er janvier. En sont exonérés les immeubles publics affectés à un service public et non productifs de revenus, ainsi que les édifices affectés à l'exercice du culte. Les autres exonérations, dégrèvements et abattements sont maintenus, notamment pour les bâtiments agricoles, les logements neufs pendant deux ans, les titulaires de l'allocation de solidarité aux personnes âgées ou de l'allocation supplémentaire d'invalidité et les personnes de plus de soixante-quinze ans aux revenus modestes. Demeurent en vigueur à ce titre les articles 1382 à 1391 E, 1393 à 1398 A et 1417 du code général des impôts antérieur.
 
-La taxe d'habitation sur les résidences secondaires reste due ; la commune en vote le taux dans le plafond légal et peut, dans les zones tendues, la majorer de 5 à 60 %. Les communes et leurs groupements peuvent instituer la taxe d'enlèvement des ordures ménagères. Demeurent en vigueur à ce titre les articles 1406 bis à 1414 B, 1415, 1418, 1520 à 1526 et 1636 B septies du même code. Pour l'application du II de l'article 1407, les locaux passibles de la cotisation foncière des entreprises s'entendent de ceux utilisés à titre habituel pour une activité professionnelle non salariée. La taxe sur la vacance des locaux d'habitation de l'article 1406 bis du même code, qui réunit les anciennes taxes sur les logements vacants, demeure en vigueur, avec les dispositions nécessaires à son établissement. Elle n'est pas due lorsque le logement est inoccupé pour cause de travaux de réhabilitation, de rénovation ou de mise aux normes effectivement engagés, pendant la durée de ces travaux.
+La taxe d'habitation sur les résidences secondaires reste due ; la commune en vote le taux dans le plafond légal et peut, dans les zones tendues, la majorer de 5 à 60 %. Les communes et leurs groupements peuvent instituer la taxe d'enlèvement des ordures ménagères. Demeurent en vigueur à ce titre les articles 1406 bis à 1414 B, 1415, 1418, 1520 à 1526 et 1636 B septies du même code. La taxe sur la vacance des locaux d'habitation de l'article 1406 bis du même code, qui réunit les anciennes taxes sur les logements vacants, demeure en vigueur, avec les dispositions nécessaires à son établissement. Elle n'est pas due lorsque le logement est inoccupé pour cause de travaux de réhabilitation, de rénovation ou de mise aux normes effectivement engagés, pendant la durée de ces travaux.
 
 
 **Article 39. Part locale de l'impôt sur les sociétés, entreprises nouvelles et suppression de la CFE**
@@ -350,7 +350,7 @@ Tout retard de paiement non excusé donne lieu à un intérêt de retard égal a
 
 Le contentieux des impôts directs et des taxes sur le chiffre d'affaires relève de la juridiction administrative. Celui des droits d'enregistrement, de la taxe de publicité foncière et des accises relève de la juridiction judiciaire.
 
-Le contribuable dispose d'un recours effectif contre toute décision de rejet de réclamation ou de sanction. Les compensations entre dégrèvements demandés et insuffisances constatées sont opérées dans les conditions des articles L. 80 et L. 203 à L. 205 A du livre des procédures fiscales antérieur, qui demeurent en vigueur.
+Le contribuable dispose d'un recours effectif contre toute décision de rejet de réclamation ou de sanction.
 
 Le contribuable ayant obtenu gain de cause se voit allouer, dans les conditions de l'article 31 du Code de justice administrative minimal ou de l'article 37 du Code de procédure civile minimal, le remboursement de ses frais réels et raisonnables. Les sommes à restituer à la suite d'un dégrèvement ou d'une décision juridictionnelle portent intérêt au taux légal à l'expiration d'un délai de trente jours.
 
@@ -369,7 +369,7 @@ Les rescrits, agréments, déficits reportables et engagements pluriannuels vala
 
 **Article 59. Abrogation du code général des impôts et du livre des procédures fiscales**
 
-Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles du Code général des impôts, de ses annexes I à IV et du Livre des procédures fiscales, ainsi que toutes dispositions réglementaires contraires, sous réserve de l'article 63 et des dispositions que le présent code maintient, ou qu'un autre code minimal maintient, expressément en vigueur, avec les textes nécessaires à leur application. Les faits, omissions et manquements fiscaux commis avant la date d'entrée en vigueur du présent code demeurent régis, pour leur constatation, leur liquidation et leur sanction, par les dispositions antérieurement applicables, sous réserve de l'application immédiate des dispositions répressives plus douces prévues aux articles 55 et 62.
+Sont intégralement abrogés, à la date d'entrée en vigueur du présent code, l'ensemble des articles du Code général des impôts, de ses annexes I à IV et du Livre des procédures fiscales, ainsi que toutes dispositions réglementaires contraires, sous réserve de l'article 63 et des dispositions qu'un autre code minimal maintient expressément en vigueur. Les faits, omissions et manquements fiscaux commis avant la date d'entrée en vigueur du présent code demeurent régis, pour leur constatation, leur liquidation et leur sanction, par les dispositions antérieurement applicables, sous réserve de l'application immédiate des dispositions répressives plus douces prévues aux articles 55 et 62.
 
 
 **Article 60. Entrée en vigueur**
@@ -417,27 +417,158 @@ Dans le cadre d'une procédure de surendettement des particuliers ou de rétabli
 
 **Article 63. Maintien transitoire et continuité**
 
-I. — Demeurent applicables, jusqu'à l'entrée en vigueur d'une loi les remplaçant et au plus tard jusqu'au 31 décembre de la troisième année suivant celle de l'entrée en vigueur du présent code, dans leur rédaction antérieure et en tant qu'ils ne sont pas contraires au présent code, les dispositions du code général des impôts, du code des impositions sur les biens et services et du livre des procédures fiscales relatives :
+I. — Les dispositions législatives ordinaires du code général des impôts et du livre des procédures fiscales relatives aux revenus fonciers, aux régimes micro-entreprises et charges déductibles, aux revenus de capitaux mobiliers et plus-values, aux réductions et crédits d'impôt, aux retenues à la source sur les non-résidents, aux régimes spéciaux d'impôt sur les sociétés, aux modalités déclaratives de la TVA, aux collectivités d'outre-mer, aux droits de succession et de donation, à la fiscalité directe locale maintenue, aux prélèvements sociaux et taxes maintenues, aux visites domiciliaires et avoirs étrangers, au recouvrement et à la coopération fiscale européenne sont désormais intégralement régies par les articles 64 à 77 du présent code, sans maintien par renvoi des dispositions antérieures. Demeurent seuls régis par les textes qui les instituent les prélèvements sociaux relevant du code de la sécurité sociale et de l'ordonnance n° 96-50 du 24 janvier 1996, les statuts organiques des collectivités régies par l'article 74 de la Constitution et de la Nouvelle-Calédonie, ainsi que les impositions prévues par un autre code minimal.
 
-1° aux modalités d'exigibilité, de déclaration et de recouvrement de la TVA, aux taux applicables dans les collectivités régies par les articles 73 et 74 de la Constitution et à la fiscalité de ces collectivités ;
-
-2° au recouvrement, aux privilèges du Trésor et à la prescription de l'action en recouvrement ;
-
-3° aux retenues à la source sur les revenus des non-résidents ;
-
-4° aux organismes de placement collectif, aux revenus fonciers et aux primes versées sur les contrats d'assurance-vie avant l'entrée en vigueur du présent code ;
-
-5° à la transposition des directives (UE) 2016/1164, 2017/952 et 2022/2523 ;
-
-6° à la facturation électronique ;
-
-7° à l'assistance au recouvrement et au règlement des différends fiscaux au sein de l'Union européenne.
-
-Le terme du 31 décembre ne s'applique pas aux 1°, 2°, 5° et 7°.
-
-II. — Les procédures de contrôle, de recouvrement et les instances contentieuses en cours se poursuivent selon les règles applicables à la date de leur engagement. Les créances nées avant l'entrée en vigueur restent dues.
+II. — Les procédures de contrôle, de recouvrement et les instances contentieuses en cours à la date d'entrée en vigueur du présent code se poursuivent selon les règles applicables à la date de leur engagement. Les créances nées avant l'entrée en vigueur restent dues.
 
 III. — Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé du budget publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
+
+
+### Livre I — Principes constitutionnels et impôt sur le revenu
+
+
+**Article 64. Revenus fonciers : régimes micro-foncier et réel et imputation des déficits**
+
+I. — Sont imposables dans la catégorie des revenus fonciers les loyers et recettes accessoires tirés de la location non meublée de propriétés bâties ou non bâties, lorsqu'ils ne relèvent pas d'une activité professionnelle.
+
+II. — Lorsque le revenu brut foncier annuel du foyer fiscal n'excède pas 15 000 euros, le revenu net imposable est déterminé par application d'un abattement forfaitaire de 30 %. Le contribuable peut opter pour le régime réel pour une période irrévocable de trois ans.
+
+III. — Sous le régime réel, le revenu net foncier est égal à la différence entre les recettes brutes encaissées et les charges effectivement supportées au cours de l'année : frais de gestion et d'administration, primes d'assurance, dépenses de réparation, d'entretien et d'amélioration des logements, charges locatives non récupérées, taxe foncière et intérêts d'emprunt.
+
+IV. — Le déficit foncier résultant des dépenses autres que les intérêts d'emprunt s'impute sur le revenu global dans la limite annuelle de 10 700 euros, portée à 21 400 euros pour les dépenses de travaux de rénovation énergétique éligibles, à la condition que l'immeuble demeure loué jusqu'au 31 décembre de la troisième année suivant l'imputation. La fraction du déficit excédant ce plafond et celle provenant des intérêts d'emprunt s'imputent exclusivement sur les revenus fonciers des dix années suivantes.
+
+
+**Article 65. Micro-entreprises, amortissements, charges du revenu global et prélèvement à la source**
+
+I. — Les exploitants individuels dont le chiffre d'affaires annuel hors taxes n'excède pas 188 700 euros pour les activités de vente et de fourniture de logement, ou 77 700 euros pour les autres prestations de services et les activités non commerciales, bénéficient du régime micro-entreprise. Leur bénéfice imposable est égal au chiffre d'affaires diminué d'un abattement forfaitaire de 71 % pour les ventes et l'hébergement, de 50 % pour les prestations de services commerciales et de 34 % pour les activités non commerciales, avec un minimum de 305 euros. Sous condition de revenu fiscal de référence, ils peuvent opter pour un versement libératoire égal à 1 %, 1,7 % ou 2,2 % du chiffre d'affaires selon la catégorie.
+
+II. — Sous un régime réel d'imposition, le bénéfice net est établi sous déduction des charges engagées dans l'intérêt de l'exploitation et des amortissements linéaires ou, pour les biens d'équipement éligibles, dégressifs pratiqués sur la durée normale d'utilisation, dans le respect de l'obligation d'amortissement minimal.
+
+III. — Sont exonérés d'impôt sur le revenu les prestations familiales, les aides aux personnes handicapées, les indemnités de licenciement dans les limites légales, les salaires des apprentis dans la limite du salaire minimum annuel et les rémunérations d'heures supplémentaires dans le plafond annuel fixé en loi de finances. Les personnes âgées de plus de soixante-cinq ans ou invalides aux revenus modestes bénéficient d'un abattement spécial sur leur revenu global. Sont déductibles du revenu global les pensions alimentaires versées en exécution d'une obligation légale, la fraction déductible de la contribution sociale généralisée et les cotisations d'épargne retraite dans la limite de 10 % des revenus professionnels ou du plafond annuel de la sécurité sociale.
+
+IV. — Le prélèvement à la source prend la forme d'une retenue opérée par l'employeur ou la caisse de retraite au taux transmis par l'administration, ou à défaut au taux proportionnel par défaut, et d'acomptes contemporains prélevés mensuellement ou trimestriellement sur les bénéfices professionnels, les revenus fonciers et les pensions alimentaires. Le contribuable peut moduler à tout moment son taux ou ses acomptes par voie électronique. Les employeurs, établissements financiers et tiers payeurs déclarent chaque année à l'administration les salaires, honoraires, commissions et revenus de capitaux mobiliers versés.
+
+
+**Article 66. Revenus de capitaux mobiliers, épargne réglementée et plus-values des particuliers**
+
+I. — Les dividendes et produits de placements à revenu fixe donnent lieu à un prélèvement forfaitaire non libératoire de 12,8 % opéré à la source par l'établissement payeur, imputable sur l'impôt sur le revenu et restituable en cas d'excédent ; les foyers dont le revenu fiscal de référence est inférieur à 50 000 euros pour une personne seule ou 75 000 euros pour un couple s'agissant des dividendes, et à 25 000 euros ou 50 000 euros s'agissant des intérêts, peuvent en demander la dispense. Sont exonérés d'impôt sur le revenu les intérêts des livrets d'épargne réglementés et les produits d'un plan d'épargne en actions après cinq ans. Les rachats effectués sur un contrat d'assurance-vie de plus de huit ans bénéficient d'un abattement annuel de 4 600 euros pour une personne seule ou de 9 200 euros pour un couple et d'un taux réduit de 7,5 % à hauteur de 150 000 euros de primes nettes versées.
+
+II. — Les plus-values de cession de valeurs mobilières et droits sociaux sont déterminées par différence entre le prix de cession et le prix d'acquisition. Les moins-values de même nature s'imputent sur les plus-values de l'année et des dix années suivantes. Les dirigeants de petites et moyennes entreprises cédant leurs titres lors de leur départ à la retraite bénéficient d'un abattement fixe de 500 000 euros. En cas de transfert du domicile fiscal hors de France relevant de l'article 12, le sursis de paiement est accordé de plein droit pour un transfert vers un État de l'Espace économique européen ou lié par une convention d'assistance, et l'impôt est dégrevé à l'expiration du délai légal de conservation des titres.
+
+III. — Les plus-values immobilières des particuliers sont calculées par différence entre le prix de cession et le prix d'acquisition majoré des frais et travaux justifiés ou forfaitaires. Sont exonérées la cession de la résidence principale, les cessions dont le prix n'excède pas 15 000 euros et les cessions réalisées par des personnes retraitées ou invalides aux revenus modestes. L'abattement pour durée de détention conduit à une exonération totale d'impôt sur le revenu au-delà de vingt-deux ans et de prélèvements sociaux au-delà de trente ans. Les plus-values immobilières imposables excédant 50 000 euros supportent en outre une taxe additionnelle progressive de 2 % à 6 %.
+
+
+**Article 67. Parts de quotient familial, non-résidents, réductions et crédits d'impôt des ménages**
+
+I. — Ouvrent droit à une demi-part supplémentaire de quotient familial les contribuables ou personnes à charge titulaires de la carte mobilité inclusion mention invalidité, d'une pension d'invalidité pour accident du travail ou d'une pension militaire d'invalidité d'au moins 40 %, ainsi que les anciens combattants âgés de plus de soixante-quatorze ans. Peuvent être rattachés au foyer fiscal de leurs parents les enfants majeurs âgés de moins de vingt-et-un ans, ou de moins de vingt-cinq ans lorsqu'ils poursuivent leurs études, ainsi que les enfants majeurs atteints d'une infirmité.
+
+II. — L'impôt dû par les personnes non domiciliées fiscalement en France à raison de leurs revenus de source française est calculé au barème progressif de l'article 3 avec les taux minimaux fixés à l'article 11, sauf justification d'un taux moyen mondial inférieur.
+
+III. — Ouvrent droit à réduction ou crédit d'impôt sur le revenu, dans les conditions, taux et plafonds fixés par la loi de finances, notamment : l'emploi d'un salarié à domicile (crédit d'impôt de 50 % dans la limite de 12 000 euros majorée par enfant ou ascendant à charge), la garde des enfants de moins de six ans (crédit d'impôt de 50 % dans la limite de 3 500 euros par enfant), les dons aux organismes d'intérêt général et d'aide aux personnes en difficulté mentionnés à l'article 44, les frais d'hébergement en établissement pour personnes dépendantes (réduction de 25 % dans la limite de 10 000 euros), les cotisations syndicales (crédit d'impôt de 66 %), la souscription au capital de petites et moyennes entreprises, les investissements productifs ou immobiliers outre-mer et les travaux forestiers. Le total des avantages fiscaux procurés par les réductions et crédits d'impôt soumis au plafonnement global ne peut excéder 10 000 euros par foyer fiscal et par an, portés à 18 000 euros pour les investissements outre-mer et les souscriptions au capital de sociétés de financement de l'industrie cinématographique et audiovisuelle.
+
+
+**Article 68. Retenues et prélèvements à la source sur les revenus des non-résidents**
+
+I. — Sous réserve des conventions fiscales internationales et des exonérations prévues par le droit de l'Union européenne, les dividendes et revenus distribués de source française versés à des personnes n'ayant pas leur domicile fiscal ou leur siège en France supportent une retenue à la source au taux de 12,8 % pour les personnes physiques et au taux normal de l'impôt sur les sociétés pour les personnes morales, porté à 75 % lorsque les paiements sont effectués dans un État ou territoire non coopératif. Les sociétés déficitaires établies dans un État lié par une convention d'assistance administrative peuvent obtenir la restitution temporaire de cette retenue.
+
+II. — Les traitements, salaires, pensions et rentes viagères de source française servis à des non-résidents donnent lieu à une retenue à la source progressive aux taux de 0 %, 12 % et 20 % selon un barème revalorisé chaque année. Les sommes payées en rémunération de prestations artistiques ou sportives fournies ou utilisées en France supportent une retenue à la source de 15 %. Les redevances et rémunérations de prestations non commerciales payées à des bénéficiaires établis hors de France supportent une retenue à la source au taux normal de l'impôt sur les sociétés.
+
+III. — Les plus-values immobilières réalisées en France par des non-résidents et les plus-values de cession de participations supérieures à 25 % dans une société soumise à l'impôt sur les sociétés en France donnent lieu à un prélèvement libératoire calculé selon les mêmes taux et abattements que pour les résidents, sous réserve des conventions fiscales. Hors de l'Espace économique européen, le cédant désigne un représentant fiscal accrédité lorsque le prix de cession dépasse le seuil fixé par la loi.
+
+
+### Livre II — Impôt sur les sociétés et fin des impôts de production
+
+
+**Article 69. Régimes spéciaux d'impôt sur les sociétés, crédits d'impôt des entreprises, hybrides et Pilier 2**
+
+I. — Sont exonérés d'impôt sur les sociétés les organismes de placement collectif, les sociétés d'investissement à capital variable et, sur option et sous condition de distribution d'au moins 95 % de leurs revenus locatifs et de 70 % de leurs plus-values de cession, les sociétés d'investissement immobilier cotées.
+
+II. — Le bénéfice net imposable est déterminé sous déduction des déficits reportables dans les conditions de l'article 16. Les entreprises bénéficient, selon leurs assiettes, taux et plafonds propres fixés par la loi de finances, du crédit d'impôt recherche au taux de 30 % jusqu'à 100 millions d'euros de dépenses éligibles et de 5 % au-delà, du crédit d'impôt innovation, des crédits d'impôt pour la recherche collaborative, l'investissement dans l'industrie verte, la production cinématographique, audiovisuelle, phonographique, théâtrale et de jeux vidéo, ainsi que de la réduction d'impôt pour mécénat d'entreprise prévue à l'article 44.
+
+III. — Les dispositifs hybrides donnant lieu à une double déduction ou à une déduction sans inclusion entre entreprises associées ou dans le cadre d'un dispositif structuré sont neutralisés par refus de déduction ou inclusion dans le bénéfice imposable, conformément à la directive (UE) 2017/952.
+
+IV. — Pour les groupes relevant de l'article 21, l'impôt complémentaire destiné à porter le taux effectif d'imposition à 15 % par juridiction est recouvré selon la règle d'inclusion du revenu, l'impôt national complémentaire qualifié et, à titre subsidiaire, la règle relative aux bénéfices insuffisamment imposés ; les entités constitutives déposent une déclaration d'information et acquittent l'impôt dû dans les délais prévus par la directive (UE) 2022/2523.
+
+
+### Livre III — Taxe sur la valeur ajoutée
+
+
+**Article 70. Déclaration, paiement, représentant fiscal et facturation électronique de la TVA**
+
+I. — Tout assujetti non couvert par la franchise en base déclare et acquitte la taxe sur la valeur ajoutée par voie électronique, selon une périodicité mensuelle sous le régime réel normal, ou trimestrielle lorsque la taxe exigible annuellement est inférieure à 4 000 euros. Les petites entreprises relevant du régime réel simplifié versent des acomptes semestriels suivis d'une déclaration annuelle de régularisation. L'assujetti tient une comptabilité permettant de justifier par taux le montant des opérations taxées, exonérées et de la taxe déductible.
+
+II. — L'assujetti établi hors de l'Union européenne et hors d'un État lié à la France par une convention d'assistance mutuelle au recouvrement désigne un représentant fiscal accrédité établi en France, responsable des obligations déclaratives et du paiement de la taxe. Les assujettis qui enregistrent les règlements de leurs clients particuliers au moyen d'un logiciel ou système de caisse justifient de sa conformité aux exigences d'inaltérabilité, de sécurisation, de conservation et d'archivage des données. Les opérateurs de plateformes facilitant des livraisons de biens ou prestations de services tiennent un registre des opérations à disposition de l'administration.
+
+III. — Les assujettis établis en France émettent, transmettent et reçoivent leurs factures relatives aux opérations entre entreprises sous forme électronique structurée conforme à l'article 33, et transmettent les données relatives aux autres opérations selon le calendrier progressif fixé par la loi de finances.
+
+
+**Article 71. Fiscalité et taux particuliers dans les collectivités d'outre-mer**
+
+I. — En Guadeloupe, en Martinique et à La Réunion, la taxe sur la valeur ajoutée est perçue au taux normal de 8,5 %, au taux réduit de 2,1 % et aux taux particuliers de 1,75 % et de 1,05 % sur les opérations qui y ouvrent droit. Les livraisons et prestations entre la métropole et ces collectivités sont assimilées à des exportations ou à des importations pour l'application de la taxe.
+
+II. — En Guyane et à Mayotte, la taxe sur la valeur ajoutée n'est pas applicable.
+
+III. — Les adaptations particulières applicables aux tabacs dans les collectivités régies par l'article 73 de la Constitution et les régimes fiscaux propres aux collectivités régies par l'article 74 de la Constitution et à la Nouvelle-Calédonie demeurent régis par leurs statuts organiques et les lois de finances qui les concernent.
+
+
+### Livre IV — Fiscalité locale autonome et fin des petites taxes
+
+
+**Article 72. Assiette, abattements, déclaration et paiement des droits de succession et de donation**
+
+I. — Sous réserve des conventions fiscales internationales et des exonérations prévues à l'article 8, les droits de mutation à titre gratuit s'appliquent aux biens meubles et immeubles situés en France ou hors de France lorsque le défunt ou le donateur est domicilié fiscalement en France, ou lorsque le bénéficiaire l'est depuis au moins six ans au cours des dix dernières années, et aux seuls biens français dans les autres cas. Les biens sont évalués à leur valeur vénale réelle au jour de la transmission ; les dettes certaines existant à la charge du défunt au jour du décès sont déduites de l'actif successoral.
+
+II. — L'enfant ayant fait l'objet d'une adoption simple bénéficie du régime de la ligne directe lorsqu'il est issu d'un premier mariage du conjoint de l'adoptant ou lorsqu'il a reçu de l'adoptant des secours et des soins non interrompus pendant la durée légale. Tout héritier, légataire ou donataire atteint d'une infirmité l'empêchant de travailler dans des conditions normales bénéficie d'un abattement spécifique de 159 325 euros, cumulable avec tout autre abattement. Les donations consenties depuis moins de quinze ans sont rapportées pour le calcul des abattements et des tranches.
+
+III. — Pour les bénéficiaires non exonérés en application de l'article 8, les capitaux d'assurance-vie versés au décès à raison de primes versées avant l'âge de soixante-dix ans donnent lieu au prélèvement de 20 % puis 31,25 % après l'abattement de 152 500 euros par bénéficiaire, retenu à la source et reversé au Trésor par l'organisme assureur.
+
+IV. — La déclaration de succession est déposée dans les six mois du décès survenu en France métropolitaine, ou dans les douze mois dans les autres cas. Le paiement des droits peut être fractionné ou différé dans les conditions prévues par décret, moyennant la constitution de garanties suffisantes et le versement d'un intérêt au taux légal.
+
+
+**Article 73. Exonérations de taxe foncière, résidences secondaires, logements vacants et ordures ménagères**
+
+I. — Outre les immeubles publics affectés à un service public et les édifices du culte mentionnés à l'article 38, sont exonérés de manière permanente de taxe foncière les bâtiments ruraux affectés de manière permanente et exclusive à un usage agricole ainsi que les terrains boisés ou protégés dans les cas prévus par la loi. Les constructions nouvelles à usage d'habitation sont exonérées pendant deux ans, sauf délibération limitative de la commune. Sont exonérés de taxe foncière sur leur résidence principale les titulaires de l'allocation de solidarité aux personnes âgées ou de l'allocation supplémentaire d'invalidité, ainsi que les contribuables âgés de plus de soixante-quinze ans dont le revenu fiscal de référence n'excède pas le seuil légal ; les ménages modestes bénéficient d'un plafonnement de la cotisation en fonction de leur revenu. Un dégrèvement proportionnel est accordé en cas de vacance involontaire d'un immeuble destiné à la location ou de perte de récolte par événement extraordinaire.
+
+II. — La taxe d'habitation sur les résidences secondaires est due pour l'année entière par toute personne disposant au 1er janvier d'un local meublé affecté à l'habitation autre que sa résidence principale. Les propriétaires déclarent à l'administration la nature de l'occupation de leurs locaux d'habitation. La taxe sur la vacance des locaux d'habitation frappe les logements habitables volontairement inoccupés depuis au moins un an en zone tendue, aux taux de 17 % la première année et de 34 % les années suivantes, ou depuis plus de deux ans sur délibération communale hors zone tendue, sous réserve de l'exonération pour travaux prévue à l'article 38.
+
+III. — Les communes et les établissements publics de coopération intercommunale qui assurent la collecte et le traitement des déchets ménagers peuvent instituer une taxe d'enlèvement des ordures ménagères assise sur la base de la taxe foncière sur les propriétés bâties, le cas échéant complétée par une part incitative fonction de la quantité de déchets produits.
+
+
+**Article 74. Prélèvements sociaux sur le patrimoine, taxe sur les conventions d'assurance, boissons et droits de timbre maintenus**
+
+I. — La contribution sociale généralisée, la contribution au remboursement de la dette sociale et le prélèvement de solidarité de 7,5 % s'appliquent aux revenus du patrimoine et aux produits de placement des personnes physiques domiciliées fiscalement en France, ainsi qu'aux revenus et plus-values immobiliers de source française des non-résidents, selon les taux fixés par la loi et par le code de la sécurité sociale. Ils sont recouvrés par voie de rôle pour les revenus du patrimoine et par retenue à la source opérée par l'établissement payeur pour les produits de placement.
+
+II. — Toute convention d'assurance conclue avec un assureur français ou étranger supporte la taxe sur les conventions d'assurance aux taux en vigueur fixés par la loi de finances, notamment 9 % en droit commun, 18 % pour les assurances de véhicules terrestres à moteur et 7 % ou 14 % pour les contrats d'assurance maladie, avec exonération des contrats d'assurance-vie, de crédit à l'exportation et d'assurance agricole. La taxe est liquidée et versée mensuellement par l'assureur. Les contributions affectées aux fonds de garantie mentionnés aux articles 22 et 51 du Code des assurances minimal sont assises sur les primes d'assurance et recouvrées comme cette taxe.
+
+III. — Sont perçues selon les tarifs fixés en loi de finances les contributions sur les boissons contenant des sucres ajoutés ou des édulcorants, sur les eaux minérales et sur les boissons alcooliques aromatisées et sucrées, ainsi que les droits de timbre exigibles pour la délivrance des passeports, les demandes de naturalisation et la validation du permis de chasser.
+
+
+### Livre V — Procédures fiscales, garanties du contribuable et transition
+
+
+**Article 75. Pouvoir de contrôle, visites domiciliaires et déclaration des avoirs détenus à l'étranger**
+
+I. — L'administration fiscale contrôle les déclarations et les actes utilisés pour l'établissement des impôts. Elle peut adresser au contribuable des demandes de renseignements, d'éclaircissements ou de justifications, assorties d'un délai de réponse minimal de trente jours lorsqu'elles sont contraignantes, et vérifier la cohérence entre les revenus déclarés et la situation patrimoniale, de trésorerie ou les éléments du train de vie.
+
+II. — Lorsqu'il existe des présomptions qu'un contribuable se soustrait à l'établissement ou au paiement de l'impôt sur le revenu, de l'impôt sur les sociétés ou de la taxe sur la valeur ajoutée par des achats ou ventes sans facture, des factures fictives ou une omission volontaire d'écritures comptables, le juge des libertés et de la détention peut autoriser par ordonnance motivée les agents habilités à procéder à des visites en tous lieux, même privés, et à y saisir tous documents et supports informatiques. Les opérations se déroulent sous l'autorité et le contrôle du juge, en présence d'un officier de police judiciaire et de l'occupant des lieux ou de deux témoins ; un procès-verbal et un inventaire sont remis sur place, et l'ordonnance comme le déroulement des opérations peuvent être contestés dans les quinze jours devant le premier président de la cour d'appel.
+
+III. — Les personnes physiques, associations et sociétés non commerciales domiciliées ou établies en France déclarent chaque année, avec leur déclaration de revenus ou de résultats, les références des comptes bancaires, comptes d'actifs numériques et contrats d'assurance-vie ou de capitalisation ouverts, détenus, utilisés ou clos à l'étranger, ainsi que les trusts dont elles sont constituants, bénéficiaires ou administrateurs. Sauf preuve contraire, les sommes ou valeurs transférées par l'intermédiaire d'un compte non déclaré sont présumées constituer des revenus imposables.
+
+
+**Article 76. Paiement, recouvrement, privilèges du Trésor, oppositions et restitutions**
+
+I. — Les impôts directs sont recouvrés par voie de rôle ou de prélèvement à la source, les taxes sur le chiffre d'affaires et l'impôt sur les sociétés par liquidation spontanée et acomptes, et les impositions rectifiées par avis de mise en recouvrement. Le paiement s'effectue par voie dématérialisée au-delà de 300 euros, sous réserve des dispenses prévues par décret pour les contribuables qui ne disposent pas d'accès numérique.
+
+II. — À défaut de paiement à l'échéance, le comptable public notifie une mise en demeure de payer avant d'engager les poursuites, dans les limites et sous les garanties prévues à l'article 52. Pour le recouvrement des impôts et pénalités, le Trésor public bénéficie d'un privilège général sur les biens meubles du redevable et d'une hypothèque légale sur ses immeubles, exercés selon leur rang légal. Les contestations portant sur la régularité formelle des actes de poursuite ou sur l'existence de l'obligation de payer font l'objet d'une opposition préalable devant l'administration dans les deux mois, puis d'un recours devant le juge compétent.
+
+III. — Les frais de poursuite sont fixés par décret en proportion de la créance et supportés par le redevable défaillant, sauf saisie pratiquée à tort. Tout trop-perçu ou dégrèvement contentieux ou d'office est restitué dans un délai de trente jours et porte intérêts moratoires conformément à l'article 56.
+
+
+**Article 77. Règlement des différends fiscaux et assistance au recouvrement dans l'Union européenne**
+
+I. — Conformément à la directive (UE) 2017/1852, tout contribuable affecté par un différend relatif à l'interprétation ou à l'application d'une convention bilatérale ou de la convention d'arbitrage européenne entraînant une double imposition au sein de l'Union européenne peut présenter une réclamation simultanément à l'administration française et aux autorités compétentes des autres États membres concernés dans un délai de trois ans à compter de la notification de la mesure litigieuse. À défaut d'accord amiable dans un délai de deux ans, prorogeable d'un an, le contribuable peut demander la constitution d'une commission consultative qui rend un avis dans les six mois, suivi d'une décision définitive contraignante des autorités compétentes.
+
+II. — Conformément à la directive 2010/24/UE, l'administration fiscale française prête son concours aux autres États membres de l'Union européenne, et sollicite leur concours, pour l'échange de renseignements utiles au recouvrement, la notification des actes, la prise de mesures conservatoires et le recouvrement des créances fiscales de toute nature, au vu d'un instrument uniforme permettant l'exécution dans l'État membre requis, sans que la créance étrangère puisse bénéficier d'un traitement plus favorable que les créances nationales de même nature.
 
 
 ## Partie réglementaire

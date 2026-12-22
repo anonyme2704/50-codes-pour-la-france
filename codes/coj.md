@@ -41,7 +41,7 @@ Les décisions rendues publiquement par les juridictions judiciaires sont mises 
 
 **Article 7. Langage clair et motivation structurée**
 
-Chaque décision judiciaire est rédigée en langage clair et structuré.
+Chaque décision judiciaire est rédigée en langage clair, structuré et dépourvu de formules archaïques inutiles.
 
 
 **Article 8. Médiation, conciliation et arbitrage**
@@ -253,12 +253,75 @@ Les dispositions statutaires des magistrats relevant de la loi organique en vert
 
 **Article 44. Abrogations et dispositions de compétence maintenues**
 
-Sous réserve du maintien en vigueur des dispositions législatives relatives à la composition et à la compétence d'attribution des juridictions pénales, spécialisées et d'exception non reprises au présent code, notamment les tribunaux paritaires des baux ruraux, des articles L. 111-10 et L. 111-11 (incompatibilités entre parents), L. 215-5 à L. 216-2 et L. 314-1 (droit local) et L. 511-1 à L. 563-1 (outre-mer) du code de l'organisation judiciaire antérieur, ainsi que des dispositions relatives aux juridictions commerciales et à leurs greffes transférées par l'article 150 du Code de commerce minimal, les autres articles du Code de l'organisation judiciaire antérieurement en vigueur sont abrogés et remplacés par les quarante-cinq articles du présent code.
+Sous réserve du maintien en vigueur des dispositions de loi organique du code de l'organisation judiciaire antérieur (articles LO 121-4 à LO 121-6, LO 122-5 à LO 122-7, LO 125-1, LO 213-10-1, LO 314-2, LO 513-3, LO 513-4, LO 513-7, LO 513-8, LO 532-17, LO 532-18, LO 552-9-1 A et LO 562-24-2) conformément à l'article 43, ainsi que des dispositions relatives aux tribunaux paritaires des baux ruraux maintenues par le code rural minimal et aux juridictions commerciales transférées par l'article 150 du Code de commerce minimal, les autres dispositions législatives ordinaires du code de l'organisation judiciaire antérieurement en vigueur sont abrogées et remplacées par les cinquante-trois articles du présent code.
 
 
 **Article 45. Entrée en vigueur**
 
 Le présent code entre en vigueur dix-huit mois après sa promulgation. Ses modalités d'application et de déploiement numérique sont fixées par décret en Conseil d'État.
+
+
+### Livre V — Incompatibilités, juridictions spécialisées, droit local et outre-mer
+
+
+**Article 46. Incompatibilités entre parents, alliés et conjoints au sein d'une juridiction**
+
+Les conjoints, partenaires liés par un pacte civil de solidarité, concubins, parents et alliés jusqu'au troisième degré inclusivement ne peuvent être simultanément membres d'un même tribunal ou d'une même cour, ni siéger dans la même formation de jugement, sauf dispense accordée dans les conditions prévues par décret lorsque la juridiction comporte plusieurs chambres ou pour les juridictions non professionnelles. À peine de nullité, nul ne peut connaître en appel ou en cassation d'une affaire jugée en première instance par un parent, allié, conjoint, partenaire ou concubin au même degré.
+
+
+**Article 47. Tribunaux judiciaires spécialement désignés et indemnisation des victimes**
+
+I. — Des tribunaux judiciaires spécialement désignés par décret connaissent exclusivement des contentieux techniques ou sensibles attribués par la loi, notamment en matière de propriété intellectuelle, d'actions de groupe, de préjudice écologique, d'état civil des personnes nées à l'étranger, d'enlèvements internationaux d'enfants, de dommages nucléaires, de droit de la presse et de litiges maritimes ou aériens.
+
+II. — Le tribunal judiciaire de Paris dispose d'une compétence nationale exclusive pour la réparation civile des dommages résultant d'actes de terrorisme.
+
+III. — Auprès de chaque tribunal judiciaire siège une commission d'indemnisation des victimes d'infractions, juridiction civile statuant sur l'indemnisation des victimes dans les conditions prévues par le code de procédure pénale.
+
+
+**Article 48. Fonctions pénales spécialisées et Parquet européen**
+
+I. — Au sein du tribunal judiciaire, les juges d'instruction, les juges de l'application des peines et les juges délégués aux victimes exercent les attributions fixées par le code de procédure pénale ; la chambre de l'instruction et la chambre de l'application des peines de la cour d'appel connaissent des recours formés contre leurs décisions.
+
+II. — Conformément au règlement (UE) 2017/1939, les procureurs européens délégués exercent les fonctions du ministère public près le tribunal judiciaire et la cour d'appel de Paris pour les infractions portant atteinte aux intérêts financiers de l'Union européenne relevant de la compétence du Parquet européen.
+
+
+**Article 49. Assesseurs des pôles sociaux, juridictions des mineurs et juridictions d'attribution**
+
+I. — Le pôle social du tribunal judiciaire est présidé par un magistrat assisté de deux assesseurs représentant respectivement les travailleurs salariés et les employeurs ou travailleurs indépendants, désignés pour quatre ans, soumis au serment, à une formation obligatoire et aux règles d'indépendance et d'impartialité ; la cour d'appel statue en formation spécialisée.
+
+II. — Le tribunal pour enfants est présidé par un juge des enfants assisté de deux assesseurs citoyens choisis pour quatre ans en raison de leurs compétences en matière d'enfance, soumis au serment, à l'impartialité et à un régime disciplinaire fixé par la loi.
+
+III. — Les autres juridictions d'attribution instituées par la loi exercent leurs compétences conformément aux textes qui les régissent.
+
+
+**Article 50. Cours d'appel spécialement désignées**
+
+Des cours d'appel spécialement désignées par décret connaissent des appels formés contre les décisions des tribunaux judiciaires spécialement désignés à l'article 47, ainsi que des recours contre les décisions des autorités administratives ou publiques indépendantes relevant de l'ordre judiciaire, notamment l'Autorité de la concurrence, l'Autorité des marchés financiers, l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse et l'Institut national de la propriété industrielle.
+
+
+**Article 51. Commission nationale de réparation des détentions et cour de révision et de réexamen**
+
+Auprès de la Cour de cassation siègent :
+
+1° la Commission nationale de réparation des détentions, composée de magistrats du siège de la Cour de cassation, qui statue sur les recours formés contre les décisions des premiers présidents de cour d'appel relatives à l'indemnisation des détentions provisoires injustifiées ;
+
+2° la cour de révision et de réexamen, composée de magistrats de la Cour de cassation, qui statue sur les demandes de révision des condamnations pénales définitives en cas de fait nouveau ou d'élément inconnu faisant naître un doute sur la culpabilité, ainsi que sur les demandes de réexamen consécutives à un arrêt de la Cour européenne des droits de l'homme.
+
+
+**Article 52. Droit local d'Alsace-Moselle et juridictions de la navigation**
+
+I. — Dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, les chambres commerciales des tribunaux judiciaires, composées d'un magistrat président et de juges consulaires élus, connaissent des litiges commerciaux ; les tribunaux judiciaires exercent les attributions propres au livre foncier, à la tutelle, aux successions, au registre des associations, à l'exécution forcée immobilière et au statut civil de droit local maintenus en vigueur.
+
+II. — Les tribunaux de la navigation du Rhin et de la Moselle, ainsi que les chambres spécialisées des cours d'appel correspondantes, connaissent des litiges civils et pénaux relatifs à la navigation fluviale conformément aux conventions internationales.
+
+
+**Article 53. Organisation judiciaire, juridictions spécialisées et assesseurs outre-mer**
+
+I. — Le présent code s'applique en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Mayotte, à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna, sous réserve des dispositions de loi organique maintenues en vigueur et des adaptations prévues au présent article.
+
+II. — Dans les collectivités d'outre-mer et en Nouvelle-Calédonie, le tribunal de première instance exerce les compétences du tribunal judiciaire ; des chambres détachées et des audiences foraines, organisées conformément à l'article 34, garantissent l'accès au juge. La composition des cours d'assises, des tribunaux pour enfants et des formations complétées d'assesseurs est adaptée par décret en Conseil d'État aux nécessités locales.
+
+III. — Sont maintenues les juridictions spécialisées propres à ces territoires : le tribunal foncier et le tribunal du travail en Polynésie française, les formations complétées d'assesseurs coutumiers pour le statut civil coutumier kanak et le tribunal du travail en Nouvelle-Calédonie, ainsi que les formations adaptées au statut personnel local à Wallis-et-Futuna et à Mayotte.
 
 
 ## Partie réglementaire

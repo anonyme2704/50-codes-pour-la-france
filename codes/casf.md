@@ -49,7 +49,7 @@ L'ASU est ouverte aux personnes résidant en France de manière stable et régul
 
 **Article 7. Financement de l'Allocation sociale unique par l'État**
 
-Le financement de l'Allocation sociale unique est intégralement assuré par le budget de l'État voté en loi de finances.
+Le financement de l'Allocation sociale unique est intégralement assuré par le budget de l'État voté en loi de finances, mettant fin au transfert non maîtrisé de la charge du RSA aux conseils départementaux.
 
 
 **Article 8. Versement de l'allocation et lutte contre la fraude**
@@ -97,7 +97,7 @@ Les parents choisissent librement le mode de garde de leur enfant. L'aide publiq
 
 **Article 16. Agrément des assistants maternels**
 
-L'agrément des assistants maternels est délivré sous trente jours sur critères objectifs de sécurité et de probité (B2/FIJAIS), vaut sur l'ensemble du territoire national sans nouvelle procédure en cas de déménagement, et s'accompagne d'une totale liberté tarifaire. L'agrément est retiré ou suspendu dans les conditions de l'article L. 421-6 du code antérieur, maintenu en vigueur, lorsque la sécurité, la santé ou l'épanouissement des enfants ne sont plus garantis.
+L'agrément des assistants maternels est délivré sous trente jours sur critères objectifs de sécurité et de probité (B2/FIJAIS), vaut sur l'ensemble du territoire national sans nouvelle procédure en cas de déménagement, et s'accompagne d'une totale liberté tarifaire. L'agrément est retiré ou suspendu dans les conditions de l'article 68 lorsque la sécurité, la santé ou l'épanouissement des enfants ne sont plus garantis.
 
 
 **Article 17. Allocations familiales à partir du deuxième enfant**
@@ -132,7 +132,7 @@ Le Conseil national de la protection de l'enfance, le Conseil national de l'adop
 
 **Article 23. Accompagnement des jeunes majeurs**
 
-Tout jeune majeur précédemment confié à l'aide sociale à l'enfance engagé dans un parcours d'apprentissage, d'études ou d'insertion professionnelle bénéficie jusqu'à vingt-et-un ans d'une bourse d'autonomie et d'un accès prioritaire aux logements étudiants ou jeunes travailleurs. Les majeurs de moins de vingt et un ans précédemment confiés à ce service qui n'ont pas de ressources ou de soutien familial suffisants continuent d'être pris en charge, dans les conditions de l'article L. 222-5 du code antérieur, maintenu en vigueur.
+Tout jeune majeur précédemment confié à l'aide sociale à l'enfance engagé dans un parcours d'apprentissage, d'études ou d'insertion professionnelle bénéficie jusqu'à vingt-et-un ans d'une bourse d'autonomie et d'un accès prioritaire aux logements étudiants ou jeunes travailleurs. Les majeurs de moins de vingt et un ans précédemment confiés à ce service qui n'ont pas de ressources ou de soutien familial suffisants continuent d'être pris en charge, dans les conditions de l'article 61.
 
 
 **Article 24. Respect de l'autorité parentale et de la vie privée familiale**
@@ -170,17 +170,17 @@ Les aides publiques à la perte d'autonomie des personnes âgées (APA et aides 
 
 **Article 30. Autorisation des établissements pour personnes âgées**
 
-La création, la transformation et l'extension d'un établissement d'hébergement pour personnes âgées dépendantes (EHPAD) ou d'une résidence autonomie sont soumises à autorisation. Elle est délivrée par le président du conseil départemental et, pour les soins financés par l'assurance maladie, conjointement avec le représentant de l'État dans le département. Lorsque le projet fait appel à un financement public, l'autorisation suit un appel à projet et l'avis d'une commission de sélection associant des représentants des usagers. Elle est accordée pour quinze ans et renouvelée au vu d'une évaluation. Exploiter sans autorisation est puni de trois mois d'emprisonnement et de 3 750 euros d'amende. Demeurent en vigueur les articles L. 313-1 à L. 313-9 du code antérieur.
+La création, la transformation et l'extension d'un établissement d'hébergement pour personnes âgées dépendantes (EHPAD) ou d'une résidence autonomie sont soumises à autorisation. Elle est délivrée par le président du conseil départemental et, pour les soins financés par l'assurance maladie, conjointement avec le représentant de l'État dans le département. Lorsque le projet fait appel à un financement public, l'autorisation suit un appel à projet et l'avis d'une commission de sélection associant des représentants des usagers. Elle est accordée pour quinze ans et renouvelée au vu d'une évaluation. Exploiter sans autorisation est puni de trois mois d'emprisonnement et de 3 750 euros d'amende. Le régime général des autorisations est précisé aux articles 65 et 66.
 
 
 **Article 31. Tarifs d'hébergement des EHPAD**
 
-Pour les places habilitées à l'aide sociale, les tarifs d'hébergement sont fixés par le président du conseil départemental. Pour les autres places, le prix du socle de prestations est librement fixé à la signature du contrat ; il évolue ensuite une fois par an au plus, dans la limite du pourcentage fixé au 1er janvier par arrêté. Les établissements habilités totalement ou majoritairement à l'aide sociale peuvent opter pour cette liberté du prix à la signature, dans les limites de l'article L. 342-3-1 du code antérieur. Les tarifs de soins et de dépendance sont fixés par les autorités compétentes. Chaque établissement publie chaque mois en open data ses tarifs complets, son taux réel d'encadrement soignant par résident et les rapports d'inspection sanitaire des trois dernières années. Demeurent en vigueur les articles L. 313-12, L. 314-1 à L. 314-9 et L. 342-1 à L. 342-6 du code antérieur.
+Pour les places habilitées à l'aide sociale, les tarifs d'hébergement sont fixés par le président du conseil départemental. Pour les autres places, le prix du socle de prestations est librement fixé à la signature du contrat ; il évolue ensuite une fois par an au plus, dans la limite du pourcentage fixé au 1er janvier par arrêté. Les établissements habilités totalement ou majoritairement à l'aide sociale peuvent opter pour cette liberté du prix à la signature dans les conditions de l'article 67. Les tarifs de soins et de dépendance sont fixés par les autorités compétentes. Chaque établissement publie chaque mois en open data ses tarifs complets, son taux réel d'encadrement soignant par résident et les rapports d'inspection sanitaire des trois dernières années. Les règles de tarification et de contrat d'hébergement sont précisées à l'article 67.
 
 
 **Article 32. Contrôle des établissements et lutte contre la maltraitance**
 
-Les établissements accueillant des personnes âgées ou handicapées font l'objet de contrôles sanitaires et de bientraitance inopinés. En cas de danger grave et immédiat pour la santé ou la sécurité des personnes accueillies, le préfet suspend l'exploitation par arrêté motivé pour une durée maximale de six mois. L'exploitant est entendu dans les huit jours suivant la suspension. L'arrêté peut faire l'objet du référé prévu à l'article 18 du Code de justice administrative minimal. Demeurent en vigueur les articles L. 312-1 et L. 313-10 du code antérieur, ainsi que ses articles L. 313-13 à L. 313-20 pour les établissements, services et lieux de vie autres que ceux mentionnés au premier alinéa et pour la cessation définitive d'activité de tous.
+Les établissements accueillant des personnes âgées ou handicapées font l'objet de contrôles sanitaires et de bientraitance inopinés. En cas de danger grave et immédiat pour la santé ou la sécurité des personnes accueillies, le préfet suspend l'exploitation par arrêté motivé pour une durée maximale de six mois. L'exploitant est entendu dans les huit jours suivant la suspension. L'arrêté peut faire l'objet du référé prévu à l'article 18 du Code de justice administrative minimal. Le régime général des catégories d'établissements, du contrôle et de la fermeture définitive est précisé aux articles 65 et 66.
 
 
 **Article 33. Habitat inclusif et colocations de personnes âgées**
@@ -208,12 +208,12 @@ Les contrats individuels ou collectifs d'assurance dépendance sont librement co
 
 **Article 37. Contrats d'objectifs et de moyens, schémas départementaux et durée des autorisations**
 
-Les EHPAD concluent avec le président du conseil départemental et l'autorité compétente pour les soins un contrat pluriannuel d'objectifs et de moyens (CPOM). Le conseil départemental adopte, pour cinq ans au plus, un schéma d'organisation sociale et médico-sociale. L'autorisation est accordée pour quinze ans. Demeurent en vigueur les articles L. 312-4, L. 312-5, L. 313-11 et L. 313-12 du code antérieur.
+Les EHPAD concluent avec le président du conseil départemental et l'autorité compétente pour les soins un contrat pluriannuel d'objectifs et de moyens (CPOM). Le conseil départemental adopte, pour cinq ans au plus, un schéma d'organisation sociale et médico-sociale. L'autorisation est accordée pour quinze ans, dans les conditions précisées à l'article 65.
 
 
 **Article 38. Égalité entre opérateurs**
 
-Les opérateurs publics, associatifs et privés intervenant dans l'accueil de la petite enfance, du handicap et du grand âge bénéficient d'une stricte égalité d'accès aux chèques-usagers et aux règles fiscales, à l'exclusion des subventions d'équilibre non transparentes. Les compensations versées au titre d'obligations de service public sont octroyées conformément à la décision 2012/21/UE de la Commission ; les contrats de l'article 9 sont passés selon les règles du code de la commande publique applicables aux services sociaux.
+Les opérateurs publics, associatifs et privés intervenant dans l'accueil de la petite enfance, du handicap et du grand âge bénéficient d'une stricte égalité d'accès aux chèques-usagers et aux règles fiscales, mettant fin aux subventions d'équilibre opaques. Les compensations versées au titre d'obligations de service public sont octroyées conformément à la décision 2012/21/UE de la Commission ; les contrats de l'article 9 sont passés selon les règles du code de la commande publique applicables aux services sociaux.
 
 
 **Article 39. Publication et évaluation des subventions sociales**
@@ -223,7 +223,7 @@ Toute subvention publique supérieure à 5 000 euros versée à un organisme d'a
 
 **Article 40. Métiers du travail social et validation des acquis**
 
-L'accès aux métiers du travail social, de la petite enfance et de l'accompagnement est ouvert par validation des acquis de l'expérience (VAE) délivrée en trois mois maximum et par des formations agréées sur résultats, sans monopole des centres de formation.
+L'accès aux métiers du travail social, de la petite enfance et de l'accompagnement est ouvert par validation des acquis de l'expérience (VAE) délivrée en trois mois maximum et par des formations agréées sur résultats, supprimant les monopoles corporatistes de centres de formation.
 
 
 **Article 41. Démarches en ligne et pièces déjà détenues**
@@ -306,48 +306,75 @@ Les libertés d'ouverture des crèches et des services à la personne entrent en
 
 **Article 56. Dispositions maintenues en vigueur**
 
-Demeurent en vigueur, jusqu'à leur codification dans le présent code, les dispositions législatives antérieures relatives :
-
-1° au secret professionnel et à l'accès des personnes à leur dossier ;
-
-2° aux droits des usagers des établissements et services, notamment à la personne de confiance et au contrat de séjour ;
-
-3° à l'aide sociale légale départementale à l'hébergement, à l'obligation alimentaire et aux recours en récupération sur succession, donation, legs ou retour à meilleure fortune (anciens articles L. 113-1 et L. 132-8) ;
-
-4° à la procédure d'assistance éducative et au recueil des informations préoccupantes ;
-
-5° à la domiciliation ;
-
-6° à la protection du salarié ou agent lanceur d'alerte ayant témoigné ou signalé de bonne foi des mauvais traitements ou privations infligés à une personne accueillie (ancien article L. 313-24) ;
-
-7° au régime de responsabilité en cas de handicap non décelé pendant la grossesse à la suite d'une faute caractérisée (ancien article L. 114-5, alinéa 3) ;
-
-8° au contrôle des actes patrimoniaux et à l'interdiction de recevoir des libéralités faite aux professionnels et établissements accueillant une personne âgée, handicapée ou majeure protégée (ancien article L. 116-4). Demeurent en vigueur, avec leurs textes d'application, les dispositions antérieures que les articles 23, 29, 30, 31, 32 et 37 maintiennent expressément. Demeurent en vigueur dans les mêmes conditions les dispositions relatives :
-
-9° aux missions du service de l'aide sociale à l'enfance, à l'admission des mineurs dans ce service et aux pupilles de l'État ;
-
-10° aux mandataires judiciaires à la protection des majeurs ;
-
-11° à la commission des droits et de l'autonomie des personnes handicapées (anciens articles L. 146-9 et L. 241-5 à L. 241-11). Demeurent enfin en vigueur, dans les mêmes conditions et en tant qu'elles ne sont pas contraires au présent code, les dispositions relatives :
-
-12° aux travailleurs handicapés accompagnés par le travail et à leur rémunération garantie (anciens articles L. 243-1 à L. 243-7 et L. 344-2 à L. 344-2-10) ;
-
-13° à la protection des mineurs dans les colonies de vacances et les centres de loisirs (anciens articles L. 227-1 à L. 227-12) ;
-
-14° aux interdictions d'exercer auprès de mineurs ou de personnes vulnérables après condamnation (ancien article L. 133-6) ;
-
-15° au statut des assistants maternels et familiaux et à l'agrément des assistants familiaux et des accueillants familiaux (anciens articles L. 421-1 à L. 423-35 et L. 441-1 à L. 444-9) ;
-
-16° aux intermédiaires pour l'adoption internationale et à l'accès aux origines personnelles (anciens articles L. 147-1 à L. 147-17 et L. 225-11 à L. 225-20) ;
-
-17° à l'aide d'urgence aux victimes de violences conjugales (anciens articles L. 214-8 à L. 214-17) ;
-
-18° aux délégués aux prestations familiales (anciens articles L. 474-1 à L. 474-8).
+Les garanties législatives antérieures en matière d'aide sociale à l'hébergement, de domiciliation, de responsabilité médicale, de libéralités, de protection de l'enfance et d'adoption, de handicap et de travail protégé, de droits des usagers, d'établissements sociaux et médico-sociaux, de tarification, d'incapacités d'exercer, d'assistants maternels et familiaux, d'accueillants familiaux, de mandataires judiciaires à la protection des majeurs et de délégués aux prestations familiales sont désormais régies par les articles 58 à 69 du présent code. Les dispositions réglementaires d'application qui ne sont pas contraires au présent code demeurent en vigueur jusqu'à la publication des décrets pris pour son application.
 
 
 **Article 57. Opposition aux déclarations, contrôle et sanctions**
 
 Les déclarations prévues aux articles 14 et 34 sont adressées à l'autorité administrative, qui peut s'y opposer par décision motivée dans un délai de deux mois ; l'activité ne peut débuter avant l'expiration de ce délai. Une visite de conformité des locaux est réalisée dans les six mois suivant l'ouverture. Le fait d'exploiter sans déclaration, malgré une opposition ou en violation d'une suspension est puni de deux ans d'emprisonnement et de 30 000 euros d'amende. Le fait de souscrire une déclaration sciemment inexacte est puni d'un an d'emprisonnement et de 15 000 euros d'amende. Le fait d'accueillir habituellement des mineurs à titre onéreux comme assistant maternel sans l'agrément prévu à l'article 16 est puni de 15 000 euros d'amende. L'autorité administrative mentionnée au présent code est le président du conseil départemental pour l'application des articles 14, 16 et 21, la commission des droits et de l'autonomie des personnes handicapées pour l'application des articles 25 et 28, et le préfet de département pour l'application des autres articles.
+
+
+### Livre VI — Dispositions spéciales de l'action sociale et médico-sociale
+
+
+**Article 58. Aide sociale à l'hébergement, domicile de secours, obligation alimentaire et récupération**
+
+Toute personne âgée ou handicapée privée de ressources suffisantes peut bénéficier de l'aide sociale départementale à l'hébergement en établissement ou chez un accueillant familial. Les dépenses d'aide sociale incombent au département dans lequel l'intéressé possède son domicile de secours, acquis par une résidence habituelle de trois mois hors séjour en établissement sanitaire ou social et perdu par une absence ininterrompue de même durée ; à défaut de domicile de secours, la dépense relève du département de résidence ou de l'État. Le président du conseil départemental prononce l'admission après instruction, sans préjudice de l'admission d'urgence décidée par le maire. Le bénéficiaire participe aux frais d'hébergement à hauteur de 90 % de ses ressources tout en conservant un minimum légal. Les personnes tenues à l'obligation alimentaire sont invitées à préciser l'aide qu'elles peuvent apporter ; à défaut d'accord, le juge aux affaires familiales fixe leur contribution, sous réserve des dispenses légales en cas de manquement grave ou de condamnation ; ces règles relatives à l'obligation alimentaire s'appliquent également en Polynésie française. Le département ou l'État peut exercer un recours en récupération contre le bénéficiaire revenu à meilleure fortune, contre sa succession au-delà du seuil légal d'actif net, contre le donataire pour les donations consenties dans les dix années précédant la demande ou postérieurement, ou contre le légataire, à l'exclusion de la compensation du handicap et sous réserve des exonérations prévues au profit du conjoint, des enfants ou des proches aidants ; une hypothèque légale peut garantir cette créance.
+
+
+**Article 59. Procédure et garanties de la domiciliation**
+
+Pour l'application de l'article 11, toute personne sans domicile stable présentant un lien avec la commune, tenant notamment à son séjour, son activité professionnelle, ses liens familiaux ou ses démarches d'insertion, a droit à une élection de domicile auprès du centre d'action sociale, de la commune ou d'un organisme agréé par le préfet. L'attestation d'élection de domicile est délivrée gratuitement pour une durée d'un an renouvelable après un entretien ; tout refus est motivé par écrit et assorti d'une orientation vers un organisme en mesure d'assurer la domiciliation. L'organisme domiciliataire assure la réception et la mise à disposition du courrier ; il ne peut mettre fin à la domiciliation avant son terme qu'à la demande de l'intéressé, lorsque celui-ci acquiert un domicile stable ou lorsqu'il ne s'est pas manifesté pendant plus de trois mois consécutifs. Le préfet délivre et contrôle les agréments des organismes domiciliataires dans le cadre d'un schéma départemental de la domiciliation.
+
+
+**Article 60. Responsabilité en cas de handicap non décelé et interdiction de libéralités**
+
+Nul ne peut se prévaloir d'un préjudice du seul fait de sa naissance. Lorsque la responsabilité d'un professionnel ou d'un établissement de santé est engagée vis-à-vis des parents d'un enfant né avec un handicap non décelé pendant la grossesse à la suite d'une faute caractérisée, les parents peuvent demander une indemnité au titre de leur seul préjudice, qui ne saurait inclure les charges particulières découlant, tout au long de la vie de l'enfant, de ce handicap ; la compensation de ce dernier relève de la solidarité nationale. Les propriétaires, gestionnaires, administrateurs ou employés d'un établissement ou service social ou médico-social, les accueillants familiaux, les mandataires judiciaires à la protection des majeurs ainsi que les salariés ou bénévoles intervenant au domicile d'une personne âgée, handicapée ou vulnérable ne peuvent profiter de dispositions entre vifs ou testamentaires faites en leur faveur par les personnes qu'ils accueillent ou accompagnent pendant la durée de cette prise en charge, sauf présents d'usage, rémunération à titre particulier ou liens de parenté jusqu'au quatrième degré en l'absence d'héritiers en ligne directe.
+
+
+**Article 61. Aide sociale à l'enfance, pupilles de l'État et recueil des informations préoccupantes**
+
+Le service départemental de l'aide sociale à l'enfance apporte un soutien matériel, éducatif et psychologique aux mineurs et à leurs familles confrontés à des difficultés, organise l'accueil et le suivi des mineurs qui lui sont confiés par l'autorité judiciaire ou, à titre exceptionnel, avec l'accord des parents, et assure la prise en charge des majeurs de moins de vingt-et-un ans précédemment confiés à ce service qui ne disposent pas de ressources ou de soutien familial suffisants. Un projet pour l'enfant définit les actions éducatives et les liens maintenus avec la famille ; les dépenses d'aide sociale à l'enfance incombent au département dans les conditions de l'article 48. Les enfants sans filiation établie, remis en vue d'adoption, orphelins sans famille ou judiciairement déclarés délaissés sont admis en qualité de pupilles de l'État sous la tutelle du préfet et d'un conseil de famille, qui définissent leur projet de vie, notamment en vue d'adoption ; ces dispositions relatives aux pupilles de l'État s'appliquent à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie sous réserve des adaptations prévues par décret. Chaque département dispose d'une cellule de recueil, de traitement et d'évaluation des informations préoccupantes relatives aux mineurs en danger ou risquant de l'être, en lien avec l'autorité judiciaire et le service national d'accueil téléphonique pour l'enfance en danger ; les faits de gravité ou de danger immédiat sont signalés sans délai au procureur de la République.
+
+
+**Article 62. Accueils collectifs de mineurs, adoption internationale, accès aux origines et aide aux victimes de violences conjugales**
+
+Tout accueil collectif de mineurs à caractère éducatif hors du domicile parental, notamment les séjours de vacances, accueils de loisirs et accueils de scoutisme, fait l'objet d'une déclaration préalable au préfet, qui contrôle la sécurité, l'hygiène et la qualification de l'encadrement et peut prononcer l'interdiction d'exercer ou la fermeture en cas de risque pour les mineurs ; la protection des mineurs confiés hors du domicile parental s'exerce sous contrôle administratif et judiciaire. Les organismes autorisés pour l'adoption et l'Agence française de l'adoption assurent l'intermédiation en matière d'adoption internationale sous le contrôle de l'Autorité centrale pour l'adoption internationale et dans le respect de la convention de La Haye. Le Conseil national pour l'accès aux origines personnelles accompagne les personnes nées dans le secret dans la recherche de leurs origines, dans le respect du consentement de la mère ou du père de naissance. Toute personne victime de violences conjugales attestées par une ordonnance de protection, un dépôt de plainte ou un signalement au procureur de la République bénéficie, sous trois à cinq jours ouvrés, d'une aide universelle d'urgence versée par l'organisme débiteur de prestations familiales sous forme de don ou de prêt sans intérêt selon ses ressources, recouvrable le cas échéant auprès de l'auteur des violences.
+
+
+**Article 63. Commission des droits et de l'autonomie des personnes handicapées (CDAPH) et travail protégé en ESAT**
+
+La commission des droits et de l'autonomie des personnes handicapées (CDAPH), qui associe des représentants du département, de l'État, des organismes de sécurité sociale, des organisations syndicales et des associations de personnes handicapées, statue dans les délais prévus à l'article 28 sur l'attribution des droits et prestations liés au handicap, l'orientation vers les établissements ou services et la reconnaissance de la qualité de travailleur handicapé. Ses décisions motivées s'imposent aux organismes financeurs et aux établissements dans la limite de leur spécialité et sont susceptibles du recours prévu à l'article 45. Les établissements et services d'accompagnement par le travail (ESAT) accueillent les personnes handicapées dont la capacité de travail ne permet pas temporairement ou durablement d'exercer en milieu ordinaire. Les travailleurs accueillis concluent un contrat d'accompagnement par le travail, perçoivent une rémunération garantie comprise entre 55 % et 110 % du salaire minimum de croissance financée par l'établissement et une aide au poste de l'État, et bénéficient des droits à congés, à la formation professionnelle, à la représentation collective et à des passerelles vers le milieu ordinaire.
+
+
+**Article 64. Droits des usagers, secret professionnel et protection des lanceurs d'alerte**
+
+Toute personne prise en charge par un établissement ou service social ou médico-social bénéficie du respect de sa dignité, de son intégrité, de sa vie privée, de son intimité, de sa sécurité et de sa liberté d'aller et venir. Elle reçoit un livret d'accueil, la charte des droits et libertés et le règlement de fonctionnement, et conclut un contrat de séjour ou un document individuel de prise en charge. Elle peut désigner une personne de confiance, participer au conseil de la vie sociale et accéder directement à son dossier personnel ; les professionnels sont tenus au secret professionnel, sous réserve des partages strictement nécessaires prévus à l'article 46. Aucun salarié ou agent d'un établissement ou service ne peut être sanctionné, licencié ou faire l'objet d'une mesure discriminatoire pour avoir témoigné ou signalé de bonne foi des mauvais traitements ou privations infligés à une personne accueillie ; toute mesure prise en violation de cette protection est nulle de plein droit.
+
+
+**Article 65. Catégories d'établissements et services sociaux et médico-sociaux, autorisations, schémas et CPOM**
+
+Relèvent du régime des établissements et services sociaux et médico-sociaux les structures accueillant ou accompagnant à titre habituel des mineurs protégés, des personnes âgées dépendantes, des personnes handicapées, des personnes en situation de détresse sociale ou des majeurs protégés, sous réserve des régimes déclaratifs ou libres prévus aux articles 14, 33 et 34. Leur création, transformation ou extension est soumise à autorisation du président du conseil départemental, du directeur général de l'agence régionale de santé ou du préfet, seuls ou conjointement, délivrée pour quinze ans après appel à projet en cas de financement public et renouvelée au vu d'une évaluation indépendante périodique de la qualité. Les conseils départementaux et les agences régionales de santé adoptent, pour cinq ans au plus, les schémas d'organisation sociale et médico-sociale. Les établissements et services peuvent se regrouper en groupements de coopération sociale ou médico-sociale et concluent, dans les cas prévus par la loi, un contrat pluriannuel d'objectifs et de moyens (CPOM) fixant leurs objectifs de qualité et leurs modalités de financement.
+
+
+**Article 66. Contrôle, police administrative, sanctions et organisation du travail dans les ESSMS**
+
+Les autorités compétentes contrôlent à tout moment, y compris de façon inopinée, les établissements, services et lieux de vie ; elles disposent d'un droit d'accès aux locaux et aux documents comptables et médicaux dans le respect du secret médical. En cas de dysfonctionnement grave affectant la santé, la sécurité ou le bien-être des personnes accueillies, l'autorité administrative adresse une injonction motivée assortie d'un délai ; à défaut de mise en conformité ou en cas d'urgence, elle peut désigner un administrateur provisoire, prononcer une astreinte journalière ou une sanction financière plafonnée à 5 % du chiffre d'affaires, suspendre l'activité dans les conditions de l'article 32 ou prononcer la fermeture définitive et le retrait d'autorisation, en organisant le relogement des résidents. Les établissements déclarent sans délai à l'autorité administrative tout événement indésirable grave et tout fait de maltraitance. L'exploitation sans autorisation est punie de trois mois d'emprisonnement et de 3 750 euros d'amende ; le temps de travail de nuit et les équivalences horaires des personnels d'accompagnement demeurent régis par décret ou accord collectif dans le respect du droit de l'Union.
+
+
+**Article 67. Tarification des ESSMS, contrats d'hébergement des personnes âgées et contentieux tarifaire**
+
+Les établissements et services autorisés sont financés par dotation globale, prix de journée, forfait global ou tarifs fixés par les autorités compétentes selon l'origine publique des financements, dans le respect de la liberté des accords d'établissement prévue à l'article 44. Les litiges relatifs aux décisions de tarification relèvent en premier ressort du tribunal interrégional de la tarification sanitaire et sociale et en appel de la Cour nationale de la tarification sanitaire et sociale. Dans les établissements d'hébergement pour personnes âgées non habilités à l'aide sociale ainsi que, sur option légale, pour les places concernées des établissements habilités, le séjour fait l'objet d'un contrat écrit précisant le socle minimal de prestations et le prix librement fixé à la signature ; ce prix ne peut ensuite augmenter plus d'une fois par an, dans la limite d'un taux maximal fixé au 1er janvier par arrêté ministériel. Les manquements aux règles contractuelles ou tarifaires exposent l'exploitant aux sanctions administratives prévues à l'article 53.
+
+
+**Article 68. Incapacités d'exercer, assistants maternels et familiaux et accueillants familiaux**
+
+Nul ne peut exploiter, diriger ou exercer, à titre salarié ou bénévole, dans un établissement, service ou lieu accueillant des mineurs ou des personnes vulnérables s'il a fait l'objet d'une condamnation définitive pour crime ou pour l'un des délits d'atteinte à la personne, aux mœurs, aux mineurs ou de trafic de stupéfiants incompatibles avec ces fonctions ; l'autorité administrative vérifie systématiquement le bulletin n° 2 du casier judiciaire et le fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes (FIJAIS) et peut suspendre sans délai toute personne poursuivie. L'agrément des assistants maternels mentionné à l'article 16 et celui des assistants familiaux sont retirés ou suspendus lorsque les conditions de sécurité, de santé ou d'épanouissement des enfants ne sont plus garanties ; leur statut professionnel assure un contrat de travail écrit, des congés payés, une indemnité d'entretien et un droit à la formation, sous réserve de la liberté tarifaire des assistants maternels. L'accueil familial à titre onéreux de personnes âgées ou handicapées au domicile d'un particulier est soumis à l'agrément du président du conseil départemental dans la limite de trois personnes accueillies, à un contrat d'accueil écrit précisant la rémunération et les droits de la personne accueillie, ainsi qu'à un suivi médico-social régulier par le département.
+
+
+**Article 69. Mandataires judiciaires à la protection des majeurs et délégués aux prestations familiales**
+
+Les mandataires judiciaires à la protection des majeurs, qu'ils exercent en service autorisé, à titre individuel sur agrément du préfet ou comme préposés d'établissement, assurent les mesures de protection juridique confiées par le juge des contentieux de la protection. Ils satisfont aux conditions de moralité, d'âge, de formation certifiée, de prestation de serment et d'assurance, et remettent à la personne protégée une notice d'information, la charte des droits et un document individuel de protection. Leur rémunération est assurée par une participation proportionnée de la personne protégée et, à défaut, par un financement public ; le préfet et le procureur de la République contrôlent leur activité et peuvent suspendre ou retirer leur agrément. Les délégués aux prestations familiales, agréés et contrôlés dans des conditions analogues, exercent les mesures judiciaires d'aide à la gestion du budget familial ordonnées par le juge des enfants dans l'intérêt des mineurs. Les dispositions du présent article relatives aux mandataires judiciaires à la protection des majeurs s'appliquent à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie sous réserve des adaptations prévues par décret.
 
 
 ## Partie réglementaire

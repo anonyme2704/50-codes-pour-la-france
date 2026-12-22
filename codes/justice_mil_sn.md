@@ -21,7 +21,7 @@ En temps de paix, les infractions militaires et les infractions commises par des
 
 **Article 3. Tribunaux aux armées en temps de guerre**
 
-Uniquement en cas d'état de guerre déclaré conformément à l'article 35 de la Constitution, des tribunaux territoriaux des forces armées présidés par un magistrat judiciaire assisté de juges militaires peuvent être activés par décret en conseil des ministres. Leur organisation et leur procédure sont fixées par les dispositions des livres Ier et II de l'ancien code de justice militaire, maintenues en vigueur à cette seule fin par l'article 39.
+Uniquement en cas d'état de guerre déclaré conformément à l'article 35 de la Constitution, des tribunaux territoriaux des forces armées présidés par un magistrat judiciaire assisté de juges militaires peuvent être activés par décret en conseil des ministres. Leur organisation, leur compétence et leur procédure sont fixées aux articles 41 à 44.
 
 
 **Article 4. Incompétence à l'égard des civils et des mineurs**
@@ -69,7 +69,7 @@ La désertion est punie de trois ans d'emprisonnement lorsqu'elle a lieu sur le 
 
 **Article 12. Refus d'obéissance et révolte**
 
-Le refus d'exécuter un ordre relatif au service est puni de deux ans d'emprisonnement, cinq ans en temps de guerre, d'état de siège ou d'urgence, ou lorsque la sûreté d'un bâtiment ou d'un aéronef militaire est en jeu, et de la réclusion criminelle à perpétuité en présence de l'ennemi ou d'une bande armée. La révolte, commise à quatre militaires au moins, est punie dans les conditions des articles L. 323-1 à L. 323-3 de l'ancien code de justice militaire, maintenus par l'article 39. Aucun militaire n'est tenu d'exécuter un ordre prescrivant un acte manifestement illégal ou contraire aux règles du droit international applicables aux conflits armés.
+Le refus d'exécuter un ordre relatif au service est puni de deux ans d'emprisonnement, cinq ans en temps de guerre, d'état de siège ou d'urgence, ou lorsque la sûreté d'un bâtiment ou d'un aéronef militaire est en jeu, et de la réclusion criminelle à perpétuité en présence de l'ennemi ou d'une bande armée. La révolte, commise par quatre militaires au moins réunis, est punie de trois à cinq ans d'emprisonnement, dix ans en temps de guerre ou si elle est commise avec armes, et vingt ans de réclusion criminelle pour les instigateurs ou en présence de l'ennemi. Aucun militaire n'est tenu d'exécuter un ordre prescrivant un acte manifestement illégal ou contraire aux règles du droit international applicables aux conflits armés.
 
 
 **Article 13. Voies de fait, outrages et abus d'autorité**
@@ -147,7 +147,7 @@ Tout volontaire issu du service militaire volontaire, d'une préparation militai
 
 **Article 27. Service civique volontaire**
 
-Le service civique volontaire permet aux jeunes de seize à vingt-cinq ans, et jusqu'à trente ans s'ils sont en situation de handicap, d'accomplir une mission d'intérêt général de six à douze mois auprès des pompiers, de la protection civile, des écoles, des hôpitaux ou d'associations agréées, sous contrôle budgétaire annuel. L'engagement n'est pas un contrat de travail. Les articles L. 120-1 à L. 120-37 (service civique) et L. 122-1 à L. 122-20 (volontariat international) de l'ancien code du service national demeurent en vigueur jusqu'à leur remplacement, par dérogation à l'article 39 ; en cas de contrariété, le présent code l'emporte.
+Le service civique volontaire permet aux jeunes de seize à vingt-cinq ans, et jusqu'à trente ans s'ils sont en situation de handicap, d'accomplir une mission d'intérêt général de six à douze mois auprès des pompiers, de la protection civile, des écoles, des hôpitaux ou d'associations agréées, sous contrôle budgétaire annuel. L'engagement n'est pas un contrat de travail. Le contrat, l'indemnisation, la protection sociale et le régime des organismes d'accueil sont régis par l'article 48 ; le volontariat international est régi par l'article 49.
 
 
 **Article 28. Rétablissement de l'appel en cas de crise**
@@ -210,12 +210,68 @@ Les procédures judiciaires militaires et les contrats de volontariat ou de serv
 
 **Article 39. Abrogation des anciens Codes de justice militaire et du service national**
 
-L'ancien Code de justice militaire et l'ancien Code du service national sont abrogés à la date d'entrée en vigueur du présent code. Par dérogation, demeurent en vigueur jusqu'à l'intervention d'une loi les remplaçant les dispositions de l'ancien code de justice militaire relatives aux juridictions et à la procédure du temps de guerre, ainsi que ses articles L. 321-18 à L. 324-11 et L. 331-1 à L. 333-7 pour les infractions que le présent code ne définit pas. En cas de contrariété, le présent code l'emporte.
+L'ancien Code de justice militaire et l'ancien Code du service national sont intégralement abrogés à la date d'entrée en vigueur du présent code, sous réserve des dispositions transitoires de l'article 38.
 
 
 **Article 40. Entrée en vigueur et décret unique d'application**
 
 Le présent code entre en vigueur six mois après sa promulgation. Ses modalités matérielles sont fixées par un décret en Conseil d'État unique ne pouvant excéder vingt-cinq articles.
+
+
+### Livre V — Temps de guerre, infractions militaires spécifiques & volontariats
+
+
+**Article 41. Organisation et compétence des juridictions des forces armées en temps de guerre**
+
+En cas d'état de guerre déclaré, les tribunaux territoriaux des forces armées sur le territoire de la République et les tribunaux militaires aux armées hors de ce territoire, établis par décret en conseil des ministres, sont composés d'un président et d'un assesseur magistrats judiciaires et de trois juges militaires de grade au moins égal à celui du prévenu. Le ministère public est exercé par un commissaire du gouvernement et l'instruction par un magistrat militaire, assistés d'un greffe militaire. Dans les limites de l'article 4, ces juridictions connaissent des infractions militaires ainsi que des crimes et délits commis par les militaires et personnes assimilées en temps de guerre ; les conflits de compétence sont tranchés par la Cour de cassation.
+
+
+**Article 42. Poursuite, instruction, jugement et procédures particulières en temps de guerre**
+
+Devant les juridictions des forces armées du temps de guerre, l'action publique est mise en mouvement sur ordre de poursuite du ministre de la défense ou de l'autorité militaire habilitée, ou par citation directe. L'instruction, la détention provisoire, les mandats, la chambre de contrôle de l'instruction, les débats publics sauf huis clos motivé et la délibération à la majorité respectent les garanties des articles 6 à 9 et du Code de procédure pénale minimal, adaptées aux nécessités opérationnelles. Les citations et notifications sont remises par la voie militaire ou de la prévôté. En cas d'absence du prévenu, la juridiction statue par défaut et peut ordonner le séquestre des biens en matière criminelle ; l'opposition, le pourvoi en cassation et la révision demeurent ouverts dans les délais fixés par le décret prévu à l'article 40.
+
+
+**Article 43. Exécution et suspension des jugements en temps de guerre**
+
+Les jugements des juridictions des forces armées rendus en temps de guerre sont exécutés à la diligence du commissaire du gouvernement dès qu'ils deviennent définitifs, après avis de l'autorité militaire sur les impératifs opérationnels. Le ministre de la défense ou le commandant de théâtre habilité peut, par décision motivée et révocable à tout moment, suspendre l'exécution d'une peine prononcée contre un militaire afin de le maintenir ou de le réintégrer au combat ; en cas de bonne conduite ou de citation à l'ordre de l'armée, la suspension peut ouvrir droit à grâce ou à remise de peine.
+
+
+**Article 44. Tribunaux prévôtaux en temps de guerre**
+
+Hors du territoire de la République en temps de guerre, des tribunaux prévôtaux peuvent être établis dans la zone de stationnement des forces par arrêté du ministre de la défense. Présidé par un officier de gendarmerie prévôtale assisté d'un greffier, le tribunal prévôtal connaît des contraventions de police et des infractions mineures aux règlements de discipline générale commises par les militaires et personnels assimilés, à l'exclusion des civils non rattachés aux forces et des mineurs. Il statue publiquement selon une procédure simplifiée garantissant les droits de la défense ; ses décisions sont susceptibles de recours devant le tribunal militaire aux armées dont il relève.
+
+
+**Article 45. Provocation à la désertion, recel de déserteur et mutilation volontaire**
+
+Le fait de provoquer ou de favoriser par quelque moyen que ce soit la désertion d'un militaire est puni de trois ans d'emprisonnement en temps de paix et de dix ans en temps de guerre. Le recel sciemment commis d'un déserteur ou le fait de le soustraire aux recherches est puni de deux ans d'emprisonnement, et de cinq ans en temps de guerre. Est puni de cinq ans d'emprisonnement, et de dix ans en temps de guerre, tout militaire qui se rend volontairement impropre au service, temporairement ou définitivement, pour se soustraire à ses obligations militaires ; les complices encourent les mêmes peines, portées au double s'ils sont professionnels de santé.
+
+
+**Article 46. Atteintes à l'honneur, au devoir, à la discipline et aux consignes**
+
+Sans préjudice des articles 11 à 15, sont réprimées les infractions militaires suivantes :
+
+1° Le complot formé par plusieurs militaires contre l'autorité du commandement ou la discipline est puni de dix ans d'emprisonnement, portés à vingt ans de réclusion criminelle en temps de guerre ;
+
+2° Le pillage ou le dégât de biens commis en bande par des militaires est puni de quinze ans de réclusion criminelle, portés à la réclusion criminelle à perpétuité avec armes ou violences ; le faux en écriture militaire, l'outrage au drapeau ou à l'armée et l'usurpation d'uniforme ou de commandement sont punis de trois à cinq ans d'emprisonnement ;
+
+3° La rébellion envers la force armée, les violences envers une sentinelle ou vedette et le refus d'un service légalement dû sont punis de deux à dix ans d'emprisonnement selon les circonstances et le temps de guerre ;
+
+4° La violation d'une consigne générale ou particulière, l'abandon de poste hors présence de l'ennemi et le sommeil en faction sont punis de deux ans d'emprisonnement, portés à cinq ans en temps de guerre ou lorsque la sécurité d'un bâtiment, d'un aéronef ou d'une unité est compromise.
+
+
+**Article 47. Trahison, espionnage et atteintes à la défense nationale en temps de guerre**
+
+En temps de guerre, le fait pour tout militaire de porter les armes contre la France, d'entretenir des intelligences avec une puissance ennemie pour favoriser ses entreprises, de lui livrer des troupes, territoires, ouvrages, matériels ou informations de défense, ou de pratiquer l'espionnage au profit de l'ennemi est puni de la réclusion criminelle à perpétuité. La provocation à passer à l'ennemi, le sabotage d'installations militaires, la démoralisation organisée des armées et toute autre atteinte volontaire à la défense nationale en temps de guerre sont punis de vingt à trente ans de réclusion criminelle. Ces infractions sont poursuivies sans préjudice de l'article 14 et du Code pénal minimal.
+
+
+**Article 48. Régime du contrat de service civique, indemnisation et organismes d'accueil**
+
+Le contrat d'engagement de service civique, conclu par écrit avec un organisme agréé, fixe la mission d'intérêt général, la durée hebdomadaire d'au moins vingt-quatre heures, les modalités d'accompagnement par un tuteur, la formation civique et citoyenne, les congés d'au moins deux jours par mois et les cas de rupture anticipée. Le volontaire perçoit une indemnité mensuelle versée par l'État et une prestation de subsistance servie par l'organisme d'accueil, exonérées d'impôt sur le revenu, et bénéficie d'une protection sociale complète couvrant la maladie, la maternité, les accidents du travail et la validation de trimestres de retraite. L'agrément des organismes d'accueil, les mises à disposition autorisées et les aides publiques sont délivrés et contrôlés par la direction mentionnée à l'article 33 ; les litiges relatifs au contrat relèvent de la juridiction judiciaire et ceux relatifs à l'agrément de la juridiction administrative.
+
+
+**Article 49. Volontariat international en administration et en entreprise**
+
+Le volontariat international permet aux ressortissants français ou d'un État membre de l'Espace économique européen âgés de dix-huit à vingt-huit ans d'accomplir à l'étranger, pour une durée de six à vingt-quatre mois, une mission de service public au sein d'une administration française ou une mission professionnelle au sein d'une entreprise française ou partenaire. Placé sous l'autorité de l'État et de l'ambassade de France, le volontaire international relève d'un statut de droit public exclusif de tout contrat de travail ; il perçoit une indemnité forfaitaire mensuelle et une indemnité géographique exonérées d'impôt sur le revenu et de cotisations sociales, et bénéficie d'une protection sociale complète, de congés annuels et d'un certificat d'accomplissement. Le décret prévu à l'article 40 précise les conditions d'affectation, de rupture anticipée et de contribution des entreprises d'accueil.
 
 
 ## Partie réglementaire

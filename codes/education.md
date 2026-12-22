@@ -74,7 +74,7 @@ Les résultats aux évaluations nationales standardisées (CP, 6e, 3e), aux exam
 
 **Article 12. Lutte contre le harcèlement et protection de l'enfance**
 
-Chaque chef d'établissement garantit la sécurité physique et morale des élèves et peut écarter immédiatement, à titre conservatoire, tout élève auteur de harcèlement grave ou de violence, dont le changement d'établissement est prononcé dans les conditions de l'article 18. Les élèves bénéficient des visites médicales et de dépistage obligatoires et de la protection contre les mauvais traitements prévues aux articles L. 541-1 à L. 542-4 du code antérieur, maintenus en vigueur.
+Chaque chef d'établissement garantit la sécurité physique et morale des élèves et peut écarter immédiatement, à titre conservatoire, tout élève auteur de harcèlement grave ou de violence, dont le changement d'établissement est prononcé dans les conditions de l'article 18. Les élèves bénéficient des visites médicales et de dépistage obligatoires et de la protection contre les mauvais traitements prévues à l'article 59.
 
 
 ### Livre II — Établissements scolaires et enseignements
@@ -87,7 +87,7 @@ Chaque école primaire, collège et lycée public est doté de la personnalité 
 
 **Article 14. Enseignants contractuels recrutés sur concours national et choisis par l'établissement**
 
-Un corps unique d'enseignants contractuels, recrutés sur concours national, est mis en place progressivement. Le concours est ouvert aux titulaires d'un diplôme de niveau master ou d'une expérience professionnelle pertinente. Les chefs d'établissement publics choisissent leurs enseignants parmi les lauréats et recrutent directement leurs autres personnels, à l'issue d'une procédure de sélection publique. Les enseignants fonctionnaires en poste gardent leur statut. Les personnels ainsi recrutés sont employés par contrat de travail dans les conditions prévues à l'article 1er du Code général de la fonction publique minimal ; ils sont soumis à l'obligation de neutralité prévue à l'article 9. Nul ne peut diriger un établissement d'enseignement scolaire, public ou privé, ni y être employé, s'il est frappé d'une des incapacités de l'article L. 911-5 du code antérieur, maintenu en vigueur. L'algorithme national d'affectation et de mutation à points est abrogé.
+Un corps unique d'enseignants contractuels, recrutés sur concours national, est mis en place progressivement. Le concours est ouvert aux titulaires d'un diplôme de niveau master ou d'une expérience professionnelle pertinente. Les chefs d'établissement publics choisissent leurs enseignants parmi les lauréats et recrutent directement leurs autres personnels, à l'issue d'une procédure de sélection publique. Les enseignants fonctionnaires en poste gardent leur statut. Les personnels ainsi recrutés sont employés par contrat de travail dans les conditions prévues à l'article 1er du Code général de la fonction publique minimal ; ils sont soumis à l'obligation de neutralité prévue à l'article 9. Nul ne peut diriger un établissement d'enseignement scolaire, public ou privé, ni y être employé, s'il est frappé d'une des incapacités prévues à l'article 59. L'algorithme national d'affectation et de mutation à points est abrogé.
 
 
 **Article 15. Rémunération des enseignants**
@@ -107,7 +107,7 @@ L'école primaire se termine par le certificat national de fin d'école primaire
 
 **Article 18. Discipline, refus d'inscription et internat disciplinaire**
 
-Le chef d'établissement dispose d'un pouvoir disciplinaire effectif permettant, après échange contradictoire avec la famille, d'exclure temporairement ou définitivement tout élève perturbant gravement les cours ou portant atteinte aux enseignants, sans conseil de discipline. L'exclusion définitive ne peut être prononcée qu'après notification écrite des griefs, dans un délai d'au moins cinq jours ouvrés permettant à l'élève et à ses représentants légaux de présenter leurs observations, assistés de la personne de leur choix. Pour un élève soumis à l'obligation d'instruction, l'autorité académique assure son inscription dans un autre établissement dans un délai de huit jours. Le chef d'établissement peut refuser, par décision motivée et après avoir recueilli les observations de la famille, l'inscription d'un élève dont le comportement, établi par des faits précis, nuit gravement à la collectivité. Le handicap ne peut motiver ce refus. La même garantie d'affectation dans un délai de huit jours s'applique à l'élève soumis à l'obligation d'instruction dont l'inscription est refusée. Après une exclusion définitive, l'autorité académique peut affecter l'élève dans un internat disciplinaire, par décision motivée prise après avoir entendu l'élève et ses représentants légaux, pour une durée qui ne dépasse pas l'année scolaire. Le refus et l'affectation peuvent être contestés devant le juge, y compris en référé.
+Le chef d'établissement dispose d'un pouvoir disciplinaire effectif permettant, après échange contradictoire avec la famille, d'exclure temporairement ou définitivement tout élève perturbant gravement les cours ou portant atteinte aux enseignants, sans conseil de discipline bureaucratique. L'exclusion définitive ne peut être prononcée qu'après notification écrite des griefs, dans un délai d'au moins cinq jours ouvrés permettant à l'élève et à ses représentants légaux de présenter leurs observations, assistés de la personne de leur choix. Pour un élève soumis à l'obligation d'instruction, l'autorité académique assure son inscription dans un autre établissement dans un délai de huit jours. Le chef d'établissement peut refuser, par décision motivée et après avoir recueilli les observations de la famille, l'inscription d'un élève dont le comportement, établi par des faits précis, nuit gravement à la collectivité. Le handicap ne peut motiver ce refus. La même garantie d'affectation dans un délai de huit jours s'applique à l'élève soumis à l'obligation d'instruction dont l'inscription est refusée. Après une exclusion définitive, l'autorité académique peut affecter l'élève dans un internat disciplinaire, par décision motivée prise après avoir entendu l'élève et ses représentants légaux, pour une durée qui ne dépasse pas l'année scolaire. Le refus et l'affectation peuvent être contestés devant le juge, y compris en référé.
 
 
 **Article 19. Conseil d'école et d'établissement**
@@ -145,7 +145,7 @@ La commune a la charge des écoles publiques, le département celle des collège
 
 **Article 25. Autonomie des universités et liberté académique**
 
-Les universités et établissements d'enseignement supérieur sont des personnes morales pleinement autonomes en matière de gouvernance, de budget, de patrimoine, de recrutement, de rémunération et d'offre de formation. Conformément au principe constitutionnel d'indépendance des enseignants-chercheurs, la liberté académique d'enseignement et de recherche est garantie dans le respect des principes de tolérance et d'objectivité. Les universités publiques sont des établissements publics nationaux administrés par un président et un conseil d'administration où siègent des représentants élus des enseignants-chercheurs ; elles adoptent leurs statuts à la majorité absolue de ce conseil. Jusqu'à cette adoption, leurs instances et règles statutaires antérieures demeurent en vigueur. En cas de difficulté grave dans le fonctionnement des organes statutaires d'un établissement public d'enseignement supérieur ou de défaut d'exercice de leurs responsabilités, le ministre chargé de l'enseignement supérieur peut prendre, à titre exceptionnel, les dispositions imposées par les circonstances.
+Les universités et établissements d'enseignement supérieur sont des personnes morales pleinement autonomes en matière de gouvernance, de budget, de patrimoine, de recrutement, de rémunération et d'offre de formation. Conformément au principe constitutionnel d'indépendance des enseignants-chercheurs, la liberté académique d'enseignement et de recherche est garantie dans le respect des principes de tolérance et d'objectivité. Les universités publiques sont des établissements publics nationaux administrés par un président et un conseil d'administration où siègent des représentants élus des enseignants-chercheurs ; elles adoptent leurs statuts à la majorité absolue de ce conseil. Jusqu'à cette adoption, leurs instances et règles statutaires antérieures demeurent en vigueur.
 
 
 **Article 26. Accès à l'enseignement supérieur**
@@ -208,7 +208,7 @@ La contribution de vie étudiante et de campus (CVEC) est abrogée. Les aides di
 
 **Article 36. Liberté d'expression et ordre sur les campus**
 
-Les établissements d'enseignement supérieur garantissent le pluralisme, la liberté d'expression et le débat contradictoire ; tout blocage illicite d'amphithéâtre ou d'examen engage la responsabilité disciplinaire immédiate de ses auteurs. Les étudiants disposent de la liberté d'information et d'expression, dans des conditions qui ne portent pas atteinte aux activités d'enseignement et de recherche ni à l'ordre public. Aux examens et contrôles, chacun a le visage découvert et justifie de son identité. Les tenues exigées pour l'hygiène ou la sécurité s'imposent à tous. Le prosélytisme qui trouble les enseignements et les pressions exercées sur autrui sont interdits. Sous réserve de la juridiction propre au personnel enseignant et hospitalier, les sections disciplinaires des universités jugent les étudiants, les enseignants et les enseignants-chercheurs, ces deux derniers avec appel devant le Conseil national de l'enseignement supérieur et de la recherche. Demeurent en vigueur les articles L. 232-2 à L. 232-7, L. 712-6-2, L. 811-5, L. 811-6 et L. 952-7 à L. 952-9 du code antérieur. Les membres du personnel enseignant et hospitalier des centres hospitaliers et universitaires restent soumis, pour leurs activités hospitalière et universitaire, à la juridiction disciplinaire unique de l'article L. 952-22 du même code, maintenu en vigueur.
+Les établissements d'enseignement supérieur garantissent le pluralisme, la liberté d'expression et le débat contradictoire ; tout blocage illicite d'amphithéâtre ou d'examen engage la responsabilité disciplinaire immédiate de ses auteurs. Les étudiants disposent de la liberté d'information et d'expression, dans des conditions qui ne portent pas atteinte aux activités d'enseignement et de recherche ni à l'ordre public. Aux examens et contrôles, chacun a le visage découvert et justifie de son identité. Les tenues exigées pour l'hygiène ou la sécurité s'imposent à tous. Le prosélytisme qui trouble les enseignements et les pressions exercées sur autrui sont interdits. Les sections disciplinaires des universités jugent les étudiants, les enseignants et les enseignants-chercheurs, ces deux derniers avec appel devant le Conseil national de l'enseignement supérieur et de la recherche, dans les conditions prévues à l'article 58.
 
 
 **Article 37. Insertion professionnelle des diplômés**
@@ -259,7 +259,7 @@ Les lycées professionnels autonomes adaptent librement leurs filières et stage
 
 **Article 44. Enseignement artistique**
 
-L'enseignement de la musique, du théâtre et des arts plastiques est libre, sans diplôme obligatoire. Nul ne peut enseigner contre rémunération la danse classique, contemporaine ou jazz, ni porter le titre de professeur de danse, sans le diplôme d'État, un titre équivalent ou une dispense. Demeurent en vigueur les articles L. 362-1 à L. 362-5 du code antérieur.
+L'enseignement de la musique, du théâtre et des arts plastiques est libre, sans diplôme obligatoire. Nul ne peut enseigner contre rémunération la danse classique, contemporaine ou jazz, ni porter le titre de professeur de danse, sans le diplôme d'État, un titre équivalent ou une dispense, dans les conditions prévues à l'article 60.
 
 
 **Article 45. Orientation et information sur les professions**
@@ -312,21 +312,11 @@ Un décret en Conseil d'État organise sur vingt-quatre mois (deux rentrées sco
 
 **Article 54. Abrogation du code antérieur**
 
-Sous réserve des articles 12, 13, 14, 36, 44 et 56, sont abrogées la partie législative du code de l'éducation et les dispositions réglementaires prises pour son application. Ne sont pas abrogées les dispositions relatives à l'enseignement professionnel initial transférées par l'article 103 du Code du travail minimal. Demeurent également en vigueur, avec leurs textes d'application :
+Sous réserve des articles 13 et 56, sont abrogées la partie législative du code de l'éducation et les dispositions réglementaires prises pour son application. Ne sont pas abrogées les dispositions relatives à l'enseignement professionnel initial transférées par l'article 103 du Code du travail minimal. Demeurent également en vigueur, avec leurs textes d'application :
 
 1° les articles L. 212-7 et L. 213-1 du code antérieur, pour la sectorisation maintenue par l'article 3 ;
 
-2° les articles L. 631-1 à L. 636-1 du même code, relatifs aux études de santé, en tant qu'ils ne sont pas contraires à l'article 26 ;
-
-3° les articles R. 426-1 et suivants du même code, relatifs au Centre national d'enseignement à distance ;
-
-4° l'article L. 481-1 du même code, pour le régime local d'Alsace et de Moselle ;
-
-5° les articles L. 452-1 à L. 452-10 du même code, relatifs à l'Agence pour l'enseignement français à l'étranger ;
-
-6° les articles du même code que maintiennent les articles 12, 14, 36 et 44 ;
-
-7° l'article L. 112-4 du même code, relatif aux aménagements des examens et concours rendus nécessaires par un handicap ou un trouble de santé invalidant.
+2° les articles R. 426-1 et suivants du même code, relatifs au Centre national d'enseignement à distance.
 
 
 **Article 55. Entrée en vigueur**
@@ -337,6 +327,29 @@ Le présent code entre en vigueur à la rentrée scolaire suivant le douzième m
 **Article 56. Coordination inter-codes et dispositions transitoires**
 
 I. Les références au code de l'éducation figurant dans d'autres codes et lois s'entendent des dispositions correspondantes du présent code. Le ministre chargé de l'éducation publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes. II. Jusqu'à l'achèvement du déploiement prévu à l'article 53, les dispositions abrogées relatives à l'affectation des élèves, au financement des établissements et à la gestion des personnels demeurent applicables, dans la mesure où elles sont compatibles avec le présent code.
+
+
+### Livre V — Fin des rectorats prescriptifs, transparence et transition
+
+
+**Article 57. Organisation des études de santé**
+
+Les formations de médecine, de pharmacie, d'odontologie et de maïeutique sont organisées en trois cycles au sein des universités, en lien avec les centres hospitaliers universitaires et les établissements de santé agréés, sous la tutelle conjointe des ministres chargés de l'enseignement supérieur et de la santé. Sans préjudice de l'accès direct prévu à l'article 26, les études de médecine conduisent au diplôme d'État de docteur en médecine après validation d'un troisième cycle comprenant des épreuves nationales d'accès, des stages hospitaliers et ambulatoires rémunérés et la soutenance d'une thèse ; les études de pharmacie, d'odontologie et de maïeutique conduisent respectivement aux diplômes d'État de docteur en pharmacie, de docteur en chirurgie dentaire et de docteur en maïeutique. Les formations paramédicales sont organisées en lien avec les universités et conduisent à des diplômes d'État ou titres reconnus dans le cadre de l'architecture licence-master-doctorat. Les universités peuvent conclure des conventions avec les établissements de santé, les collectivités territoriales et les organismes de santé pour l'accueil des étudiants en stage et la formation continue des professionnels de santé. Un décret en Conseil d'État précise l'organisation des cycles, des épreuves et des stages.
+
+
+**Article 58. Discipline universitaire**
+
+Le pouvoir disciplinaire à l'égard des enseignants-chercheurs, des enseignants et des usagers des établissements publics d'enseignement supérieur est exercé en premier ressort par une section disciplinaire constituée au sein du conseil académique ou, à défaut, du conseil d'administration de l'établissement. Pour les enseignants-chercheurs et enseignants, la section disciplinaire est composée de représentants élus d'un rang au moins égal à celui de la personne poursuivie ; elle peut prononcer le blâme, le retard d'avancement, l'abaissement d'échelon, l'interdiction temporaire d'exercer avec ou sans privation de traitement, la mise à la retraite d'office ou la révocation. Pour les usagers, la section disciplinaire est composée à parité de représentants des enseignants et des étudiants ; elle peut prononcer l'avertissement, le blâme, la mesure de responsabilisation, l'exclusion temporaire ou définitive de l'établissement ou de tout établissement public d'enseignement supérieur, ainsi que la nullité de l'épreuve ou de l'examen en cas de fraude. Les poursuites sont engagées par le président de l'établissement ou par le recteur. La procédure respecte les droits de la défense, le contradictoire et l'impartialité ; la section disciplinaire peut être dessaisie au profit d'une autre université en cas de doute légitime. Les décisions rendues à l'égard des enseignants-chercheurs et enseignants sont susceptibles d'appel devant le Conseil national de l'enseignement supérieur et de la recherche statuant en matière disciplinaire, composé de membres élus et présidé par un conseiller d'État, puis de pourvoi en cassation devant le Conseil d'État ; celles rendues à l'égard des usagers relèvent du juge administratif.
+
+
+**Article 59. Santé scolaire, protection de l'enfance et incapacités d'enseigner**
+
+Les élèves bénéficient gratuitement, tout au long de leur scolarité, d'actions de promotion de la santé et de visites médicales et de dépistage obligatoires, notamment au cours de la sixième année et de la douzième année, assurées par les médecins et infirmiers de santé scolaire en lien avec les familles et les services de protection maternelle et infantile ; les informations recueillies sont couvertes par le secret médical. Tous les personnels des établissements scolaires, publics ou privés, sont tenus de prévenir et de signaler sans délai aux autorités judiciaires et administratives tout fait de maltraitance, de violence ou de mise en danger d'un mineur dont ils ont connaissance dans l'exercice de leurs fonctions ; une formation à la détection de ces situations est assurée. Nul ne peut diriger un établissement d'enseignement scolaire, public ou privé, ni y être employé ou intervenir auprès des élèves s'il a fait l'objet d'une condamnation définitive pour crime ou pour délit contraire à la probité ou aux mœurs, d'une peine d'interdiction d'exercer une activité professionnelle ou bénévole impliquant un contact habituel avec des mineurs, ou d'une déchéance de l'autorité parentale. L'administration vérifie ces antécédents avant tout recrutement et périodiquement par consultation du bulletin n° 2 du casier judiciaire et du fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes.
+
+
+**Article 60. Enseignement de la danse, enseignement français à l'étranger et régime local d'Alsace-Moselle**
+
+I. Nul ne peut enseigner contre rémunération la danse classique, contemporaine ou jazz, ni faire usage du titre de professeur de danse, s'il n'est titulaire du diplôme d'État de professeur de danse, du certificat d'aptitude aux fonctions de professeur de danse, d'un diplôme français ou étranger reconnu équivalent ou d'une dispense accordée par le ministre chargé de la culture en raison de sa renommée ou de son expérience confirmée. Les locaux d'enseignement de la danse répondent aux normes de sécurité et d'hygiène fixées par décret. L'enseignement de la danse en méconnaissance de ces exigences est puni de 3 750 euros d'amende. II. L'Agence pour l'enseignement français à l'étranger (AEFE), établissement public national à caractère administratif placé sous la tutelle du ministre chargé des affaires étrangères, assure, en liaison avec le ministre chargé de l'éducation, la scolarisation des enfants français établis hors de France et concourt au rayonnement de la langue et de la culture françaises. Elle gère les établissements en gestion directe, passe des conventions avec des établissements partenaires, attribue des bourses scolaires aux élèves français et gère les personnels détachés auprès du réseau ; elle est administrée par un conseil d'administration et un directeur général. III. Dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, les dispositions du droit local relatives à l'enseignement scolaire et à l'enseignement religieux demeurent applicables dans les conditions prévues par les lois et règlements locaux en vigueur.
 
 
 ## Partie réglementaire

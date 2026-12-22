@@ -41,7 +41,7 @@ Conformément au règlement (UE) 2021/695 établissant Horizon Europe, les organ
 
 **Article 7. Organismes publics et tutelle des laboratoires**
 
-Un laboratoire rattaché à une université autonome relève d'une tutelle administrative et comptable unique.
+Un laboratoire rattaché à une université autonome relève d'une tutelle administrative et comptable unique, mettant fin au mille-feuille des doubles ou triples tutelles entre organismes nationaux et universités.
 
 
 **Article 8. Évaluation par les pairs**
@@ -119,7 +119,7 @@ Les conventions industrielles de formation par la recherche (CIFRE) sont conclue
 
 **Article 22. Protection des savoirs et technologies sensibles**
 
-Les travaux de recherche portant sur la défense nationale ou les technologies duales critiques font l'objet de mesures proportionnées de protection du secret et de la sécurité nationale. Les unités détenant des savoirs ou technologies sensibles peuvent être qualifiées de zones à régime restrictif dont l'accès est subordonné à une autorisation ; le fait de s'y introduire sans autorisation est puni de six mois d'emprisonnement et de 7 500 euros d'amende ; les travaux couverts par le secret de la défense nationale relèvent de l'article 58 du Code pénal minimal, et les exportations de biens et technologies à double usage sont régies par le règlement (UE) 2021/821. La recherche scientifique marine dans les eaux sous souveraineté ou juridiction française reste soumise à autorisation ; demeurent en vigueur les articles L. 251-1 à L. 251-3 du code de la recherche antérieur.
+Les travaux de recherche portant sur la défense nationale ou les technologies duales critiques font l'objet de mesures proportionnées de protection du secret et de la sécurité nationale. Les unités détenant des savoirs ou technologies sensibles peuvent être qualifiées de zones à régime restrictif dont l'accès est subordonné à une autorisation ; le fait de s'y introduire sans autorisation est puni de six mois d'emprisonnement et de 7 500 euros d'amende ; les travaux couverts par le secret de la défense nationale relèvent de l'article 58 du Code pénal minimal, et les exportations de biens et technologies à double usage sont régies par le règlement (UE) 2021/821. La recherche scientifique marine dans les eaux sous souveraineté ou juridiction française est régie par l'article 49.
 
 
 **Article 23. Logiciels libres issus de la recherche**
@@ -235,7 +235,7 @@ Les règles relatives aux diplômes, aux inventions et aux recherches impliquant
 
 **Article 44. Abrogation du code antérieur**
 
-Sous réserve des articles 22 et 46, les articles du Code de la recherche antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-six articles du présent code.
+Sous réserve de l'article 46, les articles du Code de la recherche antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-neuf articles du présent code.
 
 
 **Article 45. Entrée en vigueur**
@@ -245,7 +245,25 @@ Le présent code entre en vigueur six mois après sa promulgation.
 
 **Article 46. Coordination et dispositions transitoires**
 
-I. Les références au code de la recherche figurant dans d'autres textes sont réputées faites aux dispositions correspondantes du présent code ; une table de concordance est publiée au Journal officiel avant l'entrée en vigueur. II. Les dispositions réglementaires prises pour l'application du code antérieur demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur. III. Les établissements publics à caractère scientifique et technologique conservent leur statut, et les dispositions législatives instituant le Commissariat à l'énergie atomique et aux énergies alternatives, le Centre national d'études spatiales et l'Agence nationale de la recherche demeurent en vigueur ; leurs statuts particuliers sont mis en conformité avec l'article 7 par décret en Conseil d'État au plus tard deux ans après l'entrée en vigueur du présent code ; les procédures disciplinaires, d'évaluation et d'autorisation en cours sont poursuivies selon les règles antérieures.
+I. Les références au code de la recherche figurant dans d'autres textes sont réputées faites aux dispositions correspondantes du présent code ; une table de concordance est publiée au Journal officiel avant l'entrée en vigueur. II. Les dispositions réglementaires prises pour l'application du code antérieur demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur. III. Les statuts particuliers des établissements publics de recherche mentionnés aux articles 47 et 48 sont mis en conformité avec l'article 7 par décret en Conseil d'État au plus tard deux ans après l'entrée en vigueur du présent code ; les procédures disciplinaires, d'évaluation et d'autorisation en cours sont poursuivies selon les règles antérieures.
+
+
+### Livre IV — Budget, droits acquis et abrogation
+
+
+**Article 47. Établissements publics à caractère scientifique et technologique (EPST) et Agence nationale de la recherche (ANR)**
+
+I. Les établissements publics nationaux à caractère scientifique et technologique (EPST) sont dotés de la personnalité morale et de l'autonomie financière. Ils conduisent des activités de recherche fondamentale et appliquée, de valorisation, de formation par la recherche et de diffusion de la culture scientifique ; ils peuvent créer des filiales, prendre des participations et participer à des groupements avec des universités ou des partenaires publics et privés. Ils sont administrés par un conseil d'administration comprenant des représentants de l'État, des personnalités qualifiées et des représentants élus du personnel, assisté d'un conseil scientifique ; leurs statuts sont fixés par décret en Conseil d'État, dans le respect de l'article 7. II. L'Agence nationale de la recherche (ANR) est un établissement public national à caractère administratif placé sous la tutelle du ministre chargé de la recherche. Elle a pour mission de financer et de promouvoir le développement des recherches fondamentales et appliquées, l'innovation technique et le transfert technologique, ainsi que les partenariats entre secteur public et secteur privé, par appels à projets compétitifs évalués par des pairs dans les conditions de l'article 2. Elle est administrée par un conseil d'administration et un président-directeur général ; ses ressources proviennent des dotations de l'État, des crédits européens et de conventions publiques ou privées.
+
+
+**Article 48. Centre national d'études spatiales (CNES) et Commissariat à l'énergie atomique et aux énergies alternatives (CEA)**
+
+I. Le Centre national d'études spatiales (CNES) est un établissement public national scientifique et technique, à caractère industriel et commercial, doté de l'autonomie financière. Il propose au Gouvernement la politique spatiale de la France, prépare et met en œuvre les programmes spatiaux nationaux et européens, assure la tutelle technique des opérations spatiales et gère le centre spatial guyanais. Il est administré par un conseil d'administration et un président ; il peut créer des filiales et prendre des participations. II. Le Commissariat à l'énergie atomique et aux énergies alternatives (CEA) est un établissement public national à caractère scientifique, technique et industriel, doté de la personnalité morale et de l'autonomie administrative et financière. Il conduit des recherches fondamentales et appliquées dans les domaines de l'énergie nucléaire, des énergies décarbonées, des technologies pour l'information et la santé, ainsi que pour la défense et la sécurité nationale, incluant la conception et le maintien en condition opérationnelle des armes nucléaires et la propulsion nucléaire navale. Il est dirigé par un administrateur général et un haut-commissaire, assistés d'un comité de l'énergie atomique ; il peut créer des filiales, prendre des participations et valoriser ses brevets dans le respect de l'article 22.
+
+
+**Article 49. Recherche scientifique marine**
+
+Toute activité de recherche scientifique marine menée dans la mer territoriale, dans la zone économique exclusive ou sur le plateau continental français par un État étranger, une organisation internationale ou une personne étrangère est soumise à l'autorisation préalable de l'État français, délivrée conformément à la convention des Nations unies sur le droit de la mer du 10 décembre 1982. L'autorisation est subordonnée à la communication préalable du programme de recherche, à la faculté pour la France de participer ou d'être représentée à bord et à l'accès aux résultats et échantillons recueillis. L'autorité compétente peut suspendre ou ordonner la cessation de travaux menés sans autorisation ou en méconnaissance des conditions fixées ; un décret en Conseil d'État précise les autorités compétentes et les délais d'instruction.
 
 
 ## Partie réglementaire

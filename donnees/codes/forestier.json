@@ -31,7 +31,7 @@
    "num": 5,
    "livre": "Livre I — Propriété forestière et gestion sylvicole",
    "titre": "Choix des essences",
-   "texte": "Le propriétaire choisit librement les essences forestières de renouvellement adaptées au sol et au climat local, sans liste restrictive hors espèces invasives avérées."
+   "texte": "Le propriétaire choisit librement les essences forestières de renouvellement adaptées au sol et au climat local, sans liste restrictive bureaucratique hors espèces invasives avérées."
   },
   {
    "num": 6,
@@ -211,7 +211,7 @@
    "num": 35,
    "livre": "Livre III — Incendies, commerce du bois et protection des forêts",
    "titre": "Réserves biologiques et forêts de protection",
-   "texte": "La mise en réserve biologique intégrale d'une forêt privée repose sur un contrat librement consenti ou ouvre droit à indemnisation intégrale du propriétaire. Les forêts nécessaires à la protection contre les avalanches, l'érosion et les risques naturels, ou au bien-être de la population, peuvent être classées forêts de protection ; la restauration des terrains en montagne et la fixation des dunes restent régies par la loi. Demeurent en vigueur les articles L. 141-1 à L. 144-1 du code antérieur."
+   "texte": "La mise en réserve biologique intégrale d'une forêt privée repose sur un contrat librement consenti ou ouvre droit à indemnisation intégrale du propriétaire. Les forêts nécessaires à la protection contre les avalanches, l'érosion et les risques naturels, ou au bien-être de la population, peuvent être classées forêts de protection ; la restauration des terrains en montagne et la fixation des dunes sont régies par l'article 47."
   },
   {
    "num": 36,
@@ -265,7 +265,7 @@
    "num": 44,
    "livre": "Livre IV — Dispositions diverses et finales",
    "titre": "Abrogation du Code forestier antérieur et dispositions maintenues",
-   "texte": "I. Les articles législatifs et réglementaires du code forestier antérieur sont abrogés, à l'exception : des articles L. 124-5, L. 124-6, L. 131-1 à L. 131-9, L. 133-1, L. 133-2, L. 134-2 à L. 134-4, L. 141-1 à L. 144-1, L. 243-1 à L. 243-3, L. 312-1 et L. 342-1 ; des articles L. 221-1 à L. 221-8 (Office national des forêts) ; des articles L. 211-1, L. 211-2, L. 212-1 à L. 212-4, L. 214-1 à L. 214-14 et L. 224-1 (régime forestier) ; des articles L. 321-1 à L. 321-12 (Centre national de la propriété forestière), sous réserve de l'article 17 ; des articles L. 341-5 à L. 341-7 (motifs de refus, mesures compensatoires et conditions de l'autorisation de défrichement), ainsi que des dispositions réglementaires prises pour l'application de ces articles, jusqu'à leur remplacement. II. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de la forêt publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative."
+   "texte": "I. Les articles législatifs et réglementaires du code forestier antérieur sont abrogés, à l'exception : des articles L. 124-5, L. 124-6, L. 131-1 à L. 131-9, L. 133-1, L. 133-2, L. 134-2 à L. 134-4, L. 243-1 à L. 243-3, L. 312-1 et L. 342-1 ; des articles L. 221-1 à L. 221-8 (Office national des forêts) ; des articles L. 211-1, L. 211-2, L. 212-1 à L. 212-4, L. 214-1 à L. 214-14 et L. 224-1 (régime forestier) ; des articles L. 341-5 à L. 341-7 (motifs de refus, mesures compensatoires et conditions de l'autorisation de défrichement), ainsi que des dispositions réglementaires prises pour l'application de ces articles, jusqu'à leur remplacement. II. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé de la forêt publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative."
   },
   {
    "num": 45,
@@ -278,6 +278,18 @@
    "livre": "Livre IV — Dispositions diverses et finales",
    "titre": "Sites Natura 2000 et évaluation des incidences",
    "texte": "Les défrichements, pistes, travaux DFCI et débroussaillements prévus aux articles 6, 12, 23 et 24, lorsqu'ils sont situés dans un site Natura 2000 ou susceptibles de l'affecter de manière significative, font l'objet de l'évaluation des incidences prévue à l'article 36 du Code de l'environnement minimal. Ils peuvent également être conformes à une charte ou à un document d'objectifs valant évaluation."
+  },
+  {
+   "num": 47,
+   "livre": "Livre IV — Budget, transition et abrogation",
+   "titre": "Forêts de protection, restauration des terrains en montagne et fixation des dunes",
+   "texte": "I. Peuvent être classées comme forêts de protection, par décret en Conseil d'État pris après enquête publique, les forêts dont la conservation est reconnue nécessaire au maintien des terres sur les montagnes et sur les pentes, à la défense contre les avalanches, les érosions et les envahissements des eaux et des sables, ainsi que les bois et forêts situés à la périphérie des grandes agglomérations ou dans les zones où leur maintien s'impose pour des raisons écologiques ou pour le bien-être de la population. Le classement interdit tout changement d'affectation ou mode d'occupation du sol de nature à compromettre la conservation ou la protection des boisements ; il soumet les coupes et travaux à un régime spécial défini par décret en Conseil d'État et ouvre droit à indemnisation du préjudice direct, matériel et certain subi par le propriétaire. II. Dans les zones de montagne, les périmètres de restauration des terrains en montagne sont déclarés d'utilité publique par décret en Conseil d'État afin de prévenir les risques naturels d'érosion, de crues torrentielles, d'avalanches et de glissements de terrain. L'État réalise et entretient les ouvrages et boisements de protection, le cas échéant après acquisition amiable ou expropriation, et peut confier ces travaux à l'Office national des forêts ou aux collectivités intéressées. III. Sur le littoral, les travaux d'ensemencement, de plantation et de fixation des dunes menaçant la sécurité publique ou les terres agricoles peuvent être déclarés d'utilité publique et réalisés par l'État ou les collectivités compétentes, avec indemnisation des propriétaires concernés et interdiction de toute coupe ou dégradation sans autorisation."
+  },
+  {
+   "num": 48,
+   "livre": "Livre IV — Budget, transition et abrogation",
+   "titre": "Centre national de la propriété forestière (CNPF)",
+   "texte": "Le Centre national de la propriété forestière (CNPF) est un établissement public national à caractère administratif, doté de délégations régionales, chargé de développer, d'orienter et d'améliorer la gestion durable des bois et forêts des particuliers. Il instruit et agrée les plans simples de gestion prévus aux articles 2 et 3, conseille et forme les propriétaires forestiers qui sollicitent ses services, réalise des études et actions de développement forestier et contribue à la prévention des risques sanitaires et incendie. Il est administré par un conseil d'administration composé majoritairement de représentants élus des propriétaires forestiers privés et de représentants de la filière et de l'État, assisté d'un directeur général. Conformément à l'article 17, le recours à ses services de conseil est facultatif et ses ressources proviennent des dotations votées en loi de finances, des redevances pour services rendus, des subventions et des produits de ses activités, à l'exclusion de toute cotisation ou taxe parafiscale obligatoire."
   }
  ],
  "reglement": [
