@@ -41,7 +41,7 @@ Tout établissement pénitentiaire est équipé de brouilleurs de téléphonie m
 
 **Article 7. Fouilles et discipline**
 
-Les surveillants procèdent aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité. Les fouilles intégrales sont justifiées par la présomption d'une infraction ou par les risques que le comportement du détenu fait courir ; elles ne sont réalisées qu'en cas d'insuffisance des moyens de détection électronique. Toute agression contre un agent ou un codétenu peut entraîner un placement préventif en quartier disciplinaire, dans les conditions de l'article 44, et donne lieu à poursuite pénale prioritaire.
+Les surveillants procèdent aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité. Les fouilles intégrales sont justifiées par la présomption d'une infraction ou par les risques que le comportement du détenu fait courir ; elles ne sont réalisées qu'en cas d'insuffisance des moyens de détection électronique. Leur nature et leur fréquence sont strictement adaptées à ces nécessités et à la personnalité de la personne détenue. Toute agression contre un agent ou un codétenu peut entraîner un placement préventif en quartier disciplinaire, dans les conditions de l'article 44, et donne lieu à poursuite pénale prioritaire.
 
 
 **Article 8. Encellulement individuel**
@@ -235,7 +235,7 @@ Les dispositions des articles 11, 27 et 28, la rétention de sûreté prévue à
 
 **Article 44. Procédure disciplinaire contradictoire**
 
-Aucune sanction disciplinaire ne peut être prononcée sans que le détenu ait été informé des faits reprochés et mis en mesure de présenter ses observations, assisté s'il le souhaite d'un avocat, devant une commission présidée par le chef d'établissement. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables ; la sanction de cellule disciplinaire ne peut excéder trente jours. Les sanctions sont proportionnées à la gravité des faits et à la personnalité de leur auteur, et susceptibles de recours devant le juge administratif. Un décret en Conseil d'État fixe la liste des fautes et des sanctions.
+Aucune sanction disciplinaire ne peut être prononcée sans que le détenu ait été informé des faits reprochés et du droit qu'il a de se taire, et mis en mesure de présenter ses observations, assisté s'il le souhaite d'un avocat, devant une commission présidée par le chef d'établissement. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables ; la sanction de cellule disciplinaire ne peut excéder trente jours. Les sanctions sont proportionnées à la gravité des faits et à la personnalité de leur auteur, et susceptibles de recours devant le juge administratif. Un décret en Conseil d'État fixe la liste des fautes et des sanctions.
 
 
 **Article 45. Places de prison outre-mer**
@@ -328,7 +328,7 @@ Chaque établissement est équipé de brouilleurs de téléphonie mobile, de sys
 
 **Article R. 8. Modalités de réalisation des fouilles et de procédure disciplinaire**
 
-Les fouilles intégrales sont réalisées par des agents du même sexe que le détenu et font l'objet d'un compte rendu écrit versé au dossier numérique. Les fouilles de cellule sont réalisées en présence du détenu ou, à défaut, de deux agents. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables. La sanction de cellule disciplinaire est prononcée après la procédure contradictoire prévue à l'article 44, pour une durée qui ne peut excéder trente jours. La commission disciplinaire siège dans un délai de quarante-huit heures suivant la constatation des faits. Les modalités de convocation, d'assistance et de consignation sont fixées par arrêté.
+Les fouilles intégrales sont réalisées par des agents du même sexe que le détenu et font l'objet d'un compte rendu écrit versé au dossier numérique. Les fouilles de cellule sont réalisées en présence du détenu ou, à défaut, de deux agents. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables. La sanction de cellule disciplinaire est prononcée après la procédure contradictoire prévue à l'article 44, pour une durée qui ne peut excéder trente jours. La commission disciplinaire siège, autant que possible, dans un délai de quarante-huit heures suivant la constatation des faits ; le dépassement de ce délai n'entraîne pas la nullité de la procédure. La personne détenue dispose d'au moins vingt-quatre heures pour préparer sa défense. Les modalités de convocation, d'assistance et de consignation sont fixées par arrêté.
 
 
 **Article R. 9. Modalités d'anonymisation et d'équipement des agents**

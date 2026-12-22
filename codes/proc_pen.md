@@ -21,7 +21,7 @@ L'action publique est exercée par le procureur de la République. Toute infract
 
 **Article 3. Action civile et droits des victimes**
 
-Conformément à la directive 2012/29/UE, toute victime d'une infraction dispose du droit d'être informée, protégée contre les représailles, entendue, accompagnée et indemnisée intégralement de son préjudice, avec accès gratuit à l'état d'avancement de la procédure. L'action civile se prescrit selon les règles prévues par le Code civil minimal ; toutefois, elle ne peut plus être engagée devant la juridiction répressive après l'expiration du délai de prescription de l'action publique.
+Conformément à la directive 2012/29/UE, toute victime d'une infraction dispose du droit d'être informée, protégée contre les représailles, entendue, accompagnée et indemnisée intégralement de son préjudice, avec accès gratuit à l'état d'avancement de la procédure. L'action civile se prescrit selon les règles prévues par le Code civil minimal ; toutefois, elle ne peut plus être engagée devant la juridiction répressive après l'expiration du délai de prescription de l'action publique. Le tribunal qui relaxe une personne poursuivie pour une infraction non intentionnelle reste compétent, à la demande de la partie civile présentée avant la clôture des débats, y compris pour la première fois en appel, pour réparer selon les règles du droit civil le dommage résultant des faits poursuivis.
 
 
 **Article 4. Dépôt de plainte**
@@ -51,7 +51,7 @@ L'enquête est secrète ; le procureur peut communiquer des éléments objectifs
 
 **Article 9. Rôle du procureur de la République dans la conduite de l'enquête**
 
-Le procureur de la République dirige la police judiciaire, décide des poursuites, requiert l'application de la loi en toute impartialité et veille à l'exécution des peines.
+Le procureur de la République dirige la police judiciaire, décide des poursuites, requiert l'application de la loi en toute impartialité et veille à l'exécution des peines. Le ministre de la justice conduit la politique pénale et adresse aux magistrats du parquet des instructions générales ; il ne peut leur adresser aucune instruction dans des affaires individuelles.
 
 
 **Article 10. Juge des libertés et de la détention**
@@ -99,7 +99,7 @@ En cas de crime ou délit flagrant, les officiers de police judiciaire procèden
 
 **Article 18. Enquête préliminaire**
 
-Hors flagrance, la police judiciaire conduit l'enquête préliminaire sous la direction du procureur ; toute perquisition sans assentiment requiert l'autorisation écrite du JLD.
+Hors flagrance, la police judiciaire conduit l'enquête préliminaire sous la direction du procureur ; toute perquisition sans assentiment requiert l'autorisation écrite du JLD. Elle n'est donnée, par décision écrite et motivée en fait et en droit, que si les nécessités d'une enquête relative à un crime ou à un délit puni d'au moins trois ans d'emprisonnement l'exigent.
 
 
 **Article 19. Garde à vue**
@@ -154,7 +154,7 @@ Lorsque la révélation de l'identité d'un témoin expose sa vie ou sa famille 
 
 **Article 29. Réquisitions de données informatiques**
 
-En enquête de flagrance, en enquête préliminaire ou sur commission rogatoire, les réquisitions de données informatiques adressées aux opérateurs de communications, banques et plateformes numériques sont motivées, strictement nécessaires et proportionnées à la gravité de l'infraction et limitées à une période temporelle déterminée. Hors les données d'identification de l'abonné et les cas d'urgence vitale soumis à régularisation sous vingt-quatre heures, la réquisition de données de connexion, de trafic ou de localisation est préalablement autorisée et contrôlée par le juge des libertés et de la détention ou le juge d'instruction. Les opérateurs de communications, banques et plateformes numériques répondent aux réquisitions judiciaires dans un délai de quarante-huit heures (immédiatement en cas d'urgence vitale).
+En enquête de flagrance, en enquête préliminaire ou sur commission rogatoire, les réquisitions de données informatiques adressées aux opérateurs de communications, banques et plateformes numériques sont motivées, strictement nécessaires et proportionnées à la gravité de l'infraction et limitées à une période temporelle déterminée. Hors les données d'identification de l'abonné et les cas d'urgence vitale soumis à régularisation sous vingt-quatre heures, la réquisition de données de connexion, de trafic ou de localisation est préalablement autorisée et contrôlée par le juge des libertés et de la détention ou le juge d'instruction. Les opérateurs de communications, banques et plateformes numériques répondent aux réquisitions judiciaires dans un délai de quarante-huit heures (immédiatement en cas d'urgence vitale). L'officier de police judiciaire peut requérir une personne qualifiée ou un service de police technique pour extraire les données d'un téléphone ou d'un support numérique saisi, même protégées. Sauf urgence dûment justifiée, suivie d'un contrôle à bref délai, l'accès à ces données est préalablement autorisé par le juge des libertés et de la détention ou le juge d'instruction, au regard des soupçons et de la gravité de l'infraction. L'officier de police judiciaire peut aussi, en flagrance, sur commission rogatoire ou, en enquête préliminaire, avec l'autorisation du procureur de la République, requérir toute personne, établissement ou administration de lui remettre les informations, documents ou images utiles à l'enquête, y compris issus d'un système de vidéoprotection, sans que le secret professionnel puisse être opposé sans motif légitime ; les protections propres aux avocats, aux journalistes et aux magistrats demeurent.
 
 
 **Article 30. Empreintes génétiques et digitales**
@@ -217,7 +217,7 @@ Le juge peut astreindre tout mis en examen ou prévenu à un contrôle judiciair
 
 **Article 41. Motifs et conditions de la détention provisoire**
 
-Le juge des libertés et de la détention ordonne le placement en détention provisoire lorsqu'elle constitue l'unique moyen de prévenir le renouvellement de l'infraction, conserver les preuves, empêcher une pression sur les victimes ou témoins ou une concertation entre auteurs, protéger la personne, garantir son maintien à la disposition de la justice ou, en matière criminelle seulement, mettre fin à un trouble exceptionnel et persistant à l'ordre public, et si le contrôle judiciaire ou l'assignation à résidence ne suffisent pas. Lorsque la personne concernée fait l'objet d'une mesure de protection juridique, son tuteur ou son curateur est obligatoirement avisé de la date et de l'heure de tout débat contradictoire préalable au placement en détention provisoire ou à sa prolongation. Sous réserve de l'article 49, la détention provisoire n'est possible qu'en cas de crime ou de délit puni d'au moins trois ans d'emprisonnement, à l'issue d'un débat contradictoire en présence de l'avocat. La personne détenue peut demander sa mise en liberté à tout moment ; il est statué dans un délai de dix jours, à défaut de quoi la chambre de l'instruction peut être saisie directement.
+Le juge des libertés et de la détention ordonne le placement en détention provisoire lorsqu'elle constitue l'unique moyen de prévenir le renouvellement de l'infraction, conserver les preuves, empêcher une pression sur les victimes ou témoins ou une concertation entre auteurs, protéger la personne, garantir son maintien à la disposition de la justice ou, en matière criminelle seulement, mettre fin à un trouble exceptionnel et persistant à l'ordre public, et si le contrôle judiciaire ou l'assignation à résidence ne suffisent pas. Sauf risque grave de renouvellement de l'infraction, la mise en liberté d'une personne en détention provisoire peut être ordonnée, d'office ou à sa demande, à tout stade de la procédure, lorsqu'une expertise médicale, ou en cas d'urgence un certificat médical, établit que son pronostic vital est engagé ou que son état de santé physique ou mentale est incompatible avec la détention. Lorsque la personne concernée fait l'objet d'une mesure de protection juridique, son tuteur ou son curateur est obligatoirement avisé de la date et de l'heure de tout débat contradictoire préalable au placement en détention provisoire ou à sa prolongation. Sous réserve de l'article 49, la détention provisoire n'est possible qu'en cas de crime ou de délit puni d'au moins trois ans d'emprisonnement, à l'issue d'un débat contradictoire en présence de l'avocat. Lorsque la personne exerce l'autorité parentale sur un mineur de seize ans au plus résidant chez elle, sa détention provisoire ne peut être ordonnée sans enquête préalable recherchant les mesures propres à protéger ce mineur, sauf délit commis contre un mineur ou non-respect du contrôle judiciaire. La personne détenue peut demander sa mise en liberté à tout moment ; il est statué dans un délai de dix jours, à défaut de quoi la chambre de l'instruction peut être saisie directement. Aucune demande n'est recevable tant qu'il n'a pas été statué, dans les délais, sur une précédente demande ou sur l'appel de son rejet ; cette irrecevabilité s'applique de plein droit, sans ordonnance.
 
 
 **Article 42. Durée de la détention provisoire**
@@ -242,7 +242,7 @@ La chambre de l'instruction statue sur les appels en matière de détention prov
 
 **Article 46. Clôture de l'instruction**
 
-À l'issue de l'instruction, les parties disposent d'un délai unique de trente jours pour leurs observations avant l'ordonnance de règlement. Le juge d'instruction statue ensuite par ordonnance motivée. Il déclare qu'il n'y a pas lieu de poursuivre lorsque les faits ne constituent pas une infraction, que leur auteur est resté inconnu ou que les charges sont insuffisantes. Ce non-lieu met fin à la détention provisoire et au contrôle judiciaire, et l'ordonnance statue sur la restitution des biens saisis. Le procureur de la République et la partie civile peuvent en faire appel dans les dix jours de sa notification devant la chambre de l'instruction. La personne qui en a bénéficié ne peut plus être poursuivie pour les mêmes faits, sauf charges nouvelles. Dans les autres cas, le juge ordonne le renvoi devant la juridiction de jugement compétente. Ce renvoi met fin à la détention provisoire, sauf si le juge des libertés et de la détention la maintient jusqu'à l'audience par décision distincte et motivée, dans les limites des articles 41 et 42.
+À l'issue de l'instruction, les parties disposent d'un délai unique de trente jours pour leurs observations avant l'ordonnance de règlement. Le juge d'instruction statue ensuite par ordonnance motivée. Il déclare qu'il n'y a pas lieu de poursuivre lorsque les faits ne constituent pas une infraction, que leur auteur est resté inconnu ou que les charges sont insuffisantes. Ce non-lieu met fin à la détention provisoire et au contrôle judiciaire, et l'ordonnance statue sur la restitution des biens saisis. Le procureur de la République et la partie civile peuvent en faire appel dans les dix jours de sa notification devant la chambre de l'instruction. La personne qui en a bénéficié ne peut plus être poursuivie pour les mêmes faits, sauf charges nouvelles. Dans les autres cas, le juge ordonne le renvoi devant la juridiction de jugement compétente. Ce renvoi met fin à la détention provisoire, sauf si le juge des libertés et de la détention la maintient jusqu'à l'audience par décision distincte et motivée, dans les limites des articles 41 et 42. Lorsque l'état mental ou physique de la personne renvoyée rend durablement impossible sa comparution dans des conditions lui permettant de se défendre, la prescription est suspendue et le président de la juridiction de jugement peut, après expertise, tenir une audience publique sur la seule action civile, la personne étant représentée par un avocat.
 
 
 **Article 47. Protection des témoins assistés**
@@ -252,7 +252,7 @@ Toute personne visée par des indices simples peut être entendue comme témoin 
 
 **Article 48. Délais de présentation des nullités**
 
-Les moyens de nullité des actes accomplis avant un interrogatoire sont soulevés dans les six mois de celui-ci. Il en va de même des actes dont la personne a eu ou aurait pu avoir connaissance par l'accès au dossier. À défaut, ils sont irrecevables, sauf si la partie n'a pu connaître l'irrégularité. À compter de l'avis de fin d'information, les moyens non soulevés sont purgés.
+Les moyens de nullité des actes accomplis avant un interrogatoire sont soulevés dans les six mois de celui-ci. Il en va de même des actes dont la personne a eu ou aurait pu avoir connaissance par l'accès au dossier. À défaut, ils sont irrecevables, sauf si la partie n'a pu connaître l'irrégularité. À compter de l'avis de fin d'information, les moyens non soulevés sont purgés. Au cours de l'information, la chambre de l'instruction est saisie des nullités par le juge d'instruction, le procureur de la République ou par requête motivée d'une partie ou d'un témoin assisté, déposée à son greffe à peine d'irrecevabilité. Régulièrement saisie, elle examine aussi les moyens que les autres parties présentent par mémoire ; elle annule les actes viciés et ceux qui en procèdent.
 
 
 **Article 49. Violation du contrôle judiciaire**
@@ -453,7 +453,9 @@ Le Code de procédure pénale antérieurement en vigueur est abrogé et remplac�
 
 19° à la protection des mineurs victimes et au jugement des infractions sexuelles (articles 706-47 à 706-53) ;
 
-20° à la reconnaissance européenne des peines de probation (articles 764-1 à 764-43). Les dispositions réglementaires antérieures relatives aux contraventions, aux frais de justice, au ressort des juridictions et au casier judiciaire demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement et au plus tard deux ans après son entrée en vigueur. En Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna, le code antérieur demeure applicable tant que la loi n'y a pas étendu le présent code.
+20° à la reconnaissance européenne des peines de probation (articles 764-1 à 764-43) ;
+
+21° au déroulement des débats devant la cour d'assises et aux questions posées à la cour et au jury (articles 306 à 365-1). Les dispositions réglementaires antérieures relatives aux contraventions, aux frais de justice, au ressort des juridictions et au casier judiciaire demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement et au plus tard deux ans après son entrée en vigueur. En Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna, le code antérieur demeure applicable tant que la loi n'y a pas étendu le présent code.
 
 
 **Article 80. Entrée en vigueur**

@@ -145,7 +145,7 @@ La commune a la charge des écoles publiques, le département celle des collège
 
 **Article 25. Autonomie des universités et liberté académique**
 
-Les universités et établissements d'enseignement supérieur sont des personnes morales pleinement autonomes en matière de gouvernance, de budget, de patrimoine, de recrutement, de rémunération et d'offre de formation. Conformément au principe constitutionnel d'indépendance des enseignants-chercheurs, la liberté académique d'enseignement et de recherche est garantie dans le respect des principes de tolérance et d'objectivité. Les universités publiques sont des établissements publics nationaux administrés par un président et un conseil d'administration où siègent des représentants élus des enseignants-chercheurs ; elles adoptent leurs statuts à la majorité absolue de ce conseil. Jusqu'à cette adoption, leurs instances et règles statutaires antérieures demeurent en vigueur.
+Les universités et établissements d'enseignement supérieur sont des personnes morales pleinement autonomes en matière de gouvernance, de budget, de patrimoine, de recrutement, de rémunération et d'offre de formation. Conformément au principe constitutionnel d'indépendance des enseignants-chercheurs, la liberté académique d'enseignement et de recherche est garantie dans le respect des principes de tolérance et d'objectivité. Les universités publiques sont des établissements publics nationaux administrés par un président et un conseil d'administration où siègent des représentants élus des enseignants-chercheurs ; elles adoptent leurs statuts à la majorité absolue de ce conseil. Jusqu'à cette adoption, leurs instances et règles statutaires antérieures demeurent en vigueur. En cas de difficulté grave dans le fonctionnement des organes statutaires d'un établissement public d'enseignement supérieur ou de défaut d'exercice de leurs responsabilités, le ministre chargé de l'enseignement supérieur peut prendre, à titre exceptionnel, les dispositions imposées par les circonstances.
 
 
 **Article 26. Accès à l'enseignement supérieur**
@@ -208,7 +208,7 @@ La contribution de vie étudiante et de campus (CVEC) est abrogée. Les aides di
 
 **Article 36. Liberté d'expression et ordre sur les campus**
 
-Les établissements d'enseignement supérieur garantissent le pluralisme, la liberté d'expression et le débat contradictoire ; tout blocage illicite d'amphithéâtre ou d'examen engage la responsabilité disciplinaire immédiate de ses auteurs. Les étudiants disposent de la liberté d'information et d'expression, dans des conditions qui ne portent pas atteinte aux activités d'enseignement et de recherche ni à l'ordre public. Aux examens et contrôles, chacun a le visage découvert et justifie de son identité. Les tenues exigées pour l'hygiène ou la sécurité s'imposent à tous. Le prosélytisme qui trouble les enseignements et les pressions exercées sur autrui sont interdits. Les sections disciplinaires des universités jugent les étudiants, les enseignants et les enseignants-chercheurs, ces deux derniers avec appel devant le Conseil national de l'enseignement supérieur et de la recherche. Demeurent en vigueur les articles L. 232-2 à L. 232-7, L. 712-6-2, L. 811-5, L. 811-6 et L. 952-7 à L. 952-9 du code antérieur.
+Les établissements d'enseignement supérieur garantissent le pluralisme, la liberté d'expression et le débat contradictoire ; tout blocage illicite d'amphithéâtre ou d'examen engage la responsabilité disciplinaire immédiate de ses auteurs. Les étudiants disposent de la liberté d'information et d'expression, dans des conditions qui ne portent pas atteinte aux activités d'enseignement et de recherche ni à l'ordre public. Aux examens et contrôles, chacun a le visage découvert et justifie de son identité. Les tenues exigées pour l'hygiène ou la sécurité s'imposent à tous. Le prosélytisme qui trouble les enseignements et les pressions exercées sur autrui sont interdits. Sous réserve de la juridiction propre au personnel enseignant et hospitalier, les sections disciplinaires des universités jugent les étudiants, les enseignants et les enseignants-chercheurs, ces deux derniers avec appel devant le Conseil national de l'enseignement supérieur et de la recherche. Demeurent en vigueur les articles L. 232-2 à L. 232-7, L. 712-6-2, L. 811-5, L. 811-6 et L. 952-7 à L. 952-9 du code antérieur. Les membres du personnel enseignant et hospitalier des centres hospitaliers et universitaires restent soumis, pour leurs activités hospitalière et universitaire, à la juridiction disciplinaire unique de l'article L. 952-22 du même code, maintenu en vigueur.
 
 
 **Article 37. Insertion professionnelle des diplômés**
@@ -324,7 +324,9 @@ Sous réserve des articles 12, 13, 14, 36, 44 et 56, sont abrogées la partie l�
 
 5° les articles L. 452-1 à L. 452-10 du même code, relatifs à l'Agence pour l'enseignement français à l'étranger ;
 
-6° les articles du même code que maintiennent les articles 12, 14, 36 et 44.
+6° les articles du même code que maintiennent les articles 12, 14, 36 et 44 ;
+
+7° l'article L. 112-4 du même code, relatif aux aménagements des examens et concours rendus nécessaires par un handicap ou un trouble de santé invalidant.
 
 
 **Article 55. Entrée en vigueur**

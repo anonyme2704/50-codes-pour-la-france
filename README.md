@@ -22,6 +22,7 @@ Chaque décision figure au registre des choix, avec sa raison, l'idée écartée
 
 - **Une partie de l'ancien droit reste applicable par renvoi.** Environ un ancien article de loi sur quatre reste en vigueur en attendant d'être réécrit. La table de concordance dit ce que devient chacun.
 - **Les contrôles automatiques ont une portée étroite.** Ils vérifient la numérotation, les renvois et le registre. Ils ne disent pas si une règle est bonne, complète ou conforme à la Constitution.
+- **Vingt codes sur cinquante ont été testés sur de vraies décisions de justice.** Sur 400 décisions de 2026 lues en entier, environ une sur trois a révélé un oubli ou une imprécision. Ces points sont corrigés et inscrits au registre des choix. D'autres oublis sont donc probables, surtout dans les trente codes non testés.
 - **Certaines sources restent à vérifier.** C'est le cas de plusieurs lois qui ne sont dans aucun code, comme celle du 6 juillet 1989 sur les loyers. Le registre le signale.
 - **Le relevé des positions peut être incomplet.** Il s'appuie sur le [programme de Nouvelle Énergie pour 2027](https://www.unenouvelleenergie.fr/notre-programme/), le Livre noir, les livrets et des déclarations, lus le 22 décembre 2026. Une position plus récente peut avoir changé.
 

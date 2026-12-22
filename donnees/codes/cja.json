@@ -19,7 +19,7 @@
    "num": 3,
    "livre": "Livre I — Indépendance, organisation et principes de la juridiction administrative",
    "titre": "Publicité des audiences et motivation des décisions",
-   "texte": "Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret."
+   "texte": "Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret. Les jugements mentionnent le nom des juges qui les ont rendus."
   },
   {
    "num": 4,
@@ -103,7 +103,7 @@
    "num": 17,
    "livre": "Livre II — Procédure, référés et recours abusifs",
    "titre": "Référé-liberté",
-   "texte": "Le juge des référés ordonne dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures."
+   "texte": "Le juge des référés ordonne, sur demande justifiée par l'urgence, dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique, ou un organisme privé chargé d'un service public, porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures."
   },
   {
    "num": 18,
@@ -163,7 +163,7 @@
    "num": 27,
    "livre": "Livre III — Exécution des jugements, appel et cassation",
    "titre": "Injonction et astreinte",
-   "texte": "Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation."
+   "texte": "Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation. En cas d'inexécution d'une décision, il peut aussi prononcer une astreinte. Il peut décider qu'une part de l'astreinte liquidée ne sera pas versée au requérant ; cette part est affectée au budget de l'État ou, lorsque l'État est débiteur, à une personne publique ou à un organisme d'intérêt général en lien avec le litige."
   },
   {
    "num": 28,

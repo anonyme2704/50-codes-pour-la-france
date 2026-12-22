@@ -460,6 +460,19 @@
   "reserve": ""
  },
  {
+  "id": "T-56",
+  "code": "assurances",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Les délais pour saisir le fonds de garantie disparaissent sans choix écrit ; seul reste le délai général de dix ans après consolidation.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 17/12/2026, n° 25-14182)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-29",
   "code": "casf",
   "articles": [
@@ -1470,6 +1483,19 @@
   "reserve": ""
  },
  {
+  "id": "T-78",
+  "code": "cgct",
+  "articles": [
+   "L7"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les fonctionnaires ne pourraient plus signer les permis et autres actes au nom du maire.",
+  "source": "Test du code sur une décision réelle (CAA de DOUAI, 08/10/2026, n° 25DA02220)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-35",
   "code": "cgfp",
   "articles": [
@@ -1662,6 +1688,84 @@
   "position": "",
   "regle": "Temps de travail non mesuré des magistrats : dérogation de la directive 2003/88/CE écrite.",
   "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 14/12/2026, n° 495159)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-86",
+  "code": "cgfp",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le texte qui permet aux syndicats d'agents publics d'agir en justice a été supprimé.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 16/10/2026, n° 506853)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-87",
+  "code": "cgfp",
+  "articles": [
+   "R24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Rien ne dit qui fixe le périmètre de chaque instance.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 26/11/2026, n° 516463)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-88",
+  "code": "cgfp",
+  "articles": [
+   "R21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le délai est écrit à l'envers : un maximum au lieu d'un minimum pour préparer sa défense.",
+  "source": "Test du code sur une décision réelle (CAA de DOUAI, 19/11/2026, n° 25DA00555)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-90",
+  "code": "cgfp",
+  "articles": [
+   "L34"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le maintien du salaire n'est plus prévu quand une activité passe d'un employeur public à un autre.",
+  "source": "Test du code sur une décision réelle (CAA de BORDEAUX, 12/11/2026, n° 24BX01362)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-91",
+  "code": "cgfp",
+  "articles": [
+   "R24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Ni la durée du mandat ni le remplacement d'un élu ne sont prévus.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 18/11/2026, n° 513296)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-125",
+  "code": "cgfp",
+  "articles": [
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les surveillants stagiaires ou recrutés plus tard n'ont plus aucune règle sur la maladie et les accidents de service.",
+  "source": "Test du code sur une décision réelle (CAA de MARSEILLE, 01/12/2026, n° 25MA01816)",
   "option": "",
   "reserve": ""
  },
@@ -2126,6 +2230,84 @@
   "regle": "Vérification limitée à trois mois et garanties du sursis de paiement aux seuils en vigueur.",
   "source": "LPF art. L. 52, L. 277 à L. 279 A",
   "option": "Contrôle de trois mois jusqu'à 10 millions d'euros ; sursis sans garantie jusqu'à 100 000 euros.",
+  "reserve": ""
+ },
+ {
+  "id": "T-79",
+  "code": "cgi",
+  "articles": [
+   "L38"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne dit pas qui fixe les secteurs et les prix au mètre carré qui servent à calculer la taxe foncière.",
+  "source": "Test du code sur une décision réelle (CAA de VERSAILLES, 19/11/2026, n° 24VE01847)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-80",
+  "code": "cgi",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Rien n'oblige l'entreprise à justifier ses dettes et ses dépenses, ni n'écarte les dépenses étrangères à son intérêt.",
+  "source": "Test du code sur une décision réelle (CAA de PARIS, 10/12/2026, n° 25PA02151)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-81",
+  "code": "cgi",
+  "articles": [
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La compensation entre ce que le fisc doit et ce que le contribuable doit a disparu sans le dire.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 10/12/2026, n° 476376)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-82",
+  "code": "cgi",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code taxe les dividendes mais ne dit plus quelles sommes versées aux associés sont un revenu.",
+  "source": "Test du code sur une décision réelle (CAA de LYON, 26/11/2026, n° 26LY00724)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-84",
+  "code": "cgi",
+  "articles": [
+   "L38"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Une exonération maintenue renvoie à un impôt des entreprises que le code supprime.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 13/11/2026, n° 513406)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-85",
+  "code": "cgi",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les avantages cachés qu'une société accorde à un associé ne sont plus imposés.",
+  "source": "Test du code sur une décision réelle (CAA de TOULOUSE, 10/12/2026, n° 24TL03141)",
+  "option": "",
   "reserve": ""
  },
  {
@@ -2755,6 +2937,214 @@
   "reserve": ""
  },
  {
+  "id": "T-40",
+  "code": "civil",
+  "articles": [
+   "L82"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La garantie du vendeur impayé a disparu et rien ne dit quand une hypothèque immobilière s'éteint ou doit être radiée.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 08/10/2026, n° 24-13478)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-41",
+  "code": "civil",
+  "articles": [
+   "L6"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Plus rien ne dit quelle valeur a un acte d'état civil établi à l'étranger.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 16/12/2026, n° 25-18595)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-42",
+  "code": "civil",
+  "articles": [
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La possession d'état est citée sans être définie ; la valeur des actes étrangers est rétablie par la correction de l'article 6 (article 47 ancien).",
+  "source": "Test du code sur une décision réelle (CAA de NANTES, 24/11/2026, n° 26NT00475)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-43",
+  "code": "civil",
+  "articles": [
+   "L47"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Aucune sanction n'est prévue pour un testament qui ne respecte pas les formes.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 09/09/2026, n° 24-18920)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-44",
+  "code": "civil",
+  "articles": [
+   "L85"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Rien ne dit quelle loi régit une adoption internationale.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 30/09/2026, n° 26-70009)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-45",
+  "code": "civil",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le délai de deux ans pour s'opposer n'a plus de point de départ.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 10/11/2026, n° 505864)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-46",
+  "code": "civil",
+  "articles": [
+   "L73"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le juge ne peut plus réduire la restitution à cause de la faute du payeur, et le point de départ des intérêts n'est plus fixé.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 02/09/2026, n° 24-21281)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-47",
+  "code": "civil",
+  "articles": [
+   "L75"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La renonciation à une prescription acquise n'est plus prévue.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 17/09/2026, n° 24-21177)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-48",
+  "code": "civil",
+  "articles": [
+   "L63"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Rien ne dit si un paiement partiel règle d'abord les intérêts ou le capital.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 10/12/2026, n° 512968)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-49",
+  "code": "civil",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le texte ne dit pas clairement que la naturalisation peut être refusée en opportunité.",
+  "source": "Test du code sur une décision réelle (CAA de NANTES, 29/09/2026, n° 25NT01856)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-50",
+  "code": "civil",
+  "articles": [
+   "L66"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Les effets de la garantie des vices cachés, dont les frais à la charge du vendeur de mauvaise foi, ne sont plus précisés.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 18/11/2026, n° 25-15463)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-51",
+  "code": "civil",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La déclaration ouverte aux grands-parents et parents âgés de Français a disparu sans que ce choix soit assumé.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 27/11/2026, n° 505847)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-52",
+  "code": "civil",
+  "articles": [
+   "L68"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : L'exigence de concessions de part et d'autre, examinée par le juge, a disparu.",
+  "source": "Test du code sur une décision réelle (CAA de MARSEILLE, 17/11/2026, n° 25MA01407)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-54",
+  "code": "civil",
+  "articles": [
+   "L62"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : La fin du contrat privé d'un élément essentiel n'est plus prévue ; la force majeure ne couvre ce cas qu'en partie.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 02/09/2026, n° 25-11818)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-55",
+  "code": "civil",
+  "articles": [
+   "L23"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le code ne dit plus clairement que le curateur doit assister la personne pour un procès ; le juge devrait le déduire des actes importants.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 10/12/2026, n° 24-11368)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-61",
+  "code": "civil",
+  "articles": [
+   "L75"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La pause de la prescription pendant une expertise ordonnée avant le procès a disparu sans que personne ne l'ait décidé ; l'issue de cette affaire ne change pas.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 04/11/2026, n° 25-14332)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -2870,6 +3260,45 @@
   "regle": "",
   "source": "",
   "option": "Faire arbitrer par référendum un blocage entre souveraineté nationale et règles européennes : article 11, et nouveau traité.",
+  "reserve": ""
+ },
+ {
+  "id": "T-67",
+  "code": "cja",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La condition d'urgence du référé-liberté a disparu, ainsi que la possibilité d'agir contre un organisme privé chargé d'un service public.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 14/12/2026, n° 522118)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-76",
+  "code": "cja",
+  "articles": [
+   "L3"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Plus aucun texte n'oblige un jugement à dire quels juges l'ont rendu.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 10/11/2026, n° 506348)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-110",
+  "code": "cja",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le juge ne peut plus donner une partie de l'astreinte à un autre que le requérant, ni en prononcer une après coup.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 10/12/2026, n° 451264)",
+  "option": "",
   "reserve": ""
  },
  {
@@ -3810,6 +4239,58 @@
   "source": "CGI art. 1600 et 1601",
   "option": "",
   "reserve": "Coût à gager en loi de finances."
+ },
+ {
+  "id": "T-58",
+  "code": "commerce",
+  "articles": [
+   "L142"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le texte ne dit pas si la victime d'une infraction garde le droit de se faire indemniser, alors que les dommages et intérêts ne sont pas à proprement parler une dette pénale.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 09/12/2026, n° 25-21303)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-59",
+  "code": "commerce",
+  "articles": [
+   "L55"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Rien ne dit à partir de quand la personne qui achète ou reçoit par testament des actions peut voter.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 16/12/2026, n° 25-19918)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-60",
+  "code": "commerce",
+  "articles": [
+   "L34"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le même article interdit toute intervention des concurrents et maintient pourtant leur recours contre les grandes surfaces.",
+  "source": "Test du code sur une décision réelle (CAA de TOULOUSE, 26/11/2026, n° 24TL03078)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-62",
+  "code": "commerce",
+  "articles": [
+   "L134"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Rien ne dit ce que devient un procès déjà engagé sur une dette quand l'entreprise est mise en liquidation.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 21/10/2026, n° 25-14175)",
+  "option": "",
+  "reserve": ""
  },
  {
   "id": "1-28",
@@ -4894,6 +5375,84 @@
   "reserve": ""
  },
  {
+  "id": "T-92",
+  "code": "csi",
+  "articles": [
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le préfet ne peut plus retirer ses armes à une personne dangereuse qui n'est pas poursuivie.",
+  "source": "Test du code sur une décision réelle (CAA de NANCY, 20/11/2026, n° 24NC01897)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-93",
+  "code": "csi",
+  "articles": [
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Aucune règle n'oblige à lever une interdiction d'armes devenue inutile.",
+  "source": "Test du code sur une décision réelle (CAA de NANCY, 11/12/2026, n° 24NC03133)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-94",
+  "code": "csi",
+  "articles": [
+   "L14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le texte semble soumettre les fichiers de sûreté de l'État au règlement européen sur les données, qui ne s'y applique pas.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 04/12/2026, n° 504505)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-95",
+  "code": "csi",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Rien ne permet d'agir quand les armes sont accessibles à un proche dangereux vivant au domicile.",
+  "source": "Test du code sur une décision réelle (CAA de NANCY, 20/11/2026, n° 24NC01811)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-96",
+  "code": "csi",
+  "articles": [
+   "L34"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Un agent qui a demandé à temps le renouvellement de sa carte n'est plus protégé pendant l'instruction.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 16/09/2026, n° 25-12634)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-97",
+  "code": "csi",
+  "articles": [
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le renouvellement d'une mesure de surveillance antiterroriste n'est plus notifié à l'avance ni suspendu le temps que le juge statue.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 17/11/2026, n° 521105)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-65",
   "code": "defense",
   "articles": [
@@ -5431,6 +5990,58 @@
   "reserve": "Le programme ne donne aucun âge : le droit actuel est gardé en attendant."
  },
  {
+  "id": "T-66",
+  "code": "education",
+  "articles": [
+   "L25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le ministre perd le pouvoir d'intervenir quand un établissement ou l'une de ses composantes ne fonctionne plus, alors que rien n'annonce cette suppression.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 16/10/2026, n° 507262)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-68",
+  "code": "education",
+  "articles": [
+   "L36"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La juridiction disciplinaire propre aux médecins hospitalo-universitaires est supprimée sans que l'on sache qui les juge.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 11/12/2026, n° 513530)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-69",
+  "code": "education",
+  "articles": [
+   "L36"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Sans cette réserve, la règle générale enverrait les médecins hospitalo-universitaires devant la section de leur université.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 11/12/2026, n° 517400)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-70",
+  "code": "education",
+  "articles": [
+   "L54"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les élèves et étudiants handicapés n'ont plus de droit garanti à des aménagements au brevet, au baccalauréat, à l'université et aux concours.",
+  "source": "Test du code sur une décision réelle (CAA de BORDEAUX, 10/12/2026, n° 24BX01933)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-49",
   "code": "electoral",
   "articles": [
@@ -5638,6 +6249,136 @@
   "regle": "",
   "source": "",
   "option": "Loi limitée aux principes fondamentaux et droit d'initiative réservé au Parlement : articles 34, 39 et 41 de la Constitution.",
+  "reserve": ""
+ },
+ {
+  "id": "T-114",
+  "code": "electoral",
+  "articles": [
+   "L30"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Plus rien n'oblige un candidat à passer par un mandataire financier et un compte bancaire dédié.",
+  "source": "Test du code sur une décision réelle (Conseil constitutionnel, 27/11/2026, n° 2026-6575)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-115",
+  "code": "electoral",
+  "articles": [
+   "L24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Aucune règle ne dit qui compose le bureau de vote ni si chaque liste peut y placer un assesseur.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 14/12/2026, n° 517789)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-116",
+  "code": "electoral",
+  "articles": [
+   "L43"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Une irrégularité qui prive une liste de tous ses sièges doit pouvoir justifier l'annulation même si l'écart de voix est large.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 13/11/2026, n° 516811)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-117",
+  "code": "electoral",
+  "articles": [
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les règles sur le compte de campagne unique et son intitulé ont disparu.",
+  "source": "Test du code sur une décision réelle (Conseil constitutionnel, 27/11/2026, n° 2026-6576)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-118",
+  "code": "electoral",
+  "articles": [
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Pris à la lettre, le texte interdirait à un candidat toute réunion dans une salle communale et toute photo dans le hall de la mairie.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 10/12/2026, n° 520042)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-119",
+  "code": "electoral",
+  "articles": [
+   "L20"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : L'interdiction de lancer une attaque de dernière minute, sans réponse possible, a disparu.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 10/12/2026, n° 517376)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-120",
+  "code": "electoral",
+  "articles": [
+   "L19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne dit plus quels bulletins sont nuls ni ce qu'ils ne doivent pas porter.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 01/12/2026, n° 516474)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-121",
+  "code": "electoral",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Plus rien n'impose d'être seul dans l'isoloir pour préparer son bulletin, ni ne permet à un électeur handicapé de se faire aider.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 20/11/2026, n° 517112)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-122",
+  "code": "electoral",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les panneaux officiels qui donnent à chaque candidat une surface d'affichage égale ont disparu.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 01/12/2026, n° 516728)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-123",
+  "code": "electoral",
+  "articles": [
+   "L33"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le juge de l'élection doit pouvoir déclarer inéligible l'auteur d'une fraude à une élection locale.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 08/12/2026, n° 517199)",
+  "option": "",
   "reserve": ""
  },
  {
@@ -5906,6 +6647,123 @@
   "position": "",
   "regle": "Rôle exact de l'EFSA ; phrase sans portée sur la préemption retirée ; les taxes relèvent de la loi et non de la seule loi de finances.",
   "source": "Règl. (CE) 1829/2003 ; Constitution art. 34",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-99",
+  "code": "environnement",
+  "articles": [
+   "L49"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : On supprime sans le dire le certificat de compétence et l'autorisation d'ouverture exigés pour détenir ou montrer au public des animaux sauvages.",
+  "source": "Test du code sur une décision réelle (CAA de TOULOUSE, 03/12/2026, n° 24TL02070)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-100",
+  "code": "environnement",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : L'agriculteur victime de gibier ne sait plus devant quel juge aller, dans quel délai, ni si une expertise est obligatoire.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 18/06/2026, n° 24-12942)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-101",
+  "code": "environnement",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La loi sur la publicité est maintenue, mais pas les décrets qui fixent les tailles, les hauteurs et l'éclairage des panneaux.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 19/11/2026, n° 495007)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-102",
+  "code": "environnement",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Hors grandes installations industrielles, plus personne n'est tenu de remettre en état un site pollué à la fermeture.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 26/11/2026, n° 25-11574)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-103",
+  "code": "environnement",
+  "articles": [
+   "L9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le texte ne dit pas ce que fait le juge quand la régularisation échoue, et semble même interdire l'annulation totale.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 13/11/2026, n° 506180)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-104",
+  "code": "environnement",
+  "articles": [
+   "L38"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le texte ne dit plus quels ministres peuvent établir la liste des espèces protégées, alors que c'était la question posée.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 08/12/2026, n° 508516)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-106",
+  "code": "environnement",
+  "articles": [
+   "L50"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : La catégorie des installations classées n'existe plus : on ne sait pas si l'incendie d'une exploitation agricole ouvre droit au remboursement.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 24/09/2026, n° 24-11079)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-107",
+  "code": "environnement",
+  "articles": [
+   "R9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : On pourrait croire que le silence du préfet vaut régularisation, puisque le silence vaut accord en principe.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 13/11/2026, n° 507633)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-109",
+  "code": "environnement",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La fédération perd la base légale pour faire payer les territoires de chasse.",
+  "source": "Test du code sur une décision réelle (CAA de LYON, 18/11/2026, n° 24LY03091)",
   "option": "",
   "reserve": ""
  },
@@ -6711,6 +7569,84 @@
   "reserve": "Le juge garde le choix de la peine (individualisation, article 8 de la Déclaration de 1789)."
  },
  {
+  "id": "T-24",
+  "code": "penal",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le nouveau code ne dit plus si l'on peut atteindre un bien détenu par une société écran ou saisir une valeur équivalente.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 04/11/2026, n° 25-80115)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-25",
+  "code": "penal",
+  "articles": [
+   "L55"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Cacher ses biens avant d'être condamné ne serait plus clairement puni.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 04/11/2026, n° 25-82286)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-27",
+  "code": "penal",
+  "articles": [
+   "L39"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Filmer ouvertement une personne qui ne peut pas s'y opposer ne serait plus puni.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 10/11/2026, n° 25-85169)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-29",
+  "code": "penal",
+  "articles": [
+   "L12"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne permet pas clairement de confisquer l'arme ou l'outil d'une infraction qui n'a rien rapporté.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 07/10/2026, n° 25-84792)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-30",
+  "code": "penal",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les violences contre un ancien compagnon, devant les enfants, ne seraient plus un délit.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 23/09/2026, n° 25-85955)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-35",
+  "code": "penal",
+  "articles": [
+   "L4"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne dit plus quel effet a en France un jugement rendu à l'étranger, ni qu'on ne peut pas être jugé deux fois pour des faits commis hors de France.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 09/12/2026, n° 25-88157)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-22",
   "code": "penitentiaire",
   "articles": [
@@ -6749,6 +7685,45 @@
   "regle": "Peines exécutées en France, hors transfèrement ; aucune place louée à l'étranger.",
   "source": "code pénitentiaire (aucune disposition de location)",
   "option": "Location temporaire de places de prison dans d'autres États de l'Union.",
+  "reserve": ""
+ },
+ {
+  "id": "T-124",
+  "code": "penitentiaire",
+  "articles": [
+   "R8"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le code impose de juger en 48 heures sans dire ce qui arrive en cas de retard.",
+  "source": "Test du code sur une décision réelle (CAA de NANCY, 24/11/2026, n° 25NC00321)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-126",
+  "code": "penitentiaire",
+  "articles": [
+   "L44"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le code oublie d'informer le détenu poursuivi qu'il peut garder le silence.",
+  "source": "Test du code sur une décision réelle (CAA de BORDEAUX, 16/12/2026, n° 26BX00546)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-127",
+  "code": "penitentiaire",
+  "articles": [
+   "L7"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le code dit quand fouiller à nu, mais oublie que la répétition des fouilles doit rester proportionnée.",
+  "source": "Test du code sur une décision réelle (CAA de LYON, 05/11/2026, n° 25LY01391)",
+  "option": "",
   "reserve": ""
  },
  {
@@ -7236,6 +8211,19 @@
   "reserve": ""
  },
  {
+  "id": "T-57",
+  "code": "proc_civ",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Les conditions du référé ne survivent que par les décrets anciens, provisoirement et au risque d'être jugées contraires à la loi nouvelle.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 10/12/2026, n° 23-21905)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-74",
   "code": "proc_pen",
   "articles": [
@@ -7306,6 +8294,149 @@
   "source": "",
   "option": "",
   "reserve": "Le programme vise aussi les délits : la règle est limitée aux contraventions et au suivi des amendes forfaitaires, sous l'autorité du procureur."
+ },
+ {
+  "id": "T-26",
+  "code": "proc_pen",
+  "articles": [
+   "L79"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le nouveau code ne dit plus comment les questions sont posées à la cour d'assises ni quand l'accusé doit les contester.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 09/12/2026, n° 25-84077)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-28",
+  "code": "proc_pen",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La police pourrait entrer chez quelqu'un pour un délit mineur sans que le juge ait à dire pourquoi c'est nécessaire.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 17/11/2026, n° 25-87341)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-31",
+  "code": "proc_pen",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La règle qui empêche un détenu de multiplier les demandes de libération avant qu'on ait répondu à la précédente a disparu.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 08/12/2026, n° 26-86047)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-32",
+  "code": "proc_pen",
+  "articles": [
+   "L3"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Après une relaxe, rien ne dit plus si la victime peut être indemnisée par le même juge sans recommencer un procès civil.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 13/10/2026, n° 25-82756)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-33",
+  "code": "proc_pen",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La solution de l'espèce tient (L. 49), mais plus aucun texte ne permet de libérer pour raison médicale grave une personne en détention provisoire.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 04/11/2026, n° 26-85253)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-34",
+  "code": "proc_pen",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : L'enquête qui protège l'enfant d'un parent que l'on va incarcérer a disparu sans que ce choix soit annoncé.",
+  "source": "Test du code sur une décision réelle (Conseil constitutionnel, 04/12/2026, n° 2026-1235)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-36",
+  "code": "proc_pen",
+  "articles": [
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Rien n'encadre l'ouverture d'un téléphone saisi, alors que le droit européen exige le contrôle préalable d'un juge.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 20/10/2026, n° 26-80559)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-37",
+  "code": "proc_pen",
+  "articles": [
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le renvoi reste possible, mais rien ne dit ensuite comment indemniser les victimes si l'accusé ne peut durablement pas se défendre.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 07/10/2026, n° 26-84139)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-38",
+  "code": "proc_pen",
+  "articles": [
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code fixe des délais pour contester un acte d'enquête mais ne dit ni comment, ni devant qui, ni avec quels effets.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 10/11/2026, n° 26-81408)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-39",
+  "code": "proc_pen",
+  "articles": [
+   "L9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le litige peut être tranché, mais l'interdiction pour le ministre de donner des ordres dans une affaire particulière a disparu.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 23/11/2026, n° 520783)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-98",
+  "code": "proc_pen",
+  "articles": [
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La police n'a plus de texte pour obtenir des images d'un hôtel ou d'une commune.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 08/09/2026, n° 25-86733)",
+  "option": "",
+  "reserve": ""
  },
  {
   "id": "2-74",
@@ -7827,6 +8958,45 @@
   "reserve": ""
  },
  {
+  "id": "T-111",
+  "code": "rural",
+  "articles": [
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Plus aucune amende propre ne punit la plantation de vignes sans autorisation ni le refus de les arracher.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 04/11/2026, n° 25-83186)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-112",
+  "code": "rural",
+  "articles": [
+   "L12"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le code ne dit pas qui désigne les prairies protégées, ni selon quels critères.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 17/11/2026, n° 502117)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-113",
+  "code": "rural",
+  "articles": [
+   "L28"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les textes maintenus définissent l'exercice illégal et les membres de l'ordre par renvoi à des articles supprimés.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 03/11/2026, n° 493386)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-1",
   "code": "sante",
   "articles": [
@@ -8156,6 +9326,45 @@
   "regle": "",
   "source": "",
   "option": "Consortium pharmaceutique européen et pôles de biotechnologie : coopération européenne et politique industrielle, sans loi.",
+  "reserve": ""
+ },
+ {
+  "id": "T-63",
+  "code": "sante",
+  "articles": [
+   "L19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le code exige l'inscription à l'Ordre des kinésithérapeutes mais ne dit plus quel diplôme donne le droit d'exercer.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 30/11/2026, n° 521084)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-64",
+  "code": "sante",
+  "articles": [
+   "L61"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Les règles qui limitent le diagnostic préimplantatoire ne sont maintenues que par le mot « bioéthique », sans être citées.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 25/11/2026, n° 508083)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-65",
+  "code": "sante",
+  "articles": [
+   "L4"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : La réparation intégrale des victimes d'une vaccination décidée en urgence ne tient plus qu'à un renvoi indirect.",
+  "source": "Test du code sur une décision réelle (CAA de VERSAILLES, 08/12/2026, n° 24VE00783)",
+  "option": "",
   "reserve": ""
  },
  {
@@ -8889,6 +10098,32 @@
   "regle": "Continuité territoriale, protection des voies ferrées et exercice illégal du transport maintenus.",
   "source": "Code des transports, L. 1803-4, L. 2231-1, L. 3452-6",
   "option": "Abroger ces règles.",
+  "reserve": ""
+ },
+ {
+  "id": "T-89",
+  "code": "transports",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Plus aucun texte ne permet au ministre de limiter l'usage d'un aérodrome.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 25/11/2026, n° 507730)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-105",
+  "code": "transports",
+  "articles": [
+   "L59"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les règles qui protègent la navigation aérienne contre les obstacles sont abrogées alors qu'un autre code les dit maintenues.",
+  "source": "Test du code sur une décision réelle (CAA de NANTES, 24/11/2026, n° 24NT02310)",
+  "option": "",
   "reserve": ""
  },
  {
@@ -10047,6 +11282,123 @@
   "regle": "Diagnostics gaz, électricité et termites et superficie des lots de copropriété conservés à la vente.",
   "source": "CCH art. L. 271-4 ; loi du 10 juillet 1965 art. 46",
   "option": "Ces diagnostics rendus facultatifs.",
+  "reserve": ""
+ },
+ {
+  "id": "T-53",
+  "code": "urba_construction",
+  "articles": [
+   "L37"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le délai de dix ans pour agir contre les constructeurs hors garantie décennale a disparu sans que ce choix soit écrit : il tomberait à cinq ans (oubli probable).",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 10/12/2026, n° 22-21058)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-71",
+  "code": "urba_construction",
+  "articles": [
+   "L24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La possibilité de corriger un plan d'urbanisme en cours de procès, au lieu de l'annuler, a disparu.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 30/11/2026, n° 490965)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-72",
+  "code": "urba_construction",
+  "articles": [
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Les acheteurs de lots perdent la garantie que les règles ne changeront pas pendant cinq ans.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 21/10/2026, n° 509019)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-73",
+  "code": "urba_construction",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : La surface de plancher, qui décide s'il faut une autorisation, n'est plus définie pour l'urbanisme.",
+  "source": "Test du code sur une décision réelle (CAA de MARSEILLE, 17/12/2026, n° 25MA00681)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-74",
+  "code": "urba_construction",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Il n'est pas dit clairement qu'il faut aussi prévenir le bénéficiaire en cas d'appel ou de cassation.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 19/11/2026, n° 510341)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-75",
+  "code": "urba_construction",
+  "articles": [
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Aucun délai ne limite les poursuites administratives contre une construction irrégulière sur le fond.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 26/11/2026, n° 24-20767)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-77",
+  "code": "urba_construction",
+  "articles": [
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Une irrégularité prescrite pourrait encore bloquer indéfiniment une demande de travaux.",
+  "source": "Test du code sur une décision réelle (CAA de NANTES, 15/12/2026, n° 25NT01433)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-83",
+  "code": "urba_construction",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Précision ajoutée. Constat avant correction : Le seuil de plus de deux logements a disparu : une seule maison peut suffire à priver les parties d'appel.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 30/11/2026, n° 510543)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-108",
+  "code": "urba_construction",
+  "articles": [
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Aucun texte ne permet de refuser une construction dangereuse pour les avions ou gênant les radars.",
+  "source": "Test du code sur une décision réelle (CAA de NANTES, 24/11/2026, n° 25NT01394)",
+  "option": "",
   "reserve": ""
  },
  {

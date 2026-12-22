@@ -226,7 +226,7 @@ Les services d'assistance en escale dans les aéroports sont ouverts à la concu
 
 **Article 41. Continuité du contrôle aérien et des survols européens**
 
-La déclaration individuelle de participation à une grève quarante-huit heures à l'avance prévue à l'article 5 s'applique aux personnels du contrôle de la navigation aérienne. Le service minimum garantit en toutes circonstances la sécurité des vols et la continuité des survols de l'espace aérien français.
+La déclaration individuelle de participation à une grève quarante-huit heures à l'avance prévue à l'article 5 s'applique aux personnels du contrôle de la navigation aérienne. Le service minimum garantit en toutes circonstances la sécurité des vols et la continuité des survols de l'espace aérien français. Le ministre chargé de l'aviation civile peut restreindre ou interdire temporairement l'usage d'un aérodrome lorsque les conditions de la circulation aérienne, notamment en cas de grève, ou l'ordre public le justifient.
 
 
 **Article 42. Services portuaires et emploi des ouvriers dockers**
@@ -343,7 +343,7 @@ II. Demeurent en vigueur jusqu'à l'entrée en vigueur de la loi qui les remplac
 
 - 6° les dispositions que les articles 3, 4, 5, 6, 25, 27, 28, 37, 42 et 44 maintiennent expressément ;
 
-- 7° les articles L. 1803-1 à L. 1803-18 (continuité territoriale outre-mer), L. 2231-1 à L. 2231-9 (protection du domaine ferroviaire) et L. 3452-6 à L. 3452-10 (exercice illégal du transport routier).
+- 7° les articles L. 1803-1 à L. 1803-18 (continuité territoriale outre-mer), L. 2231-1 à L. 2231-9 (protection du domaine ferroviaire) et L. 3452-6 à L. 3452-10 (exercice illégal du transport routier) ; les articles L. 6350-1 à L. 6352-1 (servitudes aéronautiques et obstacles à la navigation aérienne), avec leurs textes d'application.
 
 III. Les pensions de retraite et régimes de protection sociale spécifiques des marins relèvent exclusivement du Code unique des pensions publiques, militaires et marins minimal ; les litiges individuels de travail des marins relèvent du Code du travail minimal et de la Convention du travail maritime (MLC 2006) conformément à l'article 21.
 

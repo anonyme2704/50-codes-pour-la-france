@@ -21,7 +21,7 @@ Un membre du Conseil d'État ayant participé à l'élaboration ou à l'examen c
 
 **Article 3. Publicité des audiences et motivation des décisions**
 
-Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret.
+Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret. Les jugements mentionnent le nom des juges qui les ont rendus.
 
 
 **Article 4. Gratuité de la saisine et assistance d'avocat**
@@ -94,7 +94,7 @@ En matière d'urbanisme et d'environnement, et sauf délai différent fixé par 
 
 **Article 17. Référé-liberté**
 
-Le juge des référés ordonne dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures.
+Le juge des référés ordonne, sur demande justifiée par l'urgence, dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique, ou un organisme privé chargé d'un service public, porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures.
 
 
 **Article 18. Référé-suspension**
@@ -147,7 +147,7 @@ Sauf disposition législative expresse, aucun recours administratif préalable o
 
 **Article 27. Injonction et astreinte**
 
-Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation.
+Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation. En cas d'inexécution d'une décision, il peut aussi prononcer une astreinte. Il peut décider qu'une part de l'astreinte liquidée ne sera pas versée au requérant ; cette part est affectée au budget de l'État ou, lorsque l'État est débiteur, à une personne publique ou à un organisme d'intérêt général en lien avec le litige.
 
 
 **Article 28. Paiement des condamnations des personnes publiques**
