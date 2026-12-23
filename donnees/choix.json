@@ -1011,13 +1011,15 @@
  {
   "id": "4-7",
   "code": "ceseda",
-  "articles": [],
-  "type": "annexe",
+  "articles": [
+   "L36"
+  ],
+  "type": "aligne",
   "position": "J5",
-  "regle": "",
-  "source": "",
-  "option": "Porter la rétention à vingt-quatre mois : modifier l'article 15 de la directive 2008/115/CE, qui la limite à dix-huit mois.",
-  "reserve": "Vérifier l'état du projet de règlement européen sur le retour avant publication."
+  "regle": "À compter du 17 octobre 2027, la rétention peut durer vingt-quatre mois au total, sur décision motivée du juge ; dix-huit mois jusque-là.",
+  "source": "Règlement (UE) 2026/2280, articles 30, 49 et 50 ; directive 2008/115/CE, article 15",
+  "option": "",
+  "reserve": "Risque constitutionnel : le Conseil constitutionnel a censuré en 2011 une rétention portée à dix-huit mois (décision n° 2011-631 DC). Une révision de la Constitution peut être nécessaire."
  },
  {
   "id": "4-8",
@@ -1352,6 +1354,187 @@
   "position": "",
   "regle": "Erreur corrigée. Nomination des membres de la Cour nationale du droit d'asile ramenée au droit actuel.",
   "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-363",
+  "code": "ceseda",
+  "articles": [
+   "L8",
+   "L52",
+   "L54",
+   "L58",
+   "L61",
+   "L63"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Cohérence d'ensemble : l'article 54 abrogeait tout l'ancien code sans exception ; les règles de détail nécessaires (portée, langue, fichiers, offices, contrôles, outre-mer) sont maintenues.",
+  "source": "CESEDA art. L. 110-2 à L. 121-17, L. 140-1 à L. 142-5, L. 810-1 à L. 814-1 et livres outre-mer",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-364",
+  "code": "ceseda",
+  "articles": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Frontières et visas : refus d'entrée, jour franc, zone d'attente, transporteurs et documents ramenés au droit actuel.",
+  "source": "CESEDA art. L. 311-1 à L. 352-9, L. 821-1 à L. 821-13",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-365",
+  "code": "ceseda",
+  "articles": [
+   "L9",
+   "L11",
+   "L12",
+   "L14",
+   "L15",
+   "L16",
+   "L17",
+   "L18",
+   "L19",
+   "L20",
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Séjour : conditions des titres, renouvellement, retrait, admission exceptionnelle, titre pour soins et sanction des employeurs complétés.",
+  "source": "CESEDA art. L. 411-1 à L. 436-13, L. 823-1 à L. 823-17",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-366",
+  "code": "ceseda",
+  "articles": [
+   "L24",
+   "L25",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L31",
+   "L32",
+   "L33",
+   "L34"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Asile : protection subsidiaire, délais de recours, maintien sur le territoire, transferts, accueil et réunification familiale rétablis.",
+  "source": "CESEDA art. L. 510-1 à L. 573-6 ; règlements (UE) 2024/1347, 2024/1348 et 2024/1351",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-367",
+  "code": "ceseda",
+  "articles": [
+   "L35",
+   "L37",
+   "L38",
+   "L40",
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Éloignement : mineurs exclus, décision motivée, pays de renvoi, interdiction de retour, commission d'expulsion et étrangers protégés ramenés au droit actuel ; le recours suspend l'obligation de quitter le territoire, l'expulsion relève du référé.",
+  "source": "CESEDA art. L. 611-1 à L. 641-3, L. 721-1 à L. 722-12, L. 911-1 à L. 922-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-368",
+  "code": "ceseda",
+  "articles": [
+   "L36",
+   "L39",
+   "L42",
+   "L43",
+   "L44",
+   "L45",
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Rétention, assignation et retenue : contestation en quatre jours, information du procureur, droits, libération faute de prolongation, garanties de la visioconférence.",
+  "source": "CESEDA art. L. 731-1 à L. 754-8, L. 812-1 à L. 813-16, L. 922-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-369",
+  "code": "ceseda",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "La soustraction à l'éloignement et le retour malgré une interdiction sont de nouveau punis de trois ans d'emprisonnement ; le maintien après rétention ou assignation, d'un an et 3 750 euros.",
+  "source": "CESEDA art. L. 824-3, L. 824-9 à L. 824-12",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-370",
+  "code": "ceseda",
+  "articles": [
+   "L49",
+   "L61",
+   "R25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Contrôles d'identité près des frontières et outre-mer : zones fixées par la loi, tout le territoire à Mayotte ; six heures au plus et sans contrôle systématique pour les contrôles de titres.",
+  "source": "CPP art. 78-2 ; CESEDA art. L. 812-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-371",
+  "code": "ceseda",
+  "articles": [
+   "L59",
+   "L60",
+   "L62"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Cour du droit d'asile à juge unique avec renvoi possible en collégiale ; interdiction administrative du territoire ; protection temporaire et apatrides complétés.",
+  "source": "CESEDA art. L. 131-1 à L. 131-9, L. 320-1 à L. 323-2, L. 580-1 à L. 582-9",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-372",
+  "code": "ceseda",
+  "articles": [
+   "L9",
+   "L16",
+   "L38",
+   "L39",
+   "L49"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : aide lucrative à l'entrée irrégulière punie de dix ans même sans bande organisée, vingt-quatre mois de séjour avant le regroupement familial (dix-huit aujourd'hui), jugement des recours en trente jours, localisation électronique ouverte, avec l'accord de l'étranger, au-delà des seuls cas de terrorisme, un jour franc avant tout éloignement à Mayotte et en Guyane.",
+  "source": "CESEDA art. L. 434-2, L. 733-14, L. 823-3, L. 761-9, L. 911-1",
   "option": "",
   "reserve": ""
  },
