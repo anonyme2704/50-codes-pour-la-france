@@ -9163,6 +9163,110 @@
   "reserve": ""
  },
  {
+  "id": "T-198",
+  "code": "proc_pen",
+  "articles": [
+   "L49",
+   "L52",
+   "L53",
+   "L54",
+   "L55",
+   "L56",
+   "L58",
+   "L60",
+   "L70",
+   "L75",
+   "L77"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Citation, compétence, récusation, amende majorée, comparution immédiate, plaider coupable, opposition et visioconférence ramenés au droit actuel.",
+  "source": "code de procédure pénale 43, 141-3, 382, 394, 395, 397-3, 397-6, 398-1, 400, 411, 489 à 492, 495-7 à 495-16, 530, 546, 552, 662, 668, 706-26, 706-71 ; code pénal 112-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-199",
+  "code": "proc_pen",
+  "articles": [
+   "L62",
+   "L63",
+   "L64",
+   "L65",
+   "L67"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Appel, pourvoi (dix jours francs et non cinq), effet suspensif, interdiction d'aggraver la peine sur le seul appel du condamné et révision pour doute ramenés au droit actuel.",
+  "source": "code de procédure pénale 380-2, 380-3, 380-3-1, 380-9, 380-10, 471, 498, 500, 505, 506, 515, 568, 569, 622, 622-2, 706-11",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-200",
+  "code": "proc_pen",
+  "articles": [
+   "L78",
+   "L79",
+   "L81",
+   "L82",
+   "L83",
+   "L84",
+   "L88",
+   "L89"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Suspension médicale urgente, cour d'assises, menottes, gendarmes désignés, médiation exclue dans le couple, récusation des jurés, protection des mineurs et accès aux fichiers.",
+  "source": "code de procédure pénale 16, 41-1, 41-2, 230-8, 230-9, 297, 298, 306 à 380-15, 706-47-4, 706-51-1, 706-53-7, 720-1-1, 803",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-201",
+  "code": "proc_pen",
+  "articles": [
+   "L85",
+   "L86",
+   "L87",
+   "L90",
+   "L91",
+   "L92"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Extradition (les Français ne sont pas extradés hors Union européenne), mandat d'arrêt européen, militaires, indemnisation, soins et rétention de sûreté, application des peines et casier judiciaire ramenés au droit actuel.",
+  "source": "code de procédure pénale 695-22, 695-24, 695-27, 695-32, 696-2, 696-4, 697-1, 698-1, 706-3, 706-5, 706-53-14, 706-53-15, 706-135, 706-136, 712-11, 712-14, 775, 777",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-202",
+  "code": "proc_pen",
+  "articles": [
+   "L57"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propre au projet, plus sévère que le droit actuel : mandat de dépôt à l'audience dès six mois d'emprisonnement ferme pour certains délits et en récidive, sauf décision spécialement motivée.",
+  "source": "code de procédure pénale 465, 465-1",
+  "option": "Droit actuel : simple faculté du tribunal, par décision spécialement motivée, à partir d'un an ferme, ou sans seuil en récidive.",
+  "reserve": "Ne vient pas du programme. Articulation à vérifier avec l'aménagement des peines d'un an au plus (article 464-2 actuel)."
+ },
+ {
+  "id": "T-203",
+  "code": "proc_pen",
+  "articles": [
+   "L50"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propre au projet, plus sévère que le droit actuel : la nullité suppose une atteinte concrète, substantielle et prouvée aux droits essentiels de la défense, sauf les cas où aucune preuve n'est exigée.",
+  "source": "code de procédure pénale 171, 802",
+  "option": "Droit actuel : une atteinte aux intérêts de la partie concernée suffit.",
+  "reserve": "Ne vient pas du programme. Restreint les recours de la partie civile et des tiers ; risque au regard du droit au recours effectif."
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
