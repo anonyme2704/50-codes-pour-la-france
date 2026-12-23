@@ -8,6 +8,8 @@ Une proposition citoyenne : réécrire les codes français en 50 textes courts e
 >
 > Les textes ont été rédigés avec une intelligence artificielle et n'ont pas été relus par un juriste. Ils n'ont aucune valeur juridique et ne valent pas conseil.
 
+> **48 codes sur 50 sont des ébauches.** Seules les parties législatives du Code pénal et du Code de procédure pénale ont été comparées article par article à l'ancien droit. Le site indique l'état de chaque code.
+
 ## La règle suivie pour chaque choix
 
 1. **Position publique connue :** le code l'écrit.
@@ -23,6 +25,7 @@ Chaque décision figure au registre des choix, avec sa raison, l'idée écartée
 - **Tout l'ancien droit n'est pas réécrit.** Environ un ancien article de loi sur dix reste applicable par renvoi (6 923 sur 64 174) : des articles ordinaires que les nouveaux codes citent sans les réécrire, les lois organiques et des règles propres à l'outre-mer. La table de concordance dit ce que devient chaque ancien article.
 - **Les contrôles automatiques ont une portée étroite.** Ils vérifient la numérotation, les renvois, les articles dits « maintenus » et le registre. Ils ne disent pas si une règle est bonne, complète ou conforme à la Constitution.
 - **Vingt codes sur cinquante ont été testés sur de vraies décisions de justice.** Sur 400 décisions de 2026 lues en entier, environ une sur trois a révélé un oubli ou une imprécision. Ces points sont corrigés et inscrits au registre des choix. Une centaine de ces décisions ont été rejouées après la réécriture, le 22 décembre 2026, d'articles jusque-là maintenus par renvoi : elles ont révélé 25 oublis, corrigés eux aussi. Ces 345 articles réécrits ont ensuite été relus une fois, par une intelligence artificielle, et comparés à l'ancien droit : environ quatre-vingts erreurs, surtout des peines, des taux et des délais, ont été corrigées. D'autres oublis sont donc probables, surtout dans les trente codes non testés.
+- **Deux codes seulement ont été comparés en entier à l'ancien droit.** Les 184 articles de loi du Code pénal et du Code de procédure pénale ont été relus un par un, par une intelligence artificielle, face aux anciens articles. Il a fallu en corriger 145 : peines fausses, exceptions perdues, infractions oubliées. Les autres codes contiennent sans doute des erreurs comparables. Les parties réglementaires n'ont pas été comparées.
 - **Certaines sources restent à vérifier.** C'est le cas de plusieurs lois qui ne sont dans aucun code, comme celle du 6 juillet 1989 sur les loyers. Le registre le signale.
 - **Le relevé des positions peut être incomplet.** Il s'appuie sur le [programme de Nouvelle Énergie pour 2027](https://www.unenouvelleenergie.fr/notre-programme/), le Livre noir, les livrets et des déclarations, lus le 22 décembre 2026. Une position plus récente peut avoir changé.
 

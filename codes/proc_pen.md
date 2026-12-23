@@ -1,6 +1,8 @@
 # Code de procédure pénale
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
+>
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative

@@ -8,6 +8,13 @@ def ecrire(p, s): p.parent.mkdir(parents=True, exist_ok=True); p.write_text(s, e
 js = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))  # noqa: E731
 codes = [json.loads(f.read_text(encoding="utf-8")) for f in (R / "donnees/codes").glob("*.json")]
 codes.sort(key=lambda c: re.sub(r"[éè]", "e", c["titre"].lower())); choix, pos, conc = lire("choix.json"), lire("positions.json"), lire("concordance.json")
+# degré de contrôle de chaque code : 2 = comparé en entier à l'ancien code ; 1 = ébauche testée sur de vraies décisions ; 0 = ébauche
+COMPARES = "penal proc_pen".split(); TESTES = "casf ceseda cgct cgfp cgi civil commerce csi education electoral environnement penitentiaire proc_civ rural sante secu travail urba_construction".split()
+assert {c["code"] for c in codes} >= {*COMPARES, *TESTES}
+for c in codes: c["etat"] = 2 if c["code"] in COMPARES else int(c["code"] in TESTES)
+ETATS = ["Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.",
+ "Ébauche. Ce code a été testé sur vingt décisions de justice, mais n'a pas été comparé article par article à l'ancien droit. Des erreurs et des oublis sont probables.",
+ "Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche."]
 LAT = "QUATERDECIES|QUINDECIES|SEXDECIES|SEPTDECIES|OCTODECIES|NOVODECIES|DUODECIES|TERDECIES|UNDECIES|QUINQUIES|SEPTIES|DECIES|SEXIES|OCTIES|NONIES|VICIES|QUATER|TER|BIS"
 def lis(n):
     m = re.match(r"^(LO|L|R|D|A)(?=\d)", n); p = m[1] if m else ""
@@ -19,11 +26,11 @@ for c, _, arts, _ in conc["codes"]:
         g = collections.OrderedDict()
         for o, i, j in pl: g.setdefault(o, []).append(lis(A[o][i]) + ("" if i == j else " à " + lis(A[o][j])))
         if g: anciens[c][n] = " ; ".join(f"{conc['noms'][o]} : {', '.join(v)}" for o, v in g.items())
-ecrire(O / "data/index.js", "const CODES={};const INDEX=" + js({"codes": [{"code": c["code"], "titre": c["titre"], "titres": [a["titre"] for a in c["loi"]]} for c in codes]}) + ";\n")
+ecrire(O / "data/index.js", "const CODES={};const INDEX=" + js({"codes": [{"code": c["code"], "titre": c["titre"], "etat": c["etat"], "titres": [a["titre"] for a in c["loi"]]} for c in codes]}) + ";\n")
 ecrire(O / "data/choix.js", "const CHOIX=" + js(choix) + ";\n"); ecrire(O / "data/concordance.js", "const CONC=" + js(conc) + ";\n")
 for c in codes:
     ecrire(O / f"data/{c['code']}.js", f"CODES[{js(c['code'])}]=" + js({**{k: c[k] for k in ("titre", "loi", "reglement")}, "anciens": anciens[c["code"]]}) + ";\n")
-    m = [f"# {c['titre']}\n", "> Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).\n"]
+    m = [f"# {c['titre']}\n", "> Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).\n>\n> " + ETATS[c["etat"]] + "\n"]
     for k, t, p in (("loi", "Partie législative", ""), ("reglement", "Partie réglementaire", "R. ")):
         m.append(f"\n## {t}\n"); v = None
         for a in c[k]:
@@ -36,10 +43,10 @@ fr = lambda n: f"{n:,}".replace(",", " ")  # noqa: E731
 b = conc["bilan"]; tot = b["total"]; pc = lambda *k: f"{100 * sum(b.get(x, 0) for x in k) / tot:.0f} %"  # noqa: E731
 FORCE = {"O": "officielle", "P": "presse", "A": "à vérifier"}; th = collections.OrderedDict()
 for p in pos: th.setdefault(p["theme"], []).append(p)
-val = {"DEPOT": DEPOT, "DATE_POS": DATE_POS, "NLOI": fr(tot), "NL": fr(sum(len(c["loi"]) for c in codes)), "NR": fr(sum(len(c["reglement"]) for c in codes)),
+val = {"ETATS": js(ETATS), "N_COMPARES": str(len(COMPARES)), "N_EBAUCHES": str(50 - len(COMPARES)), "N_TESTES": str(len(TESTES)), "DEPOT": DEPOT, "DATE_POS": DATE_POS, "NLOI": fr(tot), "NL": fr(sum(len(c["loi"]) for c in codes)), "NR": fr(sum(len(c["reglement"]) for c in codes)),
  "N_aligne": str(sum(r["type"] == "aligne" for r in choix)), "N_option": str(sum(bool(r["option"]) and r["type"] not in ("annexe", "presse", "budget") for r in choix)),
  "P_repris": pc("repris"), "P_maint": pc("MAINTENU"), "P_abr": pc("ABROGE"),
- "LISTE": "".join(f"<h2>{e(d)}</h2><ul class=\"liste\">" + "".join(f"<li><a href=\"code.html?c={c['code']}\">{e(c['titre'])}</a> <span>{len(c['loi']) + len(c['reglement'])} articles</span></li>" for c in l) + "</ul>" for d, l in dom.items()),
+ "LISTE": "".join(f"<h2>{e(d)}</h2><ul class=\"liste\">" + "".join(f"<li><a href=\"code.html?c={c['code']}\">{e(c['titre'])}</a> <span>{len(c['loi']) + len(c['reglement'])} articles</span> <span class=\"b etat{c['etat']}\">{('Ébauche', 'Ébauche testée', 'Comparé')[c['etat']]}</span></li>" for c in l) + "</ul>" for d, l in dom.items()),
  "POSITIONS": "".join(f"<h2>{e(t)}</h2>" + "".join(f"<div class=\"fiche\" id=\"{p['id']}\"><p><strong>{p['id']}</strong> {e(p['texte'])}</p><p class=\"doux petit\">" + (f"Source : {', '.join(FORCE[x] for x in re.findall('[OPA]', p['source']))}{', Livre noir' if p['livre_noir'] else ''}." if p["source"] else "Source non précisée.") + "</p></div>" for p in l) for t, l in th.items())}
 PAGES = [("index", "50 codes pour la France", "Codes"), ("choix", "Registre des choix", "Choix"), ("positions", "Positions relevées", "Positions"), ("annexe", "Annexe", "Annexe"), ("concordance", "Table de concordance", "Concordance"), ("code", "Code", None)]
 for n, t, _ in PAGES:
@@ -81,9 +88,10 @@ if "--pdf" in sys.argv:
     F = [Spacer(1, 150), Paragraph("50 codes pour la France", S("x", fontName=G, fontSize=30, leading=36, spaceAfter=18)),
          Paragraph(f"{val['NL']} articles de loi et {val['NR']} articles réglementaires.", pt),
          Paragraph(f"Contribution citoyenne indépendante. Les choix politiques suivent les positions publiques de David Lisnard, relevées au {DATE_POS}. Ni David Lisnard ni Nouvelle Énergie n'ont demandé, relu ou approuvé ce travail.", pt),
-         Paragraph("Textes rédigés avec une intelligence artificielle, sans relecture par un juriste. Ils ne valent pas conseil juridique. Une partie de l'ancien droit reste applicable par renvoi : la table de concordance du site dit ce que devient chaque ancien article de loi.", pt), PageBreak(), Paragraph("Sommaire", h1), toc]
+         Paragraph("Textes rédigés avec une intelligence artificielle, sans relecture par un juriste. Ils ne valent pas conseil juridique. Une partie de l'ancien droit reste applicable par renvoi : la table de concordance du site dit ce que devient chaque ancien article de loi.", pt),
+         Paragraph("Seuls le Code pénal et le Code de procédure pénale ont été comparés article par article à l'ancien droit, pour leur partie législative. Les 48 autres codes sont des ébauches.", pt), PageBreak(), Paragraph("Sommaire", h1), toc]
     for c in codes:
-        F.append(PageBreak()); q = Paragraph(e(c["titre"]), h1); q.cle = c["code"]; F.append(q)
+        F.append(PageBreak()); q = Paragraph(e(c["titre"]), h1); q.cle = c["code"]; F += [q, Paragraph(e(ETATS[c["etat"]]), pt)]
         for k, t, p in (("loi", "Partie législative", ""), ("reglement", "Partie réglementaire", "R. ")):
             F.append(Paragraph(t, S("p", fontName=G, fontSize=14, leading=18, spaceBefore=16, spaceAfter=6, keepWithNext=1))); v = None
             for a in c[k]:

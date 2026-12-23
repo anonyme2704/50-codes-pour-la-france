@@ -1,6 +1,8 @@
 # Code électoral
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
+>
+> Ébauche. Ce code a été testé sur vingt décisions de justice, mais n'a pas été comparé article par article à l'ancien droit. Des erreurs et des oublis sont probables.
 
 
 ## Partie législative

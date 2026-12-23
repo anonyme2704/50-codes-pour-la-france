@@ -1,6 +1,8 @@
 # Code du patrimoine
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
+>
+> Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.
 
 
 ## Partie législative

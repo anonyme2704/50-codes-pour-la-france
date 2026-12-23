@@ -8143,6 +8143,259 @@
   "reserve": ""
  },
  {
+  "id": "T-204",
+  "code": "penal",
+  "articles": [
+   "L1",
+   "L11",
+   "L13",
+   "L14",
+   "L16",
+   "L81"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Légalité et individualisation des peines, confiscation, période de sûreté, concours d'infractions, sursis, association de malfaiteurs et effets de la récidive ramenés au droit actuel.",
+  "source": "code pénal 111-3, 131-1, 131-21, 132-1, 132-3, 132-8 à 132-10, 132-18, 132-23, 132-31, 132-41, 450-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-205",
+  "code": "penal",
+  "articles": [
+   "L17",
+   "L24",
+   "L27",
+   "L30",
+   "L32",
+   "L88"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Violences, viol, images et propositions sexuelles visant un mineur, exhibition : circonstances aggravantes et peines ramenées au droit actuel.",
+  "source": "code pénal 132-76, 132-77, 221-5, 222-7 à 222-14, 222-23-1 à 222-26, 222-32, 223-1-1, 227-22, 227-22-1, 227-23",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-206",
+  "code": "penal",
+  "articles": [
+   "L33",
+   "L38",
+   "L43",
+   "L46",
+   "L55",
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Stupéfiants, squat, vol, abus de confiance et de biens sociaux, insolvabilité et maltraitance animale ramenés au droit actuel.",
+  "source": "code pénal 222-34 à 222-39, 226-4, 311-4 à 311-12, 314-1, 314-7, 315-1, 521-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-207",
+  "code": "penal",
+  "articles": [
+   "L59",
+   "L60",
+   "L62",
+   "L65",
+   "L66",
+   "L67",
+   "L68",
+   "L71"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Attentat, organisation criminelle, rébellion, menaces, prise illégale d'intérêts, favoritisme, détention arbitraire, entrave à la justice, faux témoignage et crimes de guerre ramenés au droit actuel.",
+  "source": "code pénal 226-10, 412-1, 432-4, 432-5, 432-12, 432-14, 433-3, 433-6 à 433-8, 434-4 à 434-6, 434-13, 434-15, 450-1, 450-1-1, 461-1 à 461-31",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-208",
+  "code": "penal",
+  "articles": [
+   "L14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propre au projet, plus sévère que le droit actuel : peine minimale de la moitié, puis des deux tiers du maximum en cas de récidive, sauf décision spécialement motivée.",
+  "source": "code pénal 132-1, 132-19",
+  "option": "Droit actuel : aucune peine minimale en cas de récidive.",
+  "reserve": ""
+ },
+ {
+  "id": "T-209",
+  "code": "penal",
+  "articles": [
+   "L17",
+   "L81"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. L'aggravation automatique de toutes les peines par les circonstances de l'article 17 est supprimée : chaque article dit quand la peine augmente ; seul le mobile raciste, religieux, sexiste ou lié à l'orientation sexuelle garde une portée générale.",
+  "source": "code pénal 132-76, 132-77",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-210",
+  "code": "penal",
+  "articles": [
+   "L2",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L10",
+   "L12",
+   "L14",
+   "L18",
+   "L19",
+   "L20",
+   "L82"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Loi applicable à l'étranger, imprudence, tentative, complicité, repentis, personnes morales, erreur sur le droit, inéligibilité, prescription et réhabilitation ramenés au droit actuel.",
+  "source": "code pénal 112-1, 113-2 à 113-13, 121-2 à 121-7, 122-1, 122-3, 131-3, 131-26-1 à 131-27, 131-39, 132-78, 133-2, 133-3, 133-14 ; code de procédure pénale 7, 8, 706-164",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-211",
+  "code": "penal",
+  "articles": [
+   "L21",
+   "L23",
+   "L24",
+   "L25",
+   "L26",
+   "L28",
+   "L29",
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Génocide, meurtre aggravé, homicide et blessures routiers, tortures, menaces, harcèlement, agressions et harcèlement sexuels : définitions et peines ramenées au droit actuel.",
+  "source": "code pénal 211-2, 212-3, 213-4, 221-2 à 221-6-2, 221-18 à 221-20, 222-2 à 222-6, 222-16 à 222-20-1, 222-22-2, 222-27 à 222-33-2-3, 223-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-212",
+  "code": "penal",
+  "articles": [
+   "L34",
+   "L35",
+   "L36",
+   "L37",
+   "L39",
+   "L40",
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Séquestration (libération avant sept jours), traite, esclavage, proxénétisme, non-assistance, vie privée, montages, secret professionnel, enfants et discriminations : définitions, exceptions et peines ramenées au droit actuel.",
+  "source": "code pénal 223-3 à 223-6, 224-1 à 224-5-2, 225-1 à 225-3, 225-4-1 à 225-9, 225-13 à 225-15, 226-1 à 226-15, 227-1 à 227-17",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-213",
+  "code": "penal",
+  "articles": [
+   "L44",
+   "L45",
+   "L46",
+   "L47"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Extorsion, chantage, escroquerie et abus de faiblesse ramenés au droit actuel ; emprise sectaire rétablie.",
+  "source": "code pénal 223-15-2, 223-15-3, 312-1 à 312-11, 313-1, 313-2, 314-1-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-214",
+  "code": "penal",
+  "articles": [
+   "L48",
+   "L49",
+   "L50",
+   "L51",
+   "L52",
+   "L53",
+   "L54"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Recel, blanchiment (présomption d'origine illicite), destructions et incendies, piratage, faux et moyens de paiement ramenés au droit actuel.",
+  "source": "code pénal 321-1 à 321-4, 322-1 à 322-14, 323-1 à 323-4-2, 324-1 à 324-7, 441-1 à 441-8, 442-1 ; code monétaire et financier L. 163-3 à L. 163-4-2 ; code de la propriété intellectuelle L. 716-9",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-215",
+  "code": "penal",
+  "articles": [
+   "L57",
+   "L58",
+   "L61",
+   "L91"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Terrorisme (préparation individuelle, groupement criminel), trahison et espionnage, attroupements et mouvement insurrectionnel ramenés au droit actuel.",
+  "source": "code pénal 222-14-2, 411-2 à 411-10, 412-3 à 412-8, 413-1 à 413-14, 414-8, 414-9, 421-1 à 422-6, 431-1 à 431-6, 431-15, 431-17",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-216",
+  "code": "penal",
+  "articles": [
+   "L63",
+   "L64",
+   "L69"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Corruption pour un acte déjà accompli, juge corrompu, concussion, détournement par un tiers et évasion (permission, surveillant complice) ramenés au droit actuel.",
+  "source": "code pénal 432-10, 432-11, 432-15, 432-16, 433-1 à 433-4, 434-9, 434-27 à 434-35-1, 434-40-1, 445-1 à 445-2-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-217",
+  "code": "penal",
+  "articles": [
+   "L70",
+   "L72",
+   "L73",
+   "L84",
+   "L85",
+   "L86",
+   "L87",
+   "L89",
+   "L90",
+   "L92"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Explosifs, pollution, lanceur d'alerte, clonage, disparition forcée, provocation de mineurs et non-dénonciation (exceptions familiales) ramenés au droit actuel ; un fait qui n'est plus puni ne peut plus donner lieu à condamnation.",
+  "source": "code pénal 112-1, 122-9, 221-12, 221-13, 225-12-2, 225-12-6, 225-12-7, 227-18 à 227-28-3, 434-1 à 434-3, 511-1 à 511-1-2 ; code de la défense L. 2353-4, L. 2353-13 ; code de l'environnement L. 231-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-22",
   "code": "penitentiaire",
   "articles": [

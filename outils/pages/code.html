@@ -1,5 +1,5 @@
 <div class="deux"><aside class="plan" id="plan" aria-label="Plan du code"></aside><div>
-<h1 id="t">Chargement…</h1><p id="s" class="doux"></p>
+<h1 id="t">Chargement…</h1><p id="s" class="doux"></p><p id="e" class="avis"></p>
 <div class="outils"><label>Changer de code<select id="c"></select></label><label>Filtrer les articles<input id="q" type="search" placeholder="mot ou numéro"></label><button id="bl" aria-pressed="true">Loi</button><button id="br" aria-pressed="false">Règlement</button></div>
 <div id="a"></div></div></div>
 <script src="data/index.js"></script><script src="data/choix.js"></script><script src="commun.js"></script>
@@ -16,5 +16,5 @@ function rendu(){const k=p==='L'?'loi':'reglement',q=plat($('q').value.trim());$
   H+=`<article id="${i}"><h3><span class="n">Article ${p==='R'?'R. ':''}${a.num}</span>${esc(a.titre)}</h3><div class="t">${para(a.texte)}</div>${ch.length?`<details><summary>Pourquoi cette règle ? ${ch.length} choix</summary><div>${ch.map(r=>fiche(r)).join('')}</div></details>`:''}${an?`<details><summary>Anciens articles</summary><div>${esc(an)}</div></details>`:''}</article>`}
  $('a').innerHTML=H||'<p>Aucun article ne correspond.</p>';$('plan').innerHTML=P}
 function aller(){const h=location.hash.slice(1);if(!/^[LR]\d+$/.test(h))return;if(h[0]!==p||!$(h)){p=h[0];$('q').value='';rendu()}$(h)?.scrollIntoView()}
-charge(c).then(()=>{D=CODES[c];document.title=D.titre+' | 50 codes pour la France';$('t').textContent=D.titre;$('s').textContent=`${D.loi.length} articles de loi, ${D.reglement.length} articles réglementaires. Proposition citoyenne, sans valeur juridique.`;rendu();aller();addEventListener('hashchange',aller)}).catch(()=>$('t').textContent='Le chargement a échoué. Rechargez la page.');
+charge(c).then(()=>{D=CODES[c];document.title=D.titre+' | 50 codes pour la France';$('t').textContent=D.titre;$('e').textContent=@@ETATS@@[INDEX.codes.find(x=>x.code===c).etat];$('s').textContent=`${D.loi.length} articles de loi, ${D.reglement.length} articles réglementaires. Proposition citoyenne, sans valeur juridique.`;rendu();aller();addEventListener('hashchange',aller)}).catch(()=>$('t').textContent='Le chargement a échoué. Rechargez la page.');
 </script>
