@@ -89,7 +89,7 @@ Conformément à la directive 2009/138/CE, les mutuelles fixent librement leurs 
 
 **Article 16. Contrats responsables**
 
-Les adhérents choisissent librement leur niveau de couverture complémentaire. Les avantages sociaux et fiscaux attachés aux contrats responsables sont réservés aux contrats qui respectent les conditions, planchers et plafonds fixés par l'article L. 871-1 du code de la sécurité sociale antérieur et ses textes d'application, notamment la prise en charge sans reste à charge de certains équipements d'optique, aides auditives et soins prothétiques dentaires. Ces dispositions demeurent en vigueur par dérogation à l'article 59 du Code de la sécurité sociale minimal.
+Les adhérents choisissent librement leur niveau de couverture complémentaire. Les avantages sociaux et fiscaux attachés aux contrats responsables sont réservés aux contrats qui respectent les conditions, planchers et plafonds fixés par l'article 76 du Code de la sécurité sociale minimal et ses textes d'application, notamment la prise en charge sans reste à charge de certains équipements d'optique, aides auditives et soins prothétiques dentaires.
 
 
 **Article 17. Résiliation des contrats**
@@ -207,7 +207,7 @@ Les mutuelles d'entraide bénévoles de proximité bénéficient d'une comptabil
 
 **Article 39. Abrogation du code antérieur**
 
-Sous réserve de l'article 42, les articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-trois articles du présent code. Les instances contentieuses et litiges contractuels engagés avant la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur règlement définitif.
+Sous réserve des articles 18, 19, 28 et 42, les articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-trois articles du présent code. Les instances contentieuses et litiges contractuels engagés avant la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur règlement définitif.
 
 
 **Article 40. Entrée en vigueur**
@@ -223,9 +223,6 @@ I. En matière de frais de santé, les mutuelles ne peuvent recueillir aucune in
 **Article 42. Coordination avec les autres codes**
 
 I. Dans tous les textes législatifs et réglementaires, les références au code de la mutualité antérieur s'entendent des dispositions correspondantes du présent code ou, à défaut, du Code des assurances minimal. II. Jusqu'à l'entrée en vigueur du code minimal auquel renvoient les articles 2, 11, 15 et 37, les dispositions antérieures correspondantes du code de la mutualité ou du code des assurances demeurent applicables. III. Les établissements et services mutualistes conservent leurs autorisations en cours jusqu'à leur terme, et les litiges, médiations et procédures contentieuses en cours à la date d'entrée en vigueur du présent code se poursuivent selon les règles antérieurement applicables.
-
-
-### Livre III — Contrôle prudentiel, transition et abrogation
 
 
 **Article 43. Rente mutualiste du combattant**
@@ -357,7 +354,7 @@ L'Autorité de contrôle prudentiel et de résolution transmet au Gouvernement, 
 
 **Article R. 18. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code de la mutualité, sous réserve de celles que les articles 22 et 42 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles. Les contrats, agréments, statuts et droits acquis en cours demeurent régis dans les conditions prévues à l'article 32 de la partie législative. Les instances contentieuses, litiges contractuels, médiations et procédures en cours se poursuivent selon les règles antérieurement applicables, conformément aux articles 39 et 42 de la partie législative.
+Sont abrogées les dispositions réglementaires antérieures du code de la mutualité, sous réserve de celles que l'article 42 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions que fixe cet article, et de celles nécessaires à l'application de l'article 43, jusqu'à leur remplacement. Les contrats, agréments, statuts et droits acquis en cours demeurent régis dans les conditions prévues à l'article 32 de la partie législative. Les instances contentieuses, litiges contractuels, médiations et procédures en cours se poursuivent selon les règles antérieurement applicables, conformément aux articles 39 et 42 de la partie législative.
 
 
 **Article R. 19. Entrée en vigueur et coordination**

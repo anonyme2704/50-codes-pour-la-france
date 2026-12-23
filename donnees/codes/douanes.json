@@ -37,7 +37,7 @@
    "num": 6,
    "livre": "Livre I — Droit douanier de l'Union et dédouanement",
    "titre": "Représentation en douane",
-   "texte": "Toute entreprise peut effectuer elle-même ses déclarations en douane ou désigner librement un représentant en douane établi dans l'Union européenne sans quota ni agrément corporatiste national."
+   "texte": "Toute entreprise peut effectuer elle-même ses déclarations en douane ou désigner librement un représentant en douane établi dans l'Union européenne sans quota ni agrément national."
   },
   {
    "num": 7,
@@ -91,7 +91,7 @@
    "num": 15,
    "livre": "Livre II — Missions de contrôle de la douane",
    "titre": "Contrôle de l'argent liquide aux frontières externes",
-   "texte": "Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale redondante de déclaration de capitaux aux frontières intra-européennes est abrogée. Dans les cas prévus à l'article 7 de ce règlement, l'administration des douanes peut retenir l'argent liquide par décision motivée, pour une durée de trente jours au plus, prolongeable par le procureur de la République, après évaluation de sa nécessité et de sa proportionnalité, jusqu'à quatre-vingt-dix jours au total ; le porteur et le propriétaire des sommes peuvent contester la décision devant le juge des libertés et de la détention dans un délai de quinze jours à compter de sa notification et l'argent est restitué dès que la retenue cesse. Le manquement intentionnel à l'obligation de déclaration est puni d'une amende au plus égale à 50 % du montant de l'argent liquide non déclaré."
+   "texte": "Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale de déclaration de capitaux aux frontières intra-européennes est abrogée. Dans les cas prévus à l'article 7 de ce règlement, l'administration des douanes peut retenir l'argent liquide par décision motivée, pour une durée de trente jours au plus, prolongeable par le procureur de la République, après évaluation de sa nécessité et de sa proportionnalité, jusqu'à quatre-vingt-dix jours au total ; le porteur et le propriétaire des sommes peuvent contester la décision devant le juge des libertés et de la détention dans un délai de quinze jours à compter de sa notification et l'argent est restitué dès que la retenue cesse. Le manquement intentionnel à l'obligation de déclaration est puni d'une amende au plus égale à 50 % du montant de l'argent liquide non déclaré."
   },
   {
    "num": 16,
@@ -175,7 +175,7 @@
    "num": 29,
    "livre": "Livre III — Contrôles, garanties et sanctions",
    "titre": "Proportionnalité des sanctions",
-   "texte": "Conformément à l'article 42 du règlement (UE) n° 952/2013 et à l'article 8 de la Déclaration de 1789, les sanctions douanières sont strictement proportionnées aux droits éludés et à la gravité de la faute ; les amendes confiscatoires multiples de la valeur de la marchandise pour simple irrégularité formelle sont abrogées. Les manquements non intentionnels aux obligations déclaratives sont punis d'une amende au plus égale au double des droits éludés. Lorsqu'aucun droit n'est éludé, l'amende est comprise entre 150 € et 1 500 € par déclaration. Ces amendes sont prononcées par l'administration des douanes, après la procédure contradictoire de l'article 9, et contestées dans les conditions de l'article 32."
+   "texte": "Conformément à l'article 42 du règlement (UE) n° 952/2013 et à l'article 8 de la Déclaration de 1789, les sanctions douanières sont strictement proportionnées aux droits éludés et à la gravité de la faute ; les amendes multiples de la valeur de la marchandise pour simple irrégularité formelle sont abrogées. Les manquements non intentionnels aux obligations déclaratives sont punis d'une amende au plus égale au double des droits éludés. Lorsqu'aucun droit n'est éludé, l'amende est comprise entre 150 € et 1 500 € par déclaration. Ces amendes sont prononcées par l'administration des douanes, après la procédure contradictoire de l'article 9, et contestées dans les conditions de l'article 32."
   },
   {
    "num": 30,
@@ -229,7 +229,7 @@
    "num": 38,
    "livre": "Livre IV — Dispositions diverses et finales",
    "titre": "Recouvrement des taxes intérieures",
-   "texte": "Le recouvrement de l'ensemble des taxes intérieures non douanières est unifié au sein de l'administration fiscale unique afin de recentrer les douanes sur le contrôle des flux et des frontières."
+   "texte": "Le recouvrement de l'ensemble des taxes intérieures non douanières est unifié au sein de l'administration fiscale unique."
   },
   {
    "num": 39,
@@ -287,25 +287,25 @@
   },
   {
    "num": 48,
-   "livre": "Livre IV — Budget, gouvernance et abrogation",
+   "livre": "Livre IV — Dispositions diverses et finales",
    "titre": "Rayon des douanes",
-   "texte": "Le rayon des douanes comprend une zone maritime et une zone terrestre. La zone maritime s'étend entre le littoral et une limite extérieure située en mer à vingt-quatre milles marins des lignes de base. La zone terrestre s'étend entre le littoral ou les frontières terrestres et une ligne tracée à vingt kilomètres en deçà, pouvant être portée jusqu'à quarante kilomètres dans les zones où la surveillance le justifie par arrêté du ministre chargé des douanes. Un décret en Conseil d'État précise le tracé du rayon et les conditions d'exercice des contrôles qui y sont attachés."
+   "texte": "Le rayon des douanes comprend une zone maritime et une zone terrestre. La zone maritime s'étend entre le littoral et une limite extérieure située en mer à douze milles marins des lignes de base. La zone terrestre s'étend entre le littoral ou les frontières terrestres et une ligne tracée à quarante kilomètres en deçà. Un décret en Conseil d'État précise le tracé du rayon et les conditions d'exercice des contrôles qui y sont attachés."
   },
   {
    "num": 49,
-   "livre": "Livre IV — Budget, gouvernance et abrogation",
+   "livre": "Livre IV — Dispositions diverses et finales",
    "titre": "Statut, serment, anonymat et usage des armes des agents des douanes",
    "texte": "I. Les agents des douanes prêtent serment devant le tribunal judiciaire avant d'exercer leurs fonctions ; ils sont porteurs de leur commission d'emploi, qu'ils présentent à toute réquisition. II. Lorsque la révélation de leur identité est susceptible de mettre en danger leur vie, leur intégrité physique ou celles de leurs proches, ils peuvent être autorisés par leur hiérarchie à s'identifier par un numéro d'immatriculation administratif dans les actes de procédure et témoignages, sous le contrôle de l'autorité judiciaire. III. Dans l'exercice de leurs fonctions, les agents des douanes peuvent porter des armes et en faire usage en cas d'absolue nécessité et de manière strictement proportionnée, notamment en cas de légitime défense, de violences graves exercées contre eux ou pour immobiliser des moyens de transport dont les conducteurs n'obtempèrent pas à l'ordre d'arrêt et exposent directement des personnes à un risque d'atteinte à leur vie ou à leur intégrité physique. Ils peuvent également faire usage de dispositifs d'immobilisation matérielle des véhicules."
   },
   {
    "num": 50,
-   "livre": "Livre IV — Budget, gouvernance et abrogation",
+   "livre": "Livre IV — Dispositions diverses et finales",
    "titre": "Modalités des visites de marchandises, moyens de transport, personnes et navires",
    "texte": "I. En complément de l'article 25, les agents des douanes peuvent exiger l'arrêt de tout moyen de transport, faire ouvrir les compartiments, bagages et colis, procéder au prélèvement d'échantillons et accéder aux locaux et lieux à usage professionnel, à l'exclusion des parties affectées au domicile privé, entre huit heures et vingt heures ou durant les heures d'ouverture ou d'activité. II. La visite des personnes s'effectue dans des conditions garantissant leur dignité ; le dépistage médical interne d'une personne soupçonnée de transporter des stupéfiants dissimulés dans son organisme ne peut être pratiqué qu'avec son consentement exprès ou, à défaut, sur autorisation du président du tribunal judiciaire ou d'un juge délégué, par un médecin. III. Les agents des douanes peuvent visiter les navires et embarcations présents dans la zone maritime du rayon des douanes ou dans les ports et rades, accéder aux cales et cabines à l'exclusion des locaux affectés exclusivement à un usage d'habitation privée sauf autorisation du juge des libertés et de la détention, et exiger la présentation des documents de bord. Ils peuvent également contrôler les envois postaux et de fret express, y compris par examen radioscopique, dans le respect du secret des correspondances."
   },
   {
    "num": 51,
-   "livre": "Livre IV — Budget, gouvernance et abrogation",
+   "livre": "Livre IV — Dispositions diverses et finales",
    "titre": "Techniques spéciales d'enquête douanière",
    "texte": "I. Pour la recherche et la constatation des délits mentionnés à l'article 46, les agents des douanes spécialement habilités peuvent, après information ou autorisation préalable du procureur de la République selon la nature de la mesure, procéder à la surveillance de personnes soupçonnées et à des livraisons surveillées de marchandises illicites ou de fonds d'origine frauduleuse, y compris en différant l'interpellation ou la saisie. II. Sur autorisation écrite et motivée du procureur de la République ou du juge d'instruction, et pour une durée limitée renouvelable, des agents des douanes spécialement habilités peuvent conduire des opérations d'infiltration sous identité d'emprunt, acquérir, détenir ou transporter des marchandises illicites dans le seul cadre de l'enquête, ou participer sous pseudonyme à des échanges électroniques afin de constater les infractions commises par un moyen de communication électronique, sans jamais provoquer la commission d'une infraction. III. Ces agents peuvent également recourir, sur autorisation judiciaire lorsque la mesure porte atteinte à la vie privée, à la géolocalisation, à la captation d'images ou de données techniques et à la coopération opérationnelle avec les autorités étrangères compétentes. Les actes accomplis sont versés au dossier de la procédure dans le respect des droits de la défense."
   }

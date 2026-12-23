@@ -277,7 +277,7 @@ En cas de différend relatif à l'accès ou au raccordement aux réseaux publics
 L'autorité de régulation publie en open data les prix moyens de détail, les coûts complets de réseau, les délais réels de raccordement et le montant détaillé de toute subvention publique accordée par filière énergétique.
 
 
-**Article 49. Maintien transitoire daté et codification par ordonnance**
+**Article 49. Maintien des actes réglementaires antérieurs et décrets d'application**
 
 Les délibérations et décisions réglementaires adoptées par la Commission de régulation de l'énergie avant l'entrée en vigueur du présent code, ainsi que les cahiers des charges des concessions de transport et de distribution en cours, demeurent en vigueur jusqu'à leur abrogation, leur révision ou leur terme. Les modalités d'application des articles 52 à 63 sont précisées par décret en Conseil d'État, pris après avis de la Commission de régulation de l'énergie lorsqu'elles concernent la régulation des marchés ou des réseaux.
 
@@ -377,7 +377,7 @@ Les délibérations et décisions réglementaires adoptées par la Commission de
 
 **Article 60. Installations hydrauliques : concessions, autorisations, servitudes et police**
 
-1. Sans préjudice de l'article 22, les installations hydroélectriques d'une puissance maximale brute supérieure à 4,5 mégawatts relèvent du régime de la concession d'État ; celles d'une puissance inférieure ou égale à ce seuil relèvent du régime de l'autorisation environnementale. Les droits fondés en titre demeurent reconnus.
+1. Sans préjudice de l'article 22, les installations hydroélectriques d'une puissance maximale brute supérieure à 4,5 mégawatts relèvent de l'autorisation d'utilisation de l'énergie hydraulique délivrée par l'État ; celles d'une puissance inférieure ou égale à ce seuil relèvent du régime de l'autorisation environnementale. Les concessions en cours restent régies par leur contrat et par le 2 jusqu'à leur terme ou leur résiliation. Les droits fondés en titre demeurent reconnus.
 
 2. Le contrat de concession fixe la durée de l'exploitation, le cahier des charges, la redevance proportionnelle aux recettes versée à l'État et aux collectivités territoriales, les obligations de sûreté des barrages, de gestion équilibrée de la ressource en eau et de continuité écologique, ainsi que le régime des biens de retour en fin de concession.
 
@@ -419,7 +419,7 @@ Les délibérations et décisions réglementaires adoptées par la Commission de
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve de ceux pris pour l'application des dispositions que les articles 2, 3, 4, 10, 16, 17 et 49 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les mêmes conditions et jusqu'à la même date que ces dispositions.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve de ceux pris pour l'application des dispositions que les articles 3, 4, 16, 17 et 49 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les mêmes conditions et jusqu'à la même date que ces dispositions.
 
 
 **Article R. 2. Dépôt et instruction des demandes en ligne**
@@ -565,7 +565,7 @@ L'autorité de régulation publie annuellement en données ouvertes, selon un fo
 
 **Article R. 24. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code de l'énergie, sous réserve de celles prises pour l'application des articles que les articles 2, 3, 4, 10, 16 et 17 maintiennent et de celles que l'article 49 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article, et notamment jusqu'au 31 décembre 2028 pour celles relatives aux définitions, à la police des installations, aux servitudes, aux expropriations, aux concessions de distribution, aux missions des gestionnaires de réseaux de distribution, y compris les dispositifs de comptage communicants, aux obligations de service public et à la transposition du droit de l'Union non reprise dans le présent code. Les délibérations et décisions réglementaires de la Commission de régulation de l'énergie demeurent en vigueur dans les conditions du même article. Les dispositions abrogées demeurent applicables aux contrats, litiges et instances mentionnés aux 2 et 3 de l'article 50.
+Sont abrogées les dispositions réglementaires antérieures du code de l'énergie, sous réserve de celles prises pour l'application des articles que les articles 3, 4, 16 et 17 de la partie législative maintiennent et de celles nécessaires à l'application de ses articles 52 à 63, qui demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement, et notamment de celles relatives aux définitions, à la police des installations, aux servitudes, aux expropriations, aux concessions de distribution, aux missions des gestionnaires de réseaux de distribution, y compris les dispositifs de comptage communicants, aux obligations de service public et à la transposition du droit de l'Union non reprise dans le présent code. Les délibérations et décisions réglementaires de la Commission de régulation de l'énergie demeurent en vigueur dans les conditions du même article. Les dispositions abrogées demeurent applicables aux contrats, litiges et instances mentionnés aux 2 et 3 de l'article 50.
 
 
 **Article R. 25. Entrée en vigueur**

@@ -43,7 +43,7 @@
    "num": 7,
    "livre": "Livre I — Liberté et financement de la recherche",
    "titre": "Organismes publics et tutelle des laboratoires",
-   "texte": "Un laboratoire rattaché à une université autonome relève d'une tutelle administrative et comptable unique, mettant fin au mille-feuille des doubles ou triples tutelles entre organismes nationaux et universités."
+   "texte": "Un laboratoire rattaché à une université autonome relève d'une tutelle administrative et comptable unique."
   },
   {
    "num": 8,
@@ -281,19 +281,19 @@
   },
   {
    "num": 47,
-   "livre": "Livre IV — Budget, droits acquis et abrogation",
+   "livre": "Livre IV — Dispositions financières, transitoires et finales",
    "titre": "Établissements publics à caractère scientifique et technologique (EPST) et Agence nationale de la recherche (ANR)",
    "texte": "I. Les établissements publics nationaux à caractère scientifique et technologique (EPST) sont dotés de la personnalité morale et de l'autonomie financière. Ils conduisent des activités de recherche fondamentale et appliquée, de valorisation, de formation par la recherche et de diffusion de la culture scientifique ; ils peuvent créer des filiales, prendre des participations et participer à des groupements avec des universités ou des partenaires publics et privés. Ils sont administrés par un conseil d'administration comprenant des représentants de l'État, des personnalités qualifiées et des représentants élus du personnel, assisté d'un conseil scientifique ; leurs statuts sont fixés par décret en Conseil d'État, dans le respect de l'article 7. II. L'Agence nationale de la recherche (ANR) est un établissement public national à caractère administratif placé sous la tutelle du ministre chargé de la recherche. Elle a pour mission de financer et de promouvoir le développement des recherches fondamentales et appliquées, l'innovation technique et le transfert technologique, ainsi que les partenariats entre secteur public et secteur privé, par appels à projets compétitifs évalués par des pairs dans les conditions de l'article 2. Elle est administrée par un conseil d'administration et un président-directeur général ; ses ressources proviennent des dotations de l'État, des crédits européens et de conventions publiques ou privées."
   },
   {
    "num": 48,
-   "livre": "Livre IV — Budget, droits acquis et abrogation",
+   "livre": "Livre IV — Dispositions financières, transitoires et finales",
    "titre": "Centre national d'études spatiales (CNES) et Commissariat à l'énergie atomique et aux énergies alternatives (CEA)",
    "texte": "I. Le Centre national d'études spatiales (CNES) est un établissement public national scientifique et technique, à caractère industriel et commercial, doté de l'autonomie financière. Il propose au Gouvernement la politique spatiale de la France, prépare et met en œuvre les programmes spatiaux nationaux et européens, assure la tutelle technique des opérations spatiales et gère le centre spatial guyanais. Il est administré par un conseil d'administration et un président ; il peut créer des filiales et prendre des participations. II. Le Commissariat à l'énergie atomique et aux énergies alternatives (CEA) est un établissement public national à caractère scientifique, technique et industriel, doté de la personnalité morale et de l'autonomie administrative et financière. Il conduit des recherches fondamentales et appliquées dans les domaines de l'énergie nucléaire, des énergies décarbonées, des technologies pour l'information et la santé, ainsi que pour la défense et la sécurité nationale, incluant la conception et le maintien en condition opérationnelle des armes nucléaires et la propulsion nucléaire navale. Il est dirigé par un administrateur général et un haut-commissaire, assistés d'un comité de l'énergie atomique ; il peut créer des filiales, prendre des participations et valoriser ses brevets dans le respect de l'article 22."
   },
   {
    "num": 49,
-   "livre": "Livre IV — Budget, droits acquis et abrogation",
+   "livre": "Livre IV — Dispositions financières, transitoires et finales",
    "titre": "Recherche scientifique marine",
    "texte": "Toute activité de recherche scientifique marine menée dans la mer territoriale, dans la zone économique exclusive ou sur le plateau continental français par un État étranger, une organisation internationale ou une personne étrangère est soumise à l'autorisation préalable de l'État français, délivrée conformément à la convention des Nations unies sur le droit de la mer du 10 décembre 1982. L'autorisation est subordonnée à la communication préalable du programme de recherche, à la faculté pour la France de participer ou d'être représentée à bord et à l'accès aux résultats et échantillons recueillis. L'autorité compétente peut suspendre ou ordonner la cessation de travaux menés sans autorisation ou en méconnaissance des conditions fixées ; un décret en Conseil d'État précise les autorités compétentes et les délais d'instruction."
   }
@@ -417,7 +417,7 @@
    "num": 20,
    "livre": "Livre VII — Dispositions abrogatoires et transitoires",
    "titre": "Abrogation des dispositions réglementaires antérieures",
-   "texte": "Sont abrogées les dispositions réglementaires antérieures du code de la recherche, sous réserve de celles que l'article 46 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article : les dispositions non contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après son entrée en vigueur ; celles relatives au statut des établissements publics à caractère scientifique et technologique et aux procédures disciplinaires, d'évaluation et d'autorisation en cours, dans les conditions du III de cet article. Demeurent également en vigueur les dispositions réglementaires prises pour l'application des articles L. 251-1 à L. 251-3 du code antérieur, relatifs à la recherche marine, que l'article 22 maintient. Une table de concordance est publiée au Journal officiel avant l'entrée en vigueur."
+   "texte": "Sont abrogées les dispositions réglementaires antérieures du code de la recherche, sous réserve de celles que l'article 46 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article : les dispositions non contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après son entrée en vigueur ; celles relatives au statut des établissements publics à caractère scientifique et technologique et aux procédures disciplinaires, d'évaluation et d'autorisation en cours, dans les conditions que fixe cet article. Demeurent également en vigueur les dispositions réglementaires prises pour l'application des articles L. 251-1 à L. 251-3 du code antérieur, relatifs à la recherche marine, jusqu'à leur remplacement. Une table de concordance est publiée au Journal officiel avant l'entrée en vigueur."
   },
   {
    "num": 21,

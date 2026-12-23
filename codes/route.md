@@ -11,7 +11,7 @@
 
 **Article 1. Liberté d'aller et venir et sécurité routière**
 
-La liberté de circuler sur l'ensemble du réseau routier public est un droit fondamental. Les dispositions du présent code ont pour seul objet la sécurité des usagers et la fluidité de la circulation, à l'exclusion de toute restriction punitive ou idéologique.
+La liberté de circuler sur l'ensemble du réseau routier public est un droit fondamental. Les dispositions du présent code ont pour seul objet la sécurité des usagers et la fluidité de la circulation.
 
 
 **Article 2. Champ d'application sur toutes les voies ouvertes à la circulation publique**
@@ -265,7 +265,7 @@ Conformément au règlement (UE) 2018/858, la réception par type des véhicules
 
 **Article 50. Poids et dimensions des véhicules lourds**
 
-Conformément à la directive 96/53/CE, les dimensions maximales (largeur 2,55 m, hauteur 4 m) et poids maximaux autorisés des véhicules de transport de marchandises et autocars (jusqu'à 40 tonnes en trafic international et 44 tonnes en trafic national ou combiné) s'appliquent directement sans surcharge bureaucratique.
+Conformément à la directive 96/53/CE, les dimensions maximales (largeur 2,55 m, hauteur 4 m) et poids maximaux autorisés des véhicules de transport de marchandises et autocars (jusqu'à 40 tonnes en trafic international et 44 tonnes en trafic national ou combiné) s'appliquent directement sans exigence nationale supplémentaire.
 
 
 **Article 51. Équipements essentiels de sécurité, freinage, pneumatiques et plaques**
@@ -280,7 +280,7 @@ Tout chargement transporté sur un véhicule ou une remorque est solidement arri
 
 **Article 53. Équipements obligatoires à bord**
 
-L'obligation de détenir un éthylotest ou tout équipement gadget non exigé par le droit européen est abrogée ; seuls le gilet de haute visibilité et le triangle de présignalisation demeurent requis dans les véhicules à quatre roues. Le présent article s'applique sans préjudice des équipements exigés par le règlement (UE) 2019/2144.
+L'obligation de détenir un éthylotest ou tout équipement non exigé par le droit européen est abrogée ; seuls le gilet de haute visibilité et le triangle de présignalisation demeurent requis dans les véhicules à quatre roues. Le présent article s'applique sans préjudice des équipements exigés par le règlement (UE) 2019/2144.
 
 
 **Article 54. Contrôle technique**

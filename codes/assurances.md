@@ -119,7 +119,7 @@ Nul n'est tenu de souscrire un contrat d'assurance hors les cas prévus par la l
 
 **Article 18. Fonds de garantie automobile**
 
-Un organisme indépendant garantit l'indemnisation des victimes d'accidents de la circulation causés par un véhicule non identifié ou non assuré (article 10 de la directive 2009/103/CE) ainsi que l'indemnisation des personnes lésées en cas d'insolvabilité de l'assureur automobile (articles 10 bis et 25 bis issus de la directive (UE) 2021/2118). Le fonds de garantie des assurances obligatoires de dommages (FGAO) intervient à titre subsidiaire pour les dommages corporels et, dans les conditions de l'article 10 de la directive 2009/103/CE, pour les dommages matériels résultant d'accidents de la circulation survenus en France. Toute victime ou ses ayants droit peuvent saisir directement le fonds par voie électronique ou postale, celui-ci étant subrogé dans les droits de la victime contre le responsable de l'accident.
+Un organisme indépendant garantit l'indemnisation des victimes d'accidents de la circulation causés par un véhicule non identifié ou non assuré (article 10 de la directive 2009/103/CE) ainsi que l'indemnisation des personnes lésées en cas d'insolvabilité de l'assureur automobile (articles 10 bis et 25 bis issus de la directive (UE) 2021/2118). Le fonds de garantie des assurances obligatoires de dommages (FGAO) intervient à titre subsidiaire pour les dommages corporels et, dans les conditions de l'article 10 de la directive 2009/103/CE, pour les dommages matériels résultant d'accidents de la circulation survenus en France. Toute victime ou ses ayants droit peuvent saisir directement le fonds par voie électronique ou postale, celui-ci étant subrogé dans les droits de la victime contre le responsable de l'accident. La demande est adressée au fonds, à peine de forclusion sauf impossibilité d'agir prouvée, dans les trois ans de l'accident si le responsable est inconnu et dans l'année de la transaction ou de la décision définitive s'il est connu ; la victime conclut un accord ou agit en justice dans les cinq ans de l'accident. Ces délais courent du jour où l'intéressé a eu connaissance du dommage ou de son aggravation.
 
 
 **Article 19. Bureau central de tarification**
@@ -251,7 +251,7 @@ Lorsqu'un produit d'assurance est proposé conjointement avec un bien ou un serv
 
 **Article 42. Gouvernance des produits et produits d'investissement**
 
-La gouvernance des produits d'assurance et la distribution des produits d'investissement fondés sur l'assurance sont exclusivement régies par les articles 25 à 30 de la directive (UE) 2016/97 et ses règlements délégués européens, sans surcouche réglementaire nationale.
+La gouvernance des produits d'assurance et la distribution des produits d'investissement fondés sur l'assurance sont exclusivement régies par les articles 25 à 30 de la directive (UE) 2016/97 et ses règlements délégués européens, sans disposition réglementaire nationale supplémentaire.
 
 
 **Article 43. Médiation des litiges d'assurance**
@@ -319,9 +319,6 @@ Aucune disposition transposant un acte de l'Union européenne non reprise au pr�
 Le consommateur qui conclut un contrat d'assurance à distance dispose d'un délai de renonciation de quatorze jours calendaires révolus, sans motif ni pénalité. Ce délai est de trente jours pour l'assurance sur la vie (article 10). Les informations précontractuelles lui sont fournies sur support durable, conformément à la directive 2002/65/CE, puis aux dispositions de la directive (UE) 2023/2673 à compter de leur date d'application.
 
 
-### Livre V — Clauses de fermeture, sanctions et abrogation
-
-
 **Article 53. Aggravation du risque, résiliation infra-annuelle et prescription**
 
 1. En cours de contrat, l'assuré déclare dans les quinze jours les circonstances nouvelles qui aggravent les risques ou en créent de nouveaux. L'assureur peut alors soit résilier le contrat avec un préavis de dix jours, soit proposer un nouveau tarif ; si l'assuré ne l'accepte pas dans les trente jours, l'assureur peut résilier le contrat. En cas de diminution du risque, l'assuré a droit à une diminution de prime et peut résilier si l'assureur refuse.
@@ -342,9 +339,9 @@ Le consommateur qui conclut un contrat d'assurance à distance dispose d'un dél
 
 **Article 55. Catastrophes naturelles, attentats, catastrophes technologiques et réassurance publique**
 
-1. L'état de catastrophe naturelle est constaté par arrêté interministériel précisant les communes et périodes concernées. L'assuré dispose de trente jours à compter de la publication de l'arrêté pour déclarer son sinistre ; l'assureur verse une provision dans les deux mois et l'indemnité définitive dans le mois suivant l'accord ou la décision de justice. La garantie couvre les dommages matériels directs non assurables ainsi que les frais de relogement d'urgence pour la résidence principale, sous déduction des franchises fixées par arrêté.
+1. L'état de catastrophe naturelle est constaté par arrêté interministériel précisant les communes et périodes concernées. L'assuré dispose de trente jours à compter de la publication de l'arrêté pour déclarer son sinistre ; l'assureur verse une provision dans les deux mois et l'indemnité définitive dans les vingt et un jours suivant l'accord de l'assuré. La garantie couvre les dommages matériels directs non assurables ainsi que les frais de relogement d'urgence pour la résidence principale, sous déduction des franchises fixées par arrêté.
 
-2. Les contrats couvrant l'incendie de biens situés en France ou les dommages aux véhicules terrestres à moteur garantissent les dommages matériels directs causés par un attentat ou un acte de terrorisme sur le territoire national, nonobstant toute clause contraire. En cas de catastrophe technologique constatée par arrêté, les contrats de dommages des particuliers assurent la réparation intégrale des dommages immobiliers et mobiliers sans franchise ni plafond, l'assureur étant subrogé contre les responsables.
+2. Les contrats couvrant l'incendie de biens situés en France ou les dommages aux véhicules terrestres à moteur garantissent les dommages matériels directs causés par un attentat ou un acte de terrorisme sur le territoire national, nonobstant toute clause contraire. En cas de catastrophe technologique constatée par arrêté, les contrats de dommages des particuliers assurent la réparation intégrale des dommages immobiliers et mobiliers sans franchise ni plafond pour les immeubles et, pour les meubles, dans la limite des valeurs déclarées ou assurées, l'assureur étant subrogé contre les responsables.
 
 3. La Caisse centrale de réassurance est habilitée à pratiquer, avec la garantie de l'État, les opérations de réassurance des risques de catastrophes naturelles, d'attentats et de risques exceptionnels, ainsi que la compensation des risques d'assurance construction.
 
@@ -355,7 +352,7 @@ Le consommateur qui conclut un contrat d'assurance à distance dispose d'un dél
 
 2. En assurance de dommages-ouvrage, l'assureur notifie sa décision sur le principe de la garantie dans les soixante jours de la réception de la déclaration de sinistre et présente une offre d'indemnisation dans les quatre-vingt-dix jours. À défaut, l'assuré peut engager les dépenses nécessaires après notification à l'assureur et l'indemnité est majorée de plein droit d'un intérêt égal au double du taux de l'intérêt légal.
 
-3. Le non-respect de l'obligation d'assurance par un constructeur professionnel ou un maître d'ouvrage professionnel est puni de six mois d'emprisonnement et de 75 000 euros d'amende ; cette sanction pénale ne s'applique pas à la personne physique construisant un logement pour elle-même ou sa famille.
+3. Le non-respect de l'obligation d'assurance par un constructeur ou un maître d'ouvrage est puni de six mois d'emprisonnement et de 75 000 euros d'amende ; cette sanction pénale ne s'applique pas à la personne physique construisant un logement pour elle-même ou sa famille.
 
 
 **Article 57. Bureau central de tarification et assurance de responsabilité médicale**
@@ -369,9 +366,9 @@ Le consommateur qui conclut un contrat d'assurance à distance dispose d'un dél
 
 1. L'assurance en cas de décès contractée sur la tête d'un tiers est nulle sans son consentement écrit mentionnant la somme assurée. Il est interdit de contracter une assurance en cas de décès sur la tête d'un mineur de moins de douze ans ou d'un majeur en tutelle.
 
-2. L'assurance en cas de décès est de nul effet si l'assuré se donne volontairement la mort au cours de la première année du contrat, sauf pour les contrats garantissant un prêt immobilier dans la limite du plafond réglementaire ; le décès résultant de l'aide à mourir prévue par la loi reste couvert.
+2. L'assurance en cas de décès est de nul effet si l'assuré se donne volontairement la mort au cours de la première année du contrat, sauf pour les assurances de groupe garantissant le prêt du logement principal, dans la limite du plafond réglementaire ; le décès résultant de l'aide à mourir prévue par la loi reste couvert.
 
-3. Le souscripteur désigne librement le ou les bénéficiaires et peut modifier cette désignation jusqu'à son acceptation avec son accord. Le capital ou la rente payables à un bénéficiaire déterminé ne sont soumis ni au rapport à succession ni à la réduction pour atteinte à la réserve héréditaire, sauf primes manifestement exagérées eu égard aux facultés du souscripteur ; ils ne peuvent être réclamés par les créanciers du contractant. L'assureur s'informe chaque année du décès éventuel des assurés auprès du répertoire national d'identification des personnes physiques et recherche activement les bénéficiaires.
+3. Le souscripteur désigne librement le ou les bénéficiaires et peut modifier cette désignation tant que le bénéficiaire ne l'a pas acceptée ; du vivant du souscripteur, l'acceptation exige l'accord de celui-ci. Le capital ou la rente payables à un bénéficiaire déterminé ne sont soumis ni au rapport à succession ni à la réduction pour atteinte à la réserve héréditaire, sauf primes manifestement exagérées eu égard aux facultés du souscripteur ; ils ne peuvent être réclamés par les créanciers du contractant. L'assureur s'informe chaque année du décès éventuel des assurés auprès du répertoire national d'identification des personnes physiques et recherche activement les bénéficiaires.
 
 
 **Article 59. Contrôle prudentiel Solvabilité II, groupes, pays tiers et retraite professionnelle**
@@ -533,7 +530,7 @@ Les contrats en cours à la date d'entrée en vigueur du présent code et les si
 
 **Article R. 23. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code des assurances, sous réserve de celles que les articles 45, 49 et 51 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles : dispositions applicables aux contrats en cours jusqu'à leur première échéance annuelle et aux sinistres survenus avant celle-ci, dispositions transposant un acte de l'Union européenne non reprises au présent code jusqu'à leur reprise ou leur codification dédiée, dispositions visées par d'autres codes ou lois sans disposition correspondante dans le présent code, dispositions que les articles 2, 5, 10, 11, 13, 17, 19, 20, 21 et 25 maintiennent expressément. Le sort des arrêtés pris pour leur application est réglé par l'article R. 1.
+Sont abrogées les dispositions réglementaires antérieures du code des assurances, sous réserve de celles que les articles 45, 49 et 51 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles : dispositions applicables aux contrats en cours jusqu'à leur première échéance annuelle et aux sinistres survenus avant celle-ci, dispositions transposant un acte de l'Union européenne non reprises au présent code jusqu'à leur reprise ou leur codification dédiée, dispositions visées par d'autres codes ou lois sans disposition correspondante dans le présent code, dispositions prises pour l'application de l'article L. 121-1 du code antérieur, que l'article 2 maintient, et dispositions nécessaires à l'application des articles 53 à 61, jusqu'à leur remplacement. Le sort des arrêtés pris pour leur application est réglé par l'article R. 1.
 
 
 **Article R. 24. Entrée en vigueur**

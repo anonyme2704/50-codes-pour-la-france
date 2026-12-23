@@ -313,7 +313,7 @@ La personnalité morale des organismes dissous en application des articles 13, 2
 Le réseau des chambres de métiers et de l'artisanat comprend les chambres de métiers et de l'artisanat de région, leurs chambres de niveau départemental sans personnalité morale et l'établissement public national CMA France, qui anime, coordonne et représente le réseau et répartit ses ressources. Chaque chambre assure la représentation des intérêts généraux de l'artisanat, l'accompagnement des entreprises, la formation professionnelle, l'apprentissage et les formalités qui lui sont confiées. Les chambres sont administrées par des artisans élus pour cinq ans au scrutin de liste par les ressortissants inscrits. Elles sont soumises à la tutelle administrative et financière de l'État, qui contrôle leurs budgets et leurs comptes. Les chambres du Bas-Rhin, du Haut-Rhin et de la Moselle conservent leur statut propre.
 
 
-### Livre II — Tourisme, hébergement et voyages à forfait
+### Livre II — Tourisme, hébergement et voyages
 
 
 **Article 58. Servitudes de pistes et de remontées mécaniques et régime des titres-vacances**
@@ -321,7 +321,7 @@ Le réseau des chambres de métiers et de l'artisanat comprend les chambres de m
 I. Les propriétés privées ou faisant partie du domaine privé d'une personne publique peuvent être grevées d'une servitude de passage, d'aménagement et d'équipement pour l'établissement de pistes de ski, le survol par des remontées mécaniques, l'implantation des supports et les accès nécessaires à leur sécurité et à leur entretien. La servitude est instituée par arrêté motivé du représentant de l'État après enquête publique et avis des communes, à défaut d'accord amiable. Elle ouvre droit à une indemnité réparant le préjudice direct, matériel et certain, fixée à défaut d'accord par le juge de l'expropriation, ainsi qu'à un droit de délaissement lorsque la propriété devient inutilisable. II. Les titres-vacances mentionnés à l'article 20 sont acquis avec la contribution de l'employeur ou du comité social et économique au bénéfice des salariés, agents publics et dirigeants éligibles ; la contribution de l'employeur est exonérée de cotisations sociales et d'impôt sur le revenu dans les limites fixées par la loi de finances. Les titres sont nominatifs, valables deux années civiles au-delà de leur année d'émission, échangeables à l'échéance et acceptés par les prestataires de vacances, de transport, d'hébergement, de restauration et de loisirs conventionnés avec tout émetteur agréé.
 
 
-### Livre III — Sport libre, concurrence des ligues et sécurité
+### Livre III — Sport
 
 
 **Article 59. Organisation, contrôles et procédure disciplinaire de la lutte contre le dopage**
@@ -339,7 +339,7 @@ La société sportive constituée en application de l'article 26 prend la forme 
 I. Les associations, sociétés et fédérations sportives informent leurs adhérents de l'intérêt de souscrire une assurance de personnes couvrant les dommages corporels ; le défaut d'assurance de responsabilité civile obligatoire prévue à l'article 29 est puni de six mois d'emprisonnement et de 7 500 euros d'amende. Les établissements d'activités physiques et sportives et les manifestations ouvertes au public ou sur la voie publique respectent les règles d'hygiène, de sécurité et de déclaration préalable ; l'exploitation malgré une mesure de fermeture est punie d'un an d'emprisonnement et de 15 000 euros d'amende. II. Dans les enceintes sportives, sont punis de peines pouvant atteindre trois ans d'emprisonnement et 15 000 euros d'amende l'introduction, la détention ou l'usage de fusées, artifices ou objets dangereux, le jet de projectiles, l'envahissement de l'aire de jeu, l'accès en état d'ivresse ainsi que la provocation à la haine ou à la violence ; la cession illicite de titres d'accès et la violation d'une interdiction de stade sont punies conformément à l'article 32. Les organisateurs peuvent tenir un traitement des personnes ayant contrevenu au règlement de l'enceinte dans le respect de la protection des données personnelles. III. L'Arcom concourt à la lutte contre la retransmission illicite en direct des manifestations sportives : elle peut mettre en demeure les services de communication au public en ligne, coordonner avec les titulaires de droits les mesures de blocage et de déréférencement ordonnées par le juge en application de l'article 25 et assurer leur actualisation sur les sites miroirs.
 
 
-### Livre IV — Cinéma, audiovisuel et liberté de création
+### Livre IV — Cinéma et audiovisuel
 
 
 **Article 62. CNC : statut, gouvernance, aides financières et visa d'exploitation**
@@ -424,7 +424,7 @@ Le loueur de meublé de tourisme se déclare, par voie électronique et gratuite
 
 **Article R. 11. Modalités d'émission des titres-vacances et de gestion des remontées mécaniques**
 
-Les titres-vacances dématérialisés sont émis librement dans les conditions de l'article 20. Les conventions conclues avec les employeurs et les prestataires précisent les modalités de remboursement des titres ; leur validité et leurs règles d'attribution restent celles des dispositions maintenues par l'article 20. Les remontées mécaniques et domaines skiables sont gérés dans les conditions de l'article 23.
+Les titres-vacances dématérialisés sont émis librement dans les conditions de l'article 20. Les conventions conclues avec les employeurs et les prestataires précisent les modalités de remboursement des titres ; leur validité et leurs règles d'attribution sont celles que prévoient les articles 20 et 58. Les remontées mécaniques et domaines skiables sont gérés dans les conditions de l'article 23.
 
 
 ### Livre IV — Sport

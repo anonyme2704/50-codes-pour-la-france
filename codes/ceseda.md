@@ -332,9 +332,6 @@ I. Sont maintenus, sous le titre adapté :
 I. Les demandes de titre et d'asile, les décisions d'éloignement ainsi que les instances juridictionnelles en cours à la date d'entrée en vigueur demeurent régies par les dispositions antérieures jusqu'à leur terme. II. À leur renouvellement, les titres en cours sont convertis de plein droit dans la catégorie correspondante de l'article 11, selon une table de concordance fixée par décret en Conseil d'État. III. Les références au code antérieur figurant dans d'autres codes et lois s'entendent des dispositions correspondantes du présent code.
 
 
-### Livre V — Budget, débureaucratisation, transition et abrogation
-
-
 **Article 58. Office français de l'immigration et de l'intégration et Office français de protection des réfugiés et apatrides**
 
 L'Office français de l'immigration et de l'intégration, établissement public administratif de l'État, assure l'accueil et l'accompagnement des étrangers légalement admis, l'avis médical prévu à l'article 21, l'évaluation de vulnérabilité et la gestion des conditions matérielles d'accueil des demandeurs d'asile, ainsi que la mise en œuvre de l'aide au retour prévue à l'article 44. L'Office français de protection des réfugiés et apatrides, établissement public administratif doté de la personnalité civile et de l'autonomie financière et administrative, reconnaît la qualité de réfugié, accorde la protection subsidiaire et reconnaît le statut d'apatride en toute indépendance ; il ne reçoit aucune instruction dans l'exercice de ses missions de protection et exerce la protection juridique et administrative des personnes protégées ainsi que la délivrance des actes d'état civil les concernant. Un décret en Conseil d'État fixe l'organisation et le fonctionnement de ces établissements.
@@ -342,7 +339,7 @@ L'Office français de l'immigration et de l'intégration, établissement public 
 
 **Article 59. Cour nationale du droit d'asile**
 
-La Cour nationale du droit d'asile est une juridiction administrative spécialisée statuant en premier et dernier ressort, sous réserve du pourvoi en cassation devant le Conseil d'État, sur les recours formés contre les décisions de l'Office français de protection des réfugiés et apatrides mentionnées aux articles 27 et 31. Elle statue à juge unique dans les conditions de l'article 27, ou en formation collégiale lorsque la difficulté ou l'importance de l'affaire le justifie, composée d'un magistrat président, d'une personnalité qualifiée nommée par le vice-président du Conseil d'État et d'une personnalité nommée sur avis conforme du Haut-Commissaire des Nations unies pour les réfugiés ; elle peut se réunir en grande formation pour assurer l'unité de sa jurisprudence. Son siège, ses chambres territoriales, le statut de ses membres et ses règles de procédure sont fixés par décret en Conseil d'État.
+La Cour nationale du droit d'asile est une juridiction administrative spécialisée statuant en premier et dernier ressort, sous réserve du pourvoi en cassation devant le Conseil d'État, sur les recours formés contre les décisions de l'Office français de protection des réfugiés et apatrides mentionnées aux articles 27 et 31. Elle statue à juge unique dans les conditions de l'article 27, ou en formation collégiale lorsque la difficulté ou l'importance de l'affaire le justifie, composée d'un magistrat président, d'une personnalité qualifiée nommée par le vice-président du Conseil d'État et d'une personnalité nommée par la même autorité sur proposition du représentant en France du Haut-Commissaire des Nations unies pour les réfugiés ; elle peut se réunir en grande formation pour assurer l'unité de sa jurisprudence. Son siège, ses chambres territoriales, le statut de ses membres et ses règles de procédure sont fixés par décret en Conseil d'État.
 
 
 **Article 60. Interdiction administrative du territoire**
@@ -599,7 +596,7 @@ L'aide au retour volontaire est versée par l'Office français de l'immigration 
 
 **Article R. 27. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code de l'entrée et du séjour des étrangers et du droit d'asile, sous réserve de celles que l'article 57 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article, et de celles prises pour l'application des dispositions que l'article 54 de la partie législative maintient en vigueur, qui demeurent applicables aussi longtemps que ces dispositions. L'abrogation est sans effet sur les décisions individuelles prises antérieurement et sur la validité des titres de séjour délivrés avant l'entrée en vigueur du présent code.
+Sont abrogées les dispositions réglementaires antérieures du code de l'entrée et du séjour des étrangers et du droit d'asile, sous réserve de celles que l'article 57 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article, et de celles nécessaires à l'application des articles 58 à 63 de la partie législative, qui demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement. L'abrogation est sans effet sur les décisions individuelles prises antérieurement et sur la validité des titres de séjour délivrés avant l'entrée en vigueur du présent code.
 
 
 **Article R. 28. Entrée en vigueur, dispositions transitoires et table de concordance**

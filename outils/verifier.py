@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Vérifie les 50 codes : numérotation, renvois internes, renvois entre codes, registre des choix. Usage : python outils/verifier.py"""
+"""Vérifie les 50 codes : numérotation, renvois internes, renvois entre codes, clauses de maintien, registre des choix. Usage : python outils/verifier.py"""
 import json, pathlib, re, sys
 R = pathlib.Path(__file__).resolve().parent.parent
 C = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((R / "donnees/codes").glob("*.json"))}
@@ -31,6 +31,18 @@ for c, d in C.items():
                 for r, n in re.findall(r"(R\.\s?)?(\d+)", m["l"]):
                     nb += 1; o = C[NOMS[m["nom"]]]["reglement" if r else "loi"]
                     if not 1 <= int(n) <= len(o): err.append(f"{w} : renvoi à l'article {r}{n} de {NOMS[m['nom']]}")
+# renvois montants : un article cité comme « maintenant » d'anciens textes doit encore en maintenir
+TX = {(c, p, a["num"]): a["texte"].replace("’", "'") for c, d in C.items() for p, k in (("L", "loi"), ("R", "reglement")) for a in d[k]}
+GARDE = re.compile(r"demeure|maint[ie]|maintenu|antérieur|abrog|reste(?:nt)?\s|ne cesse", re.I)
+CODE = re.compile(rf"^,?\s(?:du|de\sce)\s[Cc]ode\s(?:de\sla\s|de\sl'|des\s|du\s|de\s)?(?P<nom>{_n})[^,;.()«»]{{0,45}}?\sminimal")
+VERS = re.compile(rf"\bque\s(?:l'article|ses\sarticles|les\sarticles)\s(?P<a>{LISTE})(?P<s>[^.;:]{{0,60}}?)\smaintien(?:t|nent)|mainten\w+(?:\sen\svigueur)?\s(?:par|à)\sl'article\s(?P<b>\d+)(?P<t>.{{0,110}})")
+for (c, p, n), t in TX.items():
+    for m in VERS.finditer(t):
+        s = m["s"] if m["a"] else m["t"]; x = CODE.match(s)
+        if m["a"] and "antérieur" in s: continue
+        for q in re.findall(r"\d+", re.sub(r"R\.\s?\d+", "", m["a"] or m["b"])):
+            v = (NOMS[x["nom"]] if x else c, "L", int(q))
+            if v not in TX or not GARDE.search(TX[v]): err.append(f"{c} {p}{n} : l'article {q} de {v[0]} ne maintient aucun ancien texte")
 ids = set()
 for r in CH:
     if (r["id"], r["code"]) in ids: err.append("choix en double " + r["id"])

@@ -16,7 +16,7 @@ La justice militaire assure la discipline, la cohésion des forces armées et la
 
 **Article 2. Juridictions spécialisées en temps de paix**
 
-En temps de paix, les infractions militaires et les infractions commises par des militaires dans l'exécution du service, en France comme à l'étranger, relèvent exclusivement des juridictions spécialisées en matière militaire. Celles-ci sont désignées aux articles 697 à 698-9 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal, et composées de magistrats professionnels indépendants. Ces infractions sont poursuivies par le procureur de la République près ces juridictions.
+En temps de paix, les infractions militaires et les infractions commises par des militaires dans l'exécution du service, en France comme à l'étranger, relèvent exclusivement des juridictions spécialisées en matière militaire. Celles-ci sont des tribunaux judiciaires désignés par décret, qui statuent dans les conditions prévues à l'article 86 du Code de procédure pénale minimal ; elles sont composées de magistrats professionnels indépendants. Ces infractions sont poursuivies par le procureur de la République près ces juridictions.
 
 
 **Article 3. Tribunaux aux armées en temps de guerre**
@@ -41,7 +41,7 @@ Les enquêtes relatives aux infractions militaires sont conduites sous la direct
 
 **Article 7. Application du Code de procédure pénale**
 
-Sous réserve des adaptations aux opérations extérieures prévues aux articles 698 à 698-9 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal, celui-ci s'applique intégralement à l'enquête, à la garde à vue, à la détention provisoire et au jugement.
+Sous réserve des adaptations aux opérations extérieures prévues à l'article 86 du Code de procédure pénale minimal, celui-ci s'applique intégralement à l'enquête, à la garde à vue, à la détention provisoire et au jugement.
 
 
 **Article 8. Droit à l'avocat et confidentialité**
@@ -223,7 +223,7 @@ Le présent code entre en vigueur six mois après sa promulgation. Ses modalité
 
 **Article 41. Organisation et compétence des juridictions des forces armées en temps de guerre**
 
-En cas d'état de guerre déclaré, les tribunaux territoriaux des forces armées sur le territoire de la République et les tribunaux militaires aux armées hors de ce territoire, établis par décret en conseil des ministres, sont composés d'un président et d'un assesseur magistrats judiciaires et de trois juges militaires de grade au moins égal à celui du prévenu. Le ministère public est exercé par un commissaire du gouvernement et l'instruction par un magistrat militaire, assistés d'un greffe militaire. Dans les limites de l'article 4, ces juridictions connaissent des infractions militaires ainsi que des crimes et délits commis par les militaires et personnes assimilées en temps de guerre ; les conflits de compétence sont tranchés par la Cour de cassation.
+En cas d'état de guerre déclaré, les tribunaux territoriaux des forces armées sur le territoire de la République et les tribunaux militaires aux armées hors de ce territoire, établis par décret en conseil des ministres, jugent à cinq membres : un président et un assesseur, magistrats judiciaires, et trois juges militaires pour les premiers ; un président et quatre juges militaires pour les seconds. Les juges militaires sont de grade au moins égal à celui du prévenu. Le ministère public est exercé par un commissaire du gouvernement et l'instruction par un magistrat militaire, assistés d'un greffe militaire. Dans les limites de l'article 4, ces juridictions connaissent des infractions militaires ainsi que des crimes et délits commis par les militaires et personnes assimilées en temps de guerre ; les conflits de compétence sont tranchés par la Cour de cassation.
 
 
 **Article 42. Poursuite, instruction, jugement et procédures particulières en temps de guerre**
@@ -238,30 +238,30 @@ Les jugements des juridictions des forces armées rendus en temps de guerre sont
 
 **Article 44. Tribunaux prévôtaux en temps de guerre**
 
-Hors du territoire de la République en temps de guerre, des tribunaux prévôtaux peuvent être établis dans la zone de stationnement des forces par arrêté du ministre de la défense. Présidé par un officier de gendarmerie prévôtale assisté d'un greffier, le tribunal prévôtal connaît des contraventions de police et des infractions mineures aux règlements de discipline générale commises par les militaires et personnels assimilés, à l'exclusion des civils non rattachés aux forces et des mineurs. Il statue publiquement selon une procédure simplifiée garantissant les droits de la défense ; ses décisions sont susceptibles de recours devant le tribunal militaire aux armées dont il relève.
+Hors du territoire de la République en temps de guerre, des tribunaux prévôtaux peuvent être établis dans la zone de stationnement des forces par arrêté du ministre de la défense. Composé d'un magistrat mobilisé et d'un greffier, le tribunal prévôtal connaît des contraventions de police autres que celles de la cinquième classe et des infractions mineures aux règlements de discipline générale commises par les militaires et personnels assimilés, à l'exclusion des civils non rattachés aux forces et des mineurs. Il statue publiquement selon une procédure simplifiée garantissant les droits de la défense ; ses décisions sont susceptibles de recours devant le tribunal militaire aux armées dont il relève.
 
 
 **Article 45. Provocation à la désertion, recel de déserteur et mutilation volontaire**
 
-Le fait de provoquer ou de favoriser par quelque moyen que ce soit la désertion d'un militaire est puni de trois ans d'emprisonnement en temps de paix et de dix ans en temps de guerre. Le recel sciemment commis d'un déserteur ou le fait de le soustraire aux recherches est puni de deux ans d'emprisonnement, et de cinq ans en temps de guerre. Est puni de cinq ans d'emprisonnement, et de dix ans en temps de guerre, tout militaire qui se rend volontairement impropre au service, temporairement ou définitivement, pour se soustraire à ses obligations militaires ; les complices encourent les mêmes peines, portées au double s'ils sont professionnels de santé.
+Le fait de provoquer ou de favoriser par quelque moyen que ce soit la désertion d'un militaire est puni de trois ans d'emprisonnement en temps de paix et de dix ans en temps de guerre. Le recel sciemment commis d'un déserteur ou le fait de le soustraire aux recherches est puni de deux ans d'emprisonnement. Est puni de cinq ans d'emprisonnement, et de dix ans en temps de guerre, tout militaire qui se rend volontairement impropre au service, temporairement ou définitivement, pour se soustraire à ses obligations militaires ; les complices encourent les mêmes peines, portées au double s'ils sont professionnels de santé.
 
 
 **Article 46. Atteintes à l'honneur, au devoir, à la discipline et aux consignes**
 
 Sans préjudice des articles 11 à 15, sont réprimées les infractions militaires suivantes :
 
-1° Le complot formé par plusieurs militaires contre l'autorité du commandement ou la discipline est puni de dix ans d'emprisonnement, portés à vingt ans de réclusion criminelle en temps de guerre ;
+1° Le complot formé par plusieurs militaires contre l'autorité du commandement ou la discipline est puni de dix ans d'emprisonnement, portés à la réclusion criminelle à perpétuité en temps de guerre ;
 
-2° Le pillage ou le dégât de biens commis en bande par des militaires est puni de quinze ans de réclusion criminelle, portés à la réclusion criminelle à perpétuité avec armes ou violences ; le faux en écriture militaire, l'outrage au drapeau ou à l'armée et l'usurpation d'uniforme ou de commandement sont punis de trois à cinq ans d'emprisonnement ;
+2° Le pillage ou le dégât de biens commis en bande par des militaires est puni de quinze ans de réclusion criminelle, portés à la réclusion criminelle à perpétuité avec armes ou violences ; le faux en comptabilité militaire est puni de vingt ans de réclusion criminelle ; l'outrage au drapeau ou à l'armée et l'usurpation d'uniforme ou de commandement sont punis de trois à cinq ans d'emprisonnement ;
 
-3° La rébellion envers la force armée, les violences envers une sentinelle ou vedette et le refus d'un service légalement dû sont punis de deux à dix ans d'emprisonnement selon les circonstances et le temps de guerre ;
+3° La rébellion envers la force armée est punie d'un an d'emprisonnement, ou de trois ans si elle est armée ; le refus d'obéissance est puni de deux ans, portés à cinq ans en temps de guerre ; les violences envers une sentinelle ou vedette sont punies de trois ans d'emprisonnement, de cinq ans en réunion et de vingt ans de réclusion criminelle à main armée, portés à la perpétuité en temps de guerre ;
 
-4° La violation d'une consigne générale ou particulière, l'abandon de poste hors présence de l'ennemi et le sommeil en faction sont punis de deux ans d'emprisonnement, portés à cinq ans en temps de guerre ou lorsque la sécurité d'un bâtiment, d'un aéronef ou d'une unité est compromise.
+4° La violation d'une consigne générale ou particulière est punie de deux ans d'emprisonnement, portés à cinq ans en temps de guerre ; l'abandon de poste en faction hors présence de l'ennemi est puni d'un an et le sommeil en faction de six mois, portés à dix ans en temps de guerre ou lorsque la sécurité d'un bâtiment, d'un aéronef ou d'une unité est compromise.
 
 
 **Article 47. Trahison, espionnage et atteintes à la défense nationale en temps de guerre**
 
-En temps de guerre, le fait pour tout militaire de porter les armes contre la France, d'entretenir des intelligences avec une puissance ennemie pour favoriser ses entreprises, de lui livrer des troupes, territoires, ouvrages, matériels ou informations de défense, ou de pratiquer l'espionnage au profit de l'ennemi est puni de la réclusion criminelle à perpétuité. La provocation à passer à l'ennemi, le sabotage d'installations militaires, la démoralisation organisée des armées et toute autre atteinte volontaire à la défense nationale en temps de guerre sont punis de vingt à trente ans de réclusion criminelle. Ces infractions sont poursuivies sans préjudice de l'article 14 et du Code pénal minimal.
+En temps de guerre, le fait pour tout militaire de porter les armes contre la France, d'entretenir des intelligences avec une puissance ennemie pour favoriser ses entreprises, de lui livrer des troupes, territoires, ouvrages, matériels ou informations de défense, ou de pratiquer l'espionnage au profit de l'ennemi est puni de la réclusion criminelle à perpétuité. Sont punies de la même peine, en temps de guerre, la provocation de militaires à passer au service d'une puissance étrangère, la participation à une entreprise de démoralisation de l'armée et l'entrave au fonctionnement du matériel militaire ou aux mouvements des forces. Les atteintes au secret de la défense nationale commises en temps de guerre sont punies de vingt ans de réclusion criminelle. Ces infractions sont poursuivies sans préjudice de l'article 14 et du Code pénal minimal.
 
 
 **Article 48. Régime du contrat de service civique, indemnisation et organismes d'accueil**
@@ -299,12 +299,12 @@ Le guichet numérique unique est accessible depuis le portail national des servi
 
 **Article R. 3. Modalités de désignation et de saisine des juridictions spécialisées**
 
-Les juridictions spécialisées en matière militaire sont celles que désignent l'article 697 du code de procédure pénale, maintenu par l'article 79 du Code de procédure pénale minimal, et ses textes d'application. Le procureur de la République près ces juridictions reçoit les procès-verbaux par voie électronique sécurisée. En opération extérieure, la saisine est transmise par tout moyen de communication sécurisé. Les spécifications techniques de transmission et de traçabilité sont fixées par arrêté conjoint des ministres de la justice et des armées.
+Les juridictions spécialisées en matière militaire sont les tribunaux judiciaires désignés par décret en application de l'article 2 de la partie législative. Le procureur de la République près ces juridictions reçoit les procès-verbaux par voie électronique sécurisée. En opération extérieure, la saisine est transmise par tout moyen de communication sécurisé. Les spécifications techniques de transmission et de traçabilité sont fixées par arrêté conjoint des ministres de la justice et des armées.
 
 
 **Article R. 4. Modalités de l'enquête judiciaire militaire et de la garde à vue**
 
-Les officiers de police judiciaire de la gendarmerie nationale et de la gendarmerie prévôtale consignent leurs opérations dans des procès-verbaux transmis par voie électronique sécurisée au procureur de la République près la juridiction spécialisée. La notification des droits de la personne gardée à vue et la prolongation de la garde à vue ont lieu dans les conditions prévues par le code de procédure pénale. En opération extérieure, les délais sont ceux prévus par le code de procédure pénale, sous réserve des adaptations prévues aux articles 698 à 698-9 de l'ancien code, maintenus par l'article 79 du Code de procédure pénale minimal.
+Les officiers de police judiciaire de la gendarmerie nationale et de la gendarmerie prévôtale consignent leurs opérations dans des procès-verbaux transmis par voie électronique sécurisée au procureur de la République près la juridiction spécialisée. La notification des droits de la personne gardée à vue et la prolongation de la garde à vue ont lieu dans les conditions prévues par le code de procédure pénale. En opération extérieure, les délais sont ceux prévus par le code de procédure pénale, sous réserve des adaptations prévues à l'article 86 du Code de procédure pénale minimal.
 
 
 **Article R. 5. Modalités techniques de l'accès à l'avocat et de la visioconférence**
@@ -393,7 +393,7 @@ Les procédures judiciaires militaires en cours à la date d'entrée en vigueur 
 
 **Article R. 19. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code de justice militaire et du code du service national, sous réserve de celles relatives aux juridictions et à la procédure du temps de guerre que l'article 39 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'à la date que fixe cet article, de celles prises pour l'application des articles L. 321-18 à L. 324-11 et L. 331-1 à L. 333-7 que le même article maintient, et de celles prises pour l'application des dispositions que l'article 27 de la partie législative maintient en vigueur, qui demeurent applicables jusqu'au remplacement de ces dispositions. Les dispositions abrogées demeurent applicables aux procédures et engagements en cours dans la mesure prévue à l'article 38.
+Sont abrogées les dispositions réglementaires antérieures du code de justice militaire et du code du service national, sous réserve de celles relatives aux juridictions et à la procédure du temps de guerre et de celles nécessaires à l'application des articles 27 et 41 à 49 de la partie législative, qui demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement. Les dispositions abrogées demeurent applicables aux procédures et engagements en cours dans la mesure prévue à l'article 38.
 
 
 **Article R. 20. Entrée en vigueur**

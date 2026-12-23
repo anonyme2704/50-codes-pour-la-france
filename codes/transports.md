@@ -21,7 +21,7 @@ L'obligation légale imposant aux collectivités territoriales d'instaurer des z
 
 **Article 3. Autorités organisatrices de la mobilité**
 
-Conformément à l'article 72 de la Constitution, les régions et collectivités territoriales organisent librement leurs services publics de transport de voyageurs dans le cadre du règlement (CE) n° 1370/2007. Elles attribuent leurs contrats de service public par appel d'offres ouvert et concurrentiel, sans obligation de recourir à un opérateur historique, sous réserve des cas et du calendrier prévus à l'article 4, ni de planification bureaucratique nationale (plans de mobilité obligatoires abrogés).
+Conformément à l'article 72 de la Constitution, les régions et collectivités territoriales organisent librement leurs services publics de transport de voyageurs dans le cadre du règlement (CE) n° 1370/2007. Elles attribuent leurs contrats de service public par appel d'offres ouvert et concurrentiel, sans obligation de recourir à un opérateur historique, sous réserve des cas et du calendrier prévus à l'article 4, ni de planification nationale (plans de mobilité obligatoires abrogés).
 
 Les régions organisent les transports scolaires. Nul ne conduit un transport collectif en contact habituel avec des mineurs ou des personnes vulnérables après une condamnation entraînant cette incapacité. Demeurent en vigueur les articles L. 1231-1 à L. 1231-4, L. 2121-3, L. 3111-1 à L. 3111-10 et L. 3116-3-1 du code des transports antérieur.
 
@@ -226,7 +226,7 @@ Les services d'assistance en escale dans les aéroports sont ouverts à la concu
 
 **Article 41. Continuité du contrôle aérien et des survols européens**
 
-La déclaration individuelle de participation à une grève quarante-huit heures à l'avance prévue à l'article 5 s'applique aux personnels du contrôle de la navigation aérienne. Le service minimum garantit en toutes circonstances la sécurité des vols et la continuité des survols de l'espace aérien français.
+La déclaration individuelle de participation à une grève quarante-huit heures à l'avance prévue à l'article 5 s'applique aux personnels du contrôle de la navigation aérienne. Le service minimum garantit en toutes circonstances la sécurité des vols et la continuité des survols de l'espace aérien français. Le ministre chargé de l'aviation civile peut restreindre ou interdire temporairement l'usage d'un aérodrome lorsque les conditions de la circulation aérienne, notamment en cas de grève, ou l'ordre public le justifient.
 
 
 **Article 42. Services portuaires et emploi des ouvriers dockers**
@@ -333,7 +333,7 @@ II. Les institutions, la police des transports, les délits de sécurité, la di
 
 - 1° les dispositions que les articles 3, 4, 5, 6, 25, 27, 28, 37, 42 et 44 maintiennent expressément ;
 
-- 2° les articles L. 1803-1 à L. 1803-18 (continuité territoriale outre-mer), L. 2231-1 à L. 2231-9 (protection du domaine ferroviaire) et L. 3452-6 à L. 3452-10 (exercice illégal du transport routier).
+- 2° les articles L. 1803-1 à L. 1803-18 (continuité territoriale outre-mer), L. 2231-1 à L. 2231-9 (protection du domaine ferroviaire) et L. 3452-6 à L. 3452-10 (exercice illégal du transport routier) ; les articles L. 6350-1 à L. 6352-1 (servitudes aéronautiques et obstacles à la navigation aérienne), avec leurs textes d'application.
 
 III. Les pensions de retraite et régimes de protection sociale spécifiques des marins relèvent exclusivement du Code unique des pensions publiques, militaires et marins minimal ; les litiges individuels de travail des marins relèvent du Code du travail minimal et de la Convention du travail maritime (MLC 2006) conformément à l'article 21.
 
@@ -418,7 +418,7 @@ II. L'Établissement public de sécurité ferroviaire (EPSF) est un établisseme
 
 I. Les agents assermentés et agréés des exploitants de transport public, ainsi que les services internes de sécurité de la SNCF (SUGE) et de la RATP (GPSR), assurent la sûreté des voyageurs, la protection des personnels et des biens et le contrôle des titres de transport dans les véhicules et emprises affectés au transport public. Ils constatent par procès-verbal les contraventions à la police des transports, recueillent l'identité des contrevenants, perçoivent les indemnités forfaitaires, procèdent à des inspections visuelles et fouilles de bagages avec le consentement des personnes et enjoignent de quitter les emprises en cas de trouble à l'ordre public. Les agents des services internes de sécurité peuvent être autorisés par l'autorité administrative à porter une arme dans l'exercice de leurs missions.
 
-II. Est puni de six mois d'emprisonnement et de 7 500 € d'amende le fait de voyager de manière habituelle sans titre de transport valable, après plus de cinq procès-verbaux dans une période de douze mois, ou de déclarer une fausse identité ou adresse aux agents assermentés. Les atteintes à la sûreté des réseaux, les intrusions sur les voies et l'entrave à la circulation des véhicules de transport public sont punies conformément au code pénal et aux articles 68 et 73.
+II. Est puni de six mois d'emprisonnement et de 7 500 € d'amende le fait de voyager de manière habituelle sans titre de transport valable, après plus de cinq procès-verbaux dans une période de douze mois. Déclarer intentionnellement une fausse identité ou adresse aux agents assermentés est puni de deux mois d'emprisonnement et de 3 750 € d'amende. Les atteintes à la sûreté des réseaux, les intrusions sur les voies et l'entrave à la circulation des véhicules de transport public sont punies conformément au code pénal et aux articles 68 et 73.
 
 
 **Article 68. Délits relatifs aux marchandises dangereuses, aux enquêtes techniques et à la sûreté**
@@ -466,7 +466,7 @@ I. La société Aéroports de Paris est une société anonyme chargée d'aménag
 
 II. Le ministre chargé de l'aviation civile, les agents commissionnés et assermentés de la direction générale de l'aviation civile et les officiers et agents de police judiciaire exercent la police de la circulation aérienne, des aérodromes et de la sûreté aéroportuaire. Les manquements aux règles de sécurité, de sûreté, de nuisances sonores et d'exploitation aérienne sont passibles d'amendes administratives prononcées après procédure contradictoire, ainsi que de la suspension ou du retrait des licences, agréments et certificats.
 
-III. Est puni d'un an d'emprisonnement et de 75 000 € d'amende le fait de conduire un aéronef sans certificat de navigabilité, sans licence valide, en état d'ivresse ou sous l'emprise de stupéfiants, de survoler délibérément une zone interdite, de mettre en danger la sécurité d'un vol — y compris par un aéronef sans équipage à bord — ou de refuser d'obtempérer aux injonctions des autorités de contrôle aérien. L'alcoolémie ou l'usage de stupéfiants par un conducteur de train ou un personnel exerçant une tâche essentielle de sécurité ferroviaire est puni des mêmes peines lorsqu'il expose autrui à un risque d'accident.
+III. Est puni d'un an d'emprisonnement et de 75 000 € d'amende le fait de conduire un aéronef sans certificat de navigabilité, sans licence valide, en état d'ivresse ou sous l'emprise de stupéfiants, de mettre en danger la sécurité d'un vol — y compris par un aéronef sans équipage à bord — ou de refuser d'obtempérer aux injonctions des autorités de contrôle aérien. Le survol délibéré d'une zone interdite est puni d'un an d'emprisonnement et de 45 000 € d'amende. L'alcoolémie ou l'usage de stupéfiants par un conducteur de train ou un personnel exerçant une tâche essentielle de sécurité ferroviaire est puni des mêmes peines lorsqu'il expose autrui à un risque d'accident.
 
 
 ## Partie réglementaire

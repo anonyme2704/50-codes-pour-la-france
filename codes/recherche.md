@@ -41,7 +41,7 @@ Conformément au règlement (UE) 2021/695 établissant Horizon Europe, les organ
 
 **Article 7. Organismes publics et tutelle des laboratoires**
 
-Un laboratoire rattaché à une université autonome relève d'une tutelle administrative et comptable unique, mettant fin au mille-feuille des doubles ou triples tutelles entre organismes nationaux et universités.
+Un laboratoire rattaché à une université autonome relève d'une tutelle administrative et comptable unique.
 
 
 **Article 8. Évaluation par les pairs**
@@ -248,9 +248,6 @@ Le présent code entre en vigueur six mois après sa promulgation.
 I. Les références au code de la recherche figurant dans d'autres textes sont réputées faites aux dispositions correspondantes du présent code ; une table de concordance est publiée au Journal officiel avant l'entrée en vigueur. II. Les dispositions réglementaires prises pour l'application du code antérieur demeurent en vigueur, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur. III. Les statuts particuliers des établissements publics de recherche mentionnés aux articles 47 et 48 sont mis en conformité avec l'article 7 par décret en Conseil d'État au plus tard deux ans après l'entrée en vigueur du présent code ; les procédures disciplinaires, d'évaluation et d'autorisation en cours sont poursuivies selon les règles antérieures.
 
 
-### Livre IV — Budget, droits acquis et abrogation
-
-
 **Article 47. Établissements publics à caractère scientifique et technologique (EPST) et Agence nationale de la recherche (ANR)**
 
 I. Les établissements publics nationaux à caractère scientifique et technologique (EPST) sont dotés de la personnalité morale et de l'autonomie financière. Ils conduisent des activités de recherche fondamentale et appliquée, de valorisation, de formation par la recherche et de diffusion de la culture scientifique ; ils peuvent créer des filiales, prendre des participations et participer à des groupements avec des universités ou des partenaires publics et privés. Ils sont administrés par un conseil d'administration comprenant des représentants de l'État, des personnalités qualifiées et des représentants élus du personnel, assisté d'un conseil scientifique ; leurs statuts sont fixés par décret en Conseil d'État, dans le respect de l'article 7. II. L'Agence nationale de la recherche (ANR) est un établissement public national à caractère administratif placé sous la tutelle du ministre chargé de la recherche. Elle a pour mission de financer et de promouvoir le développement des recherches fondamentales et appliquées, l'innovation technique et le transfert technologique, ainsi que les partenariats entre secteur public et secteur privé, par appels à projets compétitifs évalués par des pairs dans les conditions de l'article 2. Elle est administrée par un conseil d'administration et un président-directeur général ; ses ressources proviennent des dotations de l'État, des crédits européens et de conventions publiques ou privées.
@@ -391,7 +388,7 @@ La demande de qualification d'une unité détenant des savoirs ou technologies s
 
 **Article R. 20. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code de la recherche, sous réserve de celles que l'article 46 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article : les dispositions non contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après son entrée en vigueur ; celles relatives au statut des établissements publics à caractère scientifique et technologique et aux procédures disciplinaires, d'évaluation et d'autorisation en cours, dans les conditions du III de cet article. Demeurent également en vigueur les dispositions réglementaires prises pour l'application des articles L. 251-1 à L. 251-3 du code antérieur, relatifs à la recherche marine, que l'article 22 maintient. Une table de concordance est publiée au Journal officiel avant l'entrée en vigueur.
+Sont abrogées les dispositions réglementaires antérieures du code de la recherche, sous réserve de celles que l'article 46 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article : les dispositions non contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après son entrée en vigueur ; celles relatives au statut des établissements publics à caractère scientifique et technologique et aux procédures disciplinaires, d'évaluation et d'autorisation en cours, dans les conditions que fixe cet article. Demeurent également en vigueur les dispositions réglementaires prises pour l'application des articles L. 251-1 à L. 251-3 du code antérieur, relatifs à la recherche marine, jusqu'à leur remplacement. Une table de concordance est publiée au Journal officiel avant l'entrée en vigueur.
 
 
 **Article R. 21. Entrée en vigueur et continuité des contrats en cours**

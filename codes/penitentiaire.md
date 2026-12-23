@@ -41,7 +41,7 @@ Tout établissement pénitentiaire est équipé de brouilleurs de téléphonie m
 
 **Article 7. Fouilles et discipline**
 
-Les surveillants procèdent aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité. Les fouilles intégrales sont justifiées par la présomption d'une infraction ou par les risques que le comportement du détenu fait courir ; elles ne sont réalisées qu'en cas d'insuffisance des moyens de détection électronique. Toute agression contre un agent ou un codétenu peut entraîner un placement préventif en quartier disciplinaire, dans les conditions de l'article 44, et donne lieu à poursuite pénale prioritaire.
+Les surveillants procèdent aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité. Les fouilles intégrales sont justifiées par la présomption d'une infraction ou par les risques que le comportement du détenu fait courir ; elles ne sont réalisées qu'en cas d'insuffisance des moyens de détection électronique. Leur nature et leur fréquence sont strictement adaptées à ces nécessités et à la personnalité de la personne détenue. Toute agression contre un agent ou un codétenu peut entraîner un placement préventif en quartier disciplinaire, dans les conditions de l'article 44, et donne lieu à poursuite pénale prioritaire.
 
 
 **Article 8. Encellulement individuel**
@@ -162,7 +162,7 @@ La détention à domicile sous surveillance électronique (bracelet GPS) est ré
 
 **Article 30. Suivi socio-judiciaire et rétention de sûreté**
 
-À l'issue de leur peine, les auteurs de crimes sexuels ou violents présentant une dangerosité avérée et un risque élevé de récidive font l'objet d'un suivi socio-judiciaire strict (bracelet mobile GPS, soins obligatoires) ou, en cas de dangerosité exceptionnelle, d'une rétention de sûreté. Celle-ci n'est possible qu'à l'égard d'une personne condamnée à une peine d'au moins quinze ans de réclusion criminelle par une décision ayant expressément prévu le réexamen de sa situation ; elle est prononcée pour un an, renouvelable, par la juridiction et selon la procédure des articles 706-53-13 à 706-53-22 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal.
+À l'issue de leur peine, les auteurs de crimes sexuels ou violents présentant une dangerosité avérée et un risque élevé de récidive font l'objet d'un suivi socio-judiciaire strict (bracelet mobile GPS, soins obligatoires) ou, en cas de dangerosité exceptionnelle, d'une rétention de sûreté. Celle-ci n'est possible qu'à l'égard d'une personne condamnée à une peine d'au moins quinze ans de réclusion criminelle par une décision ayant expressément prévu le réexamen de sa situation ; elle est prononcée pour un an, renouvelable, par la juridiction et selon la procédure prévues à l'article 90 du Code de procédure pénale minimal.
 
 
 **Article 31. Information des victimes avant une libération**
@@ -235,7 +235,7 @@ Les dispositions des articles 11, 27 et 28, la rétention de sûreté prévue à
 
 **Article 44. Procédure disciplinaire contradictoire**
 
-Aucune sanction disciplinaire ne peut être prononcée sans que le détenu ait été informé des faits reprochés et mis en mesure de présenter ses observations, assisté s'il le souhaite d'un avocat, devant une commission présidée par le chef d'établissement. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables ; la sanction de cellule disciplinaire ne peut excéder trente jours. Les sanctions sont proportionnées à la gravité des faits et à la personnalité de leur auteur, et susceptibles de recours devant le juge administratif. Un décret en Conseil d'État fixe la liste des fautes et des sanctions.
+Aucune sanction disciplinaire ne peut être prononcée sans que le détenu ait été informé des faits reprochés et du droit qu'il a de se taire, et mis en mesure de présenter ses observations, assisté s'il le souhaite d'un avocat, devant une commission présidée par le chef d'établissement. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables ; la sanction de cellule disciplinaire ne peut excéder trente jours. Les sanctions sont proportionnées à la gravité des faits et à la personnalité de leur auteur, et susceptibles de recours devant le juge administratif. Un décret en Conseil d'État fixe la liste des fautes et des sanctions.
 
 
 **Article 45. Places de prison outre-mer**
@@ -250,7 +250,7 @@ Tous les trois ans, la Cour des comptes évalue la baisse du taux de récidive, 
 
 **Article 47. Cohérence avec le code pénal et le code de procédure pénale**
 
-Le présent code s'applique sans préjudice des dispositions du Code pénal minimal et du Code de procédure pénale minimal relatives à l'exécution et à l'application des peines. Le juge, le tribunal et la chambre de l'application des peines statuent dans les conditions des articles 712-1 à 712-23 du code de procédure pénale, maintenus par l'article 79 du Code de procédure pénale minimal ; le condamné peut faire appel dans les mêmes conditions que le procureur de la République et, pour les jugements, dans un délai de dix jours.
+Le présent code s'applique sans préjudice des dispositions du Code pénal minimal et du Code de procédure pénale minimal relatives à l'exécution et à l'application des peines. Le juge, le tribunal et la chambre de l'application des peines statuent dans les conditions prévues à l'article 91 du Code de procédure pénale minimal ; le condamné peut faire appel dans les mêmes conditions que le procureur de la République et, pour les jugements, dans un délai de dix jours.
 
 
 **Article 48. Dignité et protection des femmes détenues et détenus vulnérables**
@@ -278,7 +278,7 @@ L'administration pénitentiaire garantit à toute personne détenue le respect d
 
 **Article 52. Acteurs, établissements, statut des personnels, réserve et contrôles**
 
-Le service public pénitentiaire est assuré par les établissements pénitentiaires (maisons d'arrêt et établissements pour peines) et les services pénitentiaires d'insertion et de probation, avec le concours des autres services publics et des associations habilitées. Les personnels de l'administration pénitentiaire sont assermentés, soumis à des règles de déontologie fixées par décret en Conseil d'État et relèvent d'un statut spécial comportant l'interdiction du droit de grève compensée par des garanties statutaires particulières ; ils peuvent requérir le concours de la force publique. Une réserve civile pénitentiaire, ouverte aux anciens personnels retraités volontaires, apporte son appui aux missions de l'administration. Outre les contrôles prévus à l'article 14, les députés, les sénateurs, les représentants au Parlement européen élus en France et les bâtonniers peuvent visiter à tout moment les établissements pénitentiaires.
+Le service public pénitentiaire est assuré par les établissements pénitentiaires (maisons d'arrêt et établissements pour peines) et les services pénitentiaires d'insertion et de probation, avec le concours des autres services publics et des associations habilitées. Les personnels de l'administration pénitentiaire sont assermentés, soumis à des règles de déontologie fixées par décret en Conseil d'État et relèvent d'un statut spécial comportant l'interdiction du droit de grève compensée par des garanties statutaires particulières ; ils peuvent requérir le concours de la force publique. Une réserve civile pénitentiaire, ouverte aux anciens personnels retraités volontaires, apporte son appui aux missions de l'administration. Outre les contrôles prévus à l'article 14, les députés, les sénateurs, les représentants au Parlement européen élus en France et, dans leur ressort, les bâtonniers peuvent visiter à tout moment les établissements pénitentiaires.
 
 
 **Article 53. Écrou, affectation, encellulement, mineurs et parcours d'exécution**
@@ -288,7 +288,7 @@ Nul ne peut être incarcéré sans titre de détention régulier inscrit au regi
 
 **Article 54. Sécurité, isolement administratif, usage de la force et régime disciplinaire**
 
-L'administration pénitentiaire assure la surveillance et le renseignement pénitentiaire nécessaires au maintien de l'ordre et à la prévention des évasions et des infractions ; la vidéosurveillance peut être déployée dans les espaces collectifs et, à titre exceptionnel et motivé pour prévenir un risque imminent de suicide ou d'évasion, en cellule de protection d'urgence. Les personnels ne font usage de la force et des moyens de contrainte qu'en cas d'absolue nécessité et de manière strictement proportionnée, notamment pour prévenir une évasion, repousser une violence ou maîtriser une résistance. Le placement à l'isolement administratif, par mesure de protection ou de sécurité, est décidé par décision motivée pour une durée maximale de trois mois, renouvelable après avis médical dans la limite fixée par décret en Conseil d'État, et susceptible de recours. Toute sanction disciplinaire prononcée dans les conditions de l'article 44 fait l'objet d'un suivi médical en cellule disciplinaire et d'un recours administratif préalable obligatoire avant la saisine du juge administratif.
+L'administration pénitentiaire assure la surveillance et le renseignement pénitentiaire nécessaires au maintien de l'ordre et à la prévention des évasions et des infractions ; la vidéosurveillance peut être déployée dans les espaces collectifs et, à titre exceptionnel et motivé pour prévenir un risque imminent de suicide ou d'évasion, en cellule de protection d'urgence. Les personnels ne font usage de la force et des moyens de contrainte qu'en cas d'absolue nécessité et de manière strictement proportionnée, notamment pour prévenir une évasion, repousser une violence ou maîtriser une résistance. Le placement à l'isolement administratif, par mesure de protection ou de sécurité, est décidé par décision motivée pour une durée maximale de trois mois, renouvelable après avis médical dans la limite fixée par décret en Conseil d'État, et susceptible de recours. Il ne peut être renouvelé qu'après un débat contradictoire, au cours duquel la personne détenue, qui peut être assistée de son avocat, présente ses observations ; au-delà d'un an, il ne peut être prolongé qu'après avis de l'autorité judiciaire. Toute sanction disciplinaire prononcée dans les conditions de l'article 44 fait l'objet d'un recours administratif préalable obligatoire avant la saisine du juge administratif ; la personne placée en cellule disciplinaire bénéficie d'un suivi médical.
 
 
 **Article 55. Accès au droit, défense, hygiène, santé et protection sociale**
@@ -493,7 +493,7 @@ Le dossier de suivi comprend, par établissement, le taux d'occupation carcéral
 
 **Article R. 25. Sort des dispositions réglementaires antérieures**
 
-Les dispositions réglementaires antérieures du code pénitentiaire contraires au présent code sont abrogées. Les autres demeurent applicables jusqu'à leur modification, conformément à l'article 49, notamment celles prises pour l'application des dispositions législatives relatives au statut des personnels, à l'écrou, aux droits des personnes détenues, aux voies de recours et à l'outre-mer que cet article maintient en vigueur.
+Les dispositions réglementaires antérieures du code pénitentiaire contraires au présent code sont abrogées. Les autres demeurent applicables jusqu'à leur modification, conformément à l'article 49, notamment celles relatives au statut des personnels, à l'écrou, aux droits des personnes détenues, aux voies de recours et à l'outre-mer, nécessaires à l'application des articles 51 à 59.
 
 
 **Article R. 26. Entrée en vigueur**

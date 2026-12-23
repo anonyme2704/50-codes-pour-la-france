@@ -36,7 +36,7 @@ Les décisions relatives aux renseignements tarifaires contraignants (RTC) et re
 
 **Article 6. Représentation en douane**
 
-Toute entreprise peut effectuer elle-même ses déclarations en douane ou désigner librement un représentant en douane établi dans l'Union européenne sans quota ni agrément corporatiste national.
+Toute entreprise peut effectuer elle-même ses déclarations en douane ou désigner librement un représentant en douane établi dans l'Union européenne sans quota ni agrément national.
 
 
 **Article 7. Autoliquidation de la TVA à l'importation**
@@ -84,7 +84,7 @@ L'action opérationnelle de l'administration des douanes est concentrée en prio
 
 **Article 15. Contrôle de l'argent liquide aux frontières externes**
 
-Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale redondante de déclaration de capitaux aux frontières intra-européennes est abrogée. Dans les cas prévus à l'article 7 de ce règlement, l'administration des douanes peut retenir l'argent liquide par décision motivée, pour une durée de trente jours au plus, prolongeable par le procureur de la République, après évaluation de sa nécessité et de sa proportionnalité, jusqu'à quatre-vingt-dix jours au total ; le porteur et le propriétaire des sommes peuvent contester la décision devant le juge des libertés et de la détention dans un délai de quinze jours à compter de sa notification et l'argent est restitué dès que la retenue cesse. Le manquement intentionnel à l'obligation de déclaration est puni d'une amende au plus égale à 50 % du montant de l'argent liquide non déclaré.
+Conformément au règlement (UE) 2018/1672, toute personne entrant dans l'Union européenne ou en sortant avec de l'argent liquide d'une valeur égale ou supérieure à 10 000 euros en fait la déclaration gratuite aux autorités douanières. L'obligation nationale de déclaration de capitaux aux frontières intra-européennes est abrogée. Dans les cas prévus à l'article 7 de ce règlement, l'administration des douanes peut retenir l'argent liquide par décision motivée, pour une durée de trente jours au plus, prolongeable par le procureur de la République, après évaluation de sa nécessité et de sa proportionnalité, jusqu'à quatre-vingt-dix jours au total ; le porteur et le propriétaire des sommes peuvent contester la décision devant le juge des libertés et de la détention dans un délai de quinze jours à compter de sa notification et l'argent est restitué dès que la retenue cesse. Le manquement intentionnel à l'obligation de déclaration est puni d'une amende au plus égale à 50 % du montant de l'argent liquide non déclaré.
 
 
 **Article 16. Retenue des marchandises soupçonnées de contrefaçon**
@@ -163,7 +163,7 @@ Lorsqu'un opérateur de bonne foi rectifie spontanément, ou à la première dem
 
 **Article 29. Proportionnalité des sanctions**
 
-Conformément à l'article 42 du règlement (UE) n° 952/2013 et à l'article 8 de la Déclaration de 1789, les sanctions douanières sont strictement proportionnées aux droits éludés et à la gravité de la faute ; les amendes confiscatoires multiples de la valeur de la marchandise pour simple irrégularité formelle sont abrogées. Les manquements non intentionnels aux obligations déclaratives sont punis d'une amende au plus égale au double des droits éludés. Lorsqu'aucun droit n'est éludé, l'amende est comprise entre 150 € et 1 500 € par déclaration. Ces amendes sont prononcées par l'administration des douanes, après la procédure contradictoire de l'article 9, et contestées dans les conditions de l'article 32.
+Conformément à l'article 42 du règlement (UE) n° 952/2013 et à l'article 8 de la Déclaration de 1789, les sanctions douanières sont strictement proportionnées aux droits éludés et à la gravité de la faute ; les amendes multiples de la valeur de la marchandise pour simple irrégularité formelle sont abrogées. Les manquements non intentionnels aux obligations déclaratives sont punis d'une amende au plus égale au double des droits éludés. Lorsqu'aucun droit n'est éludé, l'amende est comprise entre 150 € et 1 500 € par déclaration. Ces amendes sont prononcées par l'administration des douanes, après la procédure contradictoire de l'article 9, et contestées dans les conditions de l'article 32.
 
 
 **Article 30. Peines d'emprisonnement et confiscation des avoirs**
@@ -211,7 +211,7 @@ Les moyens de l'administration des douanes et l'ensemble des droits et recettes 
 
 **Article 38. Recouvrement des taxes intérieures**
 
-Le recouvrement de l'ensemble des taxes intérieures non douanières est unifié au sein de l'administration fiscale unique afin de recentrer les douanes sur le contrôle des flux et des frontières.
+Le recouvrement de l'ensemble des taxes intérieures non douanières est unifié au sein de l'administration fiscale unique.
 
 
 **Article 39. Continuité des agréments OEA et régimes particuliers en cours**
@@ -259,12 +259,9 @@ I. Constitue un délit douanier, puni de trois ans d'emprisonnement et d'une ame
 I. Les infractions commises avant l'entrée en vigueur du présent code demeurent poursuivies, jugées et exécutées selon les dispositions antérieures, lorsque les faits restent incriminés par le présent code. La sanction appliquée ne peut toutefois excéder celle prévue par le présent code. II. Les procédures de contrôle, de recouvrement et de contentieux en cours, les actes régulièrement accomplis et les transactions conclues conservent leurs effets. III. Les missions exercées par l'administration des douanes en vertu d'autres codes ou lois sont maintenues jusqu'à leur réattribution expresse par la loi.
 
 
-### Livre IV — Budget, gouvernance et abrogation
-
-
 **Article 48. Rayon des douanes**
 
-Le rayon des douanes comprend une zone maritime et une zone terrestre. La zone maritime s'étend entre le littoral et une limite extérieure située en mer à vingt-quatre milles marins des lignes de base. La zone terrestre s'étend entre le littoral ou les frontières terrestres et une ligne tracée à vingt kilomètres en deçà, pouvant être portée jusqu'à quarante kilomètres dans les zones où la surveillance le justifie par arrêté du ministre chargé des douanes. Un décret en Conseil d'État précise le tracé du rayon et les conditions d'exercice des contrôles qui y sont attachés.
+Le rayon des douanes comprend une zone maritime et une zone terrestre. La zone maritime s'étend entre le littoral et une limite extérieure située en mer à douze milles marins des lignes de base. La zone terrestre s'étend entre le littoral ou les frontières terrestres et une ligne tracée à quarante kilomètres en deçà. Un décret en Conseil d'État précise le tracé du rayon et les conditions d'exercice des contrôles qui y sont attachés.
 
 
 **Article 49. Statut, serment, anonymat et usage des armes des agents des douanes**

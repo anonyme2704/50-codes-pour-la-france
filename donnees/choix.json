@@ -473,6 +473,21 @@
   "reserve": ""
  },
  {
+  "id": "T-186",
+  "code": "assurances",
+  "articles": [
+   "L55",
+   "L56",
+   "L58"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Délai d'indemnisation des catastrophes naturelles, assurance construction, suicide et bénéficiaire en assurance-vie.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-29",
   "code": "casf",
   "articles": [
@@ -741,6 +756,32 @@
   "position": "",
   "regle": "Contrôle et fermeture des établissements accueillant des mineurs.",
   "source": "Oubli repéré en testant le code sur une décision réelle (Conseil d'État, 20/11/2026, n° 516343)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-133",
+  "code": "casf",
+  "articles": [
+   "L68"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La suspension et le retrait de l'agrément n'avaient plus ni durée, ni procédure, ni effet sur le contrat de travail.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 30/11/2026, n° 520731)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-165",
+  "code": "casf",
+  "articles": [
+   "L60"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Interdiction de recevoir des libéralités limitée aux personnels des établissements et services autorisés ou déclarés.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
   "option": "",
   "reserve": ""
  },
@@ -1145,6 +1186,19 @@
   "reserve": ""
  },
  {
+  "id": "T-177",
+  "code": "ceseda",
+  "articles": [
+   "L59"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Nomination des membres de la Cour nationale du droit d'asile ramenée au droit actuel.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -1496,6 +1550,34 @@
   "reserve": ""
  },
  {
+  "id": "T-145",
+  "code": "cgct",
+  "articles": [
+   "L66"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le tableau du nombre de conseillers municipaux avait été réduit à ses deux extrêmes.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 04/12/2026, n° 517076)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-171",
+  "code": "cgct",
+  "articles": [
+   "L58",
+   "L64",
+   "L66"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Barème des indemnités des maires et adjoints mis à jour ; composition du Conseil national d'évaluation des normes ; intérim après dissolution.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-35",
   "code": "cgfp",
   "articles": [
@@ -1766,6 +1848,74 @@
   "position": "",
   "regle": "Oubli comblé. Constat avant correction : Les surveillants stagiaires ou recrutés plus tard n'ont plus aucune règle sur la maladie et les accidents de service.",
   "source": "Test du code sur une décision réelle (CAA de MARSEILLE, 01/12/2026, n° 25MA01816)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-129",
+  "code": "cgfp",
+  "articles": [
+   "L60"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne disait pas dans quelles administrations le reclassement doit être recherché.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 17/11/2026, n° 506340)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-130",
+  "code": "cgfp",
+  "articles": [
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne disait plus quels syndicats peuvent présenter une liste, ni ce qui se passe quand deux listes se réclament de la même union.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 28/11/2026, n° 521871)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-131",
+  "code": "cgfp",
+  "articles": [
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le blâme était cité plus loin dans l'article, mais absent de la liste des sanctions.",
+  "source": "Test du code sur une décision réelle (CAA de BORDEAUX, 27/10/2026, n° 24BX01585)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-132",
+  "code": "cgfp",
+  "articles": [
+   "L59"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le congé aurait pris fin à la consolidation, même si l'agent ne peut pas reprendre.",
+  "source": "Test du code sur une décision réelle (CAA de PARIS, 10/12/2026, n° 25PA06229)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-166",
+  "code": "cgfp",
+  "articles": [
+   "L52",
+   "L53",
+   "L55",
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Accords valides à 50 % ; médecine préventive facultative pour les centres de gestion ; durée du congé parental après adoption ; déplacement d'office réservé à l'État.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
   "option": "",
   "reserve": ""
  },
@@ -2307,6 +2457,22 @@
   "position": "",
   "regle": "Oubli comblé. Constat avant correction : Les avantages cachés qu'une société accorde à un associé ne sont plus imposés.",
   "source": "Test du code sur une décision réelle (CAA de TOULOUSE, 10/12/2026, n° 24TL03141)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-179",
+  "code": "cgi",
+  "articles": [
+   "L65",
+   "L72",
+   "L74",
+   "L75"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Seuils de la micro-entreprise, taxe sur les assurances, délais de réponse et déclaration des trusts mis à jour.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
   "option": "",
   "reserve": ""
  },
@@ -3145,6 +3311,20 @@
   "reserve": ""
  },
  {
+  "id": "T-184",
+  "code": "civil",
+  "articles": [
+   "L93",
+   "L94"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Accord des deux époux pour garantir la dette d'un tiers avec un bien commun ; bien reçu en échange d'un bien propre.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -3302,6 +3482,19 @@
   "reserve": ""
  },
  {
+  "id": "T-188",
+  "code": "cja",
+  "articles": [
+   "L50"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Sanctions disciplinaires au Conseil d'État prononcées sur proposition de la commission supérieure.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-cjf-1",
   "code": "cjf",
   "articles": [
@@ -3348,6 +3541,20 @@
   "regle": "Seule la règle d'or locale est écrite.",
   "source": "",
   "option": "Limiter les déficits de l'État et de la sécurité sociale : révision de la Constitution (articles 34 et 47) ou loi organique.",
+  "reserve": ""
+ },
+ {
+  "id": "T-183",
+  "code": "cjf",
+  "articles": [
+   "L48",
+   "L49"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Responsabilité du supérieur qui a donné l'instruction ; plafond des amendes.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
   "reserve": ""
  },
  {
@@ -3589,6 +3796,19 @@
   "reserve": ""
  },
  {
+  "id": "T-158",
+  "code": "cloture",
+  "articles": [
+   "L38"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Des articles réécrits renvoient à des décrets qui n'existent pas encore, alors que les anciens décrets étaient abrogés.",
+  "source": "Contrôle des renvois entre les articles",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-59",
   "code": "coj",
   "articles": [
@@ -3699,6 +3919,21 @@
   "regle": "",
   "source": "",
   "option": "Transformer le Conseil supérieur de la magistrature en Conseil supérieur de la justice : article 65 de la Constitution.",
+  "reserve": ""
+ },
+ {
+  "id": "T-187",
+  "code": "coj",
+  "articles": [
+   "L46",
+   "L49",
+   "L53"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Parenté entre magistrats, durée des fonctions des assesseurs, tribunaux de première instance d'outre-mer.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
   "reserve": ""
  },
  {
@@ -4293,6 +4528,19 @@
   "reserve": ""
  },
  {
+  "id": "T-164",
+  "code": "commerce",
+  "articles": [
+   "L157"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Banqueroute : l'intention d'éviter la procédure ne vise que les achats à perte et les moyens ruineux ; recel d'actifs puni comme la banqueroute.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-28",
   "code": "comofi",
   "articles": [
@@ -4429,6 +4677,47 @@
   "regle": "Plan d'épargne en actions avec plafonds et titres actuels.",
   "source": "L. 221-30 à L. 221-32-3 CMF",
   "option": "Plan sans plafond ni limite géographique.",
+  "reserve": ""
+ },
+ {
+  "id": "T-134",
+  "code": "comofi",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La négligence grave n'était rattachée à aucune obligation du client.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 08/10/2026, n° 25-17510)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-157",
+  "code": "comofi",
+  "articles": [
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les montants maximaux des sanctions de l'ACPR et de l'AMF n'étaient plus fixés nulle part.",
+  "source": "Contrôle des renvois entre les articles",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-181",
+  "code": "comofi",
+  "articles": [
+   "L67",
+   "L69",
+   "L74"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Épargne retraite, comptes inactifs, gel des avoirs et crypto-actifs ramenés au droit actuel.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
   "reserve": ""
  },
  {
@@ -4671,6 +4960,19 @@
   "reserve": ""
  },
  {
+  "id": "T-163",
+  "code": "conso",
+  "articles": [
+   "L80"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Peine de l'ionisation sans agrément : un an et 15 000 euros.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-78",
   "code": "cpce",
   "articles": [
@@ -4794,6 +5096,19 @@
   "regle": "Envoi recommandé électronique maintenu.",
   "source": "CPCE L. 100",
   "option": "Régime non repris.",
+  "reserve": ""
+ },
+ {
+  "id": "T-182",
+  "code": "cpce",
+  "articles": [
+   "L55"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Peines relatives aux câbles sous-marins et à l'obstacle aux contrôles.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
   "reserve": ""
  },
  {
@@ -5214,6 +5529,32 @@
   "reserve": ""
  },
  {
+  "id": "T-154",
+  "code": "crpa",
+  "articles": [
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne réglait l'entrée en vigueur que pour les actes de l'État.",
+  "source": "Test du code sur une décision réelle (CAA de PARIS, 20/11/2026, n° 24PA04387)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-176",
+  "code": "crpa",
+  "articles": [
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. La médiation suspend la prescription et interrompt le délai de recours.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-32",
   "code": "csi",
   "articles": [
@@ -5453,6 +5794,19 @@
   "reserve": ""
  },
  {
+  "id": "T-136",
+  "code": "csi",
+  "articles": [
+   "L38"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne prévoyait plus aucune sanction pour les volontaires.",
+  "source": "Test du code sur une décision réelle (CAA de LYON, 09/12/2026, n° 25LY00012)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-65",
   "code": "defense",
   "articles": [
@@ -5475,6 +5829,21 @@
   "position": "",
   "regle": "Nucléaire, défense civile et économique, alerte, cybersécurité, renseignement, servitudes et établissements publics maintenus.",
   "source": "C. défense L. 1333-1, L. 1411-1, L. 2143-1, L. 2321-1, L. 2371-1, L. 3411-1, L. 5111-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-161",
+  "code": "defense",
+  "articles": [
+   "L61",
+   "L63",
+   "L64"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Peines ramenées aux niveaux du droit actuel : réquisitions, matériels de guerre, armes biologiques et chimiques.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
   "option": "",
   "reserve": ""
  },
@@ -5520,6 +5889,19 @@
   "position": "",
   "regle": "Techniques d'enquête, port d'armes et rayon des douanes maintenus.",
   "source": "Code des douanes art. L. 122-1 à L. 122-3, L. 411-1 à L. 411-12, L. 427-1 à L. 427-37",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-168",
+  "code": "douanes",
+  "articles": [
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Rayon des douanes : douze milles marins et quarante kilomètres.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
   "option": "",
   "reserve": ""
  },
@@ -6042,6 +6424,32 @@
   "reserve": ""
  },
  {
+  "id": "T-153",
+  "code": "education",
+  "articles": [
+   "L57"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le nombre de présentations aux épreuves nationales n'était plus limité.",
+  "source": "Test du code sur une décision réelle (CAA de PARIS, 04/12/2026, n° 25PA02567)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-156",
+  "code": "education",
+  "articles": [
+   "L58"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : L'interdiction d'exercer n'avait plus de durée maximale.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 01/12/2026, n° 508014)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-49",
   "code": "electoral",
   "articles": [
@@ -6382,6 +6790,35 @@
   "reserve": ""
  },
  {
+  "id": "T-144",
+  "code": "electoral",
+  "articles": [
+   "L58"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : L'inéligibilité des entrepreneurs de services municipaux avait disparu.",
+  "source": "Test du code sur une décision réelle (Conseil constitutionnel, 10/12/2026, n° 2026-1239)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-170",
+  "code": "electoral",
+  "articles": [
+   "L56",
+   "L59",
+   "L60",
+   "L62"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Élections partielles, scrutins de Paris, Lyon et Marseille, conseillers communautaires et sièges vacants ramenés au droit actuel.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-71",
   "code": "energie",
   "articles": [
@@ -6453,6 +6890,19 @@
   "position": "",
   "regle": "Aucune contribution énergétique sans loi, et non la seule loi de finances.",
   "source": "Constitution art. 34",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-169",
+  "code": "energie",
+  "articles": [
+   "L60"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Hydroélectricité au-delà de 4,5 MW : autorisation, et non plus concession, depuis la loi du 29 juin 2026.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
   "option": "",
   "reserve": ""
  },
@@ -6768,6 +7218,19 @@
   "reserve": ""
  },
  {
+  "id": "T-159",
+  "code": "environnement",
+  "articles": [
+   "R29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Aucun texte ne disait plus qui fixe ces listes, ni ce que deviennent les spécimens déjà détenus.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 08/12/2026, n° 508516)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-83",
   "code": "expropriation",
   "articles": [
@@ -7031,6 +7494,23 @@
   "position": "",
   "regle": "Titre sans slogan ; faute de rédaction corrigée.",
   "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-162",
+  "code": "justice_mil_sn",
+  "articles": [
+   "L41",
+   "L44",
+   "L45",
+   "L46",
+   "L47"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Composition des tribunaux militaires et prévôtaux et peines des infractions militaires ramenées au droit actuel.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
   "option": "",
   "reserve": ""
  },
@@ -7647,6 +8127,22 @@
   "reserve": ""
  },
  {
+  "id": "T-160",
+  "code": "penal",
+  "articles": [
+   "L86",
+   "L89",
+   "L90",
+   "L91"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Peines ramenées aux niveaux du droit actuel : bioéthique, recours à la prostitution, sépultures, provocation de mineurs, mouvement insurrectionnel, attroupements.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-22",
   "code": "penitentiaire",
   "articles": [
@@ -7727,6 +8223,33 @@
   "reserve": ""
  },
  {
+  "id": "T-155",
+  "code": "penitentiaire",
+  "articles": [
+   "L54"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le renouvellement de l'isolement n'exigeait plus ni débat, ni avis du juge au-delà d'un an.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 06/11/2026, n° 519030)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-189",
+  "code": "penitentiaire",
+  "articles": [
+   "L52",
+   "L54"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Visite des bâtonniers limitée à leur ressort ; recours et suivi médical distingués.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-46",
   "code": "pensions",
   "articles": [
@@ -7781,6 +8304,19 @@
   "regle": "Cumul emploi-retraite dans les conditions en vigueur.",
   "source": "CPCMR art. L. 84 à L. 86-1",
   "option": "Cumul libre, sans plafond.",
+  "reserve": ""
+ },
+ {
+  "id": "T-173",
+  "code": "pensions",
+  "articles": [
+   "L47"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Droit à pension des militaires acquis après deux ans ; dix-sept et vingt-sept ans pour la jouissance immédiate.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
   "reserve": ""
  },
  {
@@ -8439,6 +8975,49 @@
   "reserve": ""
  },
  {
+  "id": "T-137",
+  "code": "proc_pen",
+  "articles": [
+   "L85"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Un motif de refus d'extradition avait disparu : le procès inéquitable dans l'État demandeur.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 25/11/2026, n° 513172)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-138",
+  "code": "proc_pen",
+  "articles": [
+   "L85"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La personne pouvait être extradée avant que son recours soit jugé.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 11/12/2026, n° 521405)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-185",
+  "code": "proc_pen",
+  "articles": [
+   "L83",
+   "L84",
+   "L87",
+   "L88",
+   "L90"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Prescription, jurés, indemnisation des victimes, audition des mineurs et surveillance de sûreté ramenés au droit actuel.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -8997,6 +9576,47 @@
   "reserve": ""
  },
  {
+  "id": "T-139",
+  "code": "rural",
+  "articles": [
+   "L57"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La suspension n'avait plus de durée maximale.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 03/11/2026, n° 493386)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-140",
+  "code": "rural",
+  "articles": [
+   "L57"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne disait plus qui, dans l'ordre, peut se porter partie civile, ni si les sociétés relèvent de sa discipline.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 08/04/2026, n° 25-80668)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-180",
+  "code": "rural",
+  "articles": [
+   "L57",
+   "L59",
+   "L62"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Préemption du fermier, sous-location, sanctions des vétérinaires et des signes de qualité ramenées au droit actuel.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-1",
   "code": "sante",
   "articles": [
@@ -9345,7 +9965,7 @@
   "id": "T-64",
   "code": "sante",
   "articles": [
-   "L61"
+   "L68"
   ],
   "type": "correction",
   "position": "",
@@ -9364,6 +9984,47 @@
   "position": "",
   "regle": "Précision ajoutée. Constat avant correction : La réparation intégrale des victimes d'une vaccination décidée en urgence ne tient plus qu'à un renvoi indirect.",
   "source": "Test du code sur une décision réelle (CAA de VERSAILLES, 08/12/2026, n° 24VE00783)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-128",
+  "code": "sante",
+  "articles": [
+   "L68"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne disait plus dans quels cas le diagnostic préimplantatoire est permis.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 25/11/2026, n° 508083)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-135",
+  "code": "sante",
+  "articles": [
+   "L30"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : L'effet d'une irrégularité sur la mesure n'était plus réglé. Le code fixait des durées, mais plus aucune condition de fond pour attacher ou isoler un patient.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 02/12/2026, n° 25-16510)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-174",
+  "code": "sante",
+  "articles": [
+   "L64",
+   "L67",
+   "L70"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Consentement à la recherche, protection des mineurs et majeurs protégés contre le prélèvement d'organes, certificat médical avant l'admission en soins décidée par le préfet.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
   "option": "",
   "reserve": ""
  },
@@ -9946,6 +10607,63 @@
   "reserve": ""
  },
  {
+  "id": "T-141",
+  "code": "secu",
+  "articles": [
+   "L67"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : L'assimilation des journées indemnisées à du travail n'était plus réglée.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 03/12/2026, n° 24-13687)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-142",
+  "code": "secu",
+  "articles": [
+   "L70"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : « Taux d'incapacité utile » n'était pas défini. Les critères qui servent à fixer le taux d'incapacité avaient disparu.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 19/02/2026, n° 23-16705)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-143",
+  "code": "secu",
+  "articles": [
+   "L37"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne disait pas à quelle date s'apprécie ce taux.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 15/10/2026, n° 25-15730)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-172",
+  "code": "secu",
+  "articles": [
+   "L64",
+   "L66",
+   "L67",
+   "L68",
+   "L72",
+   "L77"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Réduction de cotisations jusqu'à trois SMIC, exonérations, invalidité, pensions alimentaires et maintien des garanties ramenés au droit actuel.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-67",
   "code": "transports",
   "articles": [
@@ -10123,6 +10841,20 @@
   "position": "",
   "regle": "Oubli comblé. Constat avant correction : Les règles qui protègent la navigation aérienne contre les obstacles sont abrogées alors qu'un autre code les dit maintenues.",
   "source": "Test du code sur une décision réelle (CAA de NANTES, 24/11/2026, n° 24NT02310)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-178",
+  "code": "transports",
+  "articles": [
+   "L67",
+   "L73"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Peines de la fausse identité et du survol d'une zone interdite.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
   "option": "",
   "reserve": ""
  },
@@ -10894,6 +11626,111 @@
   "reserve": ""
  },
  {
+  "id": "T-146",
+  "code": "travail",
+  "articles": [
+   "L88"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le vote secret et l'audition de l'élu avaient disparu.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 08/12/2026, n° 503195)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-147",
+  "code": "travail",
+  "articles": [
+   "L87"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne disait plus quand organiser des élections partielles.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 01/12/2026, n° 503188)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-148",
+  "code": "travail",
+  "articles": [
+   "L110"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : La forme des offres de reclassement n'était plus prévue.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 10/11/2026, n° 25-14863)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-149",
+  "code": "travail",
+  "articles": [
+   "L123"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne disait pas si un seul conseiller peut étudier le dossier.",
+  "source": "Test du code sur une décision réelle (Conseil d'État, 14/12/2026, n° 507609)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-150",
+  "code": "travail",
+  "articles": [
+   "L120"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Les motifs de recours à l'activité partielle avaient disparu.",
+  "source": "Test du code sur une décision réelle (CAA de BORDEAUX, 26/11/2026, n° 24BX02826)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-151",
+  "code": "travail",
+  "articles": [
+   "L112"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : Le code ne disait plus qui peut former un syndicat, ni si une association d'employeurs peut signer un accord.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 13/05/2026, n° 25-12032)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-152",
+  "code": "travail",
+  "articles": [
+   "L94"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Constat avant correction : L'interdiction de décider seul pendant la négociation et le procès-verbal de désaccord avaient disparu.",
+  "source": "Test du code sur une décision réelle (Cour de cassation, 21/10/2026, n° 25-13708)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-167",
+  "code": "travail",
+  "articles": [
+   "L122",
+   "L123"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Rémunération des enfants du spectacle et pouvoirs du juge des référés prud'homal ramenés au droit actuel.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-22",
   "code": "urba_construction",
   "articles": [
@@ -11398,6 +12235,19 @@
   "position": "",
   "regle": "Oubli comblé. Constat avant correction : Aucun texte ne permet de refuser une construction dangereuse pour les avions ou gênant les radars.",
   "source": "Test du code sur une décision réelle (CAA de NANTES, 24/11/2026, n° 25NT01394)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-175",
+  "code": "urba_construction",
+  "articles": [
+   "L66"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Regroupement obligatoire des organismes de logement social de moins de douze mille logements.",
+  "source": "Relecture des articles réécrits, comparés à l'ancien texte",
   "option": "",
   "reserve": ""
  },

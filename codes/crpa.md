@@ -344,7 +344,7 @@ IV. — En complément de l'article 30, les décisions ayant une incidence notab
 
 I. — En complément de l'article 10, doivent également être motivées les décisions individuelles qui dérogent aux règles générales fixées par la loi ou le règlement. Les actes pris par traitement automatisé sont dispensés de signature manuscrite dès lors qu'ils mentionnent le service émetteur et permettent l'identification de l'autorité compétente.
 
-II. — Les lois et actes réglementaires de l'État sont publiés au Journal officiel ; sauf date différée, les actes réglementaires entrent en vigueur le lendemain de leur publication et les décisions individuelles à compter de leur notification.
+II. — Les lois et actes réglementaires de l'État sont publiés au Journal officiel ; sauf date différée, les actes réglementaires entrent en vigueur le lendemain de leur publication et les décisions individuelles à compter de leur notification. Les actes réglementaires des autres autorités entrent en vigueur, sauf date différée, le lendemain de leur publication ; ceux des universités sont transmis au recteur avant leur entrée en vigueur.
 
 III. — En complément des articles 2 et 7, une décision implicite de rejet n'est pas illégale du seul fait qu'elle n'est pas motivée ; toutefois, sur demande présentée dans le délai du recours contentieux, les motifs sont communiqués dans le mois, ce qui proroge le délai de recours. À la demande de l'intéressé, l'administration délivre une attestation de décision implicite d'acceptation.
 
@@ -380,7 +380,7 @@ III. — La Commission supérieure de codification veille à la simplification, 
 
 I. — En complément de l'article 32, toute décision administrative peut faire l'objet, dans le délai du recours contentieux, d'un recours gracieux devant son auteur ou d'un recours hiérarchique devant son supérieur, qui proroge une seule fois ce délai. Lorsqu'un recours administratif préalable obligatoire est institué par la loi, la décision prise sur ce recours se substitue à la décision initiale.
 
-II. — En complément de l'article 33, le recours à la médiation interrompt les délais de prescription et de recours contentieux ; la transaction met fin à une contestation née ou prévient une contestation à naître dans les conditions du code civil.
+II. — En complément de l'article 33, le recours à la médiation interrompt les délais de recours contentieux et suspend les prescriptions ; la transaction met fin à une contestation née ou prévient une contestation à naître dans les conditions du code civil.
 
 III. — Le Défenseur des droits peut être saisi dans les conditions prévues par la loi organique qui le régit. Les personnes publiques ne peuvent recourir à l'arbitrage que dans les cas expressément prévus par la loi ou les engagements internationaux.
 

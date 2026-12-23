@@ -239,7 +239,7 @@ Le ministère de l'intérieur et le ministère de la justice publient chaque tri
 
 **Article 42. Publicité des ventes forcées**
 
-Les publicités légales de ventes forcées et d'enchères s'effectuent exclusivement sur le portail national numérique gratuit, mettant fin aux annonces papier coûteuses dans la presse locale.
+Les publicités légales de ventes forcées et d'enchères s'effectuent exclusivement sur le portail national numérique gratuit.
 
 
 **Article 43. Transition des procédures d'exécution en cours**
@@ -293,7 +293,7 @@ Le guichet numérique unique et la plateforme interopérable sont mis en œuvre 
 
 **Article R. 4. Tarif des actes de contrainte**
 
-Les actes de contrainte des commissaires de justice sont rémunérés selon le tarif réglementé fixé en application des articles L. 444-1 à L. 444-7 de l'ancien code de commerce, maintenus en vigueur par l'article 150 du Code de commerce minimal. Les montants de ce tarif constituent des plafonds. Le tarif en vigueur est publié en ligne, gratuitement, sur le site internet du ministère de la justice. Les honoraires de recouvrement amiable sont librement négociés.
+Les actes de contrainte des commissaires de justice sont rémunérés selon le tarif réglementé fixé en application de l'article 155 du Code de commerce minimal. Les montants de ce tarif constituent des plafonds. Le tarif en vigueur est publié en ligne, gratuitement, sur le site internet du ministère de la justice. Les honoraires de recouvrement amiable sont librement négociés.
 
 
 ### Livre II — Mesures conservatoires et saisies

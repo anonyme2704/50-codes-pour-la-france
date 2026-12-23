@@ -243,12 +243,9 @@ Les articles du Code minier antérieurement en vigueur sont intégralement abrog
 Le présent code entre en vigueur six mois après sa promulgation. Un décret en Conseil d'État précise les conditions d'application du présent code, notamment le contenu des dossiers et les modalités des garanties financières.
 
 
-**Article 46. Maintien transitoire des régimes d'après-mine et des droits acquis**
+**Article 46. Continuité des actes existants et transposition des directives de l'Union**
 
 Les plans de prévention des risques miniers et servitudes approuvés, les autorisations et prescriptions individuelles relatives aux stockages souterrains ainsi que les droits et obligations des titulaires de titres en cours avant l'entrée en vigueur du présent code demeurent pleinement valables et sont régis, pour l'avenir, par les articles 29, 38, 47 et 48. Les dispositions assurant la transposition des directives de l'Union européenne non reprises dans le présent code, notamment les directives 92/91/CEE, 2006/21/CE et 2009/31/CE, demeurent en vigueur, sans limite de durée, jusqu'à leur reprise par la loi ou, pour celles de nature réglementaire, par décret en Conseil d'État. Le premier contrôle quinquennal prévu à l'article 29 intervient au plus tard cinq ans après l'entrée en vigueur du présent code.
-
-
-### Livre IV — Fiscalité, outre-mer, transition et abrogation
 
 
 **Article 47. Prévention des risques miniers, après-mine et reconversion des sites d'hydrocarbures**
@@ -378,7 +375,7 @@ Les titulaires de permis de recherches, concessions minières et autorisations g
 
 **Article R. 18. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code minier relatives aux mines, à la géothermie et aux stockages souterrains, sous réserve de celles prises pour l'application des articles que les articles 1er, 4, 22, 28, 29, 32 et 37 maintiennent et de celles que l'article 46 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article : les servitudes et plans de prévention des risques miniers approuvés ; la substitution de l'État aux exploitants disparus ou défaillants et les missions de surveillance et de prévention de l'après-mine ; les autorisations et prescriptions relatives aux stockages souterrains ; les droits et obligations des titulaires de titres en cours ; les dispositions assurant la transposition des directives de l'Union européenne non reprises dans le présent code, notamment les directives 92/91/CEE, 2006/21/CE et 2009/31/CE.
+Sont abrogées les dispositions réglementaires antérieures du code minier relatives aux mines, à la géothermie et aux stockages souterrains, sous réserve de celles prises pour l'application des articles que les articles 1er, 4, 22, 28 et 32 maintiennent, de celles nécessaires, jusqu'à leur remplacement, à l'application des articles 47 à 49 et de celles que l'article 46 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article : les servitudes et plans de prévention des risques miniers approuvés ; la substitution de l'État aux exploitants disparus ou défaillants et les missions de surveillance et de prévention de l'après-mine ; les autorisations et prescriptions relatives aux stockages souterrains ; les droits et obligations des titulaires de titres en cours ; les dispositions assurant la transposition des directives de l'Union européenne non reprises dans le présent code, notamment les directives 92/91/CEE, 2006/21/CE et 2009/31/CE.
 
 
 **Article R. 19. Remplacement des régimes maintenus à titre transitoire**

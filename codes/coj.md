@@ -41,7 +41,7 @@ Les décisions rendues publiquement par les juridictions judiciaires sont mises 
 
 **Article 7. Langage clair et motivation structurée**
 
-Chaque décision judiciaire est rédigée en langage clair, structuré et dépourvu de formules archaïques inutiles.
+Chaque décision judiciaire est rédigée en langage clair et structuré.
 
 
 **Article 8. Médiation, conciliation et arbitrage**
@@ -266,7 +266,7 @@ Le présent code entre en vigueur dix-huit mois après sa promulgation. Ses moda
 
 **Article 46. Incompatibilités entre parents, alliés et conjoints au sein d'une juridiction**
 
-Les conjoints, partenaires liés par un pacte civil de solidarité, concubins, parents et alliés jusqu'au troisième degré inclusivement ne peuvent être simultanément membres d'un même tribunal ou d'une même cour, ni siéger dans la même formation de jugement, sauf dispense accordée dans les conditions prévues par décret lorsque la juridiction comporte plusieurs chambres ou pour les juridictions non professionnelles. À peine de nullité, nul ne peut connaître en appel ou en cassation d'une affaire jugée en première instance par un parent, allié, conjoint, partenaire ou concubin au même degré.
+Les conjoints, partenaires liés par un pacte civil de solidarité, concubins, parents et alliés jusqu'au troisième degré inclusivement ne peuvent être simultanément membres d'un même tribunal ou d'une même cour, sauf dispense. Aucune dispense n'est possible lorsque la juridiction ne comprend qu'une chambre ou que l'un d'eux la préside ou y dirige le parquet. Ils ne peuvent en aucun cas siéger dans une même cause. À peine de nullité, nul ne peut connaître en appel ou en cassation d'une affaire jugée en première instance par un parent, allié, conjoint, partenaire ou concubin au même degré.
 
 
 **Article 47. Tribunaux judiciaires spécialement désignés et indemnisation des victimes**
@@ -287,7 +287,7 @@ II. — Conformément au règlement (UE) 2017/1939, les procureurs européens d�
 
 **Article 49. Assesseurs des pôles sociaux, juridictions des mineurs et juridictions d'attribution**
 
-I. — Le pôle social du tribunal judiciaire est présidé par un magistrat assisté de deux assesseurs représentant respectivement les travailleurs salariés et les employeurs ou travailleurs indépendants, désignés pour quatre ans, soumis au serment, à une formation obligatoire et aux règles d'indépendance et d'impartialité ; la cour d'appel statue en formation spécialisée.
+I. — Le pôle social du tribunal judiciaire est présidé par un magistrat assisté de deux assesseurs représentant respectivement les travailleurs salariés et les employeurs ou travailleurs indépendants, désignés pour trois ans, soumis au serment, à une formation obligatoire et aux règles d'indépendance et d'impartialité ; la cour d'appel statue en formation spécialisée.
 
 II. — Le tribunal pour enfants est présidé par un juge des enfants assisté de deux assesseurs citoyens choisis pour quatre ans en raison de leurs compétences en matière d'enfance, soumis au serment, à l'impartialité et à un régime disciplinaire fixé par la loi.
 
@@ -319,7 +319,7 @@ II. — Les tribunaux de la navigation du Rhin et de la Moselle, ainsi que les c
 
 I. — Le présent code s'applique en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Mayotte, à Saint-Barthélemy, à Saint-Martin, à Saint-Pierre-et-Miquelon, en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna, sous réserve des dispositions de loi organique maintenues en vigueur et des adaptations prévues au présent article.
 
-II. — Dans les collectivités d'outre-mer et en Nouvelle-Calédonie, le tribunal de première instance exerce les compétences du tribunal judiciaire ; des chambres détachées et des audiences foraines, organisées conformément à l'article 34, garantissent l'accès au juge. La composition des cours d'assises, des tribunaux pour enfants et des formations complétées d'assesseurs est adaptée par décret en Conseil d'État aux nécessités locales.
+II. — À Saint-Pierre-et-Miquelon, à Wallis-et-Futuna, en Polynésie française et en Nouvelle-Calédonie, le tribunal de première instance exerce les compétences du tribunal judiciaire ; des chambres détachées et des audiences foraines, organisées conformément à l'article 34, garantissent l'accès au juge. La composition des cours d'assises, des tribunaux pour enfants et des formations complétées d'assesseurs est adaptée par décret en Conseil d'État aux nécessités locales.
 
 III. — Sont maintenues les juridictions spécialisées propres à ces territoires : le tribunal foncier et le tribunal du travail en Polynésie française, les formations complétées d'assesseurs coutumiers pour le statut civil coutumier kanak et le tribunal du travail en Nouvelle-Calédonie, ainsi que les formations adaptées au statut personnel local à Wallis-et-Futuna et à Mayotte.
 

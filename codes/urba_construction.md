@@ -122,7 +122,7 @@ Tout propriétaire peut demander au représentant de l'État une prise de positi
 
 **Article 15. Dossier unique de demande d'autorisation**
 
-Toute demande d'autorisation de construire, d'aménager ou de démolir s'effectue par un dossier numérique unique déposé auprès d'un guichet unique. L'administration coordonne en interne l'ensemble des services consultés et ne peut exiger aucune pièce déjà détenue par une administration publique ni multiplier les demandes de pièces complémentaires au-delà d'une seule demande motivée dans les quinze jours du dépôt. Sont soumises à cette autorisation unique les constructions nouvelles, les extensions et surélévations, les aménagements et les démolitions qui ne relèvent ni de la dispense prévue à l'article 17 ni de la déclaration prévue à l'article 10. Elle ne peut être refusée que pour méconnaissance des règles mentionnées à l'article 1er ou en application des articles 6, 9, 12 et 18. Elle est délivrée par le maire au nom de la commune ou, lorsque celle-ci lui a transféré sa compétence d'urbanisme, par le président de l'établissement public de coopération intercommunale. Elle l'est par le préfet dans les communes dépourvues de plan parcellaire et de document en tenant lieu, ainsi que pour les projets de l'État, de ses établissements publics et de ses concessionnaires et pour les ouvrages de production, de transport et de stockage d'énergie.
+Toute demande d'autorisation de construire, d'aménager ou de démolir s'effectue par un dossier numérique unique déposé auprès d'un guichet unique. L'administration coordonne en interne l'ensemble des services consultés et ne peut exiger aucune pièce déjà détenue par une administration publique ni multiplier les demandes de pièces complémentaires au-delà d'une seule demande motivée dans les quinze jours du dépôt. Sont soumises à cette autorisation unique les constructions nouvelles, les extensions et surélévations, les aménagements et les démolitions qui ne relèvent ni de la dispense prévue à l'article 17 ni de la déclaration prévue à l'article 10. Elle ne peut être refusée que pour méconnaissance des règles mentionnées à l'article 1er ou en application des articles 6, 9, 12 et 18, ou lorsque le projet constitue un obstacle à la sécurité de la navigation aérienne ou gêne de façon significative les radars de la défense ou de l'aviation civile. Elle est délivrée par le maire au nom de la commune ou, lorsque celle-ci lui a transféré sa compétence d'urbanisme, par le président de l'établissement public de coopération intercommunale. Elle l'est par le préfet dans les communes dépourvues de plan parcellaire et de document en tenant lieu, ainsi que pour les projets de l'État, de ses établissements publics et de ses concessionnaires et pour les ouvrages de production, de transport et de stockage d'énergie. Un permis de construire sur le lot d'un lotissement autorisé par un permis d'aménager ne peut être refusé ni assorti de prescriptions au nom de règles d'urbanisme postérieures à celui-ci, jusqu'à cinq ans après l'achèvement du lotissement.
 
 
 **Article 16. Délais d'instruction et permis tacite**
@@ -142,7 +142,7 @@ Lorsque l'avis de l'architecte des Bâtiments de France est requis, le délai d'
 
 Sont dispensés de toute autorisation d'urbanisme et de toute déclaration préalable : les travaux d'aménagement intérieur sans changement de structure portante, les ravalements courants, l'installation de panneaux solaires en toiture, de pompes à chaleur ou de bornes de recharge, ainsi que les extensions ou annexes d'une surface de plancher n'excédant pas quarante mètres carrés respectant les règles du plan parcellaire.
 
-La dispense ne s'applique pas lorsque la surface cumulée des extensions et annexes réalisées sur une même unité foncière depuis moins de dix ans excède quarante mètres carrés, ni aux travaux situés dans un site Natura 2000, dans les abords ou les sites patrimoniaux remarquables mentionnés à l'article 12 ou dans une zone mentionnée à l'article 7.
+La dispense ne s'applique pas lorsque la surface cumulée des extensions et annexes réalisées sur une même unité foncière depuis moins de dix ans excède quarante mètres carrés, ni aux travaux situés dans un site Natura 2000, dans les abords ou les sites patrimoniaux remarquables mentionnés à l'article 12 ou dans une zone mentionnée à l'article 7. La surface de plancher est la somme des surfaces de chaque niveau clos et couvert, sous une hauteur de plafond supérieure à 1,80 mètre, calculée à partir du nu intérieur des façades ; clore un espace couvert en crée.
 
 
 **Article 18. Évaluation des incidences sur l'environnement**
@@ -167,9 +167,9 @@ Une personne autre que l'État, les collectivités territoriales, leurs groupeme
 
 **Article 22. Délais de recours et de jugement**
 
-1. Le délai de recours contentieux contre une autorisation d'urbanisme est de deux mois à compter du premier jour d'un affichage continu de deux mois sur le terrain. Un recours gracieux ou hiérarchique est formé dans le mois ; il ne proroge pas le délai contentieux. L'auteur d'un recours le notifie à l'auteur de la décision et au bénéficiaire de l'autorisation, à peine d'irrecevabilité.
+1. Le délai de recours contentieux contre une autorisation d'urbanisme est de deux mois à compter du premier jour d'un affichage continu de deux mois sur le terrain. Un recours gracieux ou hiérarchique est formé dans le mois ; il ne proroge pas le délai contentieux. L'auteur d'un recours le notifie à l'auteur de la décision et au bénéficiaire de l'autorisation, à peine d'irrecevabilité. Cette obligation vaut pour chaque bénéficiaire, ainsi qu'en appel et en cassation.
 
-2. Aucun moyen nouveau ne peut être invoqué après l'expiration d'un délai de deux mois à compter de la communication aux parties du premier mémoire en défense. Pour les opérations de construction de logements situées en zone tendue, c'est-à-dire dans les communes où existe un déséquilibre marqué entre l'offre et la demande de logements, dont la liste est fixée par décret, le tribunal administratif statue en premier et dernier ressort, sous réserve du pourvoi en cassation devant le Conseil d'État.
+2. Aucun moyen nouveau ne peut être invoqué après l'expiration d'un délai de deux mois à compter de la communication aux parties du premier mémoire en défense. Pour les permis de construire ou de démolir un bâtiment comportant plus de deux logements et les permis d'aménager un lotissement, situés en zone tendue, c'est-à-dire dans les communes où existe un déséquilibre marqué entre l'offre et la demande de logements, dont la liste est fixée par décret, le tribunal administratif statue en premier et dernier ressort, sous réserve du pourvoi en cassation devant le Conseil d'État.
 
 3. Aucun recours contre une autorisation de construire n'est recevable plus de six mois après l'achèvement des travaux.
 
@@ -183,7 +183,7 @@ Lorsque le droit de former un recours contre une autorisation d'urbanisme est mi
 
 **Article 24. Régularisation en cours d'instance**
 
-Lorsqu'un vice entachant une autorisation de construire est susceptible d'être régularisé, le juge sursoit à statuer et fixe un délai de régularisation. Il prononce l'annulation partielle lorsque le vice n'affecte qu'une partie divisible du projet. Il ne prononce l'annulation totale que si le vice n'est pas régularisable. La démolition d'une construction achevée conformément à une autorisation annulée ne peut être ordonnée que si la construction est située dans une zone mentionnée aux articles 6, 7 ou 13 ou présente un danger grave.
+Lorsqu'un vice entachant une autorisation de construire est susceptible d'être régularisé, le juge sursoit à statuer et fixe un délai de régularisation. Il prononce l'annulation partielle lorsque le vice n'affecte qu'une partie divisible du projet. Il ne prononce l'annulation totale que si le vice n'est pas régularisable. Il sursoit de même à statuer lorsque l'illégalité d'un plan parcellaire ou d'un document en tenant lieu peut être régularisée par une nouvelle délibération. La démolition d'une construction achevée conformément à une autorisation annulée ne peut être ordonnée que si la construction est située dans une zone mentionnée aux articles 6, 7 ou 13 ou présente un danger grave.
 
 
 **Article 25. Déclaration d'achèvement et de conformité**
@@ -259,7 +259,7 @@ Chaque logement est équipé d'un détecteur de fumée. Les piscines enterrées 
 
 **Article 37. Garantie décennale et assurance**
 
-Tout constructeur d'un ouvrage, ainsi que le vendeur d'un immeuble à construire, est responsable de plein droit envers le maître de l'ouvrage et les acquéreurs successifs, pendant dix ans à compter de la réception, des dommages, même résultant d'un vice du sol, compromettant la solidité de l'ouvrage ou le rendant impropre à sa destination, sauf cause étrangère. La réception est l'acte, amiable ou à défaut judiciaire, par lequel le maître de l'ouvrage accepte celui-ci avec ou sans réserves. La présomption couvre aussi les éléments d'équipement qui font indissociablement corps avec l'ouvrage. Les autres équipements sont garantis deux ans pour leur bon fonctionnement. L'entrepreneur répare pendant un an à compter de la réception tous les désordres signalés (garantie de parfait achèvement). Toute clause contraire est réputée non écrite. L'obligation d'assurance dommages-ouvrage est supprimée pour les personnes physiques construisant un logement pour elles-mêmes, leur conjoint, leurs ascendants ou leurs descendants. L'obligation d'assurance de responsabilité décennale des constructeurs professionnels prévue au code des assurances est maintenue.
+Tout constructeur d'un ouvrage, ainsi que le vendeur d'un immeuble à construire, est responsable de plein droit envers le maître de l'ouvrage et les acquéreurs successifs, pendant dix ans à compter de la réception, des dommages, même résultant d'un vice du sol, compromettant la solidité de l'ouvrage ou le rendant impropre à sa destination, sauf cause étrangère. La réception est l'acte, amiable ou à défaut judiciaire, par lequel le maître de l'ouvrage accepte celui-ci avec ou sans réserves. La présomption couvre aussi les éléments d'équipement qui font indissociablement corps avec l'ouvrage. Les autres équipements sont garantis deux ans pour leur bon fonctionnement. L'entrepreneur répare pendant un an à compter de la réception tous les désordres signalés (garantie de parfait achèvement). Toute clause contraire est réputée non écrite. L'obligation d'assurance dommages-ouvrage est supprimée pour les personnes physiques construisant un logement pour elles-mêmes, leur conjoint, leurs ascendants ou leurs descendants. L'obligation d'assurance de responsabilité décennale des constructeurs professionnels prévue au code des assurances est maintenue. Les autres actions en responsabilité contre les constructeurs et leurs sous-traitants, notamment pour les désordres réservés à la réception, se prescrivent par dix ans à compter de la réception.
 
 En cas de vente dans les dix ans de l'achèvement, l'acte mentionne expressément l'absence d'assurance dommages-ouvrage, à peine pour l'acquéreur de pouvoir demander la réduction du prix.
 
@@ -422,7 +422,7 @@ c) la fraude grave aux autorisations et attestations prévues par le présent co
 
 **Article 56. Prescription des irrégularités formelles**
 
-L'action administrative ou civile fondée sur une irrégularité formelle de construction ou d'urbanisme se prescrit par deux ans à compter de l'achèvement des travaux, sans préjudice de la garantie décennale de solidité (article 37). Est formelle l'irrégularité qui ne porte atteinte ni à la sécurité des personnes, ni aux règles de fond du plan parcellaire, ni aux zones mentionnées aux articles 6 et 7. Cette prescription n'est pas applicable en cas de fraude ni de déclaration sciemment inexacte.
+L'action administrative ou civile fondée sur une irrégularité formelle de construction ou d'urbanisme se prescrit par deux ans à compter de l'achèvement des travaux, sans préjudice de la garantie décennale de solidité (article 37). Une autorisation ne peut être refusée en raison d'une irrégularité ainsi prescrite. Est formelle l'irrégularité qui ne porte atteinte ni à la sécurité des personnes, ni aux règles de fond du plan parcellaire, ni aux zones mentionnées aux articles 6 et 7. Cette prescription n'est pas applicable en cas de fraude ni de déclaration sciemment inexacte. Pour les autres irrégularités, l'amende et la remise en état prévues à l'article 55 se prescrivent par dix ans à compter de l'achèvement des travaux, sauf fraude.
 
 
 **Article 57. Médiation et arbitrage**
@@ -471,7 +471,7 @@ Les dispositions du droit national transposant un acte de l'Union européenne et
 Les agents mentionnés à l'article 55 sont commissionnés par le maire ou par le préfet et assermentés devant le tribunal judiciaire. Leurs procès-verbaux font foi jusqu'à preuve contraire. L'amende prévue à l'article 25 est prononcée par l'autorité compétente pour délivrer l'autorisation, après procédure contradictoire.
 
 
-### Livre I — Liberté de construire, propriété et planification simplifiée
+### Livre I — Droit de construire et urbanisme
 
 
 **Article 63. Établissements publics fonciers, établissements publics d'aménagement et Paris La Défense**
@@ -483,7 +483,7 @@ Les agents mentionnés à l'article 55 sont commissionnés par le maire ou par l
 3. L'établissement public Paris La Défense, établissement public local à caractère industriel et commercial, assure l'aménagement, la gestion, la promotion et l'exploitation du quartier d'affaires de La Défense ; il est administré par les collectivités territoriales d'Île-de-France et financé par leurs contributions et ses ressources propres.
 
 
-### Livre III — Règles techniques de construction : sécurité et plancher UE
+### Livre III — Règles de construction
 
 
 **Article 64. Systèmes techniques des bâtiments, suivi énergétique et contrôles (EPBD)**
@@ -495,7 +495,7 @@ Les agents mentionnés à l'article 55 sont commissionnés par le maire ou par l
 3. Les agents habilités contrôlent le respect des règles de performance énergétique des bâtiments, des systèmes techniques et de la qualité des certificats de performance énergétique. Les manquements font l'objet d'une mise en demeure et, à défaut de régularisation, des sanctions administratives proportionnées prévues aux articles 54 et 55.
 
 
-### Livre IV — Location, logement et copropriété libres
+### Livre IV — Logement, location et copropriété
 
 
 **Article 65. ANAH, ANCOLS et CSTB**
@@ -511,7 +511,7 @@ Les agents mentionnés à l'article 55 sont commissionnés par le maire ou par l
 
 1. Les organismes d'habitations à loyer modéré comprennent les offices publics de l'habitat, établissements publics locaux à caractère industriel et commercial rattachés à une collectivité territoriale ou un établissement public de coopération intercommunale, les sociétés anonymes d'habitations à loyer modéré, les sociétés anonymes coopératives de production et d'intérêt collectif et les fondations d'habitations à loyer modéré. Les sociétés d'économie mixte agréées exercent les mêmes missions d'intérêt général pour leur activité locative sociale.
 
-2. Ces organismes construisent, acquièrent, aménagent, rénovent et gèrent des logements locatifs et des logements en accession destinés aux ménages dont les ressources n'excèdent pas les plafonds fixés par l'État. Les sociétés de coordination regroupent les organismes qui le souhaitent ou qui atteignent les seuils fixés par décret.
+2. Ces organismes construisent, acquièrent, aménagent, rénovent et gèrent des logements locatifs et des logements en accession destinés aux ménages dont les ressources n'excèdent pas les plafonds fixés par l'État. Les organismes gérant moins de douze mille logements sociaux appartiennent, sauf exceptions prévues par décret, à un groupe d'organismes de logement social, notamment une société de coordination ; les autres peuvent s'y joindre.
 
 3. Les conseils d'administration ou de surveillance des organismes associent les représentants des collectivités de rattachement ou des actionnaires, des personnalités qualifiées et des représentants élus des locataires. Les règles propres aux sociétés immobilières et organismes de logement social outre-mer sont fixées par décret en Conseil d'État dans le respect des mêmes principes.
 

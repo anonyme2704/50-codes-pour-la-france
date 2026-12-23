@@ -88,7 +88,7 @@ Conformément à la directive 2009/43/CE, les transferts de produits liés à la
 
 **Article 15. Accès des entreprises de défense au financement**
 
-Les entreprises de la base industrielle et technologique de défense qui exercent licitement accèdent au crédit, à l'assurance et aux marchés financiers dans les conditions du droit commun. Celle à qui l'ouverture d'un compte de dépôt est refusée peut exercer le droit au compte prévu à l'article L. 312-1 du Code monétaire et financier.
+Les entreprises de la base industrielle et technologique de défense qui exercent licitement accèdent au crédit, à l'assurance et aux marchés financiers dans les conditions du droit commun. Celle à qui l'ouverture d'un compte de dépôt est refusée peut exercer le droit au compte prévu à l'article 7 du Code monétaire et financier minimal.
 
 
 **Article 16. Exportations d'armement**
@@ -206,7 +206,7 @@ Le service de santé des armées assure en autonomie le soutien médical des for
 
 **Article 38. Pensions militaires acquises**
 
-Les droits à pension militaire acquis et les pensions militaires d'invalidité sont intégralement sanctuarisés.
+Les droits à pension militaire acquis et les pensions militaires d'invalidité sont intégralement garantis.
 
 
 ### Livre IV — Organisation des armées et soutien
@@ -300,7 +300,7 @@ Sont abrogées les dispositions législatives du code de la défense antérieur,
 Le présent code entre en vigueur six mois après sa promulgation. Jusqu'à l'entrée en vigueur des décrets d'application, les dispositions réglementaires antérieures demeurent applicables en tant qu'elles ne sont pas contraires au présent code.
 
 
-**Article 56. Régimes législatifs maintenus**
+**Article 56. Régimes législatifs spécialisés maintenus**
 
 Demeurent en vigueur, dans la mesure où ils ne sont pas contraires au présent code, les régimes législatifs du code de la défense antérieur relatifs :
 
@@ -342,7 +342,7 @@ Les opérateurs publics ou privés exploitant des établissements, installations
 
 **Article 61. Régime des réquisitions militaires, indemnisation et sanctions**
 
-En complément de l'article 9, la réquisition peut porter sur l'usage ou la propriété de biens mobiliers ou immobiliers, sur les services d'entreprises ou de personnes physiques majeures ainsi que sur les moyens de transport, de communication ou d'énergie strictement nécessaires aux besoins de la défense. Elle fait l'objet d'un ordre écrit et motivé précisant sa nature, son étendue et sa durée, accompagné d'un état descriptif contradictoire lors de la prise de possession. L'indemnité, qui répare l'intégralité du préjudice matériel direct et certain au prix du marché, est proposée dans les trois mois et, à défaut d'accord amiable, fixée par le juge administratif. Le refus d'exécuter une réquisition légalement ordonnée ou la dissimulation de biens requis est puni de deux ans d'emprisonnement et de 30 000 euros d'amende, portés à cinq ans d'emprisonnement et 75 000 euros d'amende en cas de mobilisation générale ou de mise en garde.
+En complément de l'article 9, la réquisition peut porter sur l'usage ou la propriété de biens mobiliers ou immobiliers, sur les services d'entreprises ou de personnes physiques majeures ainsi que sur les moyens de transport, de communication ou d'énergie strictement nécessaires aux besoins de la défense. Elle fait l'objet d'un ordre écrit et motivé précisant sa nature, son étendue et sa durée, accompagné d'un état descriptif contradictoire lors de la prise de possession. L'indemnité, qui répare l'intégralité du préjudice matériel direct et certain au prix du marché, est proposée dans les trois mois et, à défaut d'accord amiable, fixée par le juge administratif. Le refus d'exécuter une réquisition légalement ordonnée ou la dissimulation de biens requis est puni de cinq ans d'emprisonnement et de 500 000 euros d'amende.
 
 
 **Article 62. Secret de la défense nationale et Commission du secret de la défense nationale**
@@ -352,12 +352,12 @@ En complément de l'article 7, les informations et supports classifiés au titre
 
 **Article 63. Matériels de guerre, armes, munitions et explosifs : régime administratif et sanctions**
 
-La fabrication, le commerce, l'intermédiation, l'importation, l'exportation, le transfert intra-européen et le transit des matériels de guerre, armes, munitions et de leurs éléments essentiels, ainsi que la production, le stockage, le transport et le commerce des produits explosifs, sont soumis à autorisation administrative préalable, traçabilité et contrôle de l'État, sans préjudice des articles 14 et 16 et du code de la sécurité intérieure. Les opérateurs tiennent un registre des opérations et se soumettent aux inspections des agents habilités, qui peuvent prononcer des mesures conservatoires de suspension ou de saisie en cas de manquement grave. La fabrication, le commerce, l'importation, l'exportation ou le transfert sans autorisation de matériels de guerre ou d'explosifs est puni de cinq ans d'emprisonnement et de 75 000 euros d'amende, portés à dix ans d'emprisonnement et 500 000 euros d'amende lorsque les faits sont commis en bande organisée, avec confiscation obligatoire des matériels.
+La fabrication, le commerce, l'intermédiation, l'importation, l'exportation, le transfert intra-européen et le transit des matériels de guerre, armes, munitions et de leurs éléments essentiels, ainsi que la production, le stockage, le transport et le commerce des produits explosifs, sont soumis à autorisation administrative préalable, traçabilité et contrôle de l'État, sans préjudice des articles 14 et 16 et du code de la sécurité intérieure. Les opérateurs tiennent un registre des opérations et se soumettent aux inspections des agents habilités, qui peuvent prononcer des mesures conservatoires de suspension ou de saisie en cas de manquement grave. La fabrication, le commerce ou l'intermédiation sans autorisation de matériels de guerre, d'armes ou de munitions sont punis de sept ans d'emprisonnement et de 100 000 euros d'amende. La fabrication sans autorisation d'explosifs, ainsi que l'importation, l'exportation ou le transfert sans autorisation de ces matériels ou d'explosifs, sont punis de cinq ans d'emprisonnement et de 75 000 euros d'amende. Ces peines sont portées à dix ans d'emprisonnement et 500 000 euros d'amende lorsque les faits sont commis en bande organisée, avec confiscation obligatoire des matériels.
 
 
 **Article 64. Interdiction des armes biologiques, chimiques, mines antipersonnel et armes à sous-munitions**
 
-Conformément aux engagements internationaux de la France, sont prohibés sur le territoire national et par tout ressortissant français à l'étranger la mise au point, la fabrication, la détention, le stockage, l'acquisition, la cession, l'importation, l'exportation, le transfert, le transit, l'emploi et le financement délibéré des armes biologiques ou à toxines, des armes chimiques, des mines antipersonnel et des armes à sous-munitions. Les activités pacifiques, de recherche médicale, de protection ou de déminage portant sur des agents biologiques ou produits chimiques réglementés sont soumises à déclaration, autorisation et vérifications, y compris par les inspecteurs des organisations internationales compétentes. La violation de ces prohibitions est punie de dix ans d'emprisonnement et de 150 000 euros d'amende, portés à vingt ans de réclusion criminelle et 3 000 000 euros d'amende lorsque les faits sont commis en bande organisée, sans préjudice de la responsabilité pénale des personnes morales et de la destruction des matériels aux frais du condamné.
+Conformément aux engagements internationaux de la France, sont prohibés sur le territoire national et par tout ressortissant français à l'étranger la mise au point, la fabrication, la détention, le stockage, l'acquisition, la cession, l'importation, l'exportation, le transfert, le transit, l'emploi et le financement délibéré des armes biologiques ou à toxines, des armes chimiques, des mines antipersonnel et des armes à sous-munitions. Les activités pacifiques, de recherche médicale, de protection ou de déminage portant sur des agents biologiques ou produits chimiques réglementés sont soumises à déclaration, autorisation et vérifications, y compris par les inspecteurs des organisations internationales compétentes. La violation de ces prohibitions est punie de dix ans d'emprisonnement et de 150 000 euros d'amende pour les mines antipersonnel et les armes à sous-munitions, et de vingt ans de réclusion criminelle et 3 000 000 euros d'amende pour les armes biologiques et chimiques. Pour les armes biologiques, ces peines sont portées à trente ans et 5 000 000 euros en bande organisée. L'emploi d'une arme chimique, la conception d'une installation qui en fabrique et la direction d'un groupement qui s'y consacre sont punis de la réclusion criminelle à perpétuité et de 7 500 000 euros d'amende. Ces peines s'appliquent sans préjudice de la responsabilité pénale des personnes morales et de la destruction des matériels aux frais du condamné.
 
 
 **Article 65. Statut général des militaires : carrières, positions, discipline et concertation**

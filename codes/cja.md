@@ -21,7 +21,7 @@ Un membre du Conseil d'État ayant participé à l'élaboration ou à l'examen c
 
 **Article 3. Publicité des audiences et motivation des décisions**
 
-Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret.
+Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret. Les jugements mentionnent le nom des juges qui les ont rendus.
 
 
 **Article 4. Gratuité de la saisine et assistance d'avocat**
@@ -94,7 +94,7 @@ En matière d'urbanisme et d'environnement, et sauf délai différent fixé par 
 
 **Article 17. Référé-liberté**
 
-Le juge des référés ordonne dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures.
+Le juge des référés ordonne, sur demande justifiée par l'urgence, dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique, ou un organisme privé chargé d'un service public, porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures.
 
 
 **Article 18. Référé-suspension**
@@ -147,7 +147,7 @@ Sauf disposition législative expresse, aucun recours administratif préalable o
 
 **Article 27. Injonction et astreinte**
 
-Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation.
+Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation. En cas d'inexécution d'une décision, il peut aussi prononcer une astreinte. Il peut décider qu'une part de l'astreinte liquidée ne sera pas versée au requérant ; cette part est affectée au budget de l'État ou, lorsque l'État est débiteur, à une personne publique ou à un organisme d'intérêt général en lien avec le litige.
 
 
 **Article 28. Paiement des condamnations des personnes publiques**
@@ -192,7 +192,7 @@ Un tribunal peut solliciter l'avis du Conseil d'État sur une question de droit 
 
 **Article 36. Expertises**
 
-Toute expertise ordonnée par le juge administratif comporte un délai couperet maximal de quatre mois et un plafond d'honoraires transparent.
+Toute expertise ordonnée par le juge administratif comporte un délai maximal de quatre mois et un plafond d'honoraires transparent.
 
 
 **Article 37. Recours à l'arbitrage**
@@ -253,9 +253,6 @@ Le présent code ne déroge pas aux dispositions de l'ordonnance n° 58-1067 du 
 Un décret en Conseil d'État fixe les règles de compétence, la composition des formations de jugement, l'instruction, la notification et l'exécution, les contentieux fiscal et électoral, les référés spéciaux et l'expertise. Les dispositions législatives particulières à ces contentieux qui figurent dans d'autres codes sont maintenues. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet ; le ministre de la justice publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative. Le présent code s'applique outre-mer, sous réserve des statuts organiques de la Nouvelle-Calédonie, de la Polynésie française et des collectivités régies par l'article 74 de la Constitution. Demeurent en vigueur les articles L. 77-10-1, L. 77-12-1 à L. 77-12-5, L. 112-1 à L. 112-6 et L. 773-1 à L. 773-11 du code de justice administrative antérieur (actions collectives, avis du Conseil d'État, secret en matière de terrorisme et de renseignement).
 
 
-### Livre IV — Gouvernance, transition et abrogation
-
-
 **Article 48. Serment des membres du Conseil d'État et des magistrats administratifs**
 
 Avant d'entrer en fonctions, tout membre du Conseil d'État et tout magistrat des tribunaux administratifs et des cours administratives d'appel prête serment, devant la juridiction à laquelle il est affecté ou devant le vice-président du Conseil d'État, d'exercer ses fonctions en toute indépendance, probité et impartialité, de garder le secret des délibérations et de se conduire en tout avec honneur et dignité.
@@ -268,7 +265,7 @@ Des personnalités qualifiées dans les différents domaines de l'activité nati
 
 **Article 50. Statut, nomination et discipline des membres du Conseil d'État**
 
-Les membres du Conseil d'État sont nommés par décret du Président de la République, en conseil des ministres pour les conseillers d'État, selon des voies d'accès garantissant la diversité des parcours, après avis du vice-président du Conseil d'État. Ils sont soumis au statut général des fonctionnaires sous réserve des règles propres au corps, notamment en matière de mobilité, d'avancement, d'incompatibilités, de limite d'âge et d'honorariat. Les sanctions disciplinaires sont prononcées par l'autorité investie du pouvoir de nomination après avis de la commission supérieure du Conseil d'État, garantissant le caractère contradictoire et les droits de la défense. Un décret en Conseil d'État précise les conditions de nomination, d'avancement et de discipline.
+Les membres du Conseil d'État sont nommés par décret du Président de la République, en conseil des ministres pour les conseillers d'État, selon des voies d'accès garantissant la diversité des parcours, après avis du vice-président du Conseil d'État. Ils sont soumis au statut général des fonctionnaires sous réserve des règles propres au corps, notamment en matière de mobilité, d'avancement, d'incompatibilités, de limite d'âge et d'honorariat. Les sanctions disciplinaires sont prononcées par l'autorité investie du pouvoir de nomination sur proposition de la commission supérieure du Conseil d'État, sauf l'avertissement et le blâme, que le vice-président peut prononcer seul, selon une procédure garantissant le caractère contradictoire et les droits de la défense. Un décret en Conseil d'État précise les conditions de nomination, d'avancement et de discipline.
 
 
 **Article 51. Statut, grades, incompatibilités, nomination et discipline des magistrats administratifs**

@@ -685,7 +685,7 @@ Les associations de consommateurs se constituent librement. Sont entités qualif
 
 **Article 80. Traitement par rayonnements ionisants des denrées alimentaires**
 
-Le traitement des denrées et ingrédients alimentaires par rayonnements ionisants ne peut être effectué que dans une unité d'irradiation agréée par l'autorité administrative compétente, conformément à la directive 1999/2/CE, qui s'applique comme disposition du présent code. L'agrément peut être suspendu ou retiré en cas de manquement aux conditions d'hygiène, de sécurité ou de traçabilité. Le fait de procéder à un traitement par ionisation sans agrément ou en violation d'une décision de suspension ou de retrait est puni de deux ans d'emprisonnement et de 150 000 euros d'amende.
+Le traitement des denrées et ingrédients alimentaires par rayonnements ionisants ne peut être effectué que dans une unité d'irradiation agréée par l'autorité administrative compétente, conformément à la directive 1999/2/CE, qui s'applique comme disposition du présent code. L'agrément peut être suspendu ou retiré en cas de manquement aux conditions d'hygiène, de sécurité ou de traçabilité. Le fait de procéder à un traitement par ionisation sans agrément ou en violation d'une décision de suspension ou de retrait est puni d'un an d'emprisonnement et de 15 000 euros d'amende.
 
 
 **Article 81. Surendettement : prêts sur gage, bailleurs et entrepreneur individuel**
@@ -830,7 +830,7 @@ La Banque de France publie chaque trimestre, sur son site internet et dans un fo
 
 **Article R. 18. Modalités de la procédure de surendettement**
 
-La demande prévue à l'article 61 de la partie législative est adressée ou remise à la commission de surendettement du domicile du débiteur. Elle est accompagnée d'un état de son patrimoine, de ses ressources et de ses charges, ainsi que de la liste de ses créanciers avec le montant et la nature de chaque dette. La saisine de la commission est gratuite. La recevabilité, l'instruction, les recours et le rétablissement personnel suivent les dispositions réglementaires maintenues à l'article 61. En cas de liquidation, les créanciers déclarent leur créance dans les deux mois de la publicité du jugement d'ouverture.
+La demande prévue à l'article 61 de la partie législative est adressée ou remise à la commission de surendettement du domicile du débiteur. Elle est accompagnée d'un état de son patrimoine, de ses ressources et de ses charges, ainsi que de la liste de ses créanciers avec le montant et la nature de chaque dette. La saisine de la commission est gratuite. La recevabilité, l'instruction, les recours et le rétablissement personnel suivent les articles 61 et 81 à 83 de la partie législative et, jusqu'à leur remplacement, les dispositions réglementaires antérieures relatives au surendettement qui ne leur sont pas contraires. En cas de liquidation, les créanciers déclarent leur créance dans les deux mois de la publicité du jugement d'ouverture.
 
 
 ### Livre V — Sécurité des produits et surveillance du marché

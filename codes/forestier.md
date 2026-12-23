@@ -31,7 +31,7 @@ Les coupes sanitaires de bois dépérissants, chablis, éclaircies et coupes de 
 
 **Article 5. Choix des essences**
 
-Le propriétaire choisit librement les essences forestières de renouvellement adaptées au sol et au climat local, sans liste restrictive bureaucratique hors espèces invasives avérées.
+Le propriétaire choisit librement les essences forestières de renouvellement adaptées au sol et au climat local, sans liste restrictive hors espèces invasives avérées.
 
 
 **Article 6. Défrichement**
@@ -246,9 +246,6 @@ Le présent code entre en vigueur six mois après sa promulgation. Les demandes 
 **Article 46. Sites Natura 2000 et évaluation des incidences**
 
 Les défrichements, pistes, travaux DFCI et débroussaillements prévus aux articles 6, 12, 23 et 24, lorsqu'ils sont situés dans un site Natura 2000 ou susceptibles de l'affecter de manière significative, font l'objet de l'évaluation des incidences prévue à l'article 36 du Code de l'environnement minimal. Ils peuvent également être conformes à une charte ou à un document d'objectifs valant évaluation.
-
-
-### Livre IV — Budget, transition et abrogation
 
 
 **Article 47. Forêts de protection, restauration des terrains en montagne et fixation des dunes**

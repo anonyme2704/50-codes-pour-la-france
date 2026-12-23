@@ -49,7 +49,7 @@ L'ASU est ouverte aux personnes résidant en France de manière stable et régul
 
 **Article 7. Financement de l'Allocation sociale unique par l'État**
 
-Le financement de l'Allocation sociale unique est intégralement assuré par le budget de l'État voté en loi de finances, mettant fin au transfert non maîtrisé de la charge du RSA aux conseils départementaux.
+Le financement de l'Allocation sociale unique est intégralement assuré par le budget de l'État voté en loi de finances.
 
 
 **Article 8. Versement de l'allocation et lutte contre la fraude**
@@ -213,7 +213,7 @@ Les EHPAD concluent avec le président du conseil départemental et l'autorité 
 
 **Article 38. Égalité entre opérateurs**
 
-Les opérateurs publics, associatifs et privés intervenant dans l'accueil de la petite enfance, du handicap et du grand âge bénéficient d'une stricte égalité d'accès aux chèques-usagers et aux règles fiscales, mettant fin aux subventions d'équilibre opaques. Les compensations versées au titre d'obligations de service public sont octroyées conformément à la décision 2012/21/UE de la Commission ; les contrats de l'article 9 sont passés selon les règles du code de la commande publique applicables aux services sociaux.
+Les opérateurs publics, associatifs et privés intervenant dans l'accueil de la petite enfance, du handicap et du grand âge bénéficient d'une stricte égalité d'accès aux chèques-usagers et aux règles fiscales, à l'exclusion des subventions d'équilibre non transparentes. Les compensations versées au titre d'obligations de service public sont octroyées conformément à la décision 2012/21/UE de la Commission ; les contrats de l'article 9 sont passés selon les règles du code de la commande publique applicables aux services sociaux.
 
 
 **Article 39. Publication et évaluation des subventions sociales**
@@ -223,7 +223,7 @@ Toute subvention publique supérieure à 5 000 euros versée à un organisme d'a
 
 **Article 40. Métiers du travail social et validation des acquis**
 
-L'accès aux métiers du travail social, de la petite enfance et de l'accompagnement est ouvert par validation des acquis de l'expérience (VAE) délivrée en trois mois maximum et par des formations agréées sur résultats, supprimant les monopoles corporatistes de centres de formation.
+L'accès aux métiers du travail social, de la petite enfance et de l'accompagnement est ouvert par validation des acquis de l'expérience (VAE) délivrée en trois mois maximum et par des formations agréées sur résultats, sans monopole des centres de formation.
 
 
 **Article 41. Démarches en ligne et pièces déjà détenues**
@@ -329,7 +329,7 @@ Pour l'application de l'article 11, toute personne sans domicile stable présent
 
 **Article 60. Responsabilité en cas de handicap non décelé et interdiction de libéralités**
 
-Nul ne peut se prévaloir d'un préjudice du seul fait de sa naissance. Lorsque la responsabilité d'un professionnel ou d'un établissement de santé est engagée vis-à-vis des parents d'un enfant né avec un handicap non décelé pendant la grossesse à la suite d'une faute caractérisée, les parents peuvent demander une indemnité au titre de leur seul préjudice, qui ne saurait inclure les charges particulières découlant, tout au long de la vie de l'enfant, de ce handicap ; la compensation de ce dernier relève de la solidarité nationale. Les propriétaires, gestionnaires, administrateurs ou employés d'un établissement ou service social ou médico-social, les accueillants familiaux, les mandataires judiciaires à la protection des majeurs ainsi que les salariés ou bénévoles intervenant au domicile d'une personne âgée, handicapée ou vulnérable ne peuvent profiter de dispositions entre vifs ou testamentaires faites en leur faveur par les personnes qu'ils accueillent ou accompagnent pendant la durée de cette prise en charge, sauf présents d'usage, rémunération à titre particulier ou liens de parenté jusqu'au quatrième degré en l'absence d'héritiers en ligne directe.
+Nul ne peut se prévaloir d'un préjudice du seul fait de sa naissance. Lorsque la responsabilité d'un professionnel ou d'un établissement de santé est engagée vis-à-vis des parents d'un enfant né avec un handicap non décelé pendant la grossesse à la suite d'une faute caractérisée, les parents peuvent demander une indemnité au titre de leur seul préjudice, qui ne saurait inclure les charges particulières découlant, tout au long de la vie de l'enfant, de ce handicap ; la compensation de ce dernier relève de la solidarité nationale. Les propriétaires, gestionnaires, administrateurs ou employés d'un établissement ou service social ou médico-social, les accueillants familiaux, les mandataires judiciaires à la protection des majeurs ainsi que les salariés et bénévoles d'un établissement ou service social ou médico-social autorisé ou déclaré, y compris lorsqu'il intervient à domicile ne peuvent profiter de dispositions entre vifs ou testamentaires faites en leur faveur par les personnes qu'ils accueillent ou accompagnent pendant la durée de cette prise en charge, sauf présents d'usage, rémunération à titre particulier ou liens de parenté jusqu'au quatrième degré en l'absence d'héritiers en ligne directe.
 
 
 **Article 61. Aide sociale à l'enfance, pupilles de l'État et recueil des informations préoccupantes**
@@ -369,7 +369,7 @@ Les établissements et services autorisés sont financés par dotation globale, 
 
 **Article 68. Incapacités d'exercer, assistants maternels et familiaux et accueillants familiaux**
 
-Nul ne peut exploiter, diriger ou exercer, à titre salarié ou bénévole, dans un établissement, service ou lieu accueillant des mineurs ou des personnes vulnérables s'il a fait l'objet d'une condamnation définitive pour crime ou pour l'un des délits d'atteinte à la personne, aux mœurs, aux mineurs ou de trafic de stupéfiants incompatibles avec ces fonctions ; l'autorité administrative vérifie systématiquement le bulletin n° 2 du casier judiciaire et le fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes (FIJAIS) et peut suspendre sans délai toute personne poursuivie. L'agrément des assistants maternels mentionné à l'article 16 et celui des assistants familiaux sont retirés ou suspendus lorsque les conditions de sécurité, de santé ou d'épanouissement des enfants ne sont plus garanties ; leur statut professionnel assure un contrat de travail écrit, des congés payés, une indemnité d'entretien et un droit à la formation, sous réserve de la liberté tarifaire des assistants maternels. L'accueil familial à titre onéreux de personnes âgées ou handicapées au domicile d'un particulier est soumis à l'agrément du président du conseil départemental dans la limite de trois personnes accueillies, à un contrat d'accueil écrit précisant la rémunération et les droits de la personne accueillie, ainsi qu'à un suivi médico-social régulier par le département.
+Nul ne peut exploiter, diriger ou exercer, à titre salarié ou bénévole, dans un établissement, service ou lieu accueillant des mineurs ou des personnes vulnérables s'il a fait l'objet d'une condamnation définitive pour crime ou pour l'un des délits d'atteinte à la personne, aux mœurs, aux mineurs ou de trafic de stupéfiants incompatibles avec ces fonctions ; l'autorité administrative vérifie systématiquement le bulletin n° 2 du casier judiciaire et le fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes (FIJAIS) et peut suspendre sans délai toute personne poursuivie. L'agrément des assistants maternels mentionné à l'article 16 et celui des assistants familiaux sont retirés ou suspendus lorsque les conditions de sécurité, de santé ou d'épanouissement des enfants ne sont plus garanties. Le retrait est prononcé par le président du conseil départemental, par une décision motivée, après avis d'une commission consultative paritaire départementale ; l'intéressé est informé des motifs, peut consulter son dossier et présente ses observations. En cas d'urgence, le président du conseil départemental peut suspendre l'agrément pour quatre mois au plus ; aucun enfant ne peut alors être confié. L'employeur personne morale suspend l'intéressé de ses fonctions pendant la même période : l'assistant familial conserve sa rémunération, hors indemnités d'entretien et de fournitures, et l'assistant maternel reçoit une indemnité compensatrice dont le montant minimal est fixé par décret. En cas de retrait, l'employeur est tenu de licencier l'intéressé par lettre recommandée avec demande d'avis de réception. Le statut professionnel des assistants maternels et familiaux assure un contrat de travail écrit, des congés payés, une indemnité d'entretien et un droit à la formation, sous réserve de la liberté tarifaire des assistants maternels. L'accueil familial à titre onéreux de personnes âgées ou handicapées au domicile d'un particulier est soumis à l'agrément du président du conseil départemental dans la limite de trois personnes accueillies, à un contrat d'accueil écrit précisant la rémunération et les droits de la personne accueillie, ainsi qu'à un suivi médico-social régulier par le département.
 
 
 **Article 69. Mandataires judiciaires à la protection des majeurs et délégués aux prestations familiales**
@@ -552,7 +552,7 @@ Sont abrogées les dispositions réglementaires antérieures du code de l'action
 
 3° les dispositions relatives à la carte mobilité inclusion et les annexes relatives aux barèmes d'évaluation du handicap, jusqu'à la publication des décrets prévus aux articles 26 et 28 ;
 
-4° les dispositions que les articles 15, 23, 30, 31 et 37 maintiennent expressément ;
+4° les dispositions nécessaires à l'application des articles 15, 23, 30, 31, 37 et 58 à 69, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement ;
 
 5° les dispositions relatives aux conditions d'âge, d'évaluation de la perte d'autonomie et de montant de l'allocation personnalisée d'autonomie, jusqu'à leur modification par décret, conformément à l'article 29. Les références faites à ces dispositions par d'autres textes s'entendent des dispositions correspondantes du présent code. La table de concordance indicative prévue à l'article 54 est publiée en données ouvertes par le ministre chargé de l'action sociale.
 

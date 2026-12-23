@@ -97,7 +97,7 @@
    "num": 16,
    "livre": "Livre II — Contrats et garanties",
    "titre": "Contrats responsables",
-   "texte": "Les adhérents choisissent librement leur niveau de couverture complémentaire. Les avantages sociaux et fiscaux attachés aux contrats responsables sont réservés aux contrats qui respectent les conditions, planchers et plafonds fixés par l'article L. 871-1 du code de la sécurité sociale antérieur et ses textes d'application, notamment la prise en charge sans reste à charge de certains équipements d'optique, aides auditives et soins prothétiques dentaires. Ces dispositions demeurent en vigueur par dérogation à l'article 59 du Code de la sécurité sociale minimal."
+   "texte": "Les adhérents choisissent librement leur niveau de couverture complémentaire. Les avantages sociaux et fiscaux attachés aux contrats responsables sont réservés aux contrats qui respectent les conditions, planchers et plafonds fixés par l'article 76 du Code de la sécurité sociale minimal et ses textes d'application, notamment la prise en charge sans reste à charge de certains équipements d'optique, aides auditives et soins prothétiques dentaires."
   },
   {
    "num": 17,
@@ -235,7 +235,7 @@
    "num": 39,
    "livre": "Livre III — Contrôle prudentiel et dispositions finales",
    "titre": "Abrogation du code antérieur",
-   "texte": "Sous réserve de l'article 42, les articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-trois articles du présent code. Les instances contentieuses et litiges contractuels engagés avant la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur règlement définitif."
+   "texte": "Sous réserve des articles 18, 19, 28 et 42, les articles du Code de la mutualité antérieurement en vigueur sont intégralement abrogés et remplacés par les quarante-trois articles du présent code. Les instances contentieuses et litiges contractuels engagés avant la date d'entrée en vigueur du présent code demeurent régis par les dispositions antérieures jusqu'à leur règlement définitif."
   },
   {
    "num": 40,
@@ -257,7 +257,7 @@
   },
   {
    "num": 43,
-   "livre": "Livre III — Contrôle prudentiel, transition et abrogation",
+   "livre": "Livre III — Contrôle prudentiel et dispositions finales",
    "titre": "Rente mutualiste du combattant",
    "texte": "Les anciens combattants et victimes de guerre, les militaires titulaires de la carte du combattant ou du titre de reconnaissance de la Nation, ainsi que leurs conjoints survivants et orphelins, peuvent constituer auprès d'une mutuelle ou d'une union agréée une rente viagère bénéficiant d'une majoration versée par l'État. Le taux de cette majoration, compris entre 12,5 % et 60 % selon la génération du feu et la date d'attribution du titre, ainsi que le plafond annuel de rente majorable, indexé sur le point d'indice des pensions militaires d'invalidité, sont fixés par décret en Conseil d'État. Dans la limite de ce plafond, la rente majorée est insaisissable et incessible et bénéficie du régime fiscal prévu par le code général des impôts."
   }
@@ -369,7 +369,7 @@
    "num": 18,
    "livre": "Livre VI — Dispositions finales et abrogatoires",
    "titre": "Abrogation des dispositions réglementaires antérieures",
-   "texte": "Sont abrogées les dispositions réglementaires antérieures du code de la mutualité, sous réserve de celles que les articles 22 et 42 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles. Les contrats, agréments, statuts et droits acquis en cours demeurent régis dans les conditions prévues à l'article 32 de la partie législative. Les instances contentieuses, litiges contractuels, médiations et procédures en cours se poursuivent selon les règles antérieurement applicables, conformément aux articles 39 et 42 de la partie législative."
+   "texte": "Sont abrogées les dispositions réglementaires antérieures du code de la mutualité, sous réserve de celles que l'article 42 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions que fixe cet article, et de celles nécessaires à l'application de l'article 43, jusqu'à leur remplacement. Les contrats, agréments, statuts et droits acquis en cours demeurent régis dans les conditions prévues à l'article 32 de la partie législative. Les instances contentieuses, litiges contractuels, médiations et procédures en cours se poursuivent selon les règles antérieurement applicables, conformément aux articles 39 et 42 de la partie législative."
   },
   {
    "num": 19,

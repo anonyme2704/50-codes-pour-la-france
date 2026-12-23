@@ -157,7 +157,7 @@
    "num": 26,
    "livre": "Livre II — Régime général d'accise et énergie",
    "titre": "Capsules représentatives de droits",
-   "texte": "L'obligation nationale archaïque d'apposer des capsules représentatives de droits (CRD) sur les bouteilles de vin et spiritueux est supprimée au profit de la traçabilité électronique. La preuve de l'acquittement des droits en circulation est apportée par le document électronique de suivi ou par l'enregistrement dans le registre de l'entrepositaire."
+   "texte": "L'obligation nationale d'apposer des capsules représentatives de droits (CRD) sur les bouteilles de vin et spiritueux est supprimée au profit de la traçabilité électronique. La preuve de l'acquittement des droits en circulation est apportée par le document électronique de suivi ou par l'enregistrement dans le registre de l'entrepositaire."
   },
   {
    "num": 27,
@@ -277,7 +277,7 @@
    "num": 46,
    "livre": "Livre IV — Outre-mer, transition et abrogation",
    "titre": "Dispositions transitoires",
-   "texte": "I. Les tarifs d'accise sur les énergies et l'électricité sont, jusqu'à leur modification par une loi de finances, ceux en vigueur à la veille de l'entrée en vigueur du présent code, conformément à l'article 15. Jusqu'à ce qu'une loi de finances fixe les tarifs et prélèvements prévus aux articles 20, 28 et 35, ceux en vigueur à la veille de l'entrée en vigueur du présent code demeurent applicables. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date."
+   "texte": "I. Les tarifs d'accise sur les énergies et l'électricité sont, jusqu'à leur modification par une loi de finances, ceux en vigueur à la veille de l'entrée en vigueur du présent code, conformément à l'article 15. Jusqu'à ce qu'une loi de finances fixe les tarifs et prélèvements prévus aux articles 20, 27, 28, 35 et 48 à 58 et qui n'y sont pas chiffrés, ceux en vigueur à la veille de l'entrée en vigueur du présent code demeurent applicables. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date."
   },
   {
    "num": 47,
@@ -369,7 +369,7 @@
    "num": 3,
    "livre": "Livre II — Accises sur les produits énergétiques et l'électricité",
    "titre": "Tarifs des énergies et de l'électricité",
-   "texte": "Les tarifs d'accise sur les produits énergétiques et l'électricité sont ceux des articles maintenus en vigueur par l'article 15 de la partie législative, avec leurs dispositions réglementaires d'application. Ils ne peuvent être inférieurs aux niveaux minima de l'annexe I de la directive 2003/96/CE. Toute modification des tarifs résulte d'une loi de finances. Les usages professionnels et non professionnels sont distingués conformément à l'article 15 de la directive précitée."
+   "texte": "Les tarifs d'accise sur les produits énergétiques et l'électricité sont ceux que fixent les articles 15 à 20, 46 et 52 de la partie législative. Ils ne peuvent être inférieurs aux niveaux minima de l'annexe I de la directive 2003/96/CE. Toute modification des tarifs résulte d'une loi de finances. Les usages professionnels et non professionnels sont distingués conformément à l'article 15 de la directive précitée."
   },
   {
    "num": 4,
@@ -417,7 +417,7 @@
    "num": 11,
    "livre": "Livre III — Accises sur les alcools, boissons alcooliques et tabacs",
    "titre": "Tarifs des alcools et tabacs et renvoi aux directives",
-   "texte": "Les tarifs d'accise sur les alcools et les boissons alcooliques sont ceux des articles que l'article 27 de la partie législative maintient ; ils ne peuvent être inférieurs aux minima de la directive 92/84/CEE. Les droits d'accise sur les tabacs manufacturés respectent les minima de la directive 2011/64/UE et sont fixés en loi de finances. Les produits du vapotage ne contenant pas de tabac ne sont soumis à aucune accise. Aucune recopie des minima n'est effectuée ; il est renvoyé aux directives précitées."
+   "texte": "Les tarifs d'accise sur les alcools et les boissons alcooliques sont ceux que fixent les articles 27, 46 et 53 de la partie législative ; ils ne peuvent être inférieurs aux minima de la directive 92/84/CEE. Les droits d'accise sur les tabacs manufacturés respectent les minima de la directive 2011/64/UE et sont fixés en loi de finances. Les produits du vapotage ne contenant pas de tabac ne sont soumis à aucune accise. Aucune recopie des minima n'est effectuée ; il est renvoyé aux directives précitées."
   },
   {
    "num": 12,
@@ -465,7 +465,7 @@
    "num": 19,
    "livre": "Livre V — Dispositions finales et abrogations",
    "titre": "Abrogation des dispositions réglementaires antérieures",
-   "texte": "Sont abrogées les dispositions réglementaires antérieures du code des impositions sur les biens et services, sous réserve de celles nécessaires à l'application des dispositions que les articles 2, 3, 15, 19, 27, 28, 30 et 44 de la partie législative, ou un autre code minimal, maintiennent en vigueur, y compris celles relatives à la taxe sur la valeur ajoutée jusqu'à l'entrée en vigueur du Code général des impôts minimal, et de celles que l'article 46 maintient, à savoir celles nécessaires à l'exercice par la direction générale des douanes et droits indirects des compétences mentionnées au II de cet article et à la poursuite des actes, agréments et contentieux en cours mentionnés à son III, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article. Les dispositions du livre des procédures fiscales et du code des douanes auxquelles renvoie l'article 47 ne sont pas affectées. Une table de concordance entre les dispositions abrogées et celles de la présente partie est publiée au Journal officiel."
+   "texte": "Sont abrogées les dispositions réglementaires antérieures du code des impositions sur les biens et services, sous réserve de celles nécessaires à l'application des dispositions que les articles 4, 30, 35, 37 et 44 de la partie législative, ou un autre code minimal, maintiennent en vigueur, y compris celles relatives à la taxe sur la valeur ajoutée jusqu'à l'entrée en vigueur du Code général des impôts minimal, et de celles que l'article 46 maintient, à savoir celles nécessaires à l'exercice par la direction générale des douanes et droits indirects des compétences mentionnées au II de cet article et à la poursuite des actes, agréments et contentieux en cours mentionnés à son III, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article. Les dispositions du livre des procédures fiscales et du code des douanes auxquelles renvoie l'article 47 ne sont pas affectées. Une table de concordance entre les dispositions abrogées et celles de la présente partie est publiée au Journal officiel."
   },
   {
    "num": 20,

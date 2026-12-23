@@ -253,12 +253,12 @@ Les dispositions du présent code qui affectent une matière réservée à la lo
 Les références faites, dans les codes et lois en vigueur, aux dispositions abrogées du code des juridictions financières s'entendent comme faites aux dispositions du présent code qui ont le même objet. Le Premier ministre publie, à la date d'entrée en vigueur du présent code, une table de concordance indicative en données ouvertes.
 
 
-### Livre II — Responsabilité financière réelle des gestionnaires publics
+### Livre II — Responsabilité financière des gestionnaires publics
 
 
 **Article 48. Périmètre des justiciables et causes d'exonération complémentaires**
 
-Outre les personnes mentionnées à l'article 14, relèvent de la chambre du contentieux les dirigeants, représentants et agents des organismes privés financés majoritairement sur fonds publics ou soumis au contrôle des juridictions financières, ainsi que les élus locaux dans les seuls cas de gestion de fait, d'inexécution d'une décision de justice, d'ordre de réquisition ou d'octroi d'un avantage injustifié dans un intérêt personnel. Ne sont pas justiciables les personnes qui ne disposent d'aucun pouvoir de décision financière ni les administrateurs bénévoles d'associations n'exerçant pas de mandat de gestion. Est exonéré le justiciable qui justifie d'une délibération préalable de l'organe délibérant dûment informé, d'un ordre écrit préalable de son supérieur hiérarchique ou d'une autorité ministérielle, ou de circonstances constitutives de la force majeure ; dans les deux premiers cas, la responsabilité se reporte sur l'auteur de l'ordre ou de la délibération.
+Outre les personnes mentionnées à l'article 14, relèvent de la chambre du contentieux les dirigeants, représentants et agents des organismes privés financés majoritairement sur fonds publics ou soumis au contrôle des juridictions financières, ainsi que les élus locaux dans les seuls cas de gestion de fait, d'inexécution d'une décision de justice, d'ordre de réquisition ou d'octroi d'un avantage injustifié dans un intérêt personnel. Ne sont pas justiciables les personnes qui ne disposent d'aucun pouvoir de décision financière ni les administrateurs bénévoles d'associations n'exerçant pas de mandat de gestion. Est exonéré le justiciable qui justifie d'une délibération préalable de l'organe délibérant dûment informé, d'un ordre écrit préalable de son supérieur hiérarchique ou d'une autorité ministérielle, ou de circonstances constitutives de la force majeure. Lorsqu'il a suivi les instructions préalables de son supérieur, la responsabilité de celui-ci se substitue à la sienne, sauf si l'instruction était manifestement illégale et de nature à compromettre gravement un intérêt public.
 
 
 **Article 49. Autres infractions financières et régime des sanctions**
@@ -269,7 +269,7 @@ Engage également sa responsabilité financière tout justiciable qui :
 
 2° omet sciemment de produire ses comptes ou fait obstacle à l'exercice du contrôle des juridictions financières ;
 
-3° par faute grave dans le contrôle ou la surveillance qu'il lui appartient d'exercer, permet la commission d'une infraction financière. L'amende est plafonnée à un mois de rémunération annuelle brute pour les infractions formelles des 1° et 2°, et à six mois pour les autres infractions, ou au double de la rémunération annuelle moyenne de référence lorsque l'auteur ne perçoit pas de rémunération publique. La juridiction tient compte de la gravité des faits, de leur éventuelle réitération et de la situation personnelle du justiciable ; elle peut prononcer une dispense de peine. Le recouvrement des amendes s'effectue comme en matière de créances de l'État.
+3° par faute grave dans le contrôle ou la surveillance qu'il lui appartient d'exercer, permet la commission d'une infraction financière. L'amende ne peut excéder un mois, pour les infractions formelles des 1° et 2°, et six mois, pour les autres infractions, du traitement indiciaire brut afférent à l'indice le plus élevé de la fonction publique. La juridiction tient compte de la gravité des faits, de leur éventuelle réitération et de la situation personnelle du justiciable ; elle peut prononcer une dispense de peine. Le recouvrement des amendes s'effectue comme en matière de créances de l'État.
 
 
 **Article 50. Organisation de la chambre du contentieux et procédure d'instruction**
@@ -427,12 +427,12 @@ Les dossiers des audits et procédures contentieuses en cours à la date d'entr�
 
 **Article R. 19. Modalités de concordance et d'entrée en vigueur**
 
-La table de concordance indicative mentionnée au I de l'article 47 de la partie législative est publiée en données ouvertes à la date d'entrée en vigueur du présent code. Elle précise, pour chaque disposition abrogée, la disposition correspondante du présent code ou, à défaut, la mention de l'abrogation sans remplacement.
+La table de concordance indicative mentionnée à l'article 47 de la partie législative est publiée en données ouvertes à la date d'entrée en vigueur du présent code. Elle précise, pour chaque disposition abrogée, la disposition correspondante du présent code ou, à défaut, la mention de l'abrogation sans remplacement.
 
 
 **Article R. 20. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code des juridictions financières qui sont contraires au présent code ou dont l'objet est repris par la présente partie. Les autres dispositions réglementaires antérieures demeurent en vigueur jusqu'à leur remplacement, dans les conditions prévues aux articles 44 et 45 de la partie législative. Les dispositions réglementaires prises pour l'application des dispositions de l'ordonnance n° 2022-408 du 23 mars 2022 que le II de l'article 47 maintient en vigueur, notamment celles relatives à la procédure devant la chambre du contentieux et la Cour d'appel financière, demeurent applicables aussi longtemps que ces dispositions. L'abrogation est sans effet sur les décisions individuelles prises sur le fondement des dispositions abrogées.
+Sont abrogées les dispositions réglementaires antérieures du code des juridictions financières qui sont contraires au présent code ou dont l'objet est repris par la présente partie. Les autres dispositions réglementaires antérieures demeurent en vigueur jusqu'à leur remplacement, dans les conditions prévues aux articles 44 et 45 de la partie législative. Les dispositions réglementaires prises pour l'application des dispositions de l'ordonnance n° 2022-408 du 23 mars 2022, notamment celles relatives à la procédure devant la chambre du contentieux et la Cour d'appel financière, demeurent applicables jusqu'à leur remplacement, en tant qu'elles ne sont pas contraires au présent code. L'abrogation est sans effet sur les décisions individuelles prises sur le fondement des dispositions abrogées.
 
 
 **Article R. 21. Entrée en vigueur**

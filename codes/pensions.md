@@ -11,7 +11,7 @@
 
 **Article 1. Égalité devant la retraite et droits acquis**
 
-Conformément au principe constitutionnel d'égalité devant les charges publiques et à la sécurité juridique, tous les nouveaux agents publics civils et marins convergent vers le régime universel de retraite du Code de la sécurité sociale minimal, tandis que tous les droits déjà liquidés ou acquis avant l'entrée en vigueur du présent code sont intégralement sanctuarisés.
+Conformément au principe constitutionnel d'égalité devant les charges publiques et à la sécurité juridique, tous les nouveaux agents publics civils et marins convergent vers le régime universel de retraite du Code de la sécurité sociale minimal, tandis que tous les droits déjà liquidés ou acquis avant l'entrée en vigueur du présent code sont intégralement garantis.
 
 
 **Article 2. Calcul des pensions civiles et droits acquis**
@@ -21,7 +21,7 @@ Pour les agents publics civils, les droits à retraite acquis au titre des servi
 
 **Article 3. Épargne retraite par capitalisation des agents publics**
 
-Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public (fin de la contrainte exclusive RAFP). L'employeur public y verse chaque mois une contribution égale à 5 % des primes et indemnités perçues par l'agent, dans la limite de 20 % de son traitement indiciaire brut ; l'agent peut y effectuer des versements volontaires. Les droits inscrits au compte sont acquis dès le premier versement et sont transférables sans frais, à la demande du titulaire, dans un délai de deux mois. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire. Pour les agents civils et les marins relevant du régime universel, cette contribution est remplacée, à compter de la date de convergence prévue à l'article 45, par la cotisation prévue à l'article 27 du Code de la sécurité sociale minimal.
+Tout agent public civil, militaire ou marin bénéficie de plein droit d'un compte individuel de retraite par capitalisation abondé et portable tout au long de sa carrière, sans monopole de gestion public. L'employeur public y verse chaque mois une contribution égale à 5 % des primes et indemnités perçues par l'agent, dans la limite de 20 % de son traitement indiciaire brut ; l'agent peut y effectuer des versements volontaires. Les droits inscrits au compte sont acquis dès le premier versement et sont transférables sans frais, à la demande du titulaire, dans un délai de deux mois. Le compte est géré par un organisme relevant, selon son statut, du code des assurances, du code de la mutualité, du code de la sécurité sociale ou du code monétaire et financier, dans les conditions prévues pour les organismes de retraite professionnelle supplémentaire. Pour les agents civils et les marins relevant du régime universel, cette contribution est remplacée, à compter de la date de convergence prévue à l'article 45, par la cotisation prévue à l'article 27 du Code de la sécurité sociale minimal.
 
 
 **Article 4. Cotisations de l'État employeur**
@@ -249,7 +249,7 @@ Les articles du Code des pensions militaires d'invalidité et des victimes de la
 Les mesures d'accélération en faveur des blessés (articles 17 à 21 et 28) et le cumul emploi-retraite (article 6) entrent en vigueur six mois après la promulgation. La convergence des droits futurs s'applique aux services accomplis à compter du 1er janvier de la deuxième année suivant celle de la promulgation. Les autres dispositions du présent code, y compris l'article 44, entrent en vigueur six mois après la promulgation ; cette date est la date d'entrée en vigueur du présent code.
 
 
-**Article 46. Droit transitoire et survie des textes abrogés pour les droits acquis**
+**Article 46. Droit transitoire et liquidation des droits acquis**
 
 I. Constituent des droits acquis :
 
@@ -260,7 +260,7 @@ I. Constituent des droits acquis :
 
 **Article 47. Constitution, liquidation, invalidité et réversion des pensions civiles et militaires (droits acquis et statut militaire)**
 
-Pour les droits acquis mentionnés à l'article 46 ainsi que pour les militaires relevant de l'article 16, le droit à pension de retraite s'acquiert après deux années de services effectifs pour les fonctionnaires civils, dix-sept années pour les militaires non-officiers et vingt-sept années pour les officiers, ou sans condition de durée en cas de radiation pour invalidité. La pension est liquidée en fonction des services et bonifications retenus, à raison d'un pourcentage du dernier traitement indiciaire ou de la dernière solde détenus depuis six mois au moins, dans la limite de 75 % portés au plus à 80 % avec les bonifications, affecté le cas échéant d'une décote, d'une surcote ou du minimum garanti. Le fonctionnaire ou le militaire radié pour invalidité perçoit une pension proportionnelle à ses services, majorée, lorsque l'invalidité résulte du service, d'une rente viagère d'invalidité cumulable dans la limite du dernier traitement ou de la dernière solde. En cas de décès, le conjoint survivant perçoit la pension de réversion prévue à l'article 9 et chaque orphelin perçoit, jusqu'à vingt et un ans ou sans limite d'âge en cas d'infirmité permanente, une pension égale à 10 % de celle du défunt dans la limite globale de celle-ci. Les retenues pour pension, les règles de jouissance immédiate ou différée, de cession et de saisie sont précisées par décret en Conseil d'État.
+Pour les droits acquis mentionnés à l'article 46 ainsi que pour les militaires relevant de l'article 16, le droit à pension de retraite s'acquiert après deux années de services effectifs pour les fonctionnaires civils et les militaires, ou sans condition de durée en cas de radiation pour invalidité. La jouissance immédiate de la pension des militaires suppose en principe dix-sept années de services pour les non-officiers et vingt-sept pour les officiers. La pension est liquidée en fonction des services et bonifications retenus, à raison d'un pourcentage du dernier traitement indiciaire ou de la dernière solde détenus depuis six mois au moins, dans la limite de 75 % portés au plus à 80 % avec les bonifications, affecté le cas échéant d'une décote, d'une surcote ou du minimum garanti. Le fonctionnaire ou le militaire radié pour invalidité perçoit une pension proportionnelle à ses services, majorée, lorsque l'invalidité résulte du service, d'une rente viagère d'invalidité cumulable dans la limite du dernier traitement ou de la dernière solde. En cas de décès, le conjoint survivant perçoit la pension de réversion prévue à l'article 9 et chaque orphelin perçoit, jusqu'à vingt et un ans ou sans limite d'âge en cas d'infirmité permanente, une pension égale à 10 % de celle du défunt dans la limite globale de celle-ci. Les retenues pour pension, les règles de jouissance immédiate ou différée, de cession et de saisie sont précisées par décret en Conseil d'État.
 
 
 **Article 48. Exonération de contribution patronale pour les navires de commerce**
@@ -300,7 +300,7 @@ La mention « Mort pour la France » est attribuée par le ministre chargé des 
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des pensionnés ou des agents ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve de ceux qui appliquent les dispositions que les articles 6 et 20 maintiennent et de ceux qui appliquent les dispositions que l'article 46 maintient pour les droits acquis et pour les situations régies par les articles 11 et 41.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve de ceux qui appliquent les dispositions que l'article 6 maintient et de ceux qui appliquent les dispositions que l'article 46 maintient pour les droits acquis et pour les situations régies par les articles 11 et 41.
 
 
 **Article R. 2. Liste des commissions consultatives supprimées**
@@ -421,7 +421,7 @@ Les litiges relatifs aux pensions de retraite et d'invalidité sont jugés selon
 
 **Article R. 20. Abrogation des articles réglementaires antérieurs**
 
-Sont abrogées les dispositions réglementaires antérieures des codes des pensions civiles et militaires de retraite, des pensions militaires d'invalidité et des victimes de la guerre et des pensions de retraite des marins (articles R, D et A), sous réserve de celles que les articles 6 et 20 maintiennent en vigueur et de celles que l'article 46 maintient, qui demeurent applicables, ces dernières dans leur rédaction en vigueur à la veille de leur abrogation, à la liquidation et au service des droits acquis ainsi qu'aux situations régies par les articles 11 et 41. Les décisions individuelles prises sur leur fondement demeurent valables.
+Sont abrogées les dispositions réglementaires antérieures des codes des pensions civiles et militaires de retraite, des pensions militaires d'invalidité et des victimes de la guerre et des pensions de retraite des marins (articles R, D et A), sous réserve de celles que l'article 6 maintient en vigueur et de celles nécessaires à l'application des articles 20 et 46 à 52, qui demeurent applicables, ces dernières jusqu'à leur remplacement et dans leur rédaction en vigueur à la veille de leur abrogation, à la liquidation et au service des droits acquis ainsi qu'aux situations régies par les articles 11 et 41. Les décisions individuelles prises sur leur fondement demeurent valables.
 
 
 **Article R. 21. Service de paiement, transfert des missions et entrée en vigueur**
