@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative
@@ -13,14 +13,14 @@
 
 **Article 1. Service du public**
 
-L'administration est au service exclusif du public et rend compte de son action, comme l'exige l'article 15 de la Déclaration des droits de l'homme et du citoyen de 1789. Elle agit avec célérité, loyauté, impartialité et économie de moyens. Lorsqu'elle dispose des données qui permettent de vérifier qu'une personne remplit les conditions d'une prestation, elle la lui verse d'office, sans demande annuelle. Le bénéficiaire est informé des données utilisées. Il peut les faire corriger ou refuser la prestation.
+L'administration est au service exclusif du public et rend compte de son action, comme l'exige l'article 15 de la Déclaration des droits de l'homme et du citoyen de 1789. Elle agit dans l'intérêt général et respecte la légalité, l'égalité, la neutralité et la laïcité. Elle agit avec célérité, loyauté, impartialité et économie de moyens. Lorsqu'elle dispose des données qui permettent de vérifier qu'une personne remplit les conditions d'une prestation, elle la lui verse d'office, sans demande annuelle. Le bénéficiaire est informé des données utilisées. Il peut les faire corriger ou refuser la prestation. Les données échangées pour lui proposer une prestation ne servent pas à d'autres fins, notamment à détecter ou à sanctionner une fraude ; elles sont détruites s'il refuse ou n'y a pas droit.
 
 
 **Article 2. Silence valant acceptation**
 
 I. — Le silence gardé trente jours par l'administration sur une demande complète vaut acceptation, sauf dans les cas du III ou si la loi fixe un autre délai ou un autre effet.
 
-II. — L'administration a quinze jours, ou le délai que fixe la loi, pour réclamer en une seule fois toutes les pièces manquantes exigées par un texte publié. À défaut, la demande est réputée complète. Le délai de trente jours court à compter de la réception des pièces. Une erreur d'unité ou de format ne rend pas une pièce manquante : le demandeur a dix jours pour la corriger, sans que le délai soit suspendu.
+II. — L'administration a quinze jours, ou le délai que fixe la loi, pour réclamer en une seule fois toutes les pièces manquantes exigées par un texte publié. À défaut, la demande est réputée complète. Le délai de trente jours court à compter de la réception des pièces. Une erreur d'unité ou de format ne rend pas une pièce manquante : le demandeur a dix jours pour la corriger, sans que le délai soit suspendu. Quand la demande porte sur l'attribution d'un droit, l'absence d'une pièce n'arrête pas l'instruction, sauf si cette pièce est indispensable pour instruire ; la décision prend effet quand la pièce est reçue. Si la demande comporte un vice de forme ou de procédure qui peut être corrigé, l'administration indique au demandeur comment et dans quel délai le faire.
 
 III. — Le silence vaut rejet, au même terme, dans les seuls cas suivants :
 
@@ -44,17 +44,17 @@ III. — Le silence vaut rejet, au même terme, dans les seuls cas suivants :
 
 IV. — Seule la loi peut ajouter une exception. Les décrets qui en prévoient sont abrogés.
 
-V. — Pour les étrangers, les procédures, délais et recours en matière d'entrée, de séjour, d'éloignement et de rétention relèvent du seul code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA).
+V. — Pour les étrangers, les procédures, délais et recours en matière d'entrée, de séjour, d'éloignement et de rétention relèvent du seul code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA), par dérogation au III. La motivation, la signature et l'accusé de réception prévus par le présent code demeurent applicables, sauf disposition contraire de ce code.
 
 
 **Article 3. Pièces déjà détenues par l'administration**
 
-Conformément au règlement (UE) 2018/1724 établissant un portail numérique unique et le principe une fois pour toutes, une administration ne peut jamais exiger d'un citoyen ou d'une entreprise une pièce ou information déjà détenue par une autre administration publique. Toute demande de pièce redondante est nulle et ne suspend pas le délai de trente jours de l'article 2. Chaque usager dispose d'un dossier numérique unique. Il signale une seule fois un décès, un changement d'adresse ou un mariage ; tous les fichiers administratifs concernés sont mis à jour dans les quarante-huit heures. Les échanges de données entre administrations sont limités aux informations strictement nécessaires à la démarche. L'usager en est informé et peut voir quelles administrations ont consulté son dossier. Pour les procédures transfrontalières, ils s'effectuent dans les conditions de l'article 14 du règlement (UE) 2018/1724.
+Conformément au règlement (UE) 2018/1724 établissant un portail numérique unique et le principe une fois pour toutes, une administration ne peut jamais exiger d'un citoyen ou d'une entreprise une pièce ou information déjà détenue par une autre administration publique. Toute demande de pièce redondante est nulle et ne suspend pas le délai de trente jours de l'article 2. Chaque usager dispose d'un dossier numérique unique. Il signale une seule fois un décès, un changement d'adresse ou un mariage ; tous les fichiers administratifs concernés sont mis à jour dans les quarante-huit heures. Les échanges de données entre administrations sont limités aux informations strictement nécessaires à la démarche. L'usager en est informé et peut voir quelles administrations ont consulté son dossier. Le secret professionnel n'est pas opposable à une administration habilitée à connaître les données. Un décret, pris après avis de la Commission nationale de l'informatique et des libertés, exclut des échanges les données qui ne peuvent y figurer par nature, notamment celles couvertes par le secret médical ou le secret de la défense nationale. L'usager fournit lui-même ces données, ainsi que celles dont l'échange est techniquement impossible. Pour les procédures transfrontalières, ils s'effectuent dans les conditions de l'article 14 du règlement (UE) 2018/1724.
 
 
 **Article 4. Droit à l'erreur et petites créances**
 
-I. — Aucune amende, pénalité ou perte d'une prestation due ne frappe la personne qui méconnaît une règle pour la première fois en trois ans, ou commet de bonne foi une erreur matérielle, si elle régularise sa situation d'elle-même ou dans le délai que l'administration lui indique. C'est à l'administration de prouver la mauvaise foi ou la fraude. Toute sanction contraire est annulée et les sommes versées sont remboursées. Ce droit ne joue ni en cas de mauvaise foi ou de fraude, ni contre les sanctions exigées par le droit de l'Union européenne ou prévues par un contrat, ni en cas d'atteinte grave et effective à la santé publique, à la sécurité des personnes ou des biens ou à l'environnement.
+I. — Aucune amende, pénalité ou perte d'une prestation due ne frappe la personne qui méconnaît une règle pour la première fois en trois ans, ou commet de bonne foi une erreur matérielle, si elle régularise sa situation d'elle-même ou dans le délai que l'administration lui indique. Est de mauvaise foi la personne qui a délibérément méconnu une règle applicable à sa situation. C'est à l'administration de prouver la mauvaise foi ou la fraude. Toute sanction contraire est annulée et les sommes versées sont remboursées. Ce droit ne joue ni en cas de mauvaise foi ou de fraude, ni contre les sanctions exigées par le droit de l'Union européenne ou prévues par un contrat, ni contre celles que les autorités de régulation prononcent à l'égard des professionnels qu'elles contrôlent, ni en cas d'atteinte grave et effective à la santé publique, à la sécurité des personnes ou des biens ou à l'environnement.
 
 II. — Pour une créance publique inférieure à 500 euros, le créancier ne saisit un commissaire de justice qu'après une mise en demeure restée trente jours sans réponse. À défaut, les frais restent à sa charge.
 
@@ -65,34 +65,34 @@ I. — Toute personne ou entreprise peut demander à l'administration comment un
 
 II. — Une personne soumise à deux règles contradictoires peut saisir le préfet du département, en citant les deux règles et la solution qu'elle propose. Le préfet tranche en trois mois par une décision écrite et motivée, qui s'impose aux administrations. Sans décision dans ce délai, la solution proposée est acquise, sauf lorsque la sécurité des personnes est en jeu.
 
-III. — Ni une réponse, ni une décision, ni un silence ne peut écarter la Constitution, un traité, le droit de l'Union européenne ou une décision de justice, ni porter atteinte aux droits des tiers.
+III. — Ni une réponse, ni une décision, ni un silence ne peut écarter la Constitution, un traité, le droit de l'Union européenne ou une décision de justice, ni porter atteinte aux droits des tiers. Le silence prévu au I n'écarte pas non plus une règle qui protège directement la santé publique, la sécurité des personnes et des biens ou l'environnement.
 
 
 **Article 6. Démarches en ligne et accueil des usagers**
 
-Toutes les démarches administratives sont accessibles en ligne 24 heures sur 24 sans format propriétaire, tout en garantissant un accueil téléphonique ou physique humain pour les personnes éloignées du numérique. Une personne lourdement handicapée n'est jamais tenue de se présenter en personne : la démarche se fait à distance, à son domicile ou par un représentant. Si le droit de l'Union européenne exige le recueil de ses empreintes ou de son image, l'administration y procède à domicile. Les droits liés à un handicap reconnu définitif sont accordés sans limitation de durée : aucun renouvellement ni nouveau justificatif médical n'est exigé.
+Toutes les démarches administratives sont accessibles en ligne 24 heures sur 24 sans format propriétaire, tout en garantissant un accueil téléphonique ou physique humain pour les personnes éloignées du numérique. Un décret en Conseil d'État peut écarter la voie électronique pour un motif d'ordre public, de défense ou de sécurité nationale, ou lorsque la présence du demandeur est nécessaire. Une personne lourdement handicapée n'est jamais tenue de se présenter en personne : la démarche se fait à distance, à son domicile ou par un représentant. Si le droit de l'Union européenne exige le recueil de ses empreintes ou de son image, l'administration y procède à domicile. Les droits liés à un handicap reconnu définitif sont accordés sans limitation de durée : aucun renouvellement ni nouveau justificatif médical n'est exigé.
 
 
 **Article 7. Accusé de réception automatique, attestation de décision tacite et droits des tiers**
 
-Toute demande génère un accusé de réception horodaté mentionnant la date d'acquisition de l'éventuelle décision tacite. À l'issue du délai, le portail délivre une attestation d'acceptation. Lorsque la décision est susceptible d'affecter des tiers, elle fait l'objet d'une publicité dans les conditions applicables à la décision expresse. Le délai de recours des tiers court à compter de cette publicité.
+Toute demande, sauf si elle est abusive, donne lieu à un accusé de réception horodaté. Il indique le service chargé du dossier, la date à laquelle le silence vaudra acceptation ou rejet et, en cas de rejet, les voies et délais de recours. Sans accusé de réception complet, les délais de recours ne sont pas opposables au demandeur, sauf si une décision expresse lui a été régulièrement notifiée avant la naissance de la décision tacite. À l'issue du délai, le portail délivre une attestation d'acceptation. Lorsque la décision est susceptible d'affecter des tiers, la demande est publiée avec la date à laquelle elle sera réputée acceptée, et la décision fait l'objet d'une publicité dans les conditions applicables à la décision expresse. Le délai de recours des tiers court à compter de cette publicité.
 
 
 **Article 8. Demande adressée à une administration incompétente**
 
-Lorsqu'une demande est adressée à une administration incompétente, celle-ci la transmet électroniquement sous quarante-huit heures à l'autorité compétente et en informe le demandeur. Le délai au terme duquel le silence vaut acceptation court à compter de sa réception par cette autorité.
+Lorsqu'une demande est adressée à une administration incompétente, celle-ci la transmet électroniquement sous quarante-huit heures à l'autorité compétente et en informe le demandeur. Le délai au terme duquel le silence vaut acceptation court à compter de sa réception par cette autorité. Le délai au terme duquel le silence vaut rejet court dès la réception de la demande par la première administration saisie.
 
 
 **Article 9. Langage clair**
 
-Toute décision, notification et démarche administrative est rédigée en langage clair et compréhensible ; les formulaires papier redondants sont supprimés.
+Toute décision, notification et démarche administrative est rédigée en français, en langage clair et compréhensible ; les formulaires papier redondants sont supprimés.
 
 
 **Article 10. Motivation obligatoire, mentions substantielles et contradictoire préalable**
 
-I. — Toute décision individuelle défavorable, notamment un refus, une sanction ou un retrait de droit, est motivée en fait et en droit, sauf secret protégé par la loi. En cas d'urgence absolue, les motifs sont communiqués dans le mois de la demande de l'intéressé. La décision est précédée, à peine de nullité, d'une procédure contradictoire d'au moins quinze jours. Cette procédure ne s'applique pas lorsqu'il est statué sur une demande, en cas d'urgence ou de circonstances exceptionnelles, lorsqu'elle compromettrait l'ordre public ou la conduite des relations internationales, lorsqu'une loi organise une procédure contradictoire particulière, ni aux mesures d'éloignement ou de rétention régies par le code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA).
+I. — Toute décision individuelle défavorable, notamment un refus, une sanction ou un retrait de droit, est motivée en fait et en droit, sauf secret protégé par la loi. En cas d'urgence absolue, les motifs sont communiqués dans le mois de la demande de l'intéressé. Cette décision, de même que toute décision prise en considération de la personne, est précédée, à peine de nullité, d'une procédure contradictoire d'au moins quinze jours. Cette procédure ne s'applique pas lorsqu'il est statué sur une demande, en cas d'urgence ou de circonstances exceptionnelles, lorsqu'elle compromettrait l'ordre public ou la conduite des relations internationales, lorsqu'une loi organise une procédure contradictoire particulière, ni, sauf sanction, aux décisions des organismes de sécurité sociale et de France Travail, ni aux mesures d'éloignement ou de rétention régies par le code de l'entrée et du séjour des étrangers et du droit d'asile (CESEDA).
 
-II. — La décision porte la signature de son auteur, avec son prénom, son nom et sa qualité en caractères lisibles, à peine d'illégalité. Les décisions liées à la prévention du terrorisme, du trafic de stupéfiants ou des ingérences préservent l'anonymat du signataire.
+II. — Toute décision prise par une administration porte la signature de son auteur, avec son prénom, son nom et sa qualité en caractères lisibles, à peine d'illégalité. Les décisions liées à la prévention du terrorisme, du trafic de stupéfiants ou des ingérences préservent l'anonymat du signataire : seule une copie sans son nom est notifiée, et l'administration conserve l'original signé.
 
 III. — La notification d'une décision individuelle mentionne les voies et délais de recours et la juridiction compétente, avec son adresse ; à défaut, les délais de recours ne sont pas opposables au destinataire.
 
@@ -104,12 +104,12 @@ L'attestation sur l'honneur numérique remplace les justificatifs de domicile, c
 
 **Article 12. Non-rétroactivité des actes administratifs**
 
-Aucun acte administratif ne peut produire d'effet rétroactif défavorable, sauf lorsque la rétroactivité est exigée par la loi, par le droit de l'Union européenne ou par l'exécution d'une décision de justice.
+Aucun acte administratif ne peut produire d'effet rétroactif défavorable, sauf lorsque la rétroactivité est exigée par la loi, par le droit de l'Union européenne ou par l'exécution d'une décision de justice. Sauf si la loi en dispose autrement, un règlement nouveau ne s'applique ni aux situations définitivement constituées ni aux contrats formés avant son entrée en vigueur.
 
 
 **Article 13. Retrait des décisions créatrices de droits**
 
-Une décision individuelle créatrice de droits ne peut être retirée que si elle est illégale et dans le délai de quatre mois suivant son édiction, sauf fraude du bénéficiaire ou obligation résultant du droit de l'Union européenne, notamment la récupération d'aides d'État illégales. L'administration peut en outre, sans condition de délai, abroger une décision dont les conditions ne sont plus remplies, retirer une subvention dont les conditions n'ont pas été respectées et, à la demande du bénéficiaire et sans nuire aux tiers, remplacer une décision par une plus favorable.
+Une décision créatrice de droits ne peut être abrogée ou retirée, d'office ou à la demande d'un tiers, que si elle est illégale et dans les quatre mois suivant son édiction. Lorsqu'un recours administratif préalable obligatoire a été formé, ce délai est prolongé jusqu'à l'expiration du délai imparti pour y répondre. Ces limites ne jouent pas en cas de fraude du bénéficiaire ou d'obligation résultant du droit de l'Union européenne, notamment la récupération d'aides d'État illégales. À la demande du bénéficiaire, l'administration est tenue d'abroger ou de retirer dans les mêmes quatre mois une décision illégale. L'administration peut en outre, sans condition de délai, abroger une décision dont les conditions ne sont plus remplies, retirer une subvention dont les conditions n'ont pas été respectées et, à la demande du bénéficiaire et sans nuire aux tiers, remplacer une décision par une plus favorable.
 
 
 **Article 14. Réparation des erreurs de l'administration**
@@ -126,12 +126,22 @@ III. — La saisine du médiateur interrompt les délais de prescription et de r
 
 **Article 15. Ouverture et réutilisation des données publiques**
 
-Conformément à la directive (UE) 2019/1024, toutes les données, bases de données, statistiques, ensembles de données de forte valeur et documents administratifs détenus par les organismes publics sont publiés par défaut en open data, dans des formats ouverts et lisibles par machine, gratuitement et librement réutilisables. Sont exclus les documents sur lesquels des tiers détiennent des droits de propriété intellectuelle ou le droit sui generis prévu par la directive 96/9/CE, ceux couverts par les secrets mentionnés à l'article 16 et ceux dont la publication porterait atteinte à la sécurité des systèmes d'information.
+Conformément à la directive (UE) 2019/1024, toutes les données, bases de données, statistiques, ensembles de données de forte valeur et documents administratifs détenus par les organismes publics sont publiés par défaut en open data, dans des formats ouverts et lisibles par machine, gratuitement et librement réutilisables. Sont exclus les documents sur lesquels des tiers détiennent des droits de propriété intellectuelle ou le droit sui generis prévu par la directive 96/9/CE, ceux couverts par les secrets mentionnés à l'article 16 lorsque les mentions secrètes ne peuvent être occultées, et ceux dont la publication porterait atteinte à la sécurité des systèmes d'information. L'obligation de publier en ligne porte sur les documents disponibles sous forme électronique. Elle ne s'applique ni aux communes et autres collectivités de moins de 3 500 habitants, ni aux organismes de moins de cinquante agents, ni aux archives publiques.
 
 
 **Article 16. Accès aux documents administratifs**
 
-Tout document administratif qui n'est pas publié en ligne est communiqué à toute personne qui le demande, dans un délai d'un mois. L'envoi par voie électronique d'un document disponible sous cette forme et la consultation sur place sont gratuits ; une copie sur un autre support n'est pas facturée au-delà de son coût. La communication est faite sous la seule réserve des secrets protégés par la loi (défense nationale, sûreté de l'État, sécurité publique et sécurité des personnes, relations extérieures, délibérations du Gouvernement, avis du Conseil d'État, procédures juridictionnelles et recherche des infractions, vie privée, secret médical, secret des affaires et autres secrets protégés par la loi). Le silence gardé pendant un mois vaut refus.
+I. — Tout document administratif qui n'est pas publié en ligne est communiqué à toute personne qui le demande, dans un délai d'un mois. L'envoi par voie électronique d'un document disponible sous cette forme et la consultation sur place sont gratuits ; une copie sur un autre support n'est pas facturée au-delà de son coût. Le silence gardé pendant un mois vaut refus.
+
+II. — Ne sont pas communicables :
+
+1° les documents dont la communication porterait atteinte à la défense nationale, à la sûreté de l'État, à la sécurité publique, à celle des personnes ou des systèmes d'information, à la politique extérieure, aux délibérations du Gouvernement et des autorités responsables du pouvoir exécutif, à la monnaie et au crédit public, aux procédures juridictionnelles et à leurs préliminaires, sauf autorisation de l'autorité compétente, à la recherche et à la prévention des infractions ou à un autre secret protégé par la loi ;
+
+2° les avis du Conseil d'État et des juridictions administratives, les documents de travail des juridictions financières, ceux de l'Autorité de la concurrence et de la Haute Autorité pour la transparence de la vie publique dans leurs missions d'enquête, d'instruction, de contrôle et de décision, les demandes de conseil et les programmes d'accompagnement de la Commission nationale de l'informatique et des libertés hors mission de service public, les documents préalables à l'accréditation des établissements et professionnels de santé et ceux réalisés sous contrat pour le compte de personnes déterminées.
+
+III. — Ne sont communicables qu'à l'intéressé les documents dont la communication porterait atteinte à la vie privée, au secret médical ou au secret des affaires, qui portent un jugement sur une personne physique identifiable, ou qui révèlent le comportement d'une personne lorsque cela pourrait lui nuire.
+
+IV. — L'accès aux informations sur l'environnement obéit aux règles, plus ouvertes, du code de l'environnement. Les documents non communicables le deviennent dans les délais fixés pour les archives publiques. La communication respecte les droits de propriété littéraire et artistique.
 
 
 **Article 17. Publication des codes sources et algorithmes**
@@ -143,12 +153,12 @@ II. — Toute décision individuelle fondée sur un traitement algorithmique en 
 
 **Article 18. Saisine préalable obligatoire de la Commission d'accès aux documents administratifs**
 
-Le demandeur à qui est opposé un refus de communication ou de réutilisation, même par le silence, saisit la Commission d'accès aux documents administratifs (CADA) dans les deux mois, avant tout recours devant le juge. La commission notifie son avis dans un délai d'un mois. Le silence gardé par l'administration pendant deux mois à compter de l'enregistrement de la saisine confirme le refus. Le demandeur peut alors saisir le juge administratif dans les deux mois.
+Le demandeur à qui est opposé un refus de communication ou de réutilisation, même par le silence, saisit la Commission d'accès aux documents administratifs (CADA) dans les deux mois, avant tout recours devant le juge. La commission notifie son avis dans un délai d'un mois. Le silence gardé par l'administration pendant deux mois à compter de l'enregistrement de la saisine confirme le refus. Le demandeur peut alors saisir le juge administratif dans les deux mois. Des demandes identiques adressées par une même personne à plusieurs administrations donnent lieu à une seule saisine et à un seul avis. Les mêmes règles s'appliquent aux refus de publication, aux archives publiques et aux documents dont l'accès est régi par un texte particulier, notamment en matière électorale, d'urbanisme, d'environnement, de santé et de collectivités territoriales.
 
 
 **Article 19. Circulaires non publiées**
 
-Toute circulaire, instruction ministérielle, doctrine fiscale ou note de service non publiée gratuitement en texte intégral sur le portail officiel unique est absolument inopposable aux citoyens et aux entreprises.
+Toute circulaire, instruction ministérielle, doctrine fiscale ou note de service non publiée gratuitement en texte intégral sur le portail officiel unique est absolument inopposable aux citoyens et aux entreprises. À défaut de publication dans les quatre mois de sa signature, elle est réputée abrogée.
 
 
 **Article 20. Opposabilité de la doctrine publiée**
@@ -163,7 +173,7 @@ Tous les contrats de conseil, études commandées et subventions supérieures à
 
 **Article 22. Données personnelles et secret des affaires**
 
-La publication respecte le règlement (UE) 2016/679 et le secret des affaires. Les données à caractère personnel sont anonymisées. Les décisions de justice sont publiées après occultation des éléments permettant la réidentification des personnes.
+La publication respecte le règlement (UE) 2016/679 et le secret des affaires. Les mentions couvertes par un secret sont occultées. Les données à caractère personnel sont anonymisées, sauf si la loi en dispose autrement, si les intéressés ont donné leur accord ou si le document relève d'une liste fixée par décret après avis de la Commission nationale de l'informatique et des libertés. Les décisions de justice sont publiées après occultation des éléments permettant la réidentification des personnes.
 
 
 **Article 23. Gratuité de la réutilisation des données publiques**
@@ -235,7 +245,7 @@ III. — Toute personne dont le dossier n'a pas abouti depuis plus de cinq ans p
 
 **Article 33. Transaction et médiation des personnes publiques**
 
-Les personnes publiques peuvent librement transiger ou recourir à la médiation pour régler rapidement tout litige indemnitaire ou contractuel.
+Les personnes publiques peuvent librement transiger ou recourir à la médiation pour régler rapidement tout différend. La transaction est écrite, porte sur un objet licite et comporte des concessions réciproques et équilibrées. Les administrations de l'État recueillent l'avis d'un comité au-delà d'un montant fixé par décret ; le signataire qui a suivi cet avis ne peut voir sa responsabilité personnelle mise en cause, sauf responsabilité pénale. Les administrations autres que les collectivités territoriales et leurs groupements mettent un médiateur à la disposition du public, dans les domaines fixés par décret en Conseil d'État.
 
 
 **Article 34. Paiement des condamnations, intérêts moratoires et suspension des saisies**
@@ -249,7 +259,7 @@ III. — La personne qui prouve avoir payé la somme réclamée suspend la saisi
 
 **Article 35. Abrogation des règlements et contestation des normes**
 
-I. — Sur simple demande motivée de toute personne, l'administration abroge sous trente jours un règlement illégal ou devenu sans objet.
+I. — L'administration abroge d'elle-même un règlement illégal ou sans objet, sauf si l'illégalité a cessé. Saisie d'une demande motivée de toute personne, elle le fait sous trente jours. Elle abroge de même un acte non réglementaire qui n'a pas créé de droits et qui est devenu illégal ou sans objet.
 
 II. — Toute personne peut contester une norme, une procédure ou un formulaire qu'elle juge inutile devant l'autorité de contestation des normes, rattachée au Premier ministre. L'administration a deux mois pour en prouver la nécessité. L'autorité statue dans les trois mois de sa saisine, par une décision motivée et publiée.
 
@@ -266,7 +276,7 @@ Conformément à l'article 5 de la Déclaration de 1789, nul agent public ne peu
 
 **Article 37. Champ d'application et préfet**
 
-I. — Le présent code s'applique à l'État, aux collectivités territoriales, aux établissements publics, aux autorités administratives indépendantes, aux organismes de sécurité sociale et à tout organisme privé chargé d'un service public administratif.
+I. — Le présent code s'applique à l'État, aux collectivités territoriales, aux établissements publics administratifs, aux autorités administratives indépendantes, aux organismes de sécurité sociale et à tout organisme privé chargé d'un service public administratif. Sous réserve de l'article 43, les dispositions spéciales d'un autre code ou d'une autre loi prévalent. Les règles sur les pièces déjà détenues, les aides publiques obtenues indûment, le droit à l'erreur, la procédure contradictoire, la motivation, l'entrée en vigueur, l'abrogation et le retrait s'appliquent aussi aux organismes chargés d'un service public industriel et commercial, au titre de cette mission. Le code s'applique aux relations entre l'administration et ses agents, sauf les articles 7 et 8, la procédure contradictoire préalable aux décisions autres que les sanctions et celles prises en considération de la personne, et les règles propres aux recours préalables obligatoires.
 
 II. — Quand une démarche relève de plusieurs services ou établissements publics de l'État, le préfet de département est l'interlocuteur unique : il reçoit la demande, recueille les avis et répond une seule fois, sans allonger les délais.
 
@@ -296,7 +306,7 @@ IV. — Aucun décret ni arrêté ne peut restreindre la gratuité des données 
 
 **Article 41. Publication des délais de l'administration**
 
-Chaque administration publie mensuellement en open data ses délais médians de réponse, son taux d'accords tacites et son taux de satisfaction usagers.
+Chaque administration publie mensuellement en open data ses délais médians de réponse, son taux d'accords tacites et son taux de satisfaction usagers. Les communes de moins de 3 500 habitants et les organismes de moins de cinquante agents en sont dispensés.
 
 
 **Article 42. Évaluation indépendante et réduction de la charge administrative**
@@ -324,67 +334,71 @@ Le présent code entre en vigueur douze mois après sa promulgation.
 
 **Article 46. Échanges avec l'administration : identification, saisine électronique, pièces et fraude**
 
-I. — Toute personne a droit de connaître le prénom, le nom, la qualité et l'adresse administrative de l'agent chargé d'instruire sa demande, sauf motif de sécurité publique ou de sécurité des personnes. L'usager peut se faire représenter ou assister par un mandataire de son choix.
+I. — Toute personne a droit de connaître le prénom, le nom, la qualité et l'adresse administrative de l'agent chargé d'instruire sa demande ou son affaire ; ils figurent sur les courriers qu'elle reçoit, sauf motif de sécurité publique ou de sécurité des personnes. Ces courriers emploient son nom de famille, ou son nom d'usage si elle le demande. L'usager peut se faire représenter ou assister par un mandataire de son choix.
 
-II. — Sans préjudice des articles 2, 3, 6 et 11, toute demande ou déclaration peut être adressée par voie électronique ; le respect des délais impartis à l'usager s'apprécie à la date d'envoi, attestée par l'horodatage électronique ou le cachet postal.
+II. — Sans préjudice des articles 2, 3, 6 et 11, toute demande ou déclaration peut être adressée par voie électronique ; le respect des délais impartis à l'usager s'apprécie à la date d'envoi, attestée par l'horodatage électronique ou le cachet postal. Cette règle vaut aussi pour les paiements et la production de documents, mais non pour l'attribution des contrats publics ni lorsque la présence du demandeur est exigée. Tout envoi électronique et tout paiement en ligne donnent lieu à un accusé de réception électronique, sauf envoi abusif ou dangereux pour la sécurité du système d'information. L'administration ne demande pas de confirmer ou de répéter un envoi électronique. Si un téléservice est réservé à une démarche, elle n'est saisie par voie électronique que par lui. Elle peut répondre par la même voie, sauf refus de l'intéressé. Une lettre recommandée peut être remplacée par un envoi recommandé électronique ; lorsque l'administration en est l'expéditeur, l'accord exprès du destinataire est nécessaire.
 
 III. — Les administrations s'échangent directement les données et pièces nécessaires à l'instruction des demandes et vérifient, par tout moyen proportionné, l'exactitude des déclarations afin de prévenir et sanctionner la fraude documentaire.
+
+IV. — En l'absence de règles particulières, la personne qui a obtenu indûment une aide publique en donnant des informations inexactes ou incomplètes la restitue avec une majoration de 50 % en cas de manquement délibéré et de 100 % en cas de manœuvres frauduleuses. Lorsqu'il existe des indices sérieux d'un tel manquement ou de telles manœuvres, les agents habilités peuvent échanger entre eux et avec la police judiciaire les renseignements utiles, et suspendre l'octroi ou le versement de l'aide pour trois mois au plus. La suspension n'est renouvelable, pour la même durée, que si des éléments nouveaux apparaissent. L'aide peut être refusée si le manquement délibéré ou la fraude est établi.
 
 
 **Article 47. Garanties du contradictoire, droit à régularisation, consultations et enquêtes publiques**
 
-I. — Dans le cadre de la procédure contradictoire prévue à l'article 10, la personne concernée peut présenter des observations écrites et, sur sa demande, des observations orales ; elle peut se faire assister par un conseil ou représenter par un mandataire de son choix.
+I. — Dans le cadre de la procédure contradictoire prévue à l'article 10, la personne concernée peut présenter des observations écrites et, sur sa demande, des observations orales ; elle peut se faire assister par un conseil ou représenter par un mandataire de son choix. Avant une sanction, elle est informée des griefs et peut demander communication de son dossier. L'assuré à qui un organisme de sécurité sociale réclame une prestation indue peut aussi présenter des observations écrites ou orales, assisté d'un conseil ou représenté par un mandataire ; la demande de remboursement est motivée et indique comment et dans quel délai présenter ces observations, ainsi que les voies et délais de recours. L'administration peut écarter les demandes d'audition abusives.
 
-II. — En complément de l'article 4, toute personne peut demander à l'administration de contrôler la conformité de sa situation au regard d'une règle déterminée ; les conclusions expresses de ce contrôle sont opposables à l'administration tant que la situation et le droit demeurent inchangés.
+II. — En complément de l'article 4, toute personne peut demander à l'administration de contrôler la conformité de sa situation au regard d'une règle déterminée ; elle y procède dans un délai raisonnable, sauf demande abusive, de mauvaise foi ou qui compromettrait le fonctionnement du service. Les conclusions expresses de ce contrôle lui sont opposables tant que la situation et le droit demeurent inchangés et qu'un nouveau contrôle n'a pas conclu autrement, sous réserve des droits des tiers. Elles ne font pas obstacle aux règles qui protègent directement la santé publique, la sécurité des personnes et des biens ou l'environnement.
 
-III. — Lorsque la loi ou le règlement prévoit la consultation d'une commission administrative, celle-ci délibère collégialement dans le respect du quorum et de l'impartialité ; son avis est réputé rendu à défaut de réponse dans le délai fixé.
+III. — Lorsque la loi ou le règlement prévoit la consultation d'une commission administrative, celle-ci délibère collégialement dans le respect du quorum et de l'impartialité ; son avis est réputé rendu à défaut de réponse dans le délai fixé. Avant un acte réglementaire, l'administration peut remplacer cette consultation par une consultation ouverte en ligne d'au moins quinze jours, dont elle publie la synthèse. Restent obligatoires la consultation des autorités administratives indépendantes, les avis conformes et les consultations qui concernent une liberté publique, garantissent une exigence constitutionnelle, traduisent un pouvoir de proposition ou mettent en œuvre le principe de participation.
 
-IV. — En complément de l'article 30, les décisions ayant une incidence notable sur l'environnement ou l'aménagement donnent lieu, dans les cas prévus par la loi, à une participation du public par voie électronique, à une consultation locale ou à une enquête publique conduite par un commissaire enquêteur indépendant.
+IV. — En complément de l'article 30, les décisions ayant une incidence notable sur l'environnement ou l'aménagement donnent lieu, dans les cas prévus par la loi, à une participation du public par voie électronique, à une consultation locale ou à une enquête publique conduite par un commissaire enquêteur indépendant. Les observations recueillies sont prises en considération avant la décision et les conclusions du commissaire enquêteur sont communiquées à qui les demande. Aucun élément couvert par le secret de la défense nationale ou nécessaire à la sécurité nationale ne figure au dossier. Les opérations couvertes par ce secret ou qualifiées de sensibles pour la défense ou la sécurité nationale peuvent être dispensées d'enquête. Lorsque l'administration associe le public de sa propre initiative, elle annonce les modalités, donne les informations utiles et un délai raisonnable, puis publie les suites envisagées.
 
 
 **Article 48. Forme, publication, entrée en vigueur et garanties des décisions implicites**
 
-I. — En complément de l'article 10, doivent également être motivées les décisions individuelles qui dérogent aux règles générales fixées par la loi ou le règlement. Les actes pris par traitement automatisé sont dispensés de signature manuscrite dès lors qu'ils mentionnent le service émetteur et permettent l'identification de l'autorité compétente.
+I. — En complément de l'article 10, doivent également être motivées les décisions individuelles qui dérogent aux règles générales fixées par la loi ou le règlement. Sont dispensés de signature, s'ils mentionnent le prénom, le nom, la qualité et le service de leur auteur, les décisions notifiées par un téléservice, les actes de gestion des agents produits sous forme électronique, les visas et, en matière fiscale, les saisies administratives à tiers détenteur, les lettres de relance, les avis de mise en recouvrement, les mises en demeure de déclarer ou de payer, les décisions d'admission d'une réclamation et les demandes de renseignements faites au titre du droit de communication. Les autres décisions peuvent porter une signature électronique qui identifie leur auteur et garantit leur intégrité.
 
-II. — Les lois et actes réglementaires de l'État sont publiés au Journal officiel ; sauf date différée, les actes réglementaires entrent en vigueur le lendemain de leur publication et les décisions individuelles à compter de leur notification. Les actes réglementaires des autres autorités entrent en vigueur, sauf date différée, le lendemain de leur publication ; ceux des universités sont transmis au recteur avant leur entrée en vigueur.
+II. — Les lois, les ordonnances, les décrets et, lorsqu'une loi ou un décret le prévoit, les autres actes de l'État sont publiés au Journal officiel, qui est électronique, permanent et gratuit. Sauf date différée ou urgence prévue par le code civil, les actes réglementaires entrent en vigueur le lendemain de leur publication ; les dispositions qui exigent des mesures d'application entrent en vigueur avec elles. Une décision individuelle est opposable à son destinataire à compter de sa notification. Les actes individuels relatifs notamment à l'état et à la nationalité des personnes sont publiés sans pouvoir être indexés par les moteurs de recherche. Les actes réglementaires des autres autorités entrent en vigueur, sauf date différée, le lendemain de leur publication, sous réserve de la transmission au préfet prévue pour les collectivités territoriales ; ceux des universités sont transmis au recteur avant leur entrée en vigueur.
 
-III. — En complément des articles 2 et 7, une décision implicite de rejet n'est pas illégale du seul fait qu'elle n'est pas motivée ; toutefois, sur demande présentée dans le délai du recours contentieux, les motifs sont communiqués dans le mois, ce qui proroge le délai de recours. À la demande de l'intéressé, l'administration délivre une attestation de décision implicite d'acceptation.
+III. — En complément des articles 2 et 7, une décision implicite de rejet n'est pas illégale du seul fait qu'elle n'est pas motivée ; toutefois, sur demande présentée dans le délai du recours contentieux, les motifs sont communiqués dans le mois, et le délai de recours est prolongé jusqu'à deux mois après cette communication. À la demande de l'intéressé, l'administration délivre une attestation de décision implicite d'acceptation.
 
 
 **Article 49. Sortie de vigueur, abrogation, retrait et mesures transitoires**
 
 I. — L'abrogation d'un acte administratif en fait disparaître les effets pour l'avenir ; son retrait le fait disparaître dès son origine.
 
-II. — Sans préjudice des articles 13 et 35, un acte réglementaire ou un acte non réglementaire non créateur de droits peut être abrogé ou modifié à tout moment pour tout motif ; il ne peut être retiré que s'il est illégal et dans le délai de quatre mois suivant son édiction, sauf fraude ou demande du bénéficiaire.
+II. — Sans préjudice des articles 13 et 35, un acte réglementaire ou un acte non réglementaire non créateur de droits peut être abrogé ou modifié à tout moment pour tout motif ; il ne peut être retiré que s'il est illégal et dans le délai de quatre mois suivant son édiction, sauf fraude. Une sanction administrative peut toujours être retirée.
 
-III. — Lorsque l'édiction d'une réglementation nouvelle porte une atteinte excessive à des situations juridiques ou contractuelles régulièrement constituées, l'autorité administrative édicte les mesures transitoires nécessaires.
+III. — Lorsque l'application immédiate d'une réglementation nouvelle est impossible ou porte une atteinte excessive aux intérêts publics ou privés en cause, l'autorité administrative édicte des mesures transitoires : date différée, règles pour les situations en cours ou règles de passage de l'ancien au nouveau régime.
 
 
 **Article 50. Régime d'accès aux documents administratifs et réutilisation des informations publiques**
 
-I. — Sans préjudice des articles 15, 16, 22 et 23, constituent des documents administratifs tous les documents produits ou reçus, dans le cadre de leur mission de service public, par les administrations mentionnées à l'article 37, quels que soient leur forme et leur support. Le droit à communication ne s'applique qu'aux documents achevés ; il ne concerne pas les documents préparatoires à une décision tant qu'elle est en cours d'élaboration, et l'administration n'est pas tenue de donner suite aux demandes abusives. L'administration qui ne détient pas le document transmet la demande à l'autorité compétente et en avise le demandeur.
+I. — Sans préjudice des articles 15, 16, 22 et 23, constituent des documents administratifs tous les documents produits ou reçus, dans le cadre de leur mission de service public, par l'État, les collectivités territoriales, les autres personnes publiques et les personnes privées chargées d'un service public, même industriel et commercial, quels que soient leur date, leur forme et leur support, y compris pour la gestion de leur domaine privé. Les documents des assemblées parlementaires relèvent de leurs propres règles. Le droit à communication ne s'applique qu'aux documents achevés ; il ne concerne pas les documents préparatoires à une décision tant qu'elle est en cours d'élaboration. Toutefois, celui qui demande une décision individuelle créatrice de droits obtient, dès leur envoi, les avis obligatoires rendus sur sa demande et leurs motifs s'ils sont défavorables, sauf s'ils comparent plusieurs demandes. L'administration n'est pas tenue de donner suite aux demandes abusives. L'administration qui ne détient pas le document transmet la demande à l'autorité compétente et en avise le demandeur.
 
-II. — Lorsqu'un document comporte des mentions couvertes par un secret protégé par la loi, celles-ci sont occultées ou disjointes avant communication. Toute personne a accès aux documents la concernant, sous réserve du secret médical exercé par l'intermédiaire d'un médecin si elle le souhaite. Les archives publiques demeurent régies par le code du patrimoine.
+II. — Lorsqu'un document comporte des mentions couvertes par un secret protégé par la loi, celles-ci sont occultées ou disjointes avant communication. Toute personne a accès aux documents la concernant et reçoit les informations médicales directement ou par un médecin de son choix. Elle peut connaître tout document administratif dont les conclusions lui sont opposées et y faire annexer ses observations. Les archives publiques demeurent régies par le code du patrimoine.
 
-III. — La réutilisation des informations publiques s'effectue librement, le cas échéant selon une licence type gratuite ; aucun droit d'exclusivité ne peut être accordé, sauf motif d'intérêt général réexaminé périodiquement. Toute réutilisation illicite peut être sanctionnée par une amende prononcée par la Commission d'accès aux documents administratifs.
+III. — La réutilisation des informations publiques s'effectue librement, dans le respect des règles de protection des données à caractère personnel et, le cas échéant, selon une licence type gratuite. Une licence ne restreint la réutilisation que pour un motif d'intérêt général, de façon proportionnée et sans restreindre la concurrence. Sauf accord de l'administration, elles ne sont ni altérées ni dénaturées, et leur source et leur date de mise à jour sont indiquées. Un droit d'exclusivité n'est accordé que s'il est nécessaire à une mission de service public, pour dix ans au plus avec un réexamen au moins tous les trois ans, ou quinze ans pour numériser des ressources culturelles. Les accords d'exclusivité sont publiés en ligne et une copie des ressources numérisées est remise gratuitement à l'administration.
+
+IV. — La réutilisation qui méconnaît ces conditions ou celles de la licence est punie d'une amende prononcée par la Commission d'accès aux documents administratifs après une procédure contradictoire. Son maximum est de 1 500 euros si la réutilisation n'est pas commerciale. Si elle l'est, l'amende est proportionnée à la gravité du manquement et aux avantages tirés, dans la limite d'un million d'euros, portée à deux millions en cas de nouveau manquement dans les cinq ans, sans dépasser alors, pour une entreprise, 5 % de son chiffre d'affaires. La commission peut aussi interdire la réutilisation pendant deux ans, ou cinq ans en cas de récidive, et ordonner la publication de la sanction.
 
 
 **Article 51. Personne responsable de l'accès aux documents, CADA et Commission supérieure de codification**
 
 I. — Les administrations désignent, dans les conditions fixées par décret, une personne responsable de l'accès aux documents administratifs et des questions relatives à la réutilisation des informations publiques, chargée de réceptionner les demandes et d'assurer la liaison avec la Commission d'accès aux documents administratifs.
 
-II. — La Commission d'accès aux documents administratifs est une autorité administrative indépendante présidée par un conseiller d'État et composée de magistrats de l'ordre administratif, judiciaire et financier, de parlementaires, d'élus locaux et de personnalités qualifiées. Elle rend un avis dans le cadre de la saisine préalable prévue à l'article 18, conseille les administrations, prononce les sanctions prévues à l'article 50 et publie un rapport annuel.
+II. — La Commission d'accès aux documents administratifs est une autorité administrative indépendante de onze membres : un membre du Conseil d'État, un magistrat de la Cour de cassation et un de la Cour des comptes, un député, un sénateur, un élu local, un professeur de l'enseignement supérieur, le président de la Commission nationale de l'informatique et des libertés et trois personnalités qualifiées en matière d'archives, de concurrence et de diffusion publique d'informations. Ils sont nommés pour trois ans, renouvelables une fois, sauf ceux qui siègent au titre d'un autre mandat. Le Président de la République nomme le président parmi eux. Elle rend un avis dans le cadre de la saisine préalable prévue à l'article 18, conseille les administrations, prononce les sanctions prévues à l'article 50 et publie un rapport annuel.
 
-III. — La Commission supérieure de codification veille à la simplification, à la clarification et à la cohérence des codes législatifs et réglementaires.
+III. — La Commission supérieure de codification veille à la simplification, à la clarification et à la cohérence des codes législatifs et réglementaires. Elle comprend un député et un sénateur.
 
 
 **Article 52. Recours administratifs, médiation, transaction, Défenseur des droits et arbitrage**
 
-I. — En complément de l'article 32, toute décision administrative peut faire l'objet, dans le délai du recours contentieux, d'un recours gracieux devant son auteur ou d'un recours hiérarchique devant son supérieur, qui proroge une seule fois ce délai. Lorsqu'un recours administratif préalable obligatoire est institué par la loi, la décision prise sur ce recours se substitue à la décision initiale.
+I. — En complément de l'article 32, toute décision administrative peut faire l'objet, dans le délai du recours contentieux, d'un recours gracieux devant son auteur ou d'un recours hiérarchique devant son supérieur, qui interrompt une seule fois ce délai. Si les deux recours sont formés dans ce délai, il ne recommence à courir qu'après le rejet de l'un et de l'autre. L'administration se prononce selon la situation à la date de la décision initiale si celle-ci a créé des droits, et à la date où elle statue dans le cas contraire. La décision qui rejette le recours est motivée si la première aurait dû l'être et ne l'était pas. Lorsque le recours émane d'un tiers, le bénéficiaire est d'abord entendu. Lorsqu'un recours administratif préalable obligatoire est institué par la loi, la notification de la décision initiale l'indique, avec ses délais. Un recours gracieux ou hiérarchique ne conserve ni ces délais, ni le délai de recours contentieux. L'administration statue selon la situation à la date de sa nouvelle décision, qui est motivée en cas de rejet et se substitue à la première. Tant qu'elle n'a pas statué, la décision initiale illégale peut être retirée d'office.
 
 II. — En complément de l'article 33, le recours à la médiation interrompt les délais de recours contentieux et suspend les prescriptions ; la transaction met fin à une contestation née ou prévient une contestation à naître dans les conditions du code civil.
 
-III. — Le Défenseur des droits peut être saisi dans les conditions prévues par la loi organique qui le régit. Les personnes publiques ne peuvent recourir à l'arbitrage que dans les cas expressément prévus par la loi ou les engagements internationaux.
+III. — Le Défenseur des droits peut être saisi dans les conditions prévues par la loi organique qui le régit ; sa médiation interrompt les délais de recours et suspend les prescriptions de la même façon. Les personnes publiques ne peuvent recourir à l'arbitrage que dans les cas expressément prévus par la loi ou les engagements internationaux. Un décret peut y autoriser des catégories d'établissements publics industriels et commerciaux.
 
 
 **Article 53. Application outre-mer**
@@ -439,7 +453,7 @@ La procédure contradictoire préalable à une décision individuelle défavorab
 
 **Article R. 7. Publication des données et interfaces d'accès**
 
-Les données, bases de données, statistiques et documents administratifs sont publiés dans des formats ouverts et réutilisables conformément à la directive (UE) 2019/1024. Les ensembles de données de forte valeur sont mis à disposition gratuitement via des interfaces de programmation ouvertes et documentées. Les modalités techniques, les formats et les conditions d'accès aux interfaces sont ceux fixés par le règlement d'exécution (UE) 2023/138 de la Commission, sans recopie.
+Les données, bases de données, statistiques et documents administratifs sont publiés, dans les limites prévues à l'article 15, dans des formats ouverts et réutilisables conformément à la directive (UE) 2019/1024. Les ensembles de données de forte valeur sont mis à disposition gratuitement via des interfaces de programmation ouvertes et documentées. Les modalités techniques, les formats et les conditions d'accès aux interfaces sont ceux fixés par le règlement d'exécution (UE) 2023/138 de la Commission, sans recopie.
 
 
 **Article R. 8. Modalités de communication des documents administratifs**
@@ -459,7 +473,7 @@ Le portail numérique unique donne accès gratuitement à l'intégralité du dro
 
 **Article R. 11. Modalités de calcul et de publication des indicateurs de performance**
 
-Chaque administration publie mensuellement en open data ses délais médians de réponse, son taux d'accords tacites et son taux de satisfaction des usagers. Les modalités de calcul, de format, de périodicité et de publication de ces indicateurs sont définies par arrêté conjoint du ministre chargé du numérique et du ministre chargé de la simplification.
+Chaque administration, sauf celles que dispense l'article 41, publie mensuellement en open data ses délais médians de réponse, son taux d'accords tacites et son taux de satisfaction des usagers. Les modalités de calcul, de format, de périodicité et de publication de ces indicateurs sont définies par arrêté conjoint du ministre chargé du numérique et du ministre chargé de la simplification.
 
 
 ### Livre III — Qualité de la réglementation

@@ -5555,6 +5555,128 @@
   "reserve": ""
  },
  {
+  "id": "T-218",
+  "code": "crpa",
+  "articles": [
+   "L2",
+   "L3",
+   "L6",
+   "L7",
+   "L8",
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Sans accusé de réception complet, les délais de recours ne courent pas ; une pièce manquante n'arrête plus l'instruction d'un droit ; secret médical et secret de la défense exclus des échanges de données ; exceptions à la voie électronique.",
+  "source": "code des relations entre le public et l'administration L. 111-1 à L. 114-10",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-219",
+  "code": "crpa",
+  "articles": [
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Fraude aux aides publiques : majoration de 50 % ou 100 %, échange de renseignements entre agents habilités et suspension de trois mois.",
+  "source": "code des relations entre le public et l'administration L. 115-1 à L. 115-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-220",
+  "code": "crpa",
+  "articles": [
+   "L1",
+   "L4",
+   "L5",
+   "L10",
+   "L37",
+   "L47"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Neutralité et laïcité, sanctions des régulateurs, griefs et dossier avant une sanction, limites du contrôle demandé par l'usager, secret de la défense dans les enquêtes publiques, règles propres aux agents.",
+  "source": "code des relations entre le public et l'administration L. 100-2, L. 100-3, L. 120-1 à L. 135-2, L. 211-1, L. 211-8",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-221",
+  "code": "crpa",
+  "articles": [
+   "L12",
+   "L13",
+   "L35",
+   "L48",
+   "L49"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. L'abrogation d'une décision créatrice de droits est limitée comme son retrait ; une sanction peut toujours être retirée ; un règlement nouveau ne touche ni les situations constituées ni les contrats en cours.",
+  "source": "code des relations entre le public et l'administration L. 212-1 à L. 212-3, L. 221-2 à L. 221-14, L. 232-4, L. 241-1 à L. 243-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-222",
+  "code": "crpa",
+  "articles": [
+   "L15",
+   "L16",
+   "L18",
+   "L19",
+   "L22",
+   "L41",
+   "L50",
+   "L51",
+   "R7",
+   "R11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Montants maximaux de l'amende de la CADA, conditions de réutilisation, documents communicables au seul intéressé, composition de la commission ; les petites communes et les petits organismes ne sont pas tenus de tout publier en ligne.",
+  "source": "code des relations entre le public et l'administration L. 300-2 à L. 351-1, D. 312-1-1-1, R. 312-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-223",
+  "code": "crpa",
+  "articles": [
+   "L33",
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Conditions de la transaction, effets des recours gracieux et hiérarchique, règles du recours préalable obligatoire.",
+  "source": "code des relations entre le public et l'administration L. 410-1 à L. 432-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-224",
+  "code": "crpa",
+  "articles": [
+   "L2",
+   "L5",
+   "L21",
+   "L23",
+   "L27",
+   "L29",
+   "L31",
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : silence valant accord en trente jours au lieu de deux mois, rescrit tacite général, publication des contrats et subventions dès 5 000 euros, réutilisation des données toujours gratuite, caducité des arrêtés après cinq ans et des commissions après trois ans, dates fixes d'entrée en vigueur, publication mensuelle des délais.",
+  "source": "code des relations entre le public et l'administration L. 231-1, L. 312-1-1, L. 324-1 à L. 324-6",
+  "option": "Droit actuel : silence de deux mois, redevances possibles dans quelques cas, pas de caducité automatique des arrêtés.",
+  "reserve": ""
+ },
+ {
   "id": "4-32",
   "code": "csi",
   "articles": [
