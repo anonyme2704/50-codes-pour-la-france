@@ -1735,6 +1735,181 @@
   "reserve": ""
  },
  {
+  "id": "T-319",
+  "code": "cgct",
+  "articles": [
+   "L1",
+   "L2",
+   "L4",
+   "L45",
+   "L54",
+   "L57",
+   "R23"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Cohérence d'ensemble : les articles que le code disait maintenir étaient abrogés par ses dispositions finales ; expérimentation, chef de file, référendum et habilitations d'outre-mer alignés sur la Constitution.",
+  "source": "Const. art. 72 à 73 ; CGCT art. LO 1112-1 et suivants, LO 1113-1 et suivants",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-320",
+  "code": "cgct",
+  "articles": [
+   "L5",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L47",
+   "L64",
+   "L66",
+   "R4",
+   "R7",
+   "R9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Assemblées et élus : séances publiques, procurations, scrutins, adjoints limités à 30 %, élu intéressé, compte rendu des délégations, suspension en quarante-huit heures, protection et formation des élus, barème des adjoints.",
+  "source": "CGCT art. L. 2121-7 à L. 2123-35, L. 2131-1 à L. 2132-7, L. 3121-1 à L. 3123-30, L. 4132-1 à L. 4135-30",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-321",
+  "code": "cgct",
+  "articles": [
+   "L12",
+   "L13",
+   "L15",
+   "L17",
+   "L18",
+   "L19",
+   "L22",
+   "L52",
+   "L65",
+   "L72",
+   "R12",
+   "R13",
+   "R14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Coopération locale : seuils des communes nouvelles, regroupement de départements, dissolution des syndicats sans activité, sièges, biens, dettes et agents, coopération avec les autorités étrangères, participation minimale du maître d'ouvrage.",
+  "source": "CGCT art. L. 1111-10, L. 1115-1 à L. 1115-7, L. 2112-1 à L. 2113-22-2, L. 3112-1 à L. 3114-1, L. 5111-1 à L. 5821-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-322",
+  "code": "cgct",
+  "articles": [
+   "L16",
+   "L20",
+   "L21",
+   "L23",
+   "L24",
+   "L25",
+   "L27",
+   "L29",
+   "L33",
+   "L41",
+   "L60",
+   "L61",
+   "L68",
+   "R18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Services publics locaux : responsabilité pour l'eau et les déchets, protection des abonnés, régies, opérateurs funéraires, sépultures et concessions, incendie et secours, aides illégales, avis sur les normes en six semaines.",
+  "source": "CGCT art. L. 1211-1 à L. 1212-4, L. 1411-1 à L. 1541-3, L. 2221-1 à L. 2226-2, L. 2513-3 à L. 2513-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-323",
+  "code": "cgct",
+  "articles": [
+   "L26",
+   "L30",
+   "L31",
+   "L32",
+   "L59",
+   "L67",
+   "L69"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Police du maire, stationnement, circulation, domaine, sections de commune, dons et legs, partage des pouvoirs de police à Paris.",
+  "source": "CGCT art. L. 1311-1 à L. 1321-9, L. 2212-1 à L. 2216-2, L. 2411-1 à L. 2412-2, L. 2512-13, L. 2512-14",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-324",
+  "code": "cgct",
+  "articles": [
+   "L34",
+   "L35",
+   "L37",
+   "L38",
+   "L39",
+   "L40",
+   "L42",
+   "L43",
+   "L44",
+   "L62",
+   "L63"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Finances : dépenses avant le vote du budget, remboursement de la dette par des ressources propres, budget réglé par le représentant de l'État, compensations hors de la dotation unique, taxes locales affectées maintenues jusqu'à la loi de finances.",
+  "source": "CGCT art. L. 1611-1 à L. 1618-2, L. 2331-1 à L. 2336-8, L. 3332-1 à L. 3335-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-325",
+  "code": "cgct",
+  "articles": [
+   "L28",
+   "L46",
+   "L48",
+   "L51",
+   "L70",
+   "L71"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Outre-mer, Alsace-Moselle, Corse, Île-de-France et organismes nationaux : adaptations ordinaires maintenues, organismes conservés nommés, registres communaux tenus jusqu'au registre national.",
+  "source": "CGCT art. L. 1231-1 à L. 1233-6, L. 2541-1 à L. 2581-1, L. 4411-1 à L. 4438-1, L. 6212-2 à L. 7431-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-326",
+  "code": "cgct",
+  "articles": [
+   "L6",
+   "L16",
+   "L18",
+   "L28",
+   "L31",
+   "L36",
+   "L37",
+   "L38",
+   "L42",
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : publication des données en quinze jours, schémas régionaux obligatoires supprimés, quatre vice-présidents indemnisés au plus, registre national de l'état civil, convention dès 5 000 euros, publication trimestrielle des comptes, plan au-delà de douze ans de désendettement, dotation unique, placement de la trésorerie, suppression possible des mairies d'arrondissement.",
+  "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-35",
   "code": "cgfp",
   "articles": [
