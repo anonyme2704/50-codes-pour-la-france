@@ -2477,6 +2477,209 @@
   "reserve": ""
  },
  {
+  "id": "T-282",
+  "code": "cgi",
+  "articles": [
+   "L3",
+   "L4",
+   "L65",
+   "L67"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Revenu des foyers : années de mariage, de divorce ou de décès, parts des veufs, créances acquises des commerçants et agriculteurs, plus-values des petites entreprises, associés des sociétés de personnes, cessation d'activité.",
+  "source": "CGI art. 6, 8 à 8 quinquies, 34 à 103, 151 septies à 151 nonies, 194, 201 à 204, 238 quindecies",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-283",
+  "code": "cgi",
+  "articles": [
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L66",
+   "L72",
+   "R7"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Épargne et transmissions : revenus étrangers, crypto-actifs, métaux précieux, assurance-vie selon l'âge des versements, adoption simple, dons et legs, sursis en cas de départ à l'étranger, taxe de 3 % sur les entités qui cachent leurs détenteurs.",
+  "source": "CGI art. 118 à 124 E, 150 VH bis à 150 VM, 167 bis, 757 B, 786, 794 à 795-0 A, 990 D à 990 I",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-284",
+  "code": "cgi",
+  "articles": [
+   "L10",
+   "L11",
+   "L12",
+   "L68",
+   "R3",
+   "R5"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Déclaration annuelle, reversement de la retenue par l'employeur, vraie définition du domicile fiscal, revenus de source française, retenues sur les non-résidents.",
+  "source": "CGI art. 4 A, 4 B, 119 bis, 164 A à 165 bis, 170 à 175 A, 182 A à 182 B, 197 A, 197 B, 204 J, 244 bis à 244 bis C, 1671",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-285",
+  "code": "cgi",
+  "articles": [
+   "L9",
+   "L13",
+   "L14",
+   "L16",
+   "L17",
+   "L18",
+   "L19",
+   "L24",
+   "L69",
+   "R8",
+   "R11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Sociétés : charges non déductibles, titres de participation, organismes exonérés ou sans but lucratif, déficits en cas de fusion, sociétés mères, groupes, neutralité des fusions françaises, zones prioritaires, brevets.",
+  "source": "CGI art. 34 à 41, 44 sexies à 44 septdecies, 115, 119 ter, 145, 207 à 223 U, 238",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-286",
+  "code": "cgi",
+  "articles": [
+   "L20",
+   "L21",
+   "L22",
+   "L23",
+   "R10",
+   "R14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Lutte contre l'évasion : abus de droit, sociétés étrangères contrôlées, paradis fiscaux, bénéfices transférés à l'étranger, documentation des grands groupes, exclusions de l'impôt minimal.",
+  "source": "CGI art. 57, 123 bis, 205 B à 205 D, 209 B, 223 VJ à 223 WW, 238-0 A, 238 A ; LPF art. L. 13 AA à L. 13 B, L. 64",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-287",
+  "code": "cgi",
+  "articles": [
+   "L25",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L31",
+   "L32",
+   "L33",
+   "L34",
+   "L70",
+   "R15",
+   "R17",
+   "R20",
+   "R21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "TVA : franchise de 85 000 euros au total, exportations ouvrant droit à déduction, achats de biens d'occasion, services toujours taxés à l'encaissement, facturation électronique et amendes pour fausses factures.",
+  "source": "CGI art. 256 à 298 octodecies, 1737, 1770 duodecies, 1788 A",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-288",
+  "code": "cgi",
+  "articles": [
+   "L38",
+   "L40",
+   "L42",
+   "L44",
+   "L46",
+   "L73",
+   "L74",
+   "R22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Impôts locaux et enregistrement : redevables et taux de la taxe foncière, groupements de communes, prévention des inondations, ventes de fonds de commerce et de parts de sociétés, publicité foncière, poinçons des métaux précieux, taux de la taxe sur les assurances.",
+  "source": "CGI art. 522, 524, 635 à 749 B, 878 à 881 O, 995, 1001, 1379 à 1406 bis, 1530 bis, 1609 quater à 1609 nonies C, 1636 B sexies à 1647-00 bis",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-289",
+  "code": "cgi",
+  "articles": [
+   "L47",
+   "L48",
+   "L49",
+   "L51",
+   "L53",
+   "L56",
+   "L57",
+   "R29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Garanties du contribuable : position prise lors d'un contrôle opposable, second examen, durée des contrôles, pas de second contrôle, origine des renseignements, commission des impôts, recours hiérarchique, réclamation, intérêts depuis le jour du paiement, remise gracieuse.",
+  "source": "LPF art. L. 10 à L. 80 CB, L. 81 à L. 167 A, L. 190 à L. 209, L. 247 à L. 251 A",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-290",
+  "code": "cgi",
+  "articles": [
+   "L50",
+   "L52",
+   "L54",
+   "L55",
+   "L59",
+   "L62",
+   "L63",
+   "L75",
+   "L76",
+   "L77"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Contrôle, recouvrement et fraude : délais de reprise, intérêt de 0,20 % par mois, majorations de 80 et 100 %, circonstances aggravantes, dénonciation au procureur, commission des infractions fiscales, solidarité des époux, conventions internationales ; contradiction supprimée entre l'abrogation et les articles maintenus.",
+  "source": "CGI art. 1649 AC, 1657 à 1778, 1840 B à 1840 R, 1912, 1920 ; LPF art. L. 168 à L. 189, L. 227 à L. 233, L. 251 B à L. 286 D",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-291",
+  "code": "cgi",
+  "articles": [
+   "L7",
+   "L19",
+   "L34",
+   "L35",
+   "L39",
+   "L40",
+   "L55",
+   "L62",
+   "L68"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : TVA récupérée après six mois d'impayé, option d'encaissement jusqu'à deux millions d'euros pour les ventes de biens, entreprises autonomes exemptées de la limite d'intérêts, parts de sociétés immobilières exonérées comme les immeubles, prélèvement sur les trusts supprimé avec l'IFI, entreprise nouvelle sans impôt local pendant douze mois, amendes plafonnées aux droits éludés sauf exceptions, amendes pour comptes étrangers plafonnées, retenue de 15 % (part nationale de l'impôt) sur les sommes versées à des sociétés étrangères.",
+  "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
