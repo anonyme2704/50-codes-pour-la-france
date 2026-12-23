@@ -7113,6 +7113,186 @@
   "reserve": ""
  },
  {
+  "id": "T-353",
+  "code": "csi",
+  "articles": [
+   "L54",
+   "L58",
+   "L61",
+   "L63",
+   "L64",
+   "L66"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Cohérence d'ensemble : l'article 54 abrogeait tout l'ancien code sans exception ; les règles de détail nécessaires (police, gendarmerie, sécurité civile, données des passagers, outre-mer) sont maintenues.",
+  "source": "CSI art. L. 114-1, L. 232-1 à L. 234-4, L. 411-1 à L. 421-4, L. 521-1 à L. 523-2, L. 711-1 à L. 768-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-354",
+  "code": "csi",
+  "articles": [
+   "L2",
+   "L3",
+   "L5",
+   "L6",
+   "L8",
+   "L9",
+   "L10",
+   "L12",
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Forces de l'ordre : usage des armes, caméras individuelles, armement exprès et nominatif des policiers municipaux, réserve et pouvoirs du préfet ramenés au droit actuel.",
+  "source": "CSI art. L. 241-1 à L. 241-3, L. 411-7 à L. 411-17, L. 435-1, L. 511-1 à L. 512-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-355",
+  "code": "csi",
+  "articles": [
+   "L4",
+   "L7",
+   "L13",
+   "L14",
+   "L15",
+   "L59"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manifestations, rassemblements festifs, fermetures, halls d'immeubles, fichiers et vidéoprotection : peines, garanties et interdiction de filmer les logements rétablies.",
+  "source": "CSI art. L. 211-1 à L. 211-15-5, L. 251-1 à L. 255-1, L. 271-1 à L. 272-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-356",
+  "code": "csi",
+  "articles": [
+   "L16",
+   "L17",
+   "L23",
+   "L24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Drones et lecture des plaques : finalités, durée de l'autorisation, conservation des données et interdictions ramenées au droit actuel.",
+  "source": "CSI art. L. 233-1 à L. 233-3, L. 235-1, L. 242-1 à L. 242-8 ; CC 2021-834 DC",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-357",
+  "code": "csi",
+  "articles": [
+   "L18",
+   "L19",
+   "L20",
+   "L65"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Renseignement : motifs, avis de la commission de contrôle, juge, professions protégées, durées de conservation et peines rétablis.",
+  "source": "CSI art. L. 801-1 à L. 881-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-358",
+  "code": "csi",
+  "articles": [
+   "L21",
+   "L60"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Mesures antiterroristes : peines en cas de violation, horaires et lieux protégés des visites, information du Parlement.",
+  "source": "CSI art. L. 22-10-1, L. 224-1 à L. 229-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-359",
+  "code": "csi",
+  "articles": [
+   "L25",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L31",
+   "L50"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Armes : catégorie D, déclaration et conditions de la catégorie C, interdictions, vente à un mineur, port, saisie autorisée par un juge et recours rétablis.",
+  "source": "CSI art. L. 311-2 à L. 317-12 ; dir. (UE) 2021/555",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-360",
+  "code": "csi",
+  "articles": [
+   "L34",
+   "L35",
+   "L43",
+   "L48",
+   "L51",
+   "L56",
+   "L57"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Sécurité et recherches privées : conditions de la carte, interdictions, contrôle, sanctions disciplinaires et peines rétablis, exercés par le préfet.",
+  "source": "CSI art. L. 611-1 à L. 625-24, L. 634-9",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-361",
+  "code": "csi",
+  "articles": [
+   "L32",
+   "L38",
+   "L39",
+   "L40",
+   "L41",
+   "L42",
+   "L46",
+   "L62"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Secours et jeux : emploi des pompiers volontaires protégé, associations agréées, locaux à sommeil exclus de la simple déclaration, règles des casinos et des jeux maintenues.",
+  "source": "CSI art. L. 320-1 à L. 324-16, L. 723-1 à L. 723-26, L. 725-1 à L. 725-9",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-362",
+  "code": "csi",
+  "articles": [
+   "L15",
+   "L27",
+   "L34",
+   "L37",
+   "L43",
+   "L44",
+   "L57"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : vidéoprotection sur déclaration, autorisation d'arme en trente jours, carte de sécurité privée en quinze jours, détectives sur déclaration, préfet à la place du Conseil national des activités privées de sécurité, suppression des organismes consultatifs.",
+  "source": "CSI art. L. 252-1, L. 312-4, L. 612-20, L. 622-6, L. 632-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-65",
   "code": "defense",
   "articles": [
@@ -10073,6 +10253,19 @@
   "position": "",
   "regle": "Oubli comblé. Explosifs, pollution, lanceur d'alerte, clonage, disparition forcée, provocation de mineurs et non-dénonciation (exceptions familiales) ramenés au droit actuel ; un fait qui n'est plus puni ne peut plus donner lieu à condamnation.",
   "source": "code pénal 112-1, 122-9, 221-12, 221-13, 225-12-2, 225-12-6, 225-12-7, 227-18 à 227-28-3, 434-1 à 434-3, 511-1 à 511-1-2 ; code de la défense L. 2353-4, L. 2353-13 ; code de l'environnement L. 231-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-352",
+  "code": "penal",
+  "articles": [
+   "L39"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Les délits sur les données personnelles (sécurité, opposition, données sensibles, conservation, détournement de finalité, divulgation) ramenés au droit actuel ; seule la collecte déloyale restait punie.",
+  "source": "code pénal 226-16 à 226-24",
   "option": "",
   "reserve": ""
  },
