@@ -11395,7 +11395,7 @@
   ],
   "type": "droit_actuel",
   "position": "",
-  "regle": "Départ à 60 ans : incapacité de 20 %, ou de 10 % sous conditions d'exposition.",
+  "regle": "Départ à 60 ans pour une incapacité professionnelle de 20 %, à 62 ans à partir de 10 % sous conditions d'exposition.",
   "source": "L. 351-1-4, D. 351-1-9 CSS",
   "option": "Seuil unique de 10 %.",
   "reserve": ""
@@ -11666,6 +11666,250 @@
   "position": "",
   "regle": "Erreur corrigée. Réduction de cotisations jusqu'à trois SMIC, exonérations, invalidité, pensions alimentaires et maintien des garanties ramenés au droit actuel.",
   "source": "Relecture des articles réécrits, comparés à l'ancien texte",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-255",
+  "code": "secu",
+  "articles": [
+   "L12",
+   "L13",
+   "L15",
+   "L16",
+   "L17",
+   "R5",
+   "R6"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Assurance maladie : toute personne qui travaille ou réside en France est couverte ; panier minimal garanti par la loi, dont maternité et interruption volontaire de grossesse ; prise en charge immédiate par la caisse publique jusqu'au choix ; tiers payant de droit ; soins hors de France ; représentants communs des assureurs.",
+  "source": "CSS L. 160-1 à L. 160-9, L. 160-13 à L. 160-15, L. 162-1-21, L. 161-36-3, L. 161-36-4, L. 182-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-256",
+  "code": "secu",
+  "articles": [
+   "L2",
+   "L3",
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oublis comblés : régime local d'Alsace-Moselle, financement de la complémentaire santé solidaire, prestations non exportables, carte européenne valable en Suisse, travailleurs frontaliers, conseils des caisses maintenus jusqu'à leur suppression, perte ou vol de la carte.",
+  "source": "CSS L. 325-1 à L. 325-3, L. 862-1 à L. 862-8, L. 380-3-1, L. 161-31",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-257",
+  "code": "secu",
+  "articles": [
+   "L18",
+   "L19",
+   "R8"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Tarifs hospitaliers fixés par l'État, forfait journalier, accès précoce et compassionnel aux médicaments, délais européens de 90 et 180 jours.",
+  "source": "CSS L. 162-22 à L. 162-23-16, L. 174-4, L. 162-16-5-1 à L. 162-16-5-4 ; directive 89/105/CEE",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-258",
+  "code": "secu",
+  "articles": [
+   "L20",
+   "L21",
+   "L67"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Indemnités journalières : exceptions à la carence, maintien des droits, calcul par décret, obligations de l'assuré, indemnité du congé supplémentaire de naissance, protection de la salariée enceinte.",
+  "source": "CSS L. 161-8 à L. 161-9-3, L. 313-1, L. 323-1 à L. 323-6, L. 331-3 à L. 331-9, L. 333-1 à L. 333-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-259",
+  "code": "secu",
+  "articles": [
+   "L23",
+   "R9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Aide médicale d'urgence : soins dont l'absence altérerait gravement l'état de santé, conditions et organisme désignés.",
+  "source": "CASF L. 251-1, L. 254-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-260",
+  "code": "secu",
+  "articles": [
+   "L24",
+   "L26",
+   "L27",
+   "L28",
+   "L30",
+   "L31",
+   "L32",
+   "L33",
+   "L74"
+  ],
+  "type": "correction",
+  "position": "F1, F2, F6",
+  "regle": "Transition des retraites rendue applicable : la réduction par tranche ne touche que les droits nouveaux, âges anticipés et textes d'application maintenus, durée d'assurance des générations nées avant 1966, régimes complémentaires en vigueur jusqu'au transfert, accord du conjoint pour la conversion, rente minimale avant sortie en capital.",
+  "source": "CSS L. 161-17-3, L. 161-22, L. 351-1 à L. 357-21, L. 353-1, L. 921-1 à L. 922-14",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-261",
+  "code": "secu",
+  "articles": [
+   "L26",
+   "L34",
+   "L75",
+   "R13"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Départ à 62 ans pour inaptitude ou incapacité de 50 % ; pour une incapacité professionnelle de 10 % avec exposition, départ à 62 ans ; 60 ans à partir de 20 %.",
+  "source": "CSS L. 351-1-4, L. 351-1-5, L. 815-13 ; D. 351-1-14, R. 815-1",
+  "option": "Départ à 60 ans dès 10 % d'incapacité",
+  "reserve": ""
+ },
+ {
+  "id": "T-262",
+  "code": "secu",
+  "articles": [
+   "L37",
+   "L69",
+   "L70",
+   "L71",
+   "R14"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Accidents du travail : délais de décision et reconnaissance en cas de silence, maladies hors conditions du tableau, trajet, faute de la victime, part professionnelle et part fonctionnelle des rentes, ayants droit, accidents de circulation et de trajet.",
+  "source": "CSS L. 411-2, L. 412-2, L. 412-8, L. 431-2, L. 433-1 à L. 435-2, L. 452-3, L. 453-1, L. 455-1, L. 455-1-1, L. 461-1, L. 461-2 ; R. 441-7, R. 441-8, R. 461-9",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-263",
+  "code": "secu",
+  "articles": [
+   "L40",
+   "L42",
+   "L43",
+   "L44",
+   "L66",
+   "L72"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oublis comblés : allocation aux adultes handicapés, missions des caisses d'allocations familiales confiées à la caisse nationale, déclaration simplifiée des gardes d'enfants, accidents médicaux indemnisés par l'office national, allocations d'accompagnement et de proche aidant.",
+  "source": "CSS L. 821-1 à L. 821-8, L. 223-1, L. 133-5-6 à L. 133-5-12, L. 241-10, L. 168-1 à L. 168-16, L. 553-4 ; CSP L. 1142-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-264",
+  "code": "secu",
+  "articles": [
+   "L45",
+   "L55",
+   "R17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Fraude et trop-perçus : assiette, autorité et procédure de la pénalité, aides suspendables limitées, récupération des sommes versées par erreur sous deux ans, délits maintenus.",
+  "source": "CSS L. 114-10, L. 114-13, L. 114-17 à L. 114-18-1, L. 133-4-1, L. 243-12-1, L. 332-1, L. 355-3, L. 553-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-265",
+  "code": "secu",
+  "articles": [
+   "L47",
+   "L48",
+   "L49",
+   "L50",
+   "L53",
+   "L54",
+   "L58",
+   "L62",
+   "L63",
+   "L64",
+   "L65",
+   "R20"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Cotisations : déclaration sociale nominative et précompte, mise en demeure motivée, prescriptions, travail dissimulé, vigilance, échéanciers et remises, remboursement des cotisations indues, micro-entrepreneurs, assimilés salariés, contributions maintenues, contrôle de légalité des caisses.",
+  "source": "CSS L. 130-1, L. 133-4-2, L. 133-5-3, L. 137-3 à L. 137-42, L. 151-1, L. 241-17 à L. 241-18-1, L. 243-1 à L. 244-11, L. 311-3, L. 613-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-266",
+  "code": "secu",
+  "articles": [
+   "L51"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Contentieux : délai de deux mois, défense par soi-même ou par un proche, frais d'expertise, abus de droit défini et sanctionné à 20 %, tarification jugée par la cour d'appel spécialisée.",
+  "source": "CSS L. 142-1, L. 142-9 à L. 142-11, L. 243-7-2",
+  "option": "Garder un recours préalable obligatoire",
+  "reserve": ""
+ },
+ {
+  "id": "T-267",
+  "code": "secu",
+  "articles": [
+   "L59",
+   "L68",
+   "L73",
+   "L76",
+   "L77",
+   "L78"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Invalidité et capital décès complétés ; textes maintenus pour les indépendants, professions libérales, artistes-auteurs, élus, parents au foyer et aidants, régimes spéciaux des affiliés actuels, prévoyance, contrôle médical, outre-mer et Français de l'étranger.",
+  "source": "CSS L. 341-1 à L. 342-6, L. 361-1, L. 381-1 à L. 382-49, L. 611-1 à L. 663-3, L. 711-1 à L. 715-2, L. 742-1 à L. 767-2, livre IX",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-268",
+  "code": "secu",
+  "articles": [
+   "L22",
+   "L24",
+   "L26",
+   "L36",
+   "L45",
+   "R17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : socle de pension ouvert à toute personne ayant relevé de l'assurance vieillesse en France, capital de conversion versé au compte individuel, liste des aides suspendables, qui exclut les soins, le handicap et les enfants.",
+  "source": "",
   "option": "",
   "reserve": ""
  },
