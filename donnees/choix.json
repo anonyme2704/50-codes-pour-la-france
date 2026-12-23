@@ -5279,6 +5279,273 @@
   "reserve": ""
  },
  {
+  "id": "T-339",
+  "code": "commerce",
+  "articles": [
+   "L10",
+   "L34",
+   "L119",
+   "L121",
+   "L133",
+   "L149",
+   "L150",
+   "L158",
+   "L159"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Cohérence d'ensemble : sujets entiers oubliés rétablis (métaux précieux, marchés d'intérêt national, chambres de commerce, faillite civile d'Alsace-Moselle, adaptations d'outre-mer).",
+  "source": "C. com. art. L. 670-1 à L. 670-8, L. 710-1 à L. 713-18, L. 761-1 à L. 761-11, L. 831-1 à L. 835-6",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-340",
+  "code": "commerce",
+  "articles": [
+   "L15",
+   "L16",
+   "L19",
+   "L20",
+   "L21",
+   "L28",
+   "L29",
+   "L30",
+   "L33",
+   "L152",
+   "L153",
+   "L154"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Contrats entre entreprises : information du franchisé, exclusivité limitée à dix ans, action directe du transporteur, exceptions du bail commercial, prix de la matière première agricole hors négociation.",
+  "source": "C. com. art. L. 132-8, L. 145-1 à L. 145-60, L. 330-1 à L. 330-3, L. 440-1 à L. 443-8",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-341",
+  "code": "commerce",
+  "articles": [
+   "L36",
+   "L38",
+   "L39",
+   "L41",
+   "L42",
+   "L43",
+   "L44",
+   "L47",
+   "L69",
+   "L71",
+   "L72"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Sociétés : droits des associés minoritaires, annulation des décisions, distributions qui n'entament pas le capital, liquidateur, agrément des tiers et emprunts interdits en SARL.",
+  "source": "C. com. art. L. 210-2 à L. 252-12",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-342",
+  "code": "commerce",
+  "articles": [
+   "L48",
+   "L49",
+   "L50",
+   "L52",
+   "L53",
+   "L54",
+   "L55",
+   "L56",
+   "L57",
+   "L58",
+   "L60",
+   "L63",
+   "L65",
+   "L66",
+   "L68",
+   "L74"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Sociétés anonymes et cotées : options, actions gratuites et obligataires, mandats et conventions, représentation des salariés, seuils et définitions du contrôle, peines des dirigeants.",
+  "source": "C. com. art. L. 22-10-1 à L. 22-10-78, L. 225-1 à L. 242-30 ; dir. (UE) 2017/1132 et 2007/36/CE",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-343",
+  "code": "commerce",
+  "articles": [
+   "L75",
+   "L76",
+   "L78",
+   "L79",
+   "L80",
+   "L81",
+   "L82",
+   "L83",
+   "L84",
+   "L85",
+   "L86",
+   "L87",
+   "L88",
+   "L89"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comptes : livres, inventaire et conservation dix ans, rapport de gestion, comptes de groupe, contrôle légal des associations et des groupes.",
+  "source": "Dir. 2013/34/UE ; C. com. art. L. 123-12 à L. 123-28, L. 232-1 à L. 233-28, L. 612-1 à L. 612-5",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-344",
+  "code": "commerce",
+  "articles": [
+   "L93",
+   "L94",
+   "L96",
+   "L97",
+   "L99",
+   "L100",
+   "L101",
+   "L106"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Contrôle légal des comptes et vigilance : agrément, indépendance, révocation, sanctions, prescription.",
+  "source": "Dir. 2006/43/CE ; règl. (UE) n° 537/2014 ; C. com. art. L. 820-1 à L. 822-43",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-345",
+  "code": "commerce",
+  "articles": [
+   "L107"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Prix libres, comme aujourd'hui ; faute de position publique connue, le Gouvernement garde le pouvoir de les réglementer là où la concurrence est impossible et, six mois au plus, en cas de crise.",
+  "source": "C. com. art. L. 410-2 à L. 410-5",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-346",
+  "code": "commerce",
+  "articles": [
+   "L108",
+   "L109",
+   "L110",
+   "L111",
+   "L113",
+   "L115",
+   "L116",
+   "L117",
+   "L118"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Concurrence : avocat, inventaire et recours pendant les enquêtes ; injonctions et amendes étendues à la dépendance économique et aux prix abusivement bas ; secret et délais.",
+  "source": "Dir. (UE) 2019/1 et 2014/104/UE ; C. com. art. L. 420-1 à L. 464-10, L. 481-1 à L. 483-11",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-347",
+  "code": "commerce",
+  "articles": [
+   "L119",
+   "L120",
+   "L121",
+   "L122",
+   "L123",
+   "L125",
+   "L126",
+   "L133"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Entreprises en difficulté, ouverture : cessation d'activité et décès, demande du ministère public en redressement, audition des salariés, inventaire, incompatibilités et dépôt des fonds.",
+  "source": "C. com. art. L. 621-1 à L. 622-24, L. 631-1 à L. 631-5, L. 811-1 à L. 814-16 ; dir. (UE) 2019/1023",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-348",
+  "code": "commerce",
+  "articles": [
+   "L127",
+   "L128",
+   "L130",
+   "L131",
+   "L134",
+   "L135",
+   "L136",
+   "L138"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Plans, créances et ventes d'entreprises : modification et résolution du plan, déclaration sur évaluation, représentant des salariés, contenu des offres, repreneur défaillant.",
+  "source": "C. com. art. L. 625-1 à L. 625-9, L. 626-26 à L. 626-30-2, L. 642-1 à L. 642-20",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-349",
+  "code": "commerce",
+  "articles": [
+   "L140",
+   "L141",
+   "L142",
+   "L143",
+   "L144",
+   "L147",
+   "L156",
+   "L157"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Paiements, clôture et sanctions : ordre légal des paiements, reprise de la procédure, recours des cautions, solidarité des dirigeants, banqueroute sans comptabilité.",
+  "source": "C. com. art. L. 643-1 à L. 643-13, L. 650-1 à L. 654-20",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-350",
+  "code": "commerce",
+  "articles": [
+   "L155"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Tarifs des professions du droit : remises identiques pour tous, affichage, amendes et droits des avocats rétablis.",
+  "source": "C. com. art. L. 444-1 à L. 444-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-351",
+  "code": "commerce",
+  "articles": [
+   "L14",
+   "L97",
+   "L124",
+   "L126",
+   "L143",
+   "L147"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : l'entrepreneur n'est pas tenu de s'immatriculer, la mission du commissaire aux comptes a une durée libre, le débiteur en difficulté peut payer ses dettes anciennes, les dirigeants ne répondent que d'une faute de gestion caractérisée et la simple confusion des patrimoines n'étend plus la procédure.",
+  "source": "C. com. art. L. 123-1, L. 621-2, L. 622-7, L. 651-2, L. 821-44",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-28",
   "code": "comofi",
   "articles": [
