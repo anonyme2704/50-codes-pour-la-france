@@ -379,7 +379,7 @@ Toute décision pénale énonce clairement les preuves retenues à l'appui de la
 
 **Article 62. Appel**
 
-Tout jugement correctionnel ou arrêt criminel est susceptible d'appel dans un délai de dix jours. L'appel d'un arrêt criminel est porté devant une cour d'assises autre que celle qui a statué. La cour d'appel statue dans un délai maximal de quatre mois que le juge peut proroger, par décision motivée, à leur demande. Leurs conclusions sont notifiées aux parties, qui disposent d'un délai fixé par le juge pour présenter des observations ou demander un complément ou une contre-expertise lorsque le condamné est détenu.
+Tout jugement correctionnel ou arrêt criminel est susceptible d'appel dans un délai de dix jours. L'appel d'un arrêt criminel est porté devant une cour d'assises autre que celle qui a statué. La cour d'appel statue dans un délai maximal de quatre mois lorsque le condamné est détenu.
 
 
 **Article 63. Pourvoi en cassation**

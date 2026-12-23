@@ -41,7 +41,7 @@ Tout électeur peut consulter la liste électorale de sa commune. L'électeur co
 
 **Article 7. Probité des candidats et peine d'inéligibilité**
 
-Nul ne peut être candidat à un mandat électif s'il est privé du droit d'éligibilité par une décision juridictionnelle définitive prononcée en application de l'article 12 du Code pénal minimal. Demeure en vigueur l'article L. 118-4 du code électoral antérieur. Le présent article s'applique aux mandats parlementaires dans les conditions fixées par la loi organique.
+Nul ne peut être candidat à un mandat électif s'il est privé du droit d'éligibilité par une décision juridictionnelle définitive prononcée en application de l'article 12 du Code pénal minimal. Le présent article s'applique aux mandats parlementaires dans les conditions fixées par la loi organique.
 
 
 **Article 8. Déclaration de candidature**
