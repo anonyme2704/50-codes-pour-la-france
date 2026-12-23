@@ -8422,6 +8422,229 @@
   "reserve": ""
  },
  {
+  "id": "T-327",
+  "code": "environnement",
+  "articles": [
+   "L1",
+   "L57",
+   "L59",
+   "L63",
+   "R39"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Cohérence d'ensemble : les articles que le code dit maintenir et leurs textes d'application ne sont plus abrogés ; outre-mer, décisions et procédures en cours réglés.",
+  "source": "C. env. art. L. 110-1, L. 611-1 à L. 656-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-328",
+  "code": "environnement",
+  "articles": [
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L55",
+   "R8",
+   "R9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Évaluation, information et participation du public : contenu de l'étude, suspension par le juge en l'absence d'évaluation ou de participation, réponse en un mois, associations agréées, point de départ des recours.",
+  "source": "Dir. 2011/92/UE et 2001/42/CE ; C. env. art. L. 120-1 à L. 142-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-329",
+  "code": "environnement",
+  "articles": [
+   "L13",
+   "L14",
+   "L15",
+   "L16",
+   "L17",
+   "L23",
+   "L24",
+   "R4",
+   "R11",
+   "R12",
+   "R14",
+   "R16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Installations : champ et conditions de l'autorisation, silence valant refus, garanties financières, Seveso, limites d'émission, sols pollués, carrières, accidents.",
+  "source": "Dir. 2010/75/UE modifiée et 2012/18/UE ; C. env. art. L. 181-3 à L. 181-32, L. 501-1 à L. 516-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-330",
+  "code": "environnement",
+  "articles": [
+   "L25",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L35",
+   "R21",
+   "R23",
+   "R26"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Eau : nomenclature à seuils, entretien par les riverains, plans de bassin, condition européenne de la dérogation, usages interdits des eaux usées traitées, ordre des priorités en cas de sécheresse.",
+  "source": "Dir. 2000/60/CE ; règl. (UE) 2020/741 ; C. env. art. L. 211-1 à L. 216-13",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-331",
+  "code": "environnement",
+  "articles": [
+   "L18",
+   "L20",
+   "L21",
+   "L64",
+   "L65",
+   "L69",
+   "L70"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Produits chimiques, quotas d'émission, organismes génétiquement modifiés, nucléaire et stockage du carbone : autorités, contrôles, plafonds et sanctions rétablis.",
+  "source": "C. env. art. L. 229-5 à L. 229-54, L. 521-1 à L. 536-5, L. 542-1 à L. 542-14, L. 557-1 à L. 557-61, L. 591-1 à L. 597-24",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-332",
+  "code": "environnement",
+  "articles": [
+   "L31",
+   "L32",
+   "L33",
+   "L34",
+   "L67",
+   "L68",
+   "L72",
+   "L73",
+   "R24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Air, bruit, littoral, mer, Antarctique et inondations : pics de pollution, plans de bruit, bon état du milieu marin, peines des rejets en mer, plans de gestion des inondations.",
+  "source": "Dir. 2002/49/CE, 2007/60/CE, 2008/56/CE et (UE) 2024/2881 ; C. env. art. L. 218-1 à L. 223-2, L. 566-1 à L. 572-11, L. 711-1 à L. 713-9",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-333",
+  "code": "environnement",
+  "articles": [
+   "L36",
+   "L37",
+   "L38",
+   "L40",
+   "L49",
+   "L71"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Nature : mesures réglementaires si les contrats Natura 2000 ne suffisent pas, compensation, peines, création des parcs et réserves, véhicules à moteur, alignements d'arbres, clôtures.",
+  "source": "C. env. art. L. 163-1 à L. 163-5, L. 322-1 à L. 415-8",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-334",
+  "code": "environnement",
+  "articles": [
+   "L41",
+   "R30"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Chasse et pêche : droit actuel repris, faute de position publique connue (périodes, permis, assurance, sécurité, fédérations, associations communales, pêche, Alsace-Moselle).",
+  "source": "C. env. art. L. 420-1 à L. 438-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-335",
+  "code": "environnement",
+  "articles": [
+   "L43",
+   "L44",
+   "L46",
+   "L47",
+   "L48",
+   "R31",
+   "R33"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Déchets : responsabilité du producteur, abandon de déchets, contrôle de la sortie du statut de déchet, invendus et gaspillage alimentaire, tri des biodéchets exigé par l'Union sans amende pour les particuliers.",
+  "source": "Dir. 2008/98/CE ; C. env. art. L. 541-1-1 à L. 541-49-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-336",
+  "code": "environnement",
+  "articles": [
+   "L50",
+   "L51",
+   "L52",
+   "L54",
+   "L56",
+   "L61",
+   "L62",
+   "R35"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Responsabilité et sanctions : régime de la directive complété, prescription de trente ans, exploitation sans autorisation punie, amende administrative de 45 000 euros et astreinte de 4 500 euros comme en droit actuel.",
+  "source": "Dir. 2004/35/CE ; C. env. art. L. 160-1 à L. 173-13",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-337",
+  "code": "environnement",
+  "articles": [
+   "L18",
+   "L22",
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : la déclaration annuelle des nanomatériaux, le bilan national d'émissions et les quotas de véhicules propres des entreprises privées disparaissent, le droit de l'Union s'appliquant seul.",
+  "source": "C. env. art. L. 224-10, L. 229-25, L. 523-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-338",
+  "code": "environnement",
+  "articles": [
+   "L18"
+  ],
+  "type": "aligne",
+  "position": "L4",
+  "regle": "L'interdiction nationale des produits contenant des substances perfluoroalkylées n'est pas reprise : seules valent les interdictions de l'Union.",
+  "source": "C. env. art. L. 524-1 ; règl. (CE) n° 1907/2006",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-83",
   "code": "expropriation",
   "articles": [
