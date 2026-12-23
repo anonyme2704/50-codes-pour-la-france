@@ -9065,6 +9065,104 @@
   "reserve": ""
  },
  {
+  "id": "T-193",
+  "code": "proc_pen",
+  "articles": [
+   "L2",
+   "L5",
+   "L8",
+   "L47"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Classement sans suite motivé et contestable, action de la victime sans le procureur, secret de l'instruction et statut du témoin assisté rétablis selon le droit actuel.",
+  "source": "code de procédure pénale 1, 11, 40-2, 40-3, 85, 88, 113-1 à 113-7, 551",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-194",
+  "code": "proc_pen",
+  "articles": [
+   "L12",
+   "L14",
+   "L17",
+   "L18",
+   "L19",
+   "L20",
+   "L21",
+   "L22",
+   "L23",
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Enquête, garde à vue, contrôles, visites de véhicules et perquisitions ramenés au droit actuel ; le report de l'avocat et l'audition immédiate sans lui restent décidés par le seul juge des libertés.",
+  "source": "code de procédure pénale 57, 63, 63-1, 63-4-2, 63-4-2-1, 73, 75-3, 78-2 à 78-2-4, 495, 495-1, 706-88, 706-88-2, 706-89 à 706-92",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-195",
+  "code": "proc_pen",
+  "articles": [
+   "L13",
+   "L24",
+   "L25",
+   "L26",
+   "L28",
+   "L29",
+   "L30",
+   "L32",
+   "L33",
+   "L35"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Saisies, interceptions, sonorisation, enquête sous pseudonyme, témoins anonymes, données de connexion, fichiers et secret professionnel : autorité, seuils, durées et recours du droit actuel.",
+  "source": "code de procédure pénale 15-4, 56-1, 56-1-2, 56-2, 60-1-1, 60-1-2, 100-2, 230-33, 230-35, 230-46, 706-54-1, 706-56, 706-58 à 706-61, 706-84, 706-87, 706-95, 706-95-16, 706-148 à 706-154",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-196",
+  "code": "proc_pen",
+  "articles": [
+   "L36",
+   "L37",
+   "L38",
+   "L39",
+   "L44",
+   "L46",
+   "L48",
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Oubli comblé. Pouvoirs, saisine et mandats du juge d'instruction, première comparution, expertise, fin de l'instruction, effets des nullités et émission des mandats européens.",
+  "source": "code de procédure pénale 80, 80-1, 81, 114, 116, 122, 131, 133, 151, 152, 161, 167, 173-1, 174, 175, 186, 385, 694-20, 695-16",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-197",
+  "code": "proc_pen",
+  "articles": [
+   "L40",
+   "L41",
+   "L42",
+   "L43",
+   "L45",
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur corrigée. Contrôle judiciaire, durées maximales de la détention avant et après le renvoi, libération d'office, appel suspensif du procureur et réparation ramenés au droit actuel.",
+  "source": "code de procédure pénale 138, 140, 142-5, 142-7, 144-1, 145-1, 145-1-1, 145-2, 147, 148-1-1, 149, 149-2, 179, 181, 181-1, 187-3, 706-24-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
