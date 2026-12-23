@@ -9,7 +9,7 @@ js = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))  # noqa:
 codes = [json.loads(f.read_text(encoding="utf-8")) for f in (R / "donnees/codes").glob("*.json")]
 codes.sort(key=lambda c: re.sub(r"[éè]", "e", c["titre"].lower())); choix, pos, conc = lire("choix.json"), lire("positions.json"), lire("concordance.json")
 # degré de contrôle de chaque code : 2 = comparé en entier à l'ancien code ; 1 = ébauche testée sur de vraies décisions ; 0 = ébauche
-COMPARES = "penal proc_pen crpa travail civil conso secu sante cgi route urba_construction casf".split(); TESTES = "ceseda cgct cgfp commerce csi education electoral environnement penitentiaire proc_civ rural".split()
+COMPARES = "penal proc_pen crpa travail civil conso secu sante cgi route urba_construction casf education".split(); TESTES = "ceseda cgct cgfp commerce csi electoral environnement penitentiaire proc_civ rural".split()
 assert {c["code"] for c in codes} >= {*COMPARES, *TESTES}
 for c in codes: c["etat"] = 2 if c["code"] in COMPARES else int(c["code"] in TESTES)
 ETATS = ["Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.",
@@ -89,7 +89,7 @@ if "--pdf" in sys.argv:
          Paragraph(f"{val['NL']} articles de loi et {val['NR']} articles réglementaires.", pt),
          Paragraph(f"Contribution citoyenne indépendante. Les choix politiques suivent les positions publiques de David Lisnard, relevées au {DATE_POS}. Ni David Lisnard ni Nouvelle Énergie n'ont demandé, relu ou approuvé ce travail.", pt),
          Paragraph("Textes rédigés avec une intelligence artificielle, sans relecture par un juriste. Ils ne valent pas conseil juridique. Une partie de l'ancien droit reste applicable par renvoi : la table de concordance du site dit ce que devient chaque ancien article de loi.", pt),
-         Paragraph("Seuls le Code pénal, le Code de procédure pénale, le Code des relations entre le public et l'administration, le Code du travail, le Code civil, le Code de la consommation, le Code de la sécurité sociale, le Code de la santé publique, le Code général des impôts, le Code de la route, le Code de l'urbanisme et de la construction et le Code de l'action sociale et des familles ont été comparés article par article à l'ancien droit, pour leur partie législative. Les 38 autres codes sont des ébauches.", pt), PageBreak(), Paragraph("Sommaire", h1), toc]
+         Paragraph("Seuls le Code pénal, le Code de procédure pénale, le Code des relations entre le public et l'administration, le Code du travail, le Code civil, le Code de la consommation, le Code de la sécurité sociale, le Code de la santé publique, le Code général des impôts, le Code de la route, le Code de l'urbanisme et de la construction, le Code de l'action sociale et des familles et le Code de l'éducation ont été comparés article par article à l'ancien droit, pour leur partie législative. Les 37 autres codes sont des ébauches.", pt), PageBreak(), Paragraph("Sommaire", h1), toc]
     for c in codes:
         F.append(PageBreak()); q = Paragraph(e(c["titre"]), h1); q.cle = c["code"]; F += [q, Paragraph(e(ETATS[c["etat"]]), pt)]
         for k, t, p in (("loi", "Partie législative", ""), ("reglement", "Partie réglementaire", "R. ")):

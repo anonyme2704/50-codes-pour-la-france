@@ -7314,6 +7314,158 @@
   "reserve": ""
  },
  {
+  "id": "T-312",
+  "code": "education",
+  "articles": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L8",
+   "L9",
+   "L10",
+   "L11",
+   "L12",
+   "L16",
+   "L17",
+   "L18",
+   "L20"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Élèves et familles : assiduité, cantine, instruction en famille, handicap, instruction religieuse hors des heures de classe, harcèlement, bizutage, téléphone portable.",
+  "source": "C. éduc. art. L. 131-1 à L. 131-13, L. 141-2 à L. 141-5-2, L. 351-1 à L. 351-4, L. 511-2 à L. 511-5",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-313",
+  "code": "education",
+  "articles": [
+   "L6",
+   "L7",
+   "L31",
+   "L41",
+   "L44",
+   "L49",
+   "L50",
+   "L59",
+   "L60",
+   "R6"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Enseignement privé, à distance, soutien scolaire et danse : déclaration, contrôle, fermeture, incapacités, délai de réflexion avant signature, peines exactes pour non-inscription, absentéisme et refus de fermeture.",
+  "source": "C. éduc. art. L. 362-1 à L. 362-5, L. 441-1 à L. 445-2, L. 462-1 à L. 471-5, L. 731-14, L. 911-5, L. 914-3 à L. 914-6 ; C. pén. art. 227-17-1, R. 624-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-314",
+  "code": "education",
+  "articles": [
+   "L13",
+   "L14",
+   "L19",
+   "L21",
+   "L22",
+   "L23",
+   "L24",
+   "L45",
+   "L46",
+   "L47",
+   "L51",
+   "L52",
+   "L53"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Établissements, collectivités et personnels : compétences des communes, départements et régions, accueil en cas de grève, biens des organismes dissous, orientation, carrière des titulaires, stagiaires, assistants d'éducation et accompagnants.",
+  "source": "C. éduc. art. L. 133-1 à L. 133-12, L. 211-1 à L. 217-1, L. 313-1, L. 911-1 à L. 962-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-315",
+  "code": "education",
+  "articles": [
+   "L25",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L32",
+   "L33",
+   "L34",
+   "L35",
+   "L36",
+   "L57",
+   "L58",
+   "R19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Enseignement supérieur : grands établissements et écoles d'ingénieurs, exonérations, accès en master, recrutement par les pairs, interdiction d'accès en cas de violences, durée maximale des sanctions, appel, études de santé, médecine préventive.",
+  "source": "C. éduc. art. L. 232-2 à L. 232-4, L. 611-1 à L. 642-12, L. 711-1 à L. 762-6, L. 811-1 à L. 841-4, L. 951-4 à L. 952-9",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-316",
+  "code": "education",
+  "articles": [
+   "L37",
+   "L38",
+   "L39",
+   "L40",
+   "L42",
+   "L43"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Apprentissage, stages et formation : stages de six mois au plus, gratification dès le premier jour au-delà de deux mois, tâches interdites, diplômes professionnels délivrés par un jury, validation de l'expérience sans durée minimale.",
+  "source": "C. éduc. art. L. 124-1 à L. 124-20, L. 331-1 à L. 337-4, L. 401-2-1 ; C. trav. art. L. 6241-1 et suivants, L. 6411-1 à L. 6412-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-317",
+  "code": "education",
+  "articles": [
+   "L54",
+   "L56",
+   "R25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Dispositions finales : outre-mer, textes d'application sur les diplômes, la santé et la sécurité gardés jusqu'à leur remplacement, procédures et autorisations en cours.",
+  "source": "C. éduc. art. L. 161-1 à L. 167-1, L. 251-1 à L. 257-1, L. 371-1 à L. 377-1, L. 491-1 à L. 497-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-318",
+  "code": "education",
+  "articles": [
+   "L20",
+   "L21",
+   "L23",
+   "L35",
+   "L39",
+   "L45",
+   "L47",
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : contribution de vie étudiante et de campus supprimée, Réseau Canopé et ONISEP dissous, conseils nationaux consultatifs supprimés, tutelle des instituts de formation des enseignants supprimée, centres d'apprentissage ouverts sur simple déclaration, validation de l'expérience en trois mois au plus.",
+  "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-49",
   "code": "electoral",
   "articles": [
