@@ -11035,6 +11035,240 @@
   "reserve": ""
  },
  {
+  "id": "T-269",
+  "code": "sante",
+  "articles": [
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Droits des patients : information et preuve, refus de soins, soins des mineurs et majeurs protégés, accès au dossier, dossier partagé non exigible par un assureur ou un employeur, réquisitions, réparation vaccinale, don du sang sans discrimination.",
+  "source": "CSP L. 1111-2 à L. 1111-8, L. 1111-18, L. 1115-1, L. 1461-1 à L. 1461-7, L. 3111-9, L. 3115-1 à L. 3115-13, L. 1211-6-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-270",
+  "code": "sante",
+  "articles": [
+   "L10",
+   "L11",
+   "L12",
+   "L72"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Prévention : offre gratuite d'alcool et de tabac aux mineurs, ivresse, amiante, plomb, eaux, piscines et baignades, protoxyde d'azote avec les peines du droit actuel.",
+  "source": "CSP L. 1321-1 à L. 1332-9, L. 1334-1 à L. 1334-17, L. 3311-1 à L. 3355-8, L. 3611-1 à L. 3631-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-271",
+  "code": "sante",
+  "articles": [
+   "L14",
+   "L15",
+   "L17",
+   "L19",
+   "L20",
+   "L22",
+   "L24",
+   "R13",
+   "R17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Professions : titres exigés pour chaque métier, internes et remplaçants, ordre des sages-femmes, préparateurs, exercice illégal, formation continue obligatoire, limites des activités de bien-être.",
+  "source": "CSP L. 4021-1, L. 4111-1 à L. 4111-8, L. 4131-1 à L. 4152-9, L. 4211-1 à L. 4252-3, L. 4301-1 à L. 4394-5, L. 4161-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-272",
+  "code": "sante",
+  "articles": [
+   "L18",
+   "L21",
+   "R16",
+   "R18"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Arrêt de travail à distance limité à trois jours, information sur les logiciels d'aide, indépendance des sociétés de téléconsultation, contrôle et fermeture des centres de santé, pas de paiement d'avance intégral.",
+  "source": "CSP L. 4001-3, L. 4081-2, L. 6316-1, L. 6323-1 à L. 6323-1-15",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-273",
+  "code": "sante",
+  "articles": [
+   "L25",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L32",
+   "L34",
+   "R21",
+   "R24",
+   "R25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Hôpital : pouvoirs des inspecteurs, normes fixées par décret, statut des praticiens, service public hospitalier, centres universitaires et de lutte contre le cancer, interdiction de refuser une urgence, déclaration des accidents graves, fermeture en cas de manquement non corrigé.",
+  "source": "CSP L. 1413-14, L. 1421-1 à L. 1427-1, L. 6112-1 à L. 6117-2, L. 6122-13, L. 6141-1 à L. 6163-10, L. 6311-1 à L. 6315-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-274",
+  "code": "sante",
+  "articles": [
+   "L30",
+   "L70"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Soins psychiatriques sans consentement : certificats de 24 et 72 heures, réexamen mensuel, mesure du maire caduque après 48 heures, appel, programme de soins sans contrainte, isolement réservé aux patients hospitalisés sans leur accord.",
+  "source": "CSP L. 3211-1 à L. 3223-3, L. 3222-5-1, L. 3711-1 à L. 3711-5",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-275",
+  "code": "sante",
+  "articles": [
+   "L31",
+   "R24"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Maisons de retraite médicalisées soumises à autorisation, comme dans le code de l'action sociale et des familles minimal ; la contradiction entre les deux codes est supprimée.",
+  "source": "CASF L. 313-1 à L. 313-3",
+  "option": "Ouverture sur simple déclaration",
+  "reserve": ""
+ },
+ {
+  "id": "T-276",
+  "code": "sante",
+  "articles": [
+   "L36",
+   "L37",
+   "L39",
+   "L40",
+   "L42",
+   "L44",
+   "L45",
+   "L50",
+   "L63",
+   "L73"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Produits de santé : publicité, stocks et pénuries, effets indésirables, accès précoce et compassionnel, établissements pharmaceutiques, prix fixé par le comité économique à défaut d'accord, dispositifs médicaux, cosmétiques, substances vénéneuses et sanctions.",
+  "source": "CSP L. 5121-1 à L. 5124-20, L. 5131-1 à L. 5132-10, L. 5211-1 à L. 5222-4, L. 5421-1 à L. 5473-3 ; CSS L. 162-16-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-277",
+  "code": "sante",
+  "articles": [
+   "L41",
+   "R27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Laboratoires : biologiste-responsable, contrôle et sanctions rétablis ; capital interdit aux prescripteurs, fabricants et assureurs, ouvert aux autres investisseurs.",
+  "source": "CSP L. 6211-1 à L. 6242-5",
+  "option": "Garder les plafonds actuels de détention du capital par des non-biologistes",
+  "reserve": ""
+ },
+ {
+  "id": "T-278",
+  "code": "sante",
+  "articles": [
+   "L49",
+   "L55",
+   "L71",
+   "L47",
+   "R28"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Autorité unique : liste d'attente et répartition des greffons, registres, déclaration d'intérêts, inspecteurs, stocks et réserve sanitaire ; commissions nécessaires exceptées de la suppression ; radioprotection complétée.",
+  "source": "CSP L. 1333-1 à L. 1333-32, L. 1413-4, L. 1418-1 à L. 1418-8, L. 1451-1 à L. 1452-3, L. 3132-1 à L. 3135-4, L. 5311-1 à L. 5414-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-279",
+  "code": "sante",
+  "articles": [
+   "L43",
+   "L64",
+   "L65",
+   "L66",
+   "L67",
+   "L68",
+   "L69"
+  ],
+  "type": "droit_actuel",
+  "position": "",
+  "regle": "Recherche, génétique, dons, procréation et interruption de grossesse : consentement des personnes capables, urgence, gratuité, protection des mineurs, dix enfants au plus par donneur, obstacles au transfert d'embryon, femme jamais punie.",
+  "source": "CSP L. 1121-1 à L. 1134-1, L. 1141-1 à L. 1144-1, L. 1211-1 à L. 1274-3, L. 2131-1 à L. 2164-2, L. 2211-1 à L. 2223-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-280",
+  "code": "sante",
+  "articles": [
+   "L52",
+   "L53",
+   "L57",
+   "L59",
+   "L61",
+   "L74",
+   "R1",
+   "R29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Domaines oubliés maintenus : contraception, dépistages, hygiène, produits toxiques, jeune enfant, chirurgie esthétique, vapotage, tatouage, médicaments vétérinaires, sociétés de soignants, outre-mer ; procédures en cours poursuivies.",
+  "source": "CSP L. 1112-1 à L. 1162-1, L. 1311-1 à L. 1343-3, L. 2311-1 à L. 2326-4, L. 3113-1 à L. 3121-3, L. 5511-1 à L. 5542-2, L. 6411-1 à L. 6441-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-281",
+  "code": "sante",
+  "articles": [
+   "L14",
+   "L15",
+   "L22",
+   "L26",
+   "L31",
+   "R7",
+   "R12",
+   "R13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : reconnaissance des titres européens en quinze jours, autorisation des diplômés hors Union sans quota et en soixante jours après un parcours supervisé de deux ans au plus, formation continue auprès d'organismes au choix, déclaration au lieu d'autorisation pour les activités de soins, aucun refus de maison de retraite au seul motif d'un quota de places, délais d'accueil pour une interruption de grossesse.",
+  "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-35",
   "code": "secu",
   "articles": [
