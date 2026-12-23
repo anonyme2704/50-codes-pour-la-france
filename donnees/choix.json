@@ -9018,6 +9018,53 @@
   "reserve": ""
  },
  {
+  "id": "T-190",
+  "code": "proc_pen",
+  "articles": [
+   "L10",
+   "L11",
+   "L24",
+   "L25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur signalée par un lecteur et corrigée. Le juge des libertés n'intervient que dans une liste fermée de cas ; le juge d'instruction est maintenu. Le critère vague de mesure « gravement attentatoire » et la « géolocalisation longue » sont supprimés ; saisine, motivation, nécessité et proportionnalité sont écrites.",
+  "source": "code de procédure pénale 76, 137-1, 137-4, 230-32 à 230-35, 706-95-12",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-191",
+  "code": "proc_pen",
+  "articles": [
+   "L11",
+   "L19",
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur signalée par un lecteur et corrigée. Garde à vue : le plafond de 72 heures est rétabli pour les infractions de l'ancien article 706-73-1 ; la criminalité organisée est définie par une liste ; le juge d'instruction, le point de départ, la coopération internationale en terrorisme et l'examen médical sont écrits.",
+  "source": "code de procédure pénale 63, 154, 706-73, 706-73-1, 706-88 à 706-88-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-192",
+  "code": "proc_pen",
+  "articles": [
+   "L18",
+   "L32",
+   "L41",
+   "L45"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Erreur signalée par un lecteur et corrigée. Perquisitions, professions protégées et détention provisoire : décision précise à peine de nullité, recours, débat public, délai de défense et examen immédiat de l'appel.",
+  "source": "code de procédure pénale 56-3, 56-5, 76, 100-7, 145, 187-1, 802-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
