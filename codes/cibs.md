@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative
@@ -18,7 +18,7 @@ Le présent code régit les accises harmonisées par le droit de l'Union europé
 
 **Article 2. Malus automobile et taxes sur les véhicules**
 
-L'immatriculation des véhicules de tourisme reste soumise à la taxe sur les émissions de dioxyde de carbone et à la taxe sur la masse (malus au poids), ainsi qu'aux autres taxes d'immatriculation. Les entreprises qui utilisent des véhicules à des fins économiques restent soumises aux taxes annuelles sur ces véhicules. Ces impositions sont régies par les règles communes des articles 48 à 50 et par l'article 55.
+L'immatriculation des véhicules de tourisme reste soumise à la taxe sur les émissions de dioxyde de carbone et à la taxe sur la masse (malus au poids), ainsi qu'aux autres taxes d'immatriculation. Sont exonérés de la taxe sur les émissions de dioxyde de carbone les véhicules de collection, les véhicules accessibles en fauteuil roulant et, dans la limite d'un véhicule par bénéficiaire, les véhicules des titulaires de la carte mobilité inclusion portant la mention invalidité ou de la carte d'invalidité militaire. Sont exonérées de la taxe d'immatriculation les délivrances portant sur un véhicule détenu par l'État, les véhicules de démonstration dont la masse en charge maximale techniquement admissible n'excède pas 3,5 tonnes et les changements de nom consécutifs à un mariage, un divorce, un décès, la conclusion ou la dissolution d'un pacte civil de solidarité ou le décès d'un partenaire d'un tel pacte. Les entreprises qui utilisent des véhicules à des fins économiques restent soumises aux taxes annuelles sur ces véhicules. Ces impositions sont régies par les règles communes des articles 48 à 50 et par l'article 55.
 
 
 **Article 3. Taxe sur le transport aérien de passagers**
@@ -38,7 +38,7 @@ Le produit des accises est affecté au budget général de l'État, sous réserv
 
 **Article 6. Recouvrement des accises**
 
-Le recouvrement, le contrôle et le contentieux de toutes les accises relèvent exclusivement de l'administration fiscale unique (DGFiP) via la déclaration mensuelle unique.
+Le recouvrement, le contrôle et le contentieux de toutes les accises relèvent de l'administration fiscale unique (DGFiP), sans préjudice de la compétence de la direction générale des douanes et droits indirects prévue à l'article 46 II jusqu'au transfert, via la déclaration dématérialisée prévue à l'article 50.
 
 
 **Article 7. Mention des prix et taxes sur les factures**
@@ -58,7 +58,7 @@ Tout opérateur peut solliciter un rescrit sur le tarif ou l'exonération applic
 
 **Article 10. Droit à l'erreur accise de bonne foi**
 
-Est de bonne foi l'opérateur qui commet pour la première fois une erreur matérielle ou une méconnaissance d'une règle applicable à sa situation et la régularise spontanément ou à la première demande. La preuve de la mauvaise foi incombe à l'administration. La régularisation donne lieu au paiement des droits et de l'intérêt de retard, à l'exclusion de toute amende ou majoration. Le présent article ne s'applique pas en cas de manœuvres frauduleuses, d'abus de droit, d'opposition à contrôle ou des infractions mentionnées à l'article 32.
+Est de bonne foi l'opérateur qui commet pour la première fois une erreur matérielle ou une méconnaissance d'une règle applicable à sa situation et la régularise spontanément ou à la première demande. La preuve de la mauvaise foi incombe à l'administration. La régularisation donne lieu au paiement des droits et de l'intérêt de retard, à l'exclusion de toute amende ou majoration ; lorsque la régularisation intervient spontanément dans les trente jours, l'intérêt de retard est réduit à 70 % de son montant. Le présent article ne s'applique pas en cas de manœuvres frauduleuses, d'abus de droit, d'opposition à contrôle ou des infractions mentionnées à l'article 32, ni aux sanctions requises pour la mise en œuvre du droit de l'Union européenne, ni à celles prononcées en cas de méconnaissance des règles préservant directement la santé publique, la sécurité des personnes et des biens ou l'environnement.
 
 
 **Article 11. Publication des recettes d'accises**
@@ -81,7 +81,7 @@ L'agrément d'entrepositaire agréé est délivré par décision expresse de l'a
 
 **Article 14. Exigibilité de l'accise**
 
-Les droits d'accise deviennent exigibles au moment de la mise à la consommation sur le territoire national, à l'exclusion des pertes naturelles ou destructions accidentelles dûment constatées.
+Les droits d'accise deviennent exigibles au moment de la mise à la consommation sur le territoire national, à l'exclusion des pertes du fait de causes inhérentes à la nature du produit, dans les limites fixées par arrêté du ministre chargé du budget, et des produits rendus inutilisables à la suite d'un évènement imprévisible, d'un cas de force majeure ou d'une autorisation de destruction de l'autorité administrative, dûment constatées.
 
 
 **Article 15. Tarifs de l'accise sur les énergies et l'électricité**
@@ -91,7 +91,7 @@ Les tarifs d'accise sur les produits énergétiques et l'électricité, leurs ta
 
 **Article 16. Exonérations industrielles et entreprises grandes consommatrices d'énergie**
 
-I. Sont exclus du champ de l'accise, conformément à l'article 2, paragraphe 4, de la directive 2003/96/CE, les produits énergétiques à double usage, ceux utilisés dans les procédés métallurgiques, d'électrolyse et minéralogiques, ainsi que l'électricité utilisée principalement pour la réduction chimique, l'électrolyse et les procédés métallurgiques. II. Les entreprises grandes consommatrices d'énergie au sens de l'article 17, paragraphe 1, point a), de la même directive bénéficient du tarif réduit qui y est prévu. Ce tarif est accordé sur déclaration unique valable jusqu'à modification de la situation, dans le respect des conditions prévues par cet article et du règlement (UE) n° 651/2014.
+I. Sont exclus du champ de l'accise, conformément à l'article 2, paragraphe 4, de la directive 2003/96/CE, les produits énergétiques à double usage, ceux utilisés dans les procédés métallurgiques, d'électrolyse et minéralogiques, ainsi que l'électricité utilisée principalement pour la réduction chimique, l'électrolyse et les procédés métallurgiques. II. Les entreprises grandes consommatrices d'énergie au sens de l'article 17, paragraphe 1, point a), de la même directive bénéficient du tarif réduit qui y est prévu. Ce tarif est accordé sur déclaration unique valable jusqu'à modification de la situation, dans le respect des conditions prévues par cet article et du règlement (UE) n° 651/2014. III. Bénéficient également d'un tarif réduit les produits taxables consommés pour la fabrication de verre et d'articles en verre, de produits réfractaires, de matériaux de construction en terre cuite et de produits en céramique et en porcelaine, de ciment, chaux et plâtre et ouvrages en béton, en ciment ou en plâtre, pour la taille, le façonnage et le finissage de pierres, ainsi que pour la fabrication de produits abrasifs et d'autres produits minéraux non métalliques, et l'électricité consommée par une entreprise pour fabriquer un produit lorsque le rapport entre le coût de l'électricité et le coût du produit excède 50 %.
 
 
 **Article 17. Composante carbone**
@@ -115,7 +115,7 @@ Les produits énergétiques consommés pour la navigation maritime à des fins �
 
 **Article 20. Exonération de l'aviation commerciale internationale et des biocarburants**
 
-Est exonéré le carburéacteur fourni pour la navigation aérienne autre que l'aviation de tourisme privée, dans les conditions de l'article 14, paragraphe 1, point b), et paragraphe 2, de la directive 2003/96/CE. Les biocarburants satisfaisant aux critères de durabilité de la directive (UE) 2018/2001 bénéficient d'un tarif réduit fixé en loi de finances, dans les conditions de l'article 16 de la directive 2003/96/CE, sans surcompensation des surcoûts de production.
+Relèvent d'un tarif réduit de l'accise les produits consommés pour les besoins de la navigation aérienne lorsque le déplacement est inhérent à la réalisation, par l'utilisateur de l'aéronef, d'une prestation de services à titre onéreux ou à l'exercice par les autorités publiques d'activités non économiques. Est exonéré le carburéacteur fourni pour la navigation aérienne internationale commerciale, dans les conditions de l'article 14, paragraphe 2, de la directive 2003/96/CE. Les biocarburants satisfaisant aux critères de durabilité de la directive (UE) 2018/2001 bénéficient d'un tarif réduit fixé en loi de finances, dans les conditions de l'article 16 de la directive 2003/96/CE, sans surcompensation des surcoûts de production.
 
 
 **Article 21. Taxes locales sur l'électricité**
@@ -130,7 +130,7 @@ Les produits soumis à accise acquis et transportés par un particulier pour ses
 
 **Article 23. Remboursement des accises**
 
-Tout remboursement d'accise sur produits exportés ou exonérés est versé sous trente jours avec intérêts moratoires automatiques au-delà.
+Tout remboursement d'accise sur produits exportés ou exonérés est versé à la personne qui a supporté l'imposition, dans la limite de la fraction effectivement supportée, sous trente jours avec intérêts moratoires automatiques au-delà ; pour les produits déplacés à des fins commerciales vers un autre État membre de l'Union européenne, le remboursement est subordonné au constat que l'accise qui y est applicable est devenue exigible et a été acquittée.
 
 
 **Article 24. Caution des petits entrepositaires**
@@ -153,7 +153,7 @@ L'obligation nationale d'apposer des capsules représentatives de droits (CRD) s
 
 **Article 27. Accises sur les alcools et les boissons alcooliques**
 
-Les vins, bières, autres boissons fermentées, produits intermédiaires et alcools sont soumis à l'accise. Les catégories, tarifs, tarifs réduits, exonérations et régimes d'outre-mer sont régis par l'article 53, sous réserve des articles 34 et 38. Par hectolitre, le tarif de base fixé en 2022, depuis actualisé, est de 3,92 euros pour les vins tranquilles et de 9,70 euros pour les vins mousseux. Les petites brasseries indépendantes produisant au plus 200 000 hectolitres par an bénéficient d'un tarif réduit de 50 %.
+Les vins, bières, autres boissons fermentées, produits intermédiaires et alcools sont soumis à l'accise. Les catégories, tarifs, tarifs réduits, exonérations et régimes d'outre-mer sont régis par l'article 53, sous réserve des articles 34 et 38. Par hectolitre, le tarif de base fixé en 2022 est de 3,92 euros pour les vins tranquilles et de 9,70 euros pour les vins mousseux, jusqu'à modification par une loi de finances conformément à l'article 38. Les bières produites par un petit producteur indépendant dont la production de l'exercice comptable précédant n'excède pas 200 000 hectolitres bénéficient d'une réduction de 50 % du tarif normal des autres bières, soit le tarif prévu pour la catégorie fiscale des bières faiblement alcoolisées de 3,85 euros par hectolitre et par pourcentage de titre alcoométrique.
 
 
 **Article 28. Accises sur les tabacs**
@@ -173,12 +173,12 @@ Les boissons alcooliques titrant plus de 18 % restent soumises à une cotisation
 
 **Article 31. Traçabilité du tabac**
 
-Les produits du tabac respectent les dispositifs européens de traçabilité afin de lutter efficacement contre les trafics illicites.
+Les produits du tabac respectent les dispositifs européens de traçabilité et chaque unité de conditionnement comporte un dispositif de sécurité infalsifiable prévu à l'article 20 de la directive 2014/40/UE, afin de lutter efficacement contre les trafics illicites.
 
 
 **Article 32. Répression de la contrebande**
 
-La fabrication clandestine, la détention et le transport en bande organisée de tabacs ou d'alcools de contrebande sont punis des peines prévues au II de l'article 46 du Code des douanes minimal. Le juge peut prononcer la confiscation des avoirs, dans les conditions de l'article 13 du Code pénal minimal, de façon proportionnée à la gravité des faits.
+La fabrication clandestine, la détention et le transport en bande organisée de tabacs ou d'alcools de contrebande sont punis des peines prévues à l'article 46 du Code des douanes minimal. Le juge peut prononcer la confiscation des avoirs, dans les conditions de l'article 13 du Code pénal minimal, de façon proportionnée à la gravité des faits.
 
 
 **Article 33. Ventes à distance dans l'Union européenne**
@@ -188,7 +188,7 @@ Les ventes à distance de produits soumis à accise vers un autre État membre s
 
 **Article 34. Exonération des alcools dénaturés**
 
-Est exonéré l'alcool totalement dénaturé selon les prescriptions de l'Union, ainsi que l'alcool dénaturé ou utilisé, sous contrôle, pour la fabrication de médicaments, cosmétiques, parfums, arômes ou à des fins industrielles. Ces exonérations s'appliquent dans les conditions de l'article 27 de la directive 92/83/CEE et du règlement (CE) n° 3199/93.
+Est exonéré l'alcool totalement dénaturé selon les prescriptions de l'Union, ainsi que l'alcool dénaturé ou utilisé, sous contrôle, pour la fabrication de médicaments, cosmétiques, parfums, arômes ou à des fins industrielles ; toutefois, l'exonération des alcools utilisés dans la fabrication d'aliments destinés à la consommation humaine est subordonnée à ce que l'aliment comprenne au plus 5 centilitres d'alcool pur par kilogramme, seuil porté à 8,5 centilitres pour la fabrication de chocolats, celle des arômes à ce que le titre des denrées ou boissons n'excède pas 1,2 % vol et celle des compléments alimentaires à ce que l'unité de conditionnement n'excède pas 0,15 litre. Ces exonérations s'appliquent dans les conditions de l'article 27 de la directive 92/83/CEE et du règlement (CE) n° 3199/93.
 
 
 **Article 35. Prélèvement sur les jeux et paris**
@@ -251,7 +251,7 @@ Le présent code entre en vigueur au 1er janvier suivant sa promulgation.
 
 **Article 46. Dispositions transitoires**
 
-I. Les tarifs d'accise sur les énergies et l'électricité sont, jusqu'à leur modification par une loi de finances, ceux en vigueur à la veille de l'entrée en vigueur du présent code, conformément à l'article 15. Jusqu'à ce qu'une loi de finances fixe les tarifs et prélèvements prévus aux articles 20, 27, 28, 35 et 48 à 58 et qui n'y sont pas chiffrés, ceux en vigueur à la veille de l'entrée en vigueur du présent code demeurent applicables. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.
+I. Les tarifs d'accise sur les énergies et l'électricité sont ceux de l'article 15 jusqu'à leur modification par une loi de finances. Jusqu'à ce qu'une loi de finances fixe les tarifs et prélèvements prévus aux articles 20, 27, 28, 35 et 48 à 58 et qui n'y sont pas chiffrés, ceux en vigueur à la veille de l'entrée en vigueur du présent code demeurent applicables. II. La direction générale des douanes et droits indirects demeure compétente pour la gestion des entrepôts, de la circulation et des laboratoires jusqu'à la date fixée par décret pour le transfert prévu à l'article 6, et au plus tard le 1er janvier de la troisième année suivant la promulgation. III. Les actes, agréments et contentieux en cours se poursuivent sur le fondement des dispositions applicables à leur date.
 
 
 **Article 47. Procédure, contrôle et sanctions**
@@ -264,7 +264,7 @@ Jusqu'à l'entrée en vigueur des codes auxquels renvoient les articles 21, 36, 
 
 **Article 48. Champ territorial, compétences et définitions communes**
 
-Le présent code s'applique sur le territoire de la France métropolitaine, y compris la Corse, et dans les collectivités régies par l'article 73 de la Constitution, ainsi que dans les eaux territoriales, sur le plateau continental et dans la zone économique exclusive lorsque l'imposition porte sur des activités maritimes ou énergétiques. Les adaptations territoriales propres à la Corse et aux collectivités d'outre-mer s'appliquent selon chaque imposition, dans le respect du droit de l'Union européenne. L'assiette, le contrôle et le recouvrement relèvent de l'administration fiscale, sans préjudice des compétences douanières aux frontières et de celles des collectivités territoriales pour les impositions qui leur sont affectées.
+Le présent code s'applique sur le territoire de la France métropolitaine, y compris la Corse, et dans les collectivités régies par l'article 73 de la Constitution, ainsi que dans les eaux territoriales, le plateau continental et la zone économique exclusive, qui ne sont pas regardés comme formant des territoires de taxation distincts. Les adaptations territoriales propres à la Corse et aux collectivités d'outre-mer s'appliquent selon chaque imposition, dans le respect du droit de l'Union européenne. L'assiette, le contrôle et le recouvrement relèvent de l'administration fiscale, sans préjudice des compétences douanières aux frontières et de celles des collectivités territoriales pour les impositions qui leur sont affectées.
 
 
 **Article 49. Fait générateur, assiette, exigibilité et suspension de droits**
@@ -274,17 +274,17 @@ Le fait générateur est l'événement qui fait naître l'imposition, notamment 
 
 **Article 50. Redevables, déclaration, paiement et solidarité**
 
-Est redevable la personne qui réalise l'opération imposable, met le produit à la consommation, exploite l'installation ou sollicite la formalité génératrice de l'imposition ; les personnes qui participent sciemment à une opération irrégulière sont solidairement tenues au paiement des droits. Les impositions sont constatées par déclaration dématérialisée mensuelle, trimestrielle ou annuelle selon leur nature et acquittées spontanément par voie électronique lors du dépôt. À défaut de règle spécifique, les modalités de déclaration, de comptabilité matières, de paiement, de remboursement et de recouvrement suivent celles de la taxe sur la valeur ajoutée.
+Le redevable s'entend de toute personne soumise à l'obligation d'acquitter les sommes dues ou au bénéfice de laquelle elles sont remboursées ; est notamment redevable la personne qui réalise l'opération imposable, met le produit à la consommation, exploite l'installation ou sollicite la formalité génératrice de l'imposition. Lorsque plusieurs personnes sont redevables d'une même imposition, au titre d'une même exigibilité, sans que la loi ne définisse leurs obligations respectives, chacune est tenue à l'ensemble des obligations s'imposant au redevable ; les personnes qui participent sciemment à une opération irrégulière sont solidairement tenues au paiement des droits. Les impositions sont constatées par déclaration dématérialisée sur une période comprise entre une semaine et une année, en principe mensuelle, trimestrielle ou annuelle selon leur nature et acquittées spontanément par voie électronique lors du dépôt. À défaut de règle spécifique, les modalités de déclaration, de comptabilité matières, de paiement, de remboursement et de recouvrement suivent celles de la taxe sur la valeur ajoutée.
 
 
 **Article 51. Régime général d'accise : statuts, circulation et exonérations**
 
-En complément des articles 12 à 14, les opérateurs manipulant des produits soumis à accise en suspension de droits ou en droits acquittés exercent sous statut d'entrepositaire agréé, de destinataire enregistré, d'expéditeur enregistré ou d'opérateur certifié, conformément à la directive (UE) 2020/262. Toute circulation intra-européenne donne lieu à un document électronique de suivi et à la tenue d'une comptabilité matières par entrepôt. Sont exonérés les produits exportés hors de l'Union européenne, livrés aux représentations diplomatiques ou organismes internationaux ou destinés à l'avitaillement des navires et aéronefs commerciaux ; les droits grevant des produits détruits sous contrôle ou indûment acquittés sont remboursés selon l'article 23.
+En complément des articles 12 à 14, les opérateurs manipulant des produits soumis à accise en suspension de droits ou en droits acquittés exercent sous statut d'entrepositaire agréé, de destinataire enregistré, d'expéditeur enregistré ou d'opérateur certifié, conformément à la directive (UE) 2020/262. Toute circulation intra-européenne donne lieu à un document électronique de suivi et à la tenue d'une comptabilité matières par entrepôt. Sont exonérés les produits exportés hors de l'Union européenne, livrés, dans la limite des contingents attribués par l'administration, aux représentations diplomatiques ou organismes internationaux ou destinés à l'avitaillement des navires et aéronefs commerciaux, ou consommés par les forces armées autres que françaises des États parties au traité de l'Atlantique Nord ou des États membres de l'Union européenne lorsqu'elles sont affectées à un effort de défense, ainsi que par le personnel civil qui accompagne ces forces ; les droits grevant des produits détruits sous contrôle ou indûment acquittés sont remboursés selon l'article 23.
 
 
 **Article 52. Accise sur les énergies : catégories, tarifs particuliers et régimes d'usage**
 
-L'accise sur les énergies s'applique à l'électricité, aux gaz naturels, aux charbons et aux produits énergétiques utilisés comme carburant ou combustible. Outre les tarifs normaux de l'article 15 et les régimes des articles 16 à 20, bénéficient de tarifs réduits ou d'exonérations, dans les limites de la directive 2003/96/CE : le transport routier de marchandises par poids lourds, le transport collectif de voyageurs, les taxis, les travaux agricoles et forestiers, la navigation maritime et fluviale professionnelle, la production d'électricité, les centres de données électro-intensifs et les installations soumises au système d'échange de quotas d'émission. Les majorations ou réfactions applicables en Corse et outre-mer résultent de la loi de finances ou des délibérations régionales prises dans les limites légales.
+L'accise sur les énergies s'applique à l'électricité, aux gaz naturels, aux charbons et aux produits énergétiques utilisés comme carburant ou combustible. N'y sont pas soumis le bois de chauffage en rondins, bûches, ramilles, fagots ou sous formes similaires, le bois en plaquettes ou en particules, les sciures, déchets et débris de bois, le charbon de bois et l'alcool qui n'est pas dénaturé. Outre les tarifs normaux de l'article 15 et les régimes des articles 16 à 20, bénéficient de tarifs réduits ou d'exonérations, dans les limites de la directive 2003/96/CE : le transport routier de marchandises par poids lourds, le transport collectif de voyageurs, les taxis, les travaux agricoles et forestiers, la navigation maritime et fluviale professionnelle, la production d'électricité, les centres de données électro-intensifs et les installations soumises au système d'échange de quotas d'émission. Les majorations ou réfactions applicables en Corse et outre-mer résultent de la loi de finances ou des délibérations régionales prises dans les limites légales.
 
 
 **Article 53. Accises sur les alcools et sur les tabacs manufacturés**
@@ -294,33 +294,33 @@ I. L'accise sur les alcools porte sur les bières, vins tranquilles et mousseux,
 
 **Article 54. Taxes sur les réseaux énergétiques, le nucléaire et les activités polluantes**
 
-I. Sont perçues aux tarifs votés en loi de finances : la contribution tarifaire d'acheminement sur les réseaux d'électricité et de gaz naturel, les taxes sur les ouvrages hydroélectriques et le mécanisme de capacité électrique, ainsi que les taxes annuelles sur les installations nucléaires de base, le stockage et le traitement des déchets radioactifs et la diffusion technologique. II. La taxe générale sur les activités polluantes s'applique à la réception de déchets en installation de stockage ou de traitement thermique, aux émissions polluantes industrielles, aux lessives et aux matériaux d'extraction. Elle est déclarée et acquittée par l'exploitant ou le metteur sur le marché selon le barème fixé par le Parlement.
+I. Sont perçues aux tarifs votés en loi de finances : la contribution tarifaire d'acheminement sur les réseaux d'électricité et de gaz naturel, les taxes sur les ouvrages hydroélectriques et le mécanisme de capacité électrique, ainsi que la taxe annuelle sur les installations nucléaires de base, égale pour chaque installation à la somme d'un tarif de base et, pour les réacteurs nucléaires et les installations de retraitement du combustible nucléaire usé, des tarifs de recherche, d'accompagnement et de conception. II. La taxe générale sur les activités polluantes s'applique à la réception de déchets en installation de stockage ou de traitement thermique, aux émissions polluantes industrielles, aux lessives et aux matériaux d'extraction. Elle est déclarée et acquittée par l'exploitant ou le metteur sur le marché selon le barème fixé par le Parlement.
 
 
 **Article 55. Mobilités routières : immatriculation, permis, autoroutes et poids lourds**
 
-I. En complément du malus et des taxes annuelles sur les véhicules des entreprises mentionnés à l'article 2, la délivrance des certificats d'immatriculation donne lieu à la taxe fixe, à la taxe régionale votée par chaque conseil régional selon la puissance administrative et à la taxe pour le développement de la formation professionnelle dans les transports ; les véhicules zéro émission bénéficient des exonérations légales. II. Sont également perçues aux tarifs fixés en loi de finances : la taxe régionale sur les permis de conduire lorsqu'elle est instituée, la taxe sur l'aménagement du territoire due par les concessionnaires d'autoroutes à raison des kilomètres parcourus, ainsi que la taxe annuelle sur les véhicules lourds de transport de marchandises et les contributions poids lourds instituées sur certaines voies par les collectivités compétentes. III. Les taxes d'immatriculation sont liquidées et acquittées par voie dématérialisée lors de la demande de certificat.
+I. En complément du malus et des taxes annuelles sur les véhicules des entreprises mentionnés à l'article 2, la délivrance des certificats d'immatriculation donne lieu à la taxe fixe, à la taxe régionale votée par chaque conseil régional selon la puissance administrative et à la taxe pour le développement de la formation professionnelle dans les transports, ainsi que, pour les véhicules des catégories N, M2 et M3 qui ne sont pas des véhicules à usage spécial, à la taxe sur les véhicules de transport ; les véhicules zéro émission bénéficient des exonérations légales. II. Sont également perçues aux tarifs fixés en loi de finances : la taxe régionale sur les permis de conduire, due à chaque délivrance d'un permis de conduire pour les véhicules routiers à moteur, y compris en cas de remplacement ou d'échange, lorsqu'elle est instituée, la taxe sur l'aménagement du territoire due par les concessionnaires d'autoroutes à raison des kilomètres parcourus, ainsi que la taxe annuelle sur les véhicules lourds de transport de marchandises et les contributions poids lourds instituées sur certaines voies par les collectivités compétentes. III. Les taxes d'immatriculation sont liquidées et acquittées par voie dématérialisée lors de la demande de certificat.
 
 
 **Article 56. Transport aérien : passagers, fret et nuisances sonores**
 
-I. La taxe sur le transport aérien de passagers mentionnée à l'article 3 est due par les transporteurs aériens pour chaque passager embarqué en France, hors correspondances et personnels en service ; ses tarifs d'aviation civile, de solidarité, de sûreté et sécurité et de péréquation aéroportuaire sont modulés selon la destination, la classe et la catégorie d'aérodrome par la loi de finances. II. L'embarquement aérien de fret et de courrier est soumis à la taxe sur le transport aérien de marchandises. Les décollages d'aéronefs d'une masse maximale égale ou supérieure à deux tonnes sur les principaux aérodromes donnent lieu à la taxe sur les nuisances sonores aériennes, modulée selon le groupe acoustique, l'horaire et l'aérodrome, et affectée à l'insonorisation des riverains.
+I. La taxe sur le transport aérien de passagers mentionnée à l'article 3 est due par les transporteurs aériens pour chaque passager embarqué en France, hors correspondances, personnels en service et personnes âgées de moins de deux ans ; ses tarifs d'aviation civile, de solidarité, de sûreté et sécurité et de péréquation aéroportuaire sont modulés selon la destination, la classe et la catégorie d'aérodrome par la loi de finances. En Corse et à l'aéroport Paris-Charles de Gaulle, est également soumis à la taxe tout débarquement de passagers d'un aéronef réalisant un vol commercial, autre qu'en transit direct. II. L'embarquement aérien de fret et de courrier est soumis à la taxe sur le transport aérien de marchandises. Les décollages d'aéronefs d'une masse maximale égale ou supérieure à deux tonnes sur les principaux aérodromes donnent lieu à la taxe sur les nuisances sonores aériennes, modulée selon le groupe acoustique, l'horaire et l'aérodrome, et affectée à l'insonorisation des riverains.
 
 
 **Article 57. Navigation maritime, plaisance et infrastructures de transport de longue distance**
 
 I. La navigation maritime donne lieu :
 
-1° à la taxe annuelle sur les engins maritimes à usage personnel, applicable aux navires de plaisance d'au moins sept mètres ou d'une puissance administrative d'au moins vingt-deux chevaux ainsi qu'aux véhicules nautiques à moteur d'au moins quatre-vingt-dix kilowatts, selon leur longueur et leur puissance ;
+1° à la taxe annuelle sur les engins maritimes à usage personnel, applicable aux navires de plaisance d'au moins sept mètres ou d'une puissance administrative d'au moins vingt-deux chevaux ainsi qu'aux véhicules nautiques à moteur taxables, s'entendant de tout engin flottant dont la longueur de coque est inférieure à 4 mètres, dont la principale source de propulsion est un moteur à combustion interne entraînant une turbine, dont la puissance propulsive est supérieure ou égale à 90 kilowatts et qui est conçu pour être manœuvré par une ou plusieurs personnes assises, debout ou agenouillées sur la coque ;
 
 2° au droit sur la délivrance des titres de conduite des bateaux de plaisance ;
 
-3° à la taxe sur les passagers maritimes embarqués vers des espaces naturels protégés. II. L'exploitation d'infrastructures de transport de longue distance dont les revenus annuels d'exploitation excèdent 120 millions d'euros et dont la rentabilité dépasse le seuil légal est soumise à la taxe annuelle assise sur la fraction de ces revenus supérieure à ce seuil, au taux fixé en loi de finances.
+3° à la taxe sur tout embarquement d'un passager à bord d'un navire armé pour un usage professionnel et à destination des espaces naturels protégés. Sont exonérés de la taxe annuelle les engins flottants classés monuments historiques ou présentant un intérêt du point de vue de la mémoire, de la technique, de la conception ou des événements, constaté par décret. Pour l'engin flottant construit avant le 1er janvier 2008, le montant de la taxe fait l'objet d'une minoration de 80 % avant le 1er janvier 1993, de 55 % entre le 1er janvier 1993 et le 31 décembre 1997 et de 33 % entre le 1er janvier 1998 et le 31 décembre 2007. II. L'exploitation d'infrastructures de transport de longue distance dont les revenus annuels d'exploitation excèdent 120 millions d'euros et dont le niveau moyen de rentabilité, calculé sur la moyenne des sept derniers exercices comptables achevés en excluant les deux exercices les plus élevés et les deux plus faibles, excède 10 %, est soumise à la taxe annuelle assise sur la fraction de ces revenus excédant 120 millions d'euros, au taux de 4,6 %.
 
 
 **Article 58. Communications électroniques, services numériques, audiovisuel, cinéma et sport**
 
-I. Sont perçues selon les assiettes et tarifs votés en loi de finances : la taxe sur les services fournis par les opérateurs de communications électroniques au-delà de la franchise légale, les taxes sur les services de télévision et sur la diffusion en vidéo physique ou à la demande, ainsi que la taxe sur certains services numériques d'intermédiation et de publicité ciblée en ligne, due au taux de 3 % par les groupes dépassant 750 millions d'euros de chiffre d'affaires mondial et 25 millions d'euros en France. II. Sont également perçues la taxe sur les entrées en salles de spectacles cinématographiques, la taxe sur la cession des droits de diffusion audiovisuelle de manifestations sportives et les taxes liées à l'utilisation des fréquences radioélectriques, selon les règles communes des articles 48 à 50.
+I. Sont perçues selon les assiettes et tarifs votés en loi de finances : la taxe sur les services fournis par les opérateurs de communications électroniques, assise sur la fraction excédant 5 millions d'euros de la différence entre les contreparties des services taxables encaissées et les investissements déductibles, au taux de 1,3 %, les taxes sur les services de télévision et sur la diffusion en vidéo physique ou à la demande, ainsi que la taxe sur certains services numériques d'intermédiation et de publicité ciblée en ligne, due au taux de 3 % par les groupes dépassant 750 millions d'euros de chiffre d'affaires mondial et 25 millions d'euros en France. II. Sont exemptés le service universel de renseignements, le service d'interconnexion ou d'accès faisant l'objet d'une convention et le service de diffusion ou de transport d'un ou plusieurs services de communication audiovisuelle. Sont également perçues la taxe sur les entrées en salles de spectacles cinématographiques, dont les montants ne sont pas acquittés lorsque leur cumul n'excède pas 80 euros sur la période de perception ni 30 euros en cumul annuel, la taxe sur la cession des droits de diffusion audiovisuelle de manifestations sportives et les taxes liées à l'utilisation des fréquences radioélectriques, selon les règles communes des articles 48 à 50.
 
 
 ## Partie réglementaire
