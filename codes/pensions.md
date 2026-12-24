@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative
@@ -48,12 +48,12 @@ Tout changement de carrière entre la fonction publique, les armées, la marine 
 
 **Article 8. Liquidation de la pension**
 
-La pension est liquidée dans un délai de trente jours à compter de la date de départ, sous réserve d'une demande complète déposée au moins quatre mois avant cette date. À défaut, une avance égale au montant estimé est versée d'office. Toute somme versée tardivement porte intérêts au taux légal.
+La pension est liquidée dans un délai de trente jours à compter de la date de départ, sous réserve d'une demande complète déposée au moins six mois avant cette date. À défaut, une avance égale au montant estimé est versée d'office. Toute somme versée tardivement porte intérêts au taux légal.
 
 
 **Article 9. Pension de réversion**
 
-Le conjoint survivant bénéficie d'une pension de réversion liquidée automatiquement en trente jours selon un barème unique lisible : elle est égale à 50 % de la pension obtenue par le défunt ou qu'il aurait pu obtenir au jour de son décès, sans condition d'âge ni de ressources. Elle est due lorsque le mariage a duré au moins quatre ans ou lorsqu'un enfant en est issu ou que le décès est imputable au service. Lorsque le défunt laisse plusieurs conjoints ou ex-conjoints non remariés, elle est partagée entre eux au prorata de la durée de chaque mariage. Aucun certificat périodique de non-remariage n'est exigé : le service vérifie la situation à partir des données d'état civil.
+Le conjoint survivant bénéficie d'une pension de réversion liquidée automatiquement en trente jours selon un barème unique lisible : elle est égale à 50 % de la pension obtenue par le défunt ou qu'il aurait pu obtenir au jour de son décès, sans condition d'âge ni de ressources ; à cette pension s'ajoutent, le cas échéant, la moitié de la rente d'invalidité et la moitié de la majoration pour enfants élevés, et elle est portée au montant minimal de la pension de vieillesse. Elle est due lorsque le défunt a accompli, depuis le mariage, au moins deux années de services valables pour la retraite, ou que le mariage est antérieur à l'événement ayant entraîné la mise à la retraite ou le décès ; ces conditions ne sont pas exigées lorsque le mariage a duré au moins quatre ans ou qu'un enfant en est issu. Lorsque le défunt laisse plusieurs conjoints survivants ou divorcés ayant droit à pension, elle est partagée entre eux au prorata de la durée de chaque mariage ; le conjoint divorcé remarié avant le décès peut faire valoir son droit s'il n'est pas ouvert au profit d'un autre ayant cause. Le conjoint survivant ou divorcé qui contracte un nouveau mariage ou vit en état de concubinage notoire perd son droit à pension. Aucun certificat périodique de non-remariage n'est exigé : le service vérifie la situation à partir des données d'état civil.
 
 
 **Article 10. Bonifications de durée d'assurance**
@@ -62,7 +62,7 @@ Seules peuvent ouvrir droit à bonification de durée d'assurance :
 
 1° les services accomplis en opération extérieure ou en campagne, dans des conditions fixées par décret en Conseil d'État ;
 
-2° l'interruption ou la réduction d'activité d'au moins deux mois consécutifs au titre de la naissance ou de l'adoption d'un enfant, ouverte indistinctement à chacun des parents ;
+2° l'interruption ou la réduction d'activité d'au moins deux mois consécutifs au titre de la naissance ou de l'adoption d'un enfant, ouverte indistinctement à chacun des parents, ouvrant droit à une bonification d'un an par enfant né ou adopté avant le 1er janvier 2004 et de deux trimestres par enfant né depuis ;
 
 3° les services accomplis dans les emplois classés en catégorie active en application de l'article 41.
 
@@ -84,7 +84,7 @@ Chaque agent reçoit annuellement en ligne l'estimation précise de ses droits a
 
 **Article 14. Révision des pensions**
 
-Les erreurs matérielles sont rectifiées dans un délai de trente jours à compter de leur signalement, sous peine d'intérêts au taux légal. La révision pour erreur de droit est ouverte dans le délai de deux ans à compter de la notification de la décision de liquidation.
+Les erreurs matérielles sont rectifiées à tout moment. La révision pour erreur de droit est ouverte dans un délai d'un an à compter de la notification de la décision de concession initiale.
 
 
 ### Livre II — Pensions militaires et réparation des victimes de guerre
@@ -102,12 +102,12 @@ En raison de la spécificité de l'état militaire, des limites d'âge jeunes et
 
 **Article 17. Pension militaire d'invalidité**
 
-La pension militaire d'invalidité répare intégralement les blessures physiques et psychiques imputables au service ; elle est exonérée d'impôt sur le revenu, insaisissable, cumulable sans plafond avec tout revenu d'activité et attribuée à titre définitif pour les infirmités stabilisées. Elle est due lorsque le taux d'invalidité atteint au moins 10 % ; son montant annuel est égal au produit de dix points d'indice par point de pourcentage d'invalidité, quel que soit le grade, et de la valeur du point d'indice de pension militaire d'invalidité revalorisée conformément à l'article 27. L'exonération et l'insaisissabilité s'appliquent dans les conditions prévues respectivement par le code général des impôts et par le code des procédures civiles d'exécution.
+La pension militaire d'invalidité répare les infirmités résultant de blessures ou de maladies contractées par le fait ou à l'occasion du service, ainsi que l'aggravation par le fait ou à l'occasion du service d'infirmités étrangères au service ; elle est exonérée d'impôt sur le revenu, insaisissable, cumulable sans plafond avec tout revenu d'activité et à caractère définitif lorsque l'infirmité est reconnue incurable, concédée à défaut pour trois ans. Elle est due dès que le taux d'invalidité atteint 10 % pour les blessures, 30 % pour une infirmité résultant exclusivement de maladie (40 % pour des infirmités multiples), et dès 10 % pour les maladies contractées en temps de guerre, en captivité ou en opérations extérieures ; à chaque taux correspond un nombre de points d'indice fixé par décret, et le montant annuel est le produit de ces points par la valeur du point de pension, revalorisée conformément à l'article 27. L'exonération et l'insaisissabilité s'appliquent dans les conditions prévues respectivement par le code général des impôts et par le code des procédures civiles d'exécution.
 
 
 **Article 18. Présomption d'imputabilité au service**
 
-Toute blessure ou pathologie constatée durant une opération extérieure, un entraînement ou un service commandé bénéficie d'une présomption simple d'imputabilité au service ; elle cède devant la preuve d'une faute personnelle détachable du service ou d'une cause étrangère au service. La demande de PMI est instruite numériquement dans un délai maximal de trente jours ; le silence gardé pendant quatre mois sur une demande de pension militaire d'invalidité vaut décision de rejet, susceptible de recours.
+Est présumée imputable au service toute blessure constatée dans le temps et le lieu du service, toute blessure ou pathologie constatée durant une opération extérieure ou jusqu'au soixantième jour suivant le retour sur le lieu d'affectation habituelle, et toute maladie des tableaux de maladies professionnelles ; elle cède devant la preuve d'une faute personnelle détachable du service ou d'une cause étrangère au service. La demande de PMI est instruite numériquement dans un délai maximal de trente jours ; le silence gardé pendant quatre mois sur une demande de pension militaire d'invalidité vaut décision de rejet, susceptible de recours.
 
 
 **Article 19. Soins et appareillages des blessés**
@@ -117,12 +117,12 @@ Les titulaires d'une pension militaire d'invalidité bénéficient gratuitement 
 
 **Article 20. Conjoints survivants et pupilles de la Nation**
 
-Les conjoints survivants et enfants adoptés comme pupilles de la Nation bénéficient immédiatement d'une pension de réversion majorée, d'une bourse d'études intégrale et d'un accompagnement dédié. Les droits des victimes civiles de guerre, des conjoints et partenaires survivants, des orphelins et des ascendants, l'adoption des pupilles de la Nation et les mentions à l'état civil sont régis par les articles 49 à 52.
+Les conjoints survivants et enfants adoptés comme pupilles de la Nation bénéficient, dans les conditions de l'article 50, d'une pension de réversion majorée et d'un accompagnement dédié ; les bourses d'études sont accordées dans les conditions fixées par décret. Les droits des victimes civiles de guerre, des conjoints et partenaires survivants, des orphelins et des ascendants, l'adoption des pupilles de la Nation et les mentions à l'état civil sont régis par les articles 49 à 52.
 
 
 **Article 21. Victimes du terrorisme et agents morts en service**
 
-Les victimes civiles d'actes de terrorisme et les agents publics blessés ou décédés en service (policiers, gendarmes, pompiers, douaniers) bénéficient des droits prévus aux articles 17, 19 et 20, dans des conditions fixées par décret en Conseil d'État.
+Les victimes civiles d'actes de terrorisme et les agents publics (policiers, gendarmes, pompiers, douaniers) tués au cours d'une opération ou cités à l'ordre de la Nation ou de leur corps, ainsi que les agents publics blessés en service, bénéficient des droits prévus aux articles 17, 19 et 20, dans des conditions fixées par décret en Conseil d'État.
 
 
 **Article 22. Carte et retraite du combattant**
@@ -132,7 +132,7 @@ La carte du combattant et la retraite du combattant exonérée d'impôt sont dé
 
 **Article 23. Emplois réservés et reconversion des blessés**
 
-Les militaires blessés et pupilles de la Nation bénéficient d'un accès prioritaire simplifié aux emplois publics et d'un chèque reconversion pour le secteur privé.
+Les militaires blessés, les pupilles de la Nation, les orphelins de guerre âgés de moins de vingt et un ans, les conjoints et partenaires survivants pensionnés ainsi que les ascendants des militaires morts pour la France bénéficient d'un accès prioritaire simplifié aux emplois publics ; les blessés bénéficient en outre d'une aide de l'État pour leur retour à la vie professionnelle, également ouverte vers le secteur privé.
 
 
 **Article 24. Institution des Invalides et nécropoles nationales**
@@ -142,17 +142,17 @@ L'Institution nationale des Invalides assure l'accueil et les soins d'excellence
 
 **Article 25. Office national des combattants et des victimes de guerre**
 
-L'Office national des combattants et des victimes de guerre (ONaCVG) est recentré sur un guichet numérique unique d'aide rapide aux blessés, veuves et anciens combattants.
+L'Office national des combattants et des victimes de guerre (ONaCVG) assure un guichet numérique unique d'aide rapide aux blessés, veuves et anciens combattants, et prépare les mesures de solidarité nationale en faveur des rapatriés, des anciens membres des forces supplétives et assimilés et de leurs familles, des victimes de la captivité en Algérie et des orphelins de persécutions antisémites.
 
 
 **Article 26. Indemnisation complémentaire des préjudices non couverts par la pension**
 
-Indépendamment de la pension, le militaire blessé et ses ayants droit peuvent obtenir de l'État la réparation des préjudices personnels et patrimoniaux que la pension ne répare pas. La réparation intégrale de l'ensemble des préjudices est due en cas de faute de l'État.
+Indépendamment de la pension, le militaire blessé et ses ayants droit peuvent obtenir de l'État, en cas de faute de l'État, la réparation des préjudices personnels et patrimoniaux que la pension ne répare pas ; la pension n'est cumulable avec une autre indemnisation pour le même chef de préjudice que dans la limite de la réparation globale.
 
 
 **Article 27. Revalorisation des pensions d'invalidité**
 
-La valeur du point d'indice de pension militaire d'invalidité est revalorisée chaque année au moins au niveau de l'inflation constatée. La limitation de revalorisation prévue à l'article 24 du Code de la sécurité sociale minimal ne s'applique ni aux pensions militaires d'invalidité ni à la retraite du combattant.
+Les pensions sont revalorisées dans les conditions prévues par le Code de la sécurité sociale minimal. La valeur du point de pension militaire d'invalidité évolue chaque année, au 1er janvier, proportionnellement à l'indice d'ensemble des traitements bruts de la fonction publique de l'État. Comme le prévoit l'article 40, la revalorisation des pensions, y compris les pensions militaires d'invalidité et la retraite du combattant, peut être limitée ou suspendue dans les conditions de l'article 24 du Code de la sécurité sociale minimal.
 
 
 **Article 28. Adaptation du logement et du véhicule**
@@ -195,12 +195,12 @@ Sont supprimées les commissions consultatives dont la liste est fixée par déc
 
 **Article 35. Recouvrement loyal et proportionné des trop-perçus**
 
-L'action en répétition des sommes indûment versées se prescrit par deux ans à compter du premier versement indu, et par cinq ans en cas de fraude. Hors fraude, les retenues ne peuvent excéder la quotité saisissable prévue par le Code des procédures civiles d'exécution minimal.
+Sauf en cas de fraude, omission, déclaration inexacte ou mauvaise foi, la restitution des sommes indûment versées ne peut être exigée que pour l'année du constat du trop-perçu et les trois années antérieures ; en cas de fraude, elle est illimitée. Les retenues sur pension pour dettes envers l'État ou créances privilégiées ne peuvent excéder un cinquième du montant de la pension, et un tiers dans les autres cas.
 
 
 **Article 36. Suspension de la pension pour crime**
 
-La suspension totale ou partielle du droit à pension ne peut résulter que d'une peine complémentaire expressément prononcée par la juridiction pénale pour crime de trahison, d'espionnage ou de terrorisme. Elle est sans effet sur les droits propres du conjoint survivant et des orphelins.
+Le droit à pension peut être suspendu par une peine complémentaire expressément prononcée pour crime de trahison, d'espionnage ou de terrorisme, par perte de la qualité de Français, par destitution prononcée en application du code de justice militaire, par participation à un acte d'hostilité contre la France, ou par indignité nationale. Elle est sans effet sur les droits propres du conjoint survivant et des orphelins.
 
 
 **Article 37. Protection des données médicales et financières des pensionnés**
@@ -257,12 +257,12 @@ I. Constituent des droits acquis :
 
 1° les pensions liquidées ;
 
-2° les droits correspondant aux services et bonifications accomplis avant la date mentionnée à l'article 45. II. Les droits mentionnés au I ainsi que les situations régies par les articles 11, 16 et 41 sont liquidés et servis selon les règles posées aux articles 47 et 48 et les modalités d'application fixées par décret en Conseil d'État, sans réduction des droits acquis. Toutefois, la revalorisation des pensions de retraite peut être limitée ou suspendue dans les conditions de l'article 24 du Code de la sécurité sociale minimal. III. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé des pensions publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
+2° les droits correspondant aux services et bonifications accomplis avant la date mentionnée à l'article 45. II. Les droits mentionnés au I ainsi que les situations régies par les articles 11, 16 et 41 sont liquidés et servis selon les règles posées à l'article 47 et les modalités d'application fixées par décret en Conseil d'État, sans réduction des droits acquis. Toutefois, la revalorisation des pensions de retraite peut être limitée ou suspendue dans les conditions de l'article 24 du Code de la sécurité sociale minimal. III. Les renvois faits par d'autres textes aux dispositions abrogées s'entendent comme faits aux dispositions du présent code qui ont le même objet. Le ministre chargé des pensions publie en données ouvertes, à la date d'entrée en vigueur du présent code, une table de concordance indicative.
 
 
 **Article 47. Constitution, liquidation, invalidité et réversion des pensions civiles et militaires (droits acquis et statut militaire)**
 
-Pour les droits acquis mentionnés à l'article 46 ainsi que pour les militaires relevant de l'article 16, le droit à pension de retraite s'acquiert après deux années de services effectifs pour les fonctionnaires civils et les militaires, ou sans condition de durée en cas de radiation pour invalidité. La jouissance immédiate de la pension des militaires suppose en principe dix-sept années de services pour les non-officiers et vingt-sept pour les officiers. La pension est liquidée en fonction des services et bonifications retenus, à raison d'un pourcentage du dernier traitement indiciaire ou de la dernière solde détenus depuis six mois au moins, dans la limite de 75 % portés au plus à 80 % avec les bonifications, affecté le cas échéant d'une décote, d'une surcote ou du minimum garanti. Le fonctionnaire ou le militaire radié pour invalidité perçoit une pension proportionnelle à ses services, majorée, lorsque l'invalidité résulte du service, d'une rente viagère d'invalidité cumulable dans la limite du dernier traitement ou de la dernière solde. En cas de décès, le conjoint survivant perçoit la pension de réversion prévue à l'article 9 et chaque orphelin perçoit, jusqu'à vingt et un ans ou sans limite d'âge en cas d'infirmité permanente, une pension égale à 10 % de celle du défunt dans la limite globale de celle-ci. Les retenues pour pension, les règles de jouissance immédiate ou différée, de cession et de saisie sont précisées par décret en Conseil d'État.
+Pour les droits acquis mentionnés à l'article 46 ainsi que pour les militaires relevant de l'article 16, le droit à pension de retraite s'acquiert après deux années de services effectifs pour les fonctionnaires civils et les militaires, ou sans condition de durée en cas de radiation pour invalidité. La jouissance immédiate de la pension des militaires suppose en principe dix-sept années de services pour les non-officiers et vingt-sept pour les officiers. La pension est liquidée en fonction des services et bonifications retenus, à raison d'un pourcentage du dernier traitement indiciaire ou de la dernière solde détenus depuis six mois au moins, dans la limite de 75 %, affecté le cas échéant d'une décote. Le fonctionnaire ou le militaire radié pour invalidité perçoit une pension proportionnelle à ses services, majorée, lorsque l'invalidité résulte du service, d'une rente viagère d'invalidité cumulable dans la limite du dernier traitement ou de la dernière solde. En cas de décès, le conjoint survivant perçoit la pension de réversion prévue à l'article 9 et chaque orphelin perçoit, jusqu'à vingt et un ans ou sans limite d'âge en cas d'infirmité permanente, une pension égale à 10 % de celle du défunt dans la limite globale de celle-ci. Les retenues pour pension, les règles de jouissance immédiate ou différée, de cession et de saisie sont précisées par décret en Conseil d'État.
 
 
 **Article 48. Exonération de contribution patronale pour les navires de commerce**
@@ -272,22 +272,22 @@ Les armateurs exploitant des navires de commerce battant pavillon français affe
 
 **Article 49. Droit à pension des victimes civiles de guerre et d'actes de terrorisme**
 
-Les personnes de nationalité française victimes de faits de guerre, d'engins explosifs de guerre ou d'actes de terrorisme, ainsi que les ressortissants étrangers victimes d'actes de terrorisme commis sur le territoire national ou à l'encontre d'intérêts français, bénéficient d'une pension d'invalidité lorsqu'elles subissent une infirmité ou l'aggravation d'une infirmité atteignant le seuil fixé à l'article 17. La pension est liquidée selon le barème et les règles applicables aux pensions militaires d'invalidité ; elle ouvre droit aux soins et appareillages gratuits prévus à l'article 19 et à la réparation complémentaire prévue par les lois relatives à l'indemnisation des victimes.
+Les Français victimes d'un fait de guerre survenu sur le territoire français entre le 2 septembre 1939 et le 1er juin 1947, les victimes des guerres 1914-1918 et 1939-1945 après la cessation des hostilités, les victimes d'actes de terrorisme commis sur le territoire national ou à l'encontre d'intérêts français, ainsi que les ressortissants étrangers victimes de la guerre 1939-1945 sur le territoire français sous condition de réciprocité, bénéficient d'une pension d'invalidité lorsqu'elles subissent une infirmité ou l'aggravation d'une infirmité atteignant le seuil fixé à l'article 17. La pension est liquidée selon le barème et les règles applicables aux pensions militaires d'invalidité ; elle ouvre droit aux soins et appareillages gratuits prévus à l'article 19 et à la réparation complémentaire prévue par les lois relatives à l'indemnisation des victimes.
 
 
 **Article 50. Pensions des conjoints et partenaires survivants, des orphelins et des ascendants**
 
-Ouvrent droit à pension de réversion le conjoint ou le partenaire lié par un pacte civil de solidarité survivant d'un militaire ou d'une victime civile décédé des suites d'une blessure ou d'une maladie imputable au service ou au fait de guerre, ou titulaire au jour de son décès d'une pension d'invalidité d'un taux d'au moins 60 %, sous réserve des conditions de durée d'union ou d'existence d'enfant fixées par décret en Conseil d'État. Les orphelins bénéficient d'une pension propre jusqu'à l'âge de vingt et un ans, ou sans limite d'âge en cas d'infirmité incurable les mettant dans l'impossibilité de gagner leur vie ; à défaut ou en complément, les ascendants remplissant les conditions d'âge et de ressources perçoivent une allocation annuelle. Le taux de la pension peut être majoré en raison des charges de famille ou de la modicité des ressources ; les demandes sont instruites dans les conditions des articles 18 et 30.
+Ouvrent droit à pension de réversion le conjoint ou le partenaire lié par un pacte civil de solidarité survivant d'un militaire ou d'une victime civile décédé des suites d'une blessure ou d'une maladie imputable au service ou au fait de guerre, ou titulaire au jour de son décès d'une pension d'invalidité d'un taux d'au moins 60 %, sous réserve des conditions de durée d'union ou d'existence d'enfant fixées par décret en Conseil d'État. Les orphelins bénéficient d'une pension propre jusqu'à l'âge de vingt et un ans, ou sans limite d'âge en cas d'infirmité incurable les mettant dans l'impossibilité de gagner leur vie ; à défaut ou en complément, les ascendants remplissant les conditions d'âge et de ressources perçoivent une allocation annuelle. Le taux de la pension peut être majoré en raison des charges de famille ou de la modicité des ressources ; les demandes sont instruites dans les conditions de l'article 18.
 
 
 **Article 51. Adoption et protection des pupilles de la Nation**
 
-La France adopte les orphelins et les enfants de militaires, de victimes civiles de guerre, de victimes d'actes de terrorisme ou d'agents publics décédés ou atteints d'une incapacité les mettant hors d'état de pourvoir à leurs besoins à la suite d'un fait de guerre, d'un acte de terrorisme ou d'un service commandé. La qualité de pupille de la Nation est prononcée par le tribunal judiciaire, sur demande formée par le représentant légal ou par l'intéressé jusqu'à l'âge de vingt et un ans. Elle ouvre droit à la protection morale et matérielle de la Nation, aux bourses d'études et à l'accompagnement assurés par l'Office national des combattants et des victimes de guerre mentionnés aux articles 20 et 25.
+La France adopte les orphelins et les enfants de militaires, de victimes civiles de guerre, de victimes d'actes de terrorisme ou d'agents publics décédés ou atteints d'une incapacité les mettant hors d'état de pourvoir à leurs besoins à la suite d'un fait de guerre, d'un acte de terrorisme ou d'un service commandé. La qualité de pupille de la Nation est prononcée par le tribunal judiciaire, sur demande d'un des parents, du représentant légal, de l'enfant lui-même s'il a atteint sa majorité, ou à la diligence du procureur de la République ; au-delà de vingt et un ans, elle n'est prononcée qu'à titre purement moral. Elle ouvre droit à la protection morale et matérielle de la Nation, aux bourses d'études et à l'accompagnement assurés par l'Office national des combattants et des victimes de guerre mentionnés aux articles 20 et 25.
 
 
 **Article 52. Mentions « Mort pour la France » et autres mentions à l'état civil**
 
-La mention « Mort pour la France » est attribuée par le ministre chargé des anciens combattants aux militaires et aux civils tués à l'ennemi ou décédés de blessures ou de maladies contractées en opération de guerre ou en captivité. Selon les mêmes modalités, sont attribuées les mentions « Mort en déportation », « Mort pour le service de la Nation » pour les militaires ou agents publics tués en service commandé ou du fait de leurs fonctions, et « Mort pour le service de la République » pour les personnes décédées en accomplissant un acte de dévouement dans un intérêt public ou pour sauver la vie d'une ou plusieurs personnes. Chaque mention est portée en marge de l'acte de décès sur avis favorable du ministre compétent ; la demande d'attribution est imprescriptible.
+La mention « Mort pour la France » est attribuée, sur avis favorable du ministre compétent, sur l'acte de décès des militaires tués à l'ennemi ou morts de blessures, maladies ou accidents de service en temps de guerre, des prisonniers de guerre exécutés ou décédés, des marins du commerce victimes d'événements de guerre, des médecins, ministres du culte et infirmiers des hôpitaux militaires tués, des personnes exécutées à la suite d'une condamnation, des otages, personnes requises ou déportés exécutés par l'ennemi, et des militaires ou civils engagés dans une opération extérieure tués ou morts des suites de leurs blessures. Selon les mêmes modalités, sont attribuées les mentions « Mort en déportation », « Mort pour le service de la Nation » pour les militaires ou autres agents publics tués en raison de leurs fonctions du fait de l'acte volontaire d'un tiers, et « Mort pour le service de la République » pour les personnes décédées en accomplissant un acte de dévouement dans un intérêt public ou pour sauver la vie d'une ou plusieurs personnes, ainsi que « Victime du terrorisme » pour les victimes d'actes de terrorisme commis sur le territoire national ou les Français victimes à l'étranger. Chaque mention est portée en marge de l'acte de décès sur avis favorable du ministre compétent ; elle est ajoutée ultérieurement dès que les éléments de justification le permettent.
 
 
 ## Partie réglementaire

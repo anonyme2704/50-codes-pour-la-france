@@ -12874,6 +12874,84 @@
   "reserve": ""
  },
  {
+  "id": "T-491",
+  "code": "pensions",
+  "articles": [
+   "L8",
+   "L9",
+   "L10",
+   "L14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : demande de pension déposée six mois avant la date de cessation d'activité (D. 1, D. 20) (art. 8) ; réversion : ajouts de la moitié de la rente d'invalidité et de la moitié de la majoration pour enfants élevés, portage au minimum vieillesse (L. 38, L. 18), conditions de deux ans de services post-mariage et d'antériorité du mariage avec exceptions (mariage de quatre ans ou enfant issu) (L. 39, L. 4), partage entre conjoints survivants ou divorcés au prorata des durées de mariage et droit du divorcé remarié (L. 43, L. 44), perte du droit en cas de remariage ou concubinage notoire (L. 46) (art. 9) ; montants des bonifications pour enfant (un an avant 2004, deux trimestres depuis) (L. 12 b, b ter, L. 12 bis) (art. 10) ; erreur matérielle rectifiée à tout moment, erreur de droit dans un délai d'un an (L. 55) (art. 14).",
+  "source": "Code des pensions civiles et militaires de retraite D. 1, D. 20, L. 4, L. 12, L. 12 bis, L. 38, L. 39, L. 43, L. 44, L. 46, L. 55 ; code de la sécurité sociale L. 161-22-1, L. 815-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-492",
+  "code": "pensions",
+  "articles": [
+   "L17",
+   "L18",
+   "L20",
+   "L21",
+   "L23",
+   "L25",
+   "L26",
+   "L27",
+   "L35",
+   "L36"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : PMI couvre aussi les maladies de service et l'aggravation d'infirmités étrangères au service (L. 121-1), seuils 10 % (blessures), 30/40 % (maladies), 10 % pour guerre/captivité/OPEX (L. 121-5, L. 121-6), barème en points d'indice fixé par décret (R. 125-2, L. 125-2), caractère définitif seulement si incurable sinon trois ans (L. 121-8) (art. 17) ; présomption d'imputabilité étendue (blessures dans le temps et le lieu du service, OPEX jusqu'au 60e jour après le retour, maladies professionnelles) (L. 121-2) (art. 18) ; réversion des survivants de militaires selon les conditions de l'article 50 (invalidité >= 60 % ou décès par blessures de service, L. 141-2), bourses par décret (L. 421-3) (art. 20) ; agents tués en service : citation à l'ordre de la Nation ou du corps (L. 50 II) (art. 21) ; emplois réservés et aide à la reconversion rouverts aux conjoints, orphelins de moins de 21 ans, ascendants et pupilles (L. 241-3, L. 241-4, L. 231-1) (art. 23) ; missions de l'ONaCVG conservées (rapatriés, forces supplétives, captivité en Algérie, orphelins de persécutions antisémites, L. 611-3, L. 611-5) (art. 25) ; réparation complémentaire subordonnée à la faute de l'État, cumul limité au même chef de préjudice (L. 162-1) (art. 26) ; revalorisation harmonisée avec l'article 40 et valeur du point indexée sur l'indice des traitements bruts de la fonction publique (L. 16, L. 125-2, R. 125-1) (art. 27) ; restitution des trop-perçus : année du constat + trois ans hors fraude, illimitée en fraude (L. 93), retenues d'un cinquième et d'un tiers (L. 163-2) (art. 35) ; suspensions conservées (perte de la nationalité, destitution, acte d'hostilité, indignité nationale, L. 164-1, L. 321-5, L. 173) (art. 36).",
+  "source": "Code des pensions militaires d'invalidité et des victimes de guerre L. 50, L. 121-1, L. 121-2, L. 121-5, L. 121-6, L. 121-8, L. 141-2, L. 162-1, L. 164-1, L. 173, L. 231-1, L. 241-3, L. 241-4, L. 311-1, L. 321-5, L. 421-3, L. 611-3, L. 611-5, L. 93, L. 163-2, R. 125-1, R. 125-2, L. 125-2, L. 16 ; code des pensions civiles et militaires de retraite L. 38-L. 46, L. 55 ; code de la sécurité sociale L. 161-23-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-493",
+  "code": "pensions",
+  "articles": [
+   "L46",
+   "L47",
+   "L49",
+   "L50",
+   "L51",
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : renvoi interne corrigé (art. 46 renvoie à l'article 47 seul) ; pourcentage maximal de la pension fixé à 75 % sans les 80 % (L. 13), seule la décote existe (L. 14) (art. 47) ; victimes civiles : limitation aux faits de guerre sur le territoire français (2 septembre 1939 - 1er juin 1947), aux guerres 1914-1918 et 1939-1945 et aux actes de terrorisme, avec réciprocité pour les étrangers (L. 113-1, L. 113-4, L. 113-12) (art. 49) ; renvoi à l'article 18 seul (art. 50) ; adoption des pupilles : demande aussi par l'enfant majeur, à titre purement moral au-delà de 21 ans (L. 412-1, L. 411-8) (art. 51) ; mentions à l'état civil : liste complète des catégories « Mort pour la France » (L. 511-1), condition de l'acte volontaire d'un tiers pour « Mort pour le service de la Nation » (L. 513-1), ajout de « Victime du terrorisme » (L. 514-1) (art. 52).",
+  "source": "Code des pensions militaires d'invalidité et des victimes de guerre L. 411-8, L. 412-1, L. 511-1, L. 511-3, L. 513-1, L. 514-1, L. 113-1, L. 113-4, L. 113-12 ; code des pensions civiles et militaires de retraite L. 13, L. 14, L. 38-L. 55",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-494",
+  "code": "pensions",
+  "articles": [
+   "L1",
+   "L2",
+   "L3",
+   "L7",
+   "L8",
+   "L9",
+   "L12",
+   "L14",
+   "L40",
+   "L44"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet (imposés par les tests du compilateur ou volontairement retenus et enregistrés ici) : cristallisation des droits passés et calcul des droits futurs selon les règles du secteur privé, primes incluses (art. 2) ; compte individuel de retraite par capitalisation abondé à 5 % des primes dans la limite de 20 % du traitement, transférabilité en deux mois (art. 3, chiffres sans équivalent dans l'ancien code) ; cotisations employeur alignées sur le privé avec subvention d'équilibre en loi de finances (art. 4) ; portabilité sans décote ni perte de trimestre (art. 7, contre le rétablissement dans le régime général, L. 65/L. 66) ; liquidation en trente jours avec avance d'office et intérêts au taux légal (art. 8) ; réversion liquidée automatiquement en trente jours (art. 9) ; opérateur de paiement numérique unique (art. 12) ; révision pour erreur matérielle avec délai de trente jours et intérêts (art. 14) ; non-rétroactivité absolue (art. 40) ; abrogation des trois anciens codes (art. 44).",
+  "source": "tests compile_code_pensions_minimal.py ; code des pensions civiles et militaires de retraite L. 65, L. 66 ; règlement (CE) 883/2004",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-69",
   "code": "pi",
   "articles": [
