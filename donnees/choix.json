@@ -4788,6 +4788,19 @@
   "reserve": "À confirmer par les auteurs du programme."
  },
  {
+  "id": "T-523",
+  "code": "civil",
+  "articles": [
+   "L72"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manche red/blue (décision JURITEXT000053538624, Cass., cassation du 19 juin 2019) : le préjudice spécifique d'anxiété est présumé dès la connaissance d'un risque élevé de pathologie grave.",
+  "source": "Cass., 19 juin 2019 ; décision JURITEXT000053538624",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -10264,6 +10277,19 @@
   "reserve": ""
  },
  {
+  "id": "T-522",
+  "code": "electoral",
+  "articles": [
+   "L58"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manche red/blue (décision CETATEXT000055195466, CE) : inéligibilité, dans le ressort de l'établissement public local concerné, des directeurs généraux et directeurs des services des établissements publics locaux, notamment des offices publics de l'habitat (ancien code électoral L. 231 8°).",
+  "source": "Code électoral L. 231 8° ; décision CETATEXT000055195466",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-71",
   "code": "energie",
   "articles": [
@@ -12923,6 +12949,19 @@
   "reserve": ""
  },
  {
+  "id": "T-524",
+  "code": "penitentiaire",
+  "articles": [
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manche red/blue (décision CETATEXT000055176924, CE, art. 3 CEDH) : toute atteinte à la dignité d'une personne détenue engage la responsabilité de l'État, tenu de réparer intégralement le préjudice subi.",
+  "source": "CEDH art. 3 ; loi pénitentiaire art. 22 ; décision CETATEXT000055176924",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-46",
   "code": "pensions",
   "articles": [
@@ -13837,6 +13876,19 @@
   "position": "",
   "regle": "Choix propres au projet, sans position publique connue : suppression de la postulation territoriale des avocats hors Cour de cassation (art. 8), portail numérique unique de la justice civile par défaut sous réserve de l'accès papier garanti aux personnes non représentées (art. 12), délais cibles indicatifs (trente jours pour le calendrier d'instruction, six mois en première instance et en appel, quatre mois pour les expertises, soixante jours en procédure de proximité et pour le filtrage d'appel, trente jours pour le délibéré, quinze jours pour l'injonction de payer, la rectification, l'homologation amiable et l'exequatur arbitral : art. 20, 22, 25, 28, 31, 33, 34, 40, 41, 47 et 50), indemnisation forfaitaire minimale s'ajoutant à la réparation intégrale en cas de délai déraisonnable (art. 55) et publication mensuelle en données ouvertes des délais réels de jugement, taux d'appel et taux d'infirmation par juridiction (art. 56).",
   "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-525",
+  "code": "proc_civ",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manche red/blue (décision JURITEXT000055190568, Cass., art. 6 §1 CEDH) : la caducité de la déclaration d'appel ne peut résulter d'une erreur imputable à la juridiction (désignation de l'intimé, avis de fixation).",
+  "source": "CPC art. 908 ; CEDH art. 6 §1 ; décision JURITEXT000055190568",
   "option": "",
   "reserve": ""
  },
