@@ -1162,6 +1162,19 @@
   "reserve": ""
  },
  {
+  "id": "T-527",
+  "code": "casf",
+  "articles": [
+   "L19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manche red/blue (décision JURITEXT000055221411, Cass. civ. 1, 9 déc. 2026, n° T 25-20.218) : en cas de doute sur la minorité d'une personne se déclarant mineure non accompagnée, la minorité est présumée (art. 8 CEDH ; art. 3 CIDE).",
+  "source": "CEDH art. 8 ; CIDE art. 3 ; décision JURITEXT000055221411",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-1",
   "code": "ceseda",
   "articles": [
@@ -3880,6 +3893,19 @@
   "position": "",
   "regle": "Choix propres au projet, sans position publique connue : rescrit accise avec réponse en trente jours et opposabilité tacite (art. 9 ; ancien droit : trois mois sans opposabilité tacite, L. 80 B) ; suppression de l'indexation automatique des tarifs d'accise sur l'inflation, remplacée par un vote annuel en loi de finances (art. 38 ; ancien L. 132-2, L. 313-19 plafonné à 1,75 %) ; mention d'une réduction de 50 % pour les petits brasseurs (art. 27, exigence projet FLEX-CIBS-05), le tarif appliqué restant celui des bières faiblement alcoolisées de 3,85 €/hL/point prévu par l'ancien droit (L. 313-20, L. 313-23).",
   "source": "LPF L. 80 B, L. 132-2 ; CIBS L. 313-19, L. 313-20, L. 313-23",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-528",
+  "code": "cibs",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manche red/blue (décision CETATEXT000055157739, CE, 17 oct. 2023, n° 475983, TICFE) : les accises recouvrées par la DGFiP par voie d'avis de mise en recouvrement relèvent de la juridiction administrative (a contrario de l'article 357 bis du code des douanes antérieur).",
+  "source": "Code des douanes art. 357 bis ; LPF L. 199 ; décision CETATEXT000055157739",
   "option": "",
   "reserve": ""
  },

@@ -226,7 +226,7 @@ Aucun décret ni arrêté ne peut créer de formalité d'accise excédant les di
 
 **Article 41. Juridiction compétente et délai de recours**
 
-Tout litige relatif aux accises relève de la juridiction judiciaire, conformément à l'article 56 du Code général des impôts minimal. Elle est saisie dans les deux mois de la notification du rejet de la réclamation.
+Tout litige relatif aux accises relève de la juridiction judiciaire, conformément à l'article 56 du Code général des impôts minimal ; toutefois, les accises recouvrées par la direction générale des finances publiques par voie d'avis de mise en recouvrement relèvent de la juridiction administrative. Elle est saisie dans les deux mois de la notification du rejet de la réclamation.
 
 
 **Article 42. Évaluation triennale des accises**
