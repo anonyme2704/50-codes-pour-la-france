@@ -11174,6 +11174,76 @@
   "reserve": ""
  },
  {
+  "id": "T-467",
+  "code": "forestier",
+  "articles": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L6",
+   "L8",
+   "L9",
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : sauvegarde de la Nation sans préjudice des droits et usages collectifs et limites prévues par le code et la loi pour une gestion durable (L. 112-1, L. 112-2) ; réserve expresse de l'autorisation L. 124-5 pour les grandes coupes sans garantie de gestion durable, du renouvellement après coupe rase selon L. 124-6 (double seuil, régénération naturelle, charge de l'exploitant) et du seuil régional de 10 à 20 ha de L. 312-1 (art. 2) ; recours au ministre chargé des forêts en cas de refus d'agrément du PSG (L. 312-3) ; coupes sanitaires libres sous réserve de L. 124-5 et avec avis préalable au CRPF et délai d'opposition en cas de sinistre (L. 312-5) (art. 4) ; définition du défrichement complétée (opérations indirectes, destruction accidentelle) et exclusions de L. 341-2 reprises, procédure d'autorisation fixée par décret en Conseil d'Etat sans délai de 60 jours ni silence valant accord (L. 341-1 à L. 341-3) (art. 6) ; ventes libres limitées aux propriétaires privés, ventes des collectivités à la diligence de l'ONF avec nullité (L. 214-6) (art. 8) ; standard de responsabilité dans les espaces naturels aménagés de façon limitée (L. 365-1) (art. 9) ; programme régional d'équilibre sylvo-cynégétique adopté paritairement, à défaut arrêté par le représentant de l'Etat dans la région (L. 113-2) (art. 11).",
+  "source": "Code forestier (nouveau) L. 112-1, L. 112-2, L. 113-2, L. 124-5, L. 124-6, L. 214-6, L. 312-1, L. 312-3, L. 312-5, L. 341-1 à L. 341-3, L. 365-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-468",
+  "code": "forestier",
+  "articles": [
+   "L19",
+   "L20",
+   "L21",
+   "L24",
+   "L25",
+   "L28",
+   "L29",
+   "L30"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : nullité des ventes de bois public non conformes et réserve de bois pour l'usage propre de la collectivité (L. 213-6, L. 214-6, L. 214-10) (art. 19) ; mesures de protection des milieux et de sécurité du public, accord exprès du propriétaire et avis de l'ONF pour les sports de nature (L. 122-10, L. 122-11) (art. 20) ; aliénation des bois de l'Etat seulement en vertu d'une loi, dérogation par décret en Conseil d'Etat, contenance inférieure à 150 ha, conditions de protection (montagne, eaux, équilibre biologique, bien-être), produit affecté à l'achat de terrains boisés (L. 213-1, L. 3211-5 C. gén. propriété pers. publ., L. 213-1-1) (art. 21) ; classement à risque par arrêté conjoint des ministres, refus d'accès mis à la charge du voisin, produits de coupe au propriétaire du fonds, astreinte 100 €/jour plafonnée à 5 000 €, amende de l'autorité administrative compétente de l'Etat plafonnée à 50 €/m², dispense de formalité limitée (haute tige, sites classés, monuments historiques) (L. 131-10, L. 131-12, L. 131-16, L. 132-1, L. 134-9 II, L. 135-2, L. 163-5 I) (art. 24) ; feu en forêt en contravention avec les mesures préfectorales de risque exceptionnel : amende de 4e classe (R. 131-4, R. 163-2, L. 131-6) (art. 25) ; critères de durabilité de la biomasse à toutes les étapes de la chaîne avec dérogations petites installations (L. 281-2, L. 281-4, L. 281-5 à L. 281-10) (art. 28) ; constatation contradictoire avec PV sauf urgence, indemnisation conditionnée, exécution d'office en cas de refus avec notification LRAR et recouvrement majoré de 25 % (L. 251-9, L. 251-10) (art. 29) ; compte d'investissement forestier et d'assurance (dépôts 2 500 €/ha portés à 5 000 € avec assurance tempête/incendie) et assurabilité tempête (L. 351-1, L. 352-1 à L. 352-3) (art. 30).",
+  "source": "Code forestier (nouveau) L. 122-10, L. 122-11, L. 131-10, L. 131-12, L. 131-16, L. 132-1, L. 134-9, L. 135-2, L. 163-5, L. 213-1, L. 213-1-1, L. 213-6, L. 214-6, L. 214-10, L. 251-9, L. 251-10, L. 281-2, L. 281-4 à L. 281-10, L. 351-1, L. 352-1 à L. 352-3, R. 131-4, R. 163-2 ; C. gén. propriété pers. publ. L. 3211-5",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-469",
+  "code": "forestier",
+  "articles": [
+   "L32",
+   "L40",
+   "L46",
+   "L47",
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : répression du défrichement illicite restaurée — seuil de 10 m² et amende maximale de 150 €/m² (L. 363-1), réserves boisées 3 750 € puis 450 €/m² (L. 363-2), continuation malgré l'interruption : 6 mois d'emprisonnement (L. 363-5), prescription de l'action pénale à six ans (L. 363-3), coupe abusive : amende jusqu'à 4,5 fois la valeur des bois avec plafonds de 20 000 €/ha puis 60 000 €/ha (L. 362-1), continuation de coupe : 6 mois (L. 362-2), peines complémentaires (affichage, interdiction d'exercer, exclusion des marchés 3 ans, confiscation), rétablissement des lieux par l'autorité administrative compétente de l'Etat dans un délai de trois ans au plus (L. 341-8), vol d'arbres de 20 cm de circonférence et autres incriminations pénales (L. 163-7 à L. 163-10, L. 362-4) (art. 32) ; qualification et indépendance du gestionnaire forestier par décret, incompatibilités de l'expert forestier et inscription au CNÉFAF (L. 171-1, L. 315-1) (art. 40) ; évaluation Natura 2000 limitée aux opérations susceptibles d'affecter significativement le site, individuellement ou par effets cumulés (L. 414-4 C. env.) (art. 46) ; forêts de protection : indemnisation de la diminution de revenu des propriétaires et titulaires d'usage, droit d'exiger l'acquisition à la moitié du revenu normal, gel de quinze mois dès la notification, captages d'eau potable possibles sous conditions, travaux à la charge du bénéficiaire de la DUP, mise en défens en montagne de dix ans au plus avec indemnisation (L. 141-3, L. 141-5, L. 141-7, L. 142-1, L. 142-2, L. 142-8) (art. 47) ; exclusion des actes de gestion directe, maîtrise d'œuvre et commercialisation pour le CNPF et les centres régionaux (L. 321-1, L. 321-5) (art. 48).",
+  "source": "Code forestier (nouveau) L. 163-5, L. 163-7 à L. 163-10, L. 171-1, L. 315-1, L. 321-1, L. 321-5, L. 341-8, L. 362-1, L. 362-2, L. 362-4, L. 363-1 à L. 363-3, L. 363-5, L. 141-3, L. 141-5, L. 141-7, L. 142-1, L. 142-2, L. 142-8 ; code de l'environnement L. 414-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-470",
+  "code": "forestier",
+  "articles": [
+   "L3"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet : le délai de soixante jours pour l'agrément implicite du plan simple de gestion est conservé bien que non prévu par l'ancien texte (L. 312-3 ne fixe pas de délai) ; imposé par le test du compilateur et enregistré ici.",
+  "source": "tests compile_code_forestier_minimal.py ; code forestier (nouveau) L. 312-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-justice_mil_sn-1",
   "code": "justice_mil_sn",
   "articles": [
