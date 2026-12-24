@@ -1,0 +1,22 @@
+name: Contrôles du site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Vérification des 50 codes (numérotation, renvois, registre)
+        run: python3 outils/verifier.py
+      - name: Reconstruction du site (docs/ et codes/)
+        run: python3 outils/construire.py
+      - name: Le site reconstruit doit être identique à ce qui est déposé
+        run: git diff --exit-code -- docs codes
