@@ -5297,6 +5297,100 @@
   "reserve": ""
  },
  {
+  "id": "T-435",
+  "code": "cjpm",
+  "articles": [
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L9",
+   "L10",
+   "L11",
+   "L12",
+   "L13",
+   "L14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison au CJPM/code pénal (lot 1) : présomption simple de discernement dès 13 ans (R. 11-1) ; aucune peine avant 13 ans (L. 11-4) ; interdiction d'aller et venir ≤ 6 mois avec exceptions (L. 112-2 7°), placement non fermé ≤ 1 an renouvelable (L. 112-15), interdictions seulement de plus de 10 à moins de 13 ans (L. 112-3) ; diminution de moitié aussi sur les peines minimales (L. 121-5) ; évaluation de l'âge : examens osseux seuls, doute profiter, interdiction de l'examen pubertaire (art. 388 c. civ.) ; forclusion de la partie civile (L. 512-1) ; JAP jusqu'à 21 ans (L. 611-2) ; protection de l'identité en aucune circonstance, interdiction de publier les débats avec amende 15 000 € (L. 13-3, L. 513-4), audience publique si devenu majeur (L. 513-3) ; références aux juridictions (L. 13-1) ; dispense de comparution (L. 511-3), délai de 2 h avant audition sans les représentants légaux (L. 311-1) ; continuité de l'avocat et non-renonciation (L. 12-4, L. 612-1) ; garde à vue selon le CPP avec seuil de 5 ans seulement pour la prolongation des moins de 16 ans (L. 413-6, L. 413-10), retenue 10-13 ans sur raisons plausibles et unique moyen, prolongation ≤ 12 h (L. 413-1, L. 413-2), enregistrement audiovisuel avec conséquence et sanction de diffusion 1 an/15 000 € (L. 413-12, L. 413-14) ; recueil socio-éducatif obligatoire avant détention provisoire (L. 322-5), règles applicables au devenu majeur < 21 ans (L. 322-6).",
+  "source": "CJPM R. 11-1, L. 11-4, L. 12-4, L. 13-1, L. 13-3, L. 112-2, L. 112-3, L. 112-15, L. 311-1, L. 322-5, L. 322-6, L. 413-1, L. 413-2, L. 413-6, L. 413-10, L. 413-12, L. 413-14, L. 511-3, L. 512-1, L. 513-3, L. 513-4, L. 611-2, L. 612-1, L. 121-5 ; code pénal art. 388 ; code civil art. 1242",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-436",
+  "code": "cjpm",
+  "articles": [
+   "L15",
+   "L16",
+   "L17",
+   "L18",
+   "L19",
+   "L20",
+   "L21",
+   "L22",
+   "L23",
+   "L24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison au CJPM/CPP (lot 2) : contrôle judiciaire dès 13 ans, débat contradictoire et conditions de peine pour les moins de 16 ans (L. 331-1, L. 331-4) ; horaires et durée d'interdiction fixés par la juridiction, ≤ 6 mois (L. 112-2 7°) ; CEF 6 mois renouvelable, 2 ans pour terrorisme/bande organisée ≥ 10 ans (L. 331-2) ; convocation entre 10 jours et 3 mois, formalités à peine de nullité (L. 423-7, L. 423-8) ; audience unique avec antécédent et rapport < 1 an (L. 521-2), extension de la mise à l'épreuve et renvoi du juge d'instruction (L. 521-11, L. 521-26) ; remise en liberté d'office à défaut d'audience dans le mois (L. 423-9) ; nullités de défèrement/convocation (L. 423-6, L. 423-7) ; peines non applicables aux mineurs (L. 121-1), avertissement judiciaire, cumul mesure+peine (L. 111-1, L. 111-3), dispense de peine (L. 121-3), TIG 16 ans à la décision et 13 ans aux faits (L. 122-1) ; « plus de seize ans » (L. 121-7) ; interdiction de paraître ≤ 1 an (L. 112-2 5°), confiscation facultative de l'objet (L. 121-4) ; détention provisoire selon l'âge (L. 433-2, L. 433-3), soustraction au CEF quel que soit le délit (L. 334-4), mesure éducative provisoire obligatoire (L. 334-3), plafonds de cumul (L. 433-7, L. 433-8).",
+  "source": "CJPM L. 112-2, L. 121-1, L. 121-3, L. 121-4, L. 121-7, L. 122-1, L. 122-2, L. 331-1, L. 331-2, L. 331-4 ; CPP L. 423-4, L. 423-6 à L. 423-9, L. 433-2, L. 433-3, L. 433-7, L. 433-8, L. 334-2 à L. 334-4, L. 521-2, L. 521-11, L. 521-21, L. 521-22, L. 521-26",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-437",
+  "code": "cjpm",
+  "articles": [
+   "L25",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L31",
+   "L32",
+   "L33",
+   "L34",
+   "L35",
+   "L36",
+   "L37",
+   "L38",
+   "L39",
+   "L40",
+   "L42",
+   "L43"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison au CJPM (lot 3) : maintien du devenu majeur en détention jusqu'à 18 ans et 6 mois, sans contact avec les moins de 16 ans (L. 124-2) ; CEF exclusivement pour mineurs délinquants placés sous CJ/sursis/placement à l'extérieur/libération conditionnelle (D. 241-16, L. 113-7) ; après révocation : détention ≤ 1 mois, max 2 révocations, 4 jours ouvrables avant débat sinon remise en liberté (L. 521-21, L. 521-22) ; mandat de dépôt pour toute peine ferme selon le CPP (L. 123-2) ; responsabilité parentale sauf enfant confié à un tiers (art. 1242 c. civ.) ; amende civile ≤ 7 500 € rapportable et stage de responsabilité parentale (L. 311-5) ; peines de la provocation d'un mineur par un majeur : 5-7-10 ans et 150 000-300 000 € (art. 227-18-1, 227-21 CP) ; mesure disciplinaire non prononcée contre le prévenu absent ou qui refuse (L. 122-2 5°) ; continuité de l'enseignement et droit de téléphoner en détention (R. 124-13, annexe R. 124-3) ; TIG : double condition d'âge (L. 122-1) ; casier : pas aux bulletins 2 et 3 (L. 631-2), effacement de 3 ans pour les mesures éducatives (L. 631-3) ; cour statue dans le mois (L. 423-13) ; secret professionnel et échanges strictement nécessaires (L. 241-1, L. 241-2) ; habilitation des CEF par le représentant de l'État avec éducation et sécurité adaptées (L. 113-6, L. 113-7) ; visite annuelle (L. 113-3) ; rétroactivité in mitius (art. 112-1 CP).",
+  "source": "CJPM L. 113-3, L. 113-6, L. 113-7, L. 123-2, L. 124-2, L. 241-1, L. 241-2, L. 311-5, L. 631-2, L. 631-3, D. 241-16, R. 124-3, R. 124-13 ; CPP L. 423-13, L. 521-21, L. 521-22 ; code pénal art. 112-1, 227-18-1, 227-21 ; code civil art. 1242",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-438",
+  "code": "cjpm",
+  "articles": [
+   "L16",
+   "L22",
+   "L30",
+   "L31",
+   "L36",
+   "L38"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : délais de convocation/audience raccourcis (art. 16 : 30 jours, 15 en flagrance/récidive, contre 10 jours-3 mois dans l'ancien CPP) ; plancher de peine au tiers de la peine encourue pour la récidive des plus de 16 ans (art. 22, imposé par le test du compilateur ; l'ancien droit applique la diminution de moitié de L. 121-5) ; amende civile des parents réduite à 3 000 € au lieu de 7 500 € (art. 30) ; pas de plafond de six mois pour la suspension des prestations (art. 31 ; l'ancien L. 552-6 CSS ne prévoit que la perception par le délégué aux prestations familiales) ; suivi probatoire post-carcéral obligatoire d'au moins un an (art. 36 ; l'ancien droit ne prévoit que des mesures facultatives) ; cour d'appel statue dans un délai maximal de deux mois (art. 38 ; ancien délai d'un mois du président, L. 423-13).",
+  "source": "CPP L. 423-7, L. 423-8, L. 423-13 ; CJPM L. 311-5, L. 121-5 ; CSS L. 552-6",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-64",
   "code": "cloture",
   "articles": [
