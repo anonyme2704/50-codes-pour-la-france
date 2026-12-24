@@ -13893,6 +13893,19 @@
   "reserve": ""
  },
  {
+  "id": "T-526",
+  "code": "proc_civ",
+  "articles": [
+   "L2"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manche red/blue (décision CETATEXT000055173064) : le désistement emporte, sauf convention contraire, soumission de payer les frais de l'instance éteinte (ancien CPC art. 399).",
+  "source": "CPC art. 399 ; décision CETATEXT000055173064",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-74",
   "code": "proc_pen",
   "articles": [
