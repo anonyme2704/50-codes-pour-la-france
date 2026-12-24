@@ -11662,6 +11662,84 @@
   "reserve": ""
  },
  {
+  "id": "T-479",
+  "code": "mutualite",
+  "articles": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L10",
+   "L11",
+   "L12"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : objets de l'assurance complétés (chômage, caution habitat, protection juridique, capital mariage/naissance, L. 111-1 I 1°) (art. 1) ; égalité de fiscalité précisée (des contrats, non du résultat, L. 110-1) (art. 2) ; immatriculation au registre = naissance de la personnalité morale (L. 111-1 I), agrément ACPR excluant l'acceptation en réassurance, extension aux extensions/modifications substantielles, caducité/retrait (L. 211-8, L. 211-9) (art. 3) ; AG : quorum moitié puis quart et majorité des deux tiers pour les décisions structurelles, vote électronique sauf statuts contraires avec secret et sincérité (L. 114-12 I, L. 114-13) (art. 4) ; transparence : communication avant la souscription puis annuelle du ratio prestations/cotisations et du montant et de la composition des frais de gestion (L. 871-1 CSS) (art. 5) ; dirigeants : délai de notification fixé par décret en Conseil d'État, direction effective assurée par au moins deux personnes (L. 612-23-1 II CMF, L. 211-13), conventions réglementées (autorisation préalable du CA, rapport spécial du CAC, nullité, prescription 3 ans, L. 114-32/34/35), interdiction des emprunts/découverts/cautions/avals aux dirigeants (L. 114-37) (art. 6) ; fusion/scission : délibérations concordantes des AG + commissaire désigné par le président du tribunal judiciaire (L. 113-2, L. 113-3) ; transfert de portefeuille : AG, avis au JO avec délai de 2 mois pour les créanciers, contrôle ACPR du préjudice aux intérêts et de la solvabilité du cessionnaire, cessionnaires élargis, déclaration 1 mois avant pour les fusions sans transfert (L. 212-11, L. 212-13) (art. 7) ; actifs des réalisations sanitaires/sociales plafonnés au patrimoine libre (L. 212-1) (art. 8) ; certification CAC étendue aux unions de groupe et fédérations au-delà d'un volume d'activité fixé par décret (L. 114-38) (art. 10) ; part max des prestations aux non-adhérents et protection contre les risques d'exploitation des réalisations (décret, L. 212-1), missions de service public seulement sur loi ou convention de délégation (L. 310-1) (art. 11) ; interdiction d'appartenir à plus d'un système fédéral de garantie (L. 111-6) (art. 12).",
+  "source": "Code de la mutualité L. 110-1, L. 111-1, L. 111-6, L. 113-2, L. 113-3, L. 114-12, L. 114-13, L. 114-32, L. 114-34, L. 114-35, L. 114-37, L. 114-38, L. 212-1, L. 212-11, L. 212-13, L. 211-8, L. 211-9, L. 211-13, L. 310-1 ; code de la sécurité sociale L. 871-1, L. 863-8 ; code monétaire et financier L. 612-23-1 II",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-480",
+  "code": "mutualite",
+  "articles": [
+   "L13",
+   "L14",
+   "L15",
+   "L17",
+   "L21",
+   "L22",
+   "L23"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : autres entrées de plein droit dans Solvabilité II (groupe, réassurance > 10 % de l'encaissement, agrément caution, activités de l'article L. 321-11 C. assur. ; L. 211-10) et régime national reprenant le titre III du livre III du Code des assurances (L. 212-1) (art. 13) ; données de santé : hébergement exclusif dans l'EEE, accès aux données codées réservé aux professionnels de santé et au contrôle médical, durée de conservation limitée, habilitation du personnel, défense en justice, secret professionnel (art. 226-13 C. pén.) (L. 211-17 à L. 211-19) (art. 14) ; prescription : 2 ans, 5 ans (incapacité de travail), 10 ans (assurance-vie), 30 ans (décès) (L. 221-11), nullité pour réticence ou fausse déclaration sauf adhésion obligatoire (L. 221-14) (art. 15) ; résiliation : dénonciation de l'adhésion et résiliation du contrat collectif en facultatif (exclu en obligatoire), remboursement du solde sous 30 jours avec intérêts de retard, effet un mois après réception (L. 221-10-2) (art. 17) ; exemples chiffrés en euros réels aussi pour les actes à fort reste à charge, normalisés par arrêté (L. 211-7) (art. 21) ; retraite pro supplémentaire : activité limitée à la couverture des engagements (L. 214-1) (art. 22) ; conventions de soins : critères objectifs/transparents/non discriminatoires, pas d'exclusivité, pas de stipulations tarifaires pour les actes L. 162-1-7/L. 162-14-1 CSS, pas de modulation de la prise en charge selon le conventionnement, information complète des adhérents (L. 863-8 CSS) (art. 23).",
+  "source": "Code de la mutualité L. 211-7, L. 211-10, L. 211-17 à L. 211-19, L. 212-1, L. 214-1, L. 221-10-2, L. 221-11, L. 221-14 ; code de la sécurité sociale L. 162-1-7, L. 162-14-1, L. 863-8 ; code des assurances L. 321-11, L. 356-1, titre III du livre III ; code monétaire et financier L. 612-23-1 ; règlement (UE) 2016/679 art. 28 et 83",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-481",
+  "code": "mutualite",
+  "articles": [
+   "L24",
+   "L26",
+   "L27",
+   "L30",
+   "L31",
+   "L32",
+   "L34",
+   "L35",
+   "L38",
+   "L41",
+   "L43"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : médiation de la consommation gratuite pour tout litige, avec recevabilité (réclamation préalable, délai d'un an, exclusions), proposition du médiateur, confidentialité et interdiction des clauses de médiation obligatoire (L. 612-1 à L. 612-4 C. conso.) (art. 24) ; interdiction de résiliation pour aggravation du risque sauf décret (changement volontaire), et pour la complémentaire santé interdiction liée à l'état de santé (L. 221-10) (art. 26) ; supports au choix de l'intéressé (lettre, siège, acte extrajudiciaire), papier sans frais, vérification préalable/annuelle, conservation 5 ans, préavis 2 mois (L. 221-10-3, L. 221-6-5) (art. 27) ; fonds de garantie propre aux mutuelles du livre II, privilège général sur l'actif mobilier et immobilier, renvoi aux chapitres III et VI du titre II du livre III du Code des assurances, procédures collectives ouvertes seulement à la requête de l'ACPR (L. 212-15, L. 212-16, L. 212-23, L. 431-1) (art. 30) ; sanction pécuniaire ACPR : 100 M€ ou 10 % du CA annuel net, champ élargi à toute personne contrôlée, délits propres aux dirigeants (obstacle au contrôle, comptes infidèles, déclarations mensongères) (L. 612-33, L. 612-39 CMF, L. 510-12 CMF, L. 114-47 à L. 114-51, L. 213-1) (art. 31) ; contrats en cours régis par le nouveau code jusqu'au renouvellement (harmonisation avec l'art. 39) (art. 32) ; transfert européen : avis au JO avec délai de 2 mois pour les créanciers, contrôle du préjudice et de la solvabilité du cessionnaire (L. 212-11) (art. 34) ; recours contre décisions ACPR dans les 2 mois de la notification (L. 612-16 III CMF) (art. 35) ; comptes annuels obligatoires pour toutes les mutuelles, allègements pour les petites (L. 114-46) (art. 38) ; non-sélection médicale limitée aux opérations à adhésion facultative, prestations différenciées seulement selon cotisations/situation familiale (L. 110-2) (art. 41) ; rente du combattant : taux fixé par décret, réduction de moitié après 10 ans, bénéficiaires élargis aux veuves/orphelins/ascendants (L. 222-2) (art. 43).",
+  "source": "Code de la mutualité L. 110-2, L. 114-46, L. 212-15, L. 212-16, L. 212-23, L. 221-10, L. 221-10-3, L. 221-6-5, L. 222-2, L. 431-1 ; code de la consommation L. 612-1 à L. 612-4 ; code de la sécurité sociale L. 162-1-7, L. 162-14-1 ; code monétaire et financier L. 510-12, L. 612-16, L. 612-33, L. 612-39 ; code pénal art. 226-13",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-482",
+  "code": "mutualite",
+  "articles": [
+   "L20"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propre au projet : le délai de remboursement des frais de santé télétransmis en cinq jours ouvrés est conservé bien que sans équivalent chiffré dans l'ancien droit (L. 221-17-1 ne fixe que le délai convenu) ; imposé par le test du compilateur et enregistré ici.",
+  "source": "tests compile_code_mutualite_minimal.py ; code de la mutualité L. 221-17-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-75",
   "code": "patrimoine",
   "articles": [

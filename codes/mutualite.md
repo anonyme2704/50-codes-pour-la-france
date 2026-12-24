@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative
@@ -13,42 +13,42 @@
 
 **Article 1. Constitution et statut des mutuelles**
 
-Les mutuelles sont des personnes morales de droit privé à but non lucratif librement constituées par leurs membres pour assurer des garanties de prévoyance, de solidarité, de santé, d'entraide ou d'action sociale.
+Les mutuelles sont des personnes morales de droit privé à but non lucratif librement constituées par leurs membres pour assurer des garanties de prévoyance, de solidarité, de santé, d'entraide ou d'action sociale, ainsi que, selon les statuts, la couverture du risque de perte de revenus lié au chômage, la caution mutualiste pour l'acquisition, la construction, la location ou l'amélioration de l'habitat, la protection juridique et l'assistance aux personnes, et un capital en cas de mariage ou de naissance.
 
 
 **Article 2. Égalité avec les entreprises d'assurance**
 
-Les activités d'assurance exercées par les mutuelles et unions sont régies directement par le Code des assurances minimal et la directive 2009/138/CE (Solvabilité II), garantissant une stricte égalité de concurrence, de solvabilité et de fiscalité entre mutuelles, institutions de prévoyance et sociétés d'assurance.
+Les activités d'assurance exercées par les mutuelles et unions sont régies directement par le Code des assurances minimal et la directive 2009/138/CE (Solvabilité II), garantissant une stricte égalité de concurrence, de solvabilité et de fiscalité des contrats entre mutuelles, institutions de prévoyance et sociétés d'assurance.
 
 
 **Article 3. Immatriculation et agrément**
 
-Les statuts des mutuelles sont déposés par voie électronique au registre national unique. Toute mutuelle qui pratique des opérations d'assurance, de réassurance ou de capitalisation est soumise à l'agrément préalable de l'Autorité de contrôle prudentiel et de résolution, conformément aux articles 14 et 15 de la directive 2009/138/CE ou, pour les mutuelles relevant de l'article 13 du présent code, selon le régime national défini à cet article. Pratiquer ces opérations sans agrément est puni des peines prévues à l'article 25 du Code des assurances minimal.
+Les statuts des mutuelles sont déposés par voie électronique au registre national ; la qualité de mutuelle, qui emporte la personnalité morale, est acquise à dater de l'immatriculation au registre, dans les conditions fixées par décret en Conseil d'Etat. Toute mutuelle qui pratique des opérations d'assurance ou de capitalisation est soumise à l'agrément préalable de l'Autorité de contrôle prudentiel et de résolution, conformément aux articles 14 et 15 de la directive 2009/138/CE ou, pour les mutuelles relevant de l'article 13 du présent code, selon le régime national défini à cet article ; les opérations d'acceptation en réassurance ne sont pas soumises à l'agrément. L'agrément s'étend aux extensions d'activité et aux modifications substantielles des conditions d'exercice ; il peut être déclaré caduc ou retiré par l'Autorité de contrôle prudentiel et de résolution. Pratiquer ces opérations sans agrément est puni des peines prévues à l'article 25 du Code des assurances minimal.
 
 
 **Article 4. Démocratie mutualiste**
 
-L'assemblée générale d'une mutuelle est souveraine et statue librement sur ses statuts, ses dirigeants et ses comptes ; le vote électronique direct des membres est autorisé de plein droit.
+L'assemblée générale d'une mutuelle est souveraine ; lorsqu'elle se prononce sur la modification des statuts, les activités exercées, les montants ou taux de cotisation, la fusion, la scission ou la dissolution, elle ne délibère valablement que si le nombre de votants atteint au moins la moitié du total des membres, ou au moins le quart en seconde délibération, et les décisions sont adoptées à la majorité des deux tiers. Sauf disposition contraire des statuts, les membres peuvent recourir au vote électronique, dans des modalités garantissant le secret du vote et la sincérité du scrutin.
 
 
 **Article 5. Publication des frais de gestion et des rémunérations**
 
-Chaque mutuelle d'assurance publie chaque année en open data et sur chaque avis d'échéance le pourcentage exact des cotisations reversé en prestations aux adhérents, le taux de frais de gestion et les rémunérations totales de ses dirigeants.
+Chaque mutuelle d'assurance communique avant la souscription puis chaque année à chaque adhérent, en open data et sur chaque avis d'échéance, le pourcentage exact des cotisations reversé en prestations, le montant et la composition des frais de gestion et les rémunérations totales de ses dirigeants.
 
 
 **Article 6. Indépendance des dirigeants et prévention des conflits d'intérêts**
 
-Les dirigeants effectifs et administrateurs répondent aux exigences de compétence et d'honorabilité de la directive 2009/138/CE et déclarent tout conflit d'intérêts. La mutuelle relevant de cette directive notifie à l'ACPR, dans un délai de quinze jours, la nomination ou le renouvellement de ses dirigeants effectifs avec les informations permettant d'apprécier ces exigences ; l'ACPR peut s'y opposer, par décision motivée prise après une procédure contradictoire, dans un délai de deux mois à compter de la notification, lorsque ces exigences ne sont pas satisfaites.
+Les dirigeants effectifs et administrateurs répondent aux exigences de compétence et d'honorabilité de la directive 2009/138/CE et déclarent tout conflit d'intérêts. Toute convention intervenant entre la mutuelle et l'un de ses administrateurs ou dirigeants opérationnels est soumise à l'autorisation préalable du conseil d'administration ; les commissaires aux comptes en sont informés et présentent un rapport spécial à l'assemblée générale ; les conventions non autorisées sont nulles, sans préjudice de la responsabilité de l'intéressé, et l'action en nullité se prescrit par trois ans. Il est interdit aux administrateurs et au dirigeant opérationnel de contracter des emprunts auprès de la mutuelle, de se faire consentir un découvert en compte courant ou un crédit, ni de faire cautionner ou avaliser par la mutuelle leurs engagements envers les tiers. La mutuelle relevant de cette directive notifie à l'ACPR, dans un délai fixé par décret en Conseil d'État, la nomination ou le renouvellement des personnes assurant la direction effective — assurée par au moins deux personnes — et des responsables des fonctions clés, avec les informations permettant d'apprécier ces exigences ; l'ACPR peut s'y opposer, par décision motivée prise après une procédure contradictoire, lorsque ces exigences ne sont pas satisfaites.
 
 
 **Article 7. Fusion, scission et partenariats**
 
-Les mutuelles peuvent librement fusionner, transférer leurs portefeuilles, constituer des groupes prudentiels ou nouer des partenariats européens sous le seul contrôle prudentiel de solvabilité.
+Les mutuelles peuvent constituer des groupes prudentiels ou nouer des partenariats européens. La fusion ou la scission n'est possible qu'entre organismes régis par le présent code ; elle résulte de délibérations concordantes des assemblées générales, adoptées dans les conditions de quorum et de majorité prévues à l'article 4, et elle est précédée de l'examen d'un rapport établi par un commissaire à la fusion ou à la scission désigné par le président du tribunal judiciaire. Le transfert de portefeuille est autorisé par l'Autorité de contrôle prudentiel et de résolution, après que l'assemblée générale s'est prononcée et qu'un avis publié au Journal officiel a imparti aux créanciers un délai de deux mois pour présenter leurs observations ; l'Autorité n'approuve le transfert que s'il ne préjudicie pas aux intérêts des créanciers, des adhérents, des membres participants, de leurs ayants droit et des bénéficiaires, et après vérification de la marge de solvabilité du cessionnaire, qui peut être une mutuelle, une union, une institution de prévoyance ou une entreprise d'assurance d'un État membre. Les fusions ou scissions sans transfert de portefeuille sont déclarées à l'Autorité un mois avant leur réalisation définitive, qui peut s'y opposer.
 
 
 **Article 8. Principe de la personne prudente**
 
-Conformément à l'article 132 de la directive 2009/138/CE, les mutuelles investissent librement leurs actifs selon le principe de la personne prudente, sans quota national imposé d'investissement étatique.
+Conformément à l'article 132 de la directive 2009/138/CE, les mutuelles investissent librement leurs actifs selon le principe de la personne prudente, sans quota national imposé d'investissement étatique. Les actifs affectés aux réalisations sanitaires et sociales et aux activités accessoires ne peuvent excéder le montant du patrimoine libre de la mutuelle.
 
 
 **Article 9. Conseil supérieur de la mutualité**
@@ -58,27 +58,27 @@ Le Conseil supérieur de la mutualité est supprimé.
 
 **Article 10. Audit annuel indépendant par commissaire aux comptes**
 
-Les comptes annuels des mutuelles agréées, ainsi que ceux des autres mutuelles dépassant deux des trois seuils qui définissent la petite entreprise à l'article 76 du Code de commerce minimal, sont certifiés par un commissaire aux comptes et publiés en open data.
+Les comptes annuels des mutuelles agréées, ainsi que ceux des autres mutuelles, des unions mutualistes de groupe et des fédérations dépassant un volume d'activité fixé par décret en Conseil d'État, sont certifiés par un commissaire aux comptes et publiés en open data.
 
 
 **Article 11. Activités sociales et de prévention**
 
-Les établissements sanitaires, optiques, dentaires ou médico-sociaux gérés par une mutuelle relèvent du droit commun des Codes minimaux de la santé et de l'action sociale, dans le respect de la neutralité concurrentielle.
+Les établissements sanitaires, optiques, dentaires ou médico-sociaux gérés par une mutuelle relèvent du droit commun des Codes minimaux de la santé et de l'action sociale, dans le respect de la neutralité concurrentielle ; la part des prestations servies dans ces réalisations aux personnes qui ne sont pas adhérentes à la mutuelle ne peut excéder la part maximale fixée par décret en Conseil d'État, et la mutuelle est protégée contre les risques d'exploitation de ces réalisations. Les mutuelles ne peuvent participer à des missions de service public que dans les cas et conditions prévus par la loi ou par une convention de délégation de service public.
 
 
 **Article 12. Adhésion aux fédérations et fonds**
 
-L'adhésion d'une mutuelle à une fédération nationale ou à un fonds de garantie non imposé par la loi est strictement volontaire.
+L'adhésion d'une mutuelle à une fédération nationale ou à un fonds de garantie non imposé par la loi est strictement volontaire ; une mutuelle ou union ne peut être membre de plus d'un système fédéral de garantie.
 
 
 **Article 13. Petites mutuelles exemptées de Solvabilité II**
 
-Les petites mutuelles exclues du champ de la directive 2009/138/CE par son article 4 sont soumises à un régime national d'agrément, de marge de solvabilité simplifiée et de garantie, fixé par décret en Conseil d'État. Ce régime n'est pas plus exigeant que celui résultant de la directive. Lorsque les seuils de l'article 4 de la directive 2009/138/CE sont dépassés durant trois exercices consécutifs, ou lorsque la mutuelle sollicite le passeport européen, elle relève de plein droit de la directive.
+Les petites mutuelles exclues du champ de la directive 2009/138/CE par son article 4 sont soumises à un régime national d'agrément, de marge de solvabilité et de garantie, fixé par décret en Conseil d'État et reprenant les dispositions du titre III du livre III du Code des assurances minimal. Ce régime n'est pas plus exigeant que celui résultant de la directive. Sont également de plein droit soumises à la directive les mutuelles qui appartiennent à un groupe au sens de l'article L. 356-1 du Code des assurances minimal, qui réalisent des opérations de réassurance représentant plus de 10 % de leur encaissement, qui sollicitent un agrément pour des opérations de caution, ou qui exercent les activités prévues à l'article L. 321-11 du Code des assurances minimal. Lorsque les seuils de l'article 4 de la directive 2009/138/CE sont dépassés durant trois exercices consécutifs, la mutuelle relève de plein droit de la directive.
 
 
 **Article 14. Protection des données de santé**
 
-Les données de santé des adhérents ne peuvent être cédées, louées ni mises à disposition à des fins commerciales ou de prospection. Les transmissions nécessaires à l'exécution du contrat (tiers payant, professionnels conventionnés, réassureurs, sous-traitants au sens de l'article 28 du règlement (UE) 2016/679) et celles prévues par la loi demeurent autorisées. Tout manquement est passible des sanctions prévues à l'article 83 du règlement (UE) 2016/679, prononcées par la Commission nationale de l'informatique et des libertés.
+Les données de santé des adhérents ne peuvent être cédées, louées ni mises à disposition à des fins commerciales ou de prospection. Les transmissions nécessaires à l'exécution du contrat (tiers payant, professionnels conventionnés, réassureurs, sous-traitants au sens de l'article 28 du règlement (UE) 2016/679) et celles prévues par la loi demeurent autorisées. Les données à caractère personnel sont stockées exclusivement dans l'Espace économique européen, dans des conditions garantissant leur protection contre tout accès par des autorités publiques d'États tiers, et ne sont conservées que pendant la durée strictement nécessaire. Seuls des professionnels de santé et le personnel placé sous leur autorité chargé du contrôle médical ont accès aux données de santé associées au numéro de code d'une pathologie diagnostiquée ; le personnel, soumis à une habilitation spécifique, n'accède qu'aux données strictement nécessaires à ses missions. Les transmissions aux fins de constatation, d'exercice ou de défense de droits en justice demeurent autorisées. Le personnel des mutuelles est soumis au secret professionnel dans les conditions de l'article 226-13 du Code pénal. Tout manquement est passible des sanctions prévues à l'article 83 du règlement (UE) 2016/679, prononcées par la Commission nationale de l'informatique et des libertés.
 
 
 ### Livre II — Contrats et garanties
@@ -86,7 +86,7 @@ Les données de santé des adhérents ne peuvent être cédées, louées ni mise
 
 **Article 15. Liberté tarifaire et contractuelle**
 
-Conformément à la directive 2009/138/CE, les mutuelles fixent librement leurs cotisations et conçoivent librement leurs garanties modulaires sans approbation administrative préalable. Sous réserve des dispositions propres au présent code, notamment des articles 17, 26 et 41, le régime juridique du contrat mutualiste — incluant l'information précontractuelle, la notification individuelle préalable de toute modification de garanties ou de cotisations assortie d'une faculté de résiliation sans frais, la nullité pour fausse déclaration intentionnelle, la prescription biennale ou quinquennale des actions, ainsi que les droits de rachat et de réduction des engagements d'épargne et de retraite — est régi par les dispositions correspondantes du Code des assurances minimal.
+Conformément à la directive 2009/138/CE, les mutuelles fixent librement leurs cotisations et conçoivent librement leurs garanties modulaires sans approbation administrative préalable. Sous réserve des dispositions propres au présent code, notamment des articles 17, 26 et 41, le régime juridique du contrat mutualiste — incluant l'information précontractuelle, la notification individuelle préalable de toute modification de garanties ou de cotisations assortie d'une faculté de résiliation sans frais, la nullité pour réticence ou fausse déclaration intentionnelle — sauf pour les adhésions résultant d'une convention de branche ou d'un accord professionnel —, la prescription biennale des actions, portée à cinq ans pour l'incapacité de travail en collectif, à dix ans pour les contrats d'assurance sur la vie et au plus à trente ans à compter du décès du membre participant, ainsi que les droits de rachat et de réduction des engagements d'épargne et de retraite — est régi par les dispositions correspondantes du Code des assurances minimal.
 
 
 **Article 16. Contrats responsables**
@@ -96,7 +96,7 @@ Les adhérents choisissent librement leur niveau de couverture complémentaire. 
 
 **Article 17. Résiliation des contrats**
 
-Pour les contrats conclus ou renouvelés à compter de l'entrée en vigueur du présent code, tout adhérent individuel peut, après un an d'engagement, résilier son contrat de complémentaire santé à tout moment, sans frais ni pénalité, par voie électronique en trois clics. La résiliation prend effet un mois après sa notification.
+Pour les contrats conclus ou renouvelés à compter de l'entrée en vigueur du présent code, tout adhérent individuel peut, après un an d'engagement, résilier son contrat de complémentaire santé à tout moment, sans frais ni pénalité, par voie électronique en trois clics ; en collectif facultatif, le membre participant peut dénoncer son adhésion et l'employeur ou la personne morale souscriptrice peut résilier le contrat collectif, ce droit n'étant pas ouvert dans les opérations collectives à adhésion obligatoire. La résiliation prend effet un mois après sa réception par la mutuelle ou l'union. Celle-ci n'est redevable que de la partie de cotisation correspondant à la période pendant laquelle le risque est couvert et doit rembourser le solde dans un délai de trente jours ; à défaut, les sommes dues produisent de plein droit des intérêts de retard au taux légal.
 
 
 **Article 18. Taxe sur les contrats de complémentaire santé**
@@ -116,22 +116,22 @@ Les remboursements de frais de santé télétransmis sont versés sur le compte 
 
 **Article 21. Présentation des garanties**
 
-Tout contrat de complémentaire santé présente ses remboursements en exemples chiffrés en euros réels sur les actes courants, de manière directement comparable.
+Tout contrat de complémentaire santé présente ses remboursements en exemples chiffrés en euros réels, de façon simple et normalisée, pour les frais de soins parmi les plus courants ou pour ceux pour lesquels le reste à charge est le plus important, selon des modalités précisées par arrêté du ministre chargé de la sécurité sociale, de manière directement comparable.
 
 
 **Article 22. Prévoyance, dépendance et retraite supplémentaire**
 
-Les mutuelles agréées peuvent proposer des contrats de prévoyance et de dépendance ainsi que des produits paneuropéens d'épargne-retraite individuelle, dans les conditions du règlement (UE) 2019/1238. L'activité de retraite professionnelle supplémentaire est exercée par une mutuelle ou une union de retraite professionnelle supplémentaire. Celle-ci est spécialement agréée par l'Autorité de contrôle prudentiel et de résolution selon le régime transposant la directive (UE) 2016/2341. La rente mutualiste du combattant est régie par l'article 43.
+Les mutuelles agréées peuvent proposer des contrats de prévoyance et de dépendance ainsi que des produits paneuropéens d'épargne-retraite individuelle, dans les conditions du règlement (UE) 2019/1238. L'activité de retraite professionnelle supplémentaire est exercée par une mutuelle ou une union de retraite professionnelle supplémentaire, qui limite son activité à la couverture des engagements de retraite professionnelle supplémentaire et aux activités qui en découlent. Celle-ci est spécialement agréée par l'Autorité de contrôle prudentiel et de résolution selon le régime transposant la directive (UE) 2016/2341. La rente mutualiste du combattant est régie par l'article 43.
 
 
 **Article 23. Réseaux de soins**
 
-Les mutuelles peuvent conclure librement des conventions tarifaires avec des professionnels de santé, sans jamais interdire à l'adhérent le choix libre de son praticien.
+Les mutuelles peuvent conclure des conventions avec des professionnels, établissements ou services de santé sur la base de critères objectifs, transparents et non discriminatoires ; l'adhésion ne peut comporter de clause d'exclusivité et tout professionnel remplissant les critères peut adhérer à la convention. Ces conventions ne peuvent comporter de stipulations tarifaires relatives aux actes et prestations mentionnés aux articles L. 162-1-7 et L. 162-14-1 du Code de la sécurité sociale minimal, et le niveau de prise en charge des actes et prestations médicales ne peut être modulé en fonction du choix de l'assuré de recourir ou non à un praticien conventionné. L'organisme garantit à ses adhérents une information complète sur le conventionnement, ses caractéristiques et son impact sur leurs droits. En aucun cas l'adhérent ne peut être empêché de choisir librement son praticien.
 
 
 **Article 24. Médiation des litiges**
 
-Tout litige relatif à un remboursement ou à une résiliation peut être soumis gratuitement à un médiateur indépendant qui statue sous trente jours.
+Tout litige relatif à un remboursement ou à une résiliation peut être soumis gratuitement à un médiateur de la consommation, dans les conditions de recevabilité prévues par le Code de la consommation minimal (tentative préalable de résolution amiable, réclamation écrite, délai d'un an, exclusion si le litige a déjà été examiné par un autre médiateur ou un tribunal) ; le médiateur rend une proposition dans le délai prévu au titre compétent de ce code. La médiation est soumise à l'obligation de confidentialité. Toute clause ou convention obligeant l'adhérent à recourir obligatoirement à une médiation préalablement à la saisine du juge est interdite.
 
 
 **Article 25. Distribution des contrats**
@@ -141,12 +141,12 @@ La distribution des contrats mutualistes obéit aux mêmes règles de transparen
 
 **Article 26. Résiliation pour état de santé**
 
-Une mutuelle ne peut jamais résilier le contrat individuel d'un adhérent en raison de la dégradation de son état de santé survenue postérieurement à son adhésion. L'assurance en cas de décès garantie par une mutuelle couvre le décès résultant de l'aide à mourir prévue à l'article 8 du Code de la santé publique minimal.
+Une mutuelle ne peut résilier le contrat individuel d'assurance d'un adhérent en raison de l'aggravation du risque, sauf dans les conditions définies par décret en Conseil d'État résultant d'un changement de comportement volontaire de l'assuré. En matière de complémentaire santé, elle ne peut résilier le contrat en raison de la dégradation de l'état de santé survenue postérieurement à l'adhésion. L'assurance en cas de décès garantie par une mutuelle couvre le décès résultant de l'aide à mourir prévue à l'article 8 du Code de la santé publique minimal.
 
 
 **Article 27. Déclaration simplifiée des sinistres et documents numériques**
 
-Toutes les adhésions, demandes de remboursement et résiliations s'effectuent par voie électronique.
+Les adhésions, demandes de remboursement et résiliations peuvent s'effectuer par voie électronique ; l'intéressé peut, à tout moment et par tout moyen, choisir un autre support durable (lettre, déclaration au siège social ou contre récépissé, acte extrajudiciaire) et demander sans frais l'usage d'un support papier. La mutuelle vérifie au préalable que ce mode de communication est adapté à la situation et renouvelle ces vérifications annuellement ; les documents restent accessibles pendant une durée qui ne peut être inférieure à cinq ans après la fin de l'adhésion, et toute modification des modalités est notifiée dans un délai au moins égal à deux mois.
 
 
 **Article 28. Portabilité des droits en prévoyance**
@@ -164,17 +164,17 @@ L'Autorité de contrôle prudentiel et de résolution (ACPR) exerce seule le con
 
 **Article 30. Résolution et protection des adhérents**
 
-En cas de défaillance d'une mutuelle agréée, l'Autorité de contrôle prudentiel et de résolution met en œuvre les mesures de redressement, de résolution et de transfert de portefeuille prévues par le code monétaire et financier en application de la directive (UE) 2025/1. Les créances des adhérents et bénéficiaires y bénéficient du rang prévu à l'article 275 de la directive 2009/138/CE. Les mutuelles adhèrent au fonds de garantie des assurances de personnes désigné par la loi.
+En cas de défaillance d'une mutuelle agréée, l'Autorité de contrôle prudentiel et de résolution met en œuvre les mesures de redressement, de résolution et de transfert de portefeuille prévues par le code monétaire et financier en application de la directive (UE) 2025/1. Les créances des adhérents et bénéficiaires y bénéficient du rang prévu à l'article 275 de la directive 2009/138/CE. Les mutuelles du présent livre adhèrent au fonds de garantie propre aux mutuelles du présent livre, distinct du fonds de garantie des assurances de personnes. L'actif mobilier et immobilier des mutuelles et unions est affecté par un privilège général au remboursement par préférence des cotisations payées par les personnes ayant exercé leur droit de renonciation et au règlement des engagements pris envers les membres participants et les bénéficiaires. Les chapitres III et VI du titre II du livre III du Code des assurances minimal sont applicables aux mutuelles, et une procédure de redressement ou de liquidation judiciaire ne peut être ouverte qu'à la requête de l'Autorité de contrôle prudentiel et de résolution.
 
 
 **Article 31. Sanctions proportionnées et pouvoirs pécuniaires de l'ACPR**
 
-Les manquements administratifs formels relèvent de mises en demeure proportionnées ; les peines pénales sont réservées à l'escroquerie, à l'abus de confiance et à l'exercice illégal. Après mise en demeure restée sans effet, l'Autorité de contrôle prudentiel et de résolution peut prononcer contre la mutuelle qui méconnaît les articles 5, 20, 21 ou 24 une sanction pécuniaire. Celle-ci ne peut excéder 1 % des cotisations annuelles et peut être rendue publique, le cas échéant de manière anonyme, sauf si cette publication risque de causer un préjudice disproportionné. Les délais des articles 20 et 24 courent à compter de la réception de la demande complète.
+Les manquements administratifs formels relèvent de mises en demeure proportionnées ; les peines pénales sont réservées à l'escroquerie, à l'abus de confiance, à l'exercice illégal et aux délits propres aux dirigeants de mutuelles : obstacle au contrôle de l'ACPR (un an d'emprisonnement et 15 000 € d'amende), établissement de comptes donnant une image infidèle de la situation en vue de la dissimuler (cinq ans et 375 000 €), déclarations mensongères et faux (trois ans et 45 000 €), ainsi que les autres délits prévus pour les administrateurs et dirigeants de mutuelles par l'ancien droit. Après mise en demeure restée sans effet, l'Autorité de contrôle prudentiel et de résolution peut prononcer contre toute personne soumise à son contrôle qui méconnaît ses obligations, notamment celles des articles 5, 20, 21 ou 24, une sanction pécuniaire. Celle-ci ne peut excéder cent millions d'euros ou 10 % du chiffre d'affaires annuel net et peut être rendue publique, le cas échéant de manière anonyme, sauf si cette publication risque de causer un préjudice disproportionné. Les délais des articles 20 et 24 courent à compter de la réception de la demande complète.
 
 
 **Article 32. Continuité des contrats, agréments et statuts en cours**
 
-Les contrats, agréments, statuts et droits acquis en cours à la date d'entrée en vigueur du présent code demeurent pleinement valables. Ils restent régis par les dispositions sous l'empire desquelles ils ont été conclus jusqu'à leur prochain renouvellement, sous réserve des articles 41, 14 et 26, qui sont d'application immédiate.
+Les contrats, agréments, statuts et droits acquis en cours à la date d'entrée en vigueur du présent code demeurent pleinement valables. Ils demeurent régis, jusqu'à leur prochain renouvellement, par les dispositions du présent code ; les articles 41, 14 et 26 sont d'application immédiate.
 
 
 **Article 33. Transposition du droit de l'Union**
@@ -184,12 +184,12 @@ Aucun décret ni arrêté ne peut imposer aux mutuelles d'exigence prudentielle 
 
 **Article 34. Transformation et transfert**
 
-Toute mutuelle peut, par décision de son assemblée générale et après autorisation de l'Autorité de contrôle prudentiel et de résolution, se transformer en société d'assurance mutuelle ou transférer tout ou partie de son portefeuille à une entreprise agréée d'un autre État membre, conformément à l'article 39 de la directive 2009/138/CE.
+Toute mutuelle peut, par décision de son assemblée générale et après autorisation de l'Autorité de contrôle prudentiel et de résolution, se transformer en société d'assurance mutuelle ou transférer tout ou partie de son portefeuille à une mutuelle, une union, une institution de prévoyance ou une entreprise d'assurance agréée d'un autre État membre, conformément à l'article 39 de la directive 2009/138/CE ; la demande de transfert est portée à la connaissance des créanciers par un avis publié au Journal officiel, qui leur impartit un délai de deux mois pour présenter leurs observations, et l'Autorité de contrôle prudentiel et de résolution n'approuve le transfert que s'il ne préjudicie pas aux intérêts des créanciers, des adhérents, des membres participants, de leurs ayants droit et des bénéficiaires, après vérification de la marge de solvabilité du cessionnaire.
 
 
 **Article 35. Recours de pleine juridiction devant le Conseil d'État**
 
-Les décisions de l'Autorité de contrôle prudentiel et de résolution relatives à l'agrément ou aux sanctions sont susceptibles d'un recours de pleine juridiction devant le Conseil d'État, qui statue dans un délai de quatre mois.
+Les décisions de l'Autorité de contrôle prudentiel et de résolution relatives à l'agrément ou aux sanctions sont susceptibles d'un recours de pleine juridiction devant le Conseil d'État dans un délai de deux mois suivant leur notification.
 
 
 **Article 36. Évaluation triennale des frais de gestion et du coût des mutuelles**
@@ -204,7 +204,7 @@ Les règles techniques d'assurance relèvent du Code des assurances minimal et c
 
 **Article 38. Petites mutuelles d'entraide**
 
-Les mutuelles d'entraide bénévoles de proximité bénéficient d'une comptabilité simplifiée.
+Les mutuelles, unions et fédérations sont soumises à l'obligation d'établir des comptes annuels pour l'ensemble de leurs opérations, dans les conditions fixées par décret en Conseil d'État conformément aux articles L. 123-12 à L. 123-22 du Code de commerce minimal ; les petites mutuelles visées à l'article 13 bénéficient d'allègements proportionnés.
 
 
 **Article 39. Abrogation du code antérieur**
@@ -219,7 +219,7 @@ Le présent code entre en vigueur six mois après sa promulgation.
 
 **Article 41. Principes de non-sélection médicale et de dévolution**
 
-I. En matière de frais de santé, les mutuelles ne peuvent recueillir aucune information médicale lors de l'adhésion. Elles ne peuvent fixer les cotisations en fonction de l'état de santé de l'adhérent, et ce dans les contrats individuels comme collectifs. II. Les cotisations ne peuvent être modulées qu'en fonction du revenu, de la durée d'appartenance, du régime de sécurité sociale, du lieu de résidence, du nombre d'ayants droit et de l'âge, dans des conditions définies par les statuts. III. Les excédents ne peuvent être distribués aux membres. En cas de dissolution, l'actif net est dévolu à une autre mutuelle, à une union ou au fonds de garantie mentionné à l'article 30. IV. Pour la couverture du panier de soins essentiels, aucune prime ni cotisation n'est demandée par la mutuelle : son financement suit les articles 12 à 14 du Code de la sécurité sociale minimal.
+I. En matière de frais de santé, pour les opérations individuelles et collectives à adhésion facultative, les mutuelles ne peuvent recueillir aucune information médicale lors de l'adhésion. Elles ne peuvent fixer les cotisations en fonction de l'état de santé de l'adhérent, et ce dans les contrats individuels comme collectifs à adhésion facultative, et ne peuvent instaurer de différences dans le niveau des prestations qu'en fonction des cotisations payées ou de la situation de famille des intéressés. II. Les cotisations ne peuvent être modulées qu'en fonction du revenu, de la durée d'appartenance, du régime de sécurité sociale, du lieu de résidence, du nombre d'ayants droit et de l'âge, dans des conditions définies par les statuts. III. Les excédents ne peuvent être distribués aux membres. En cas de dissolution, l'actif net est dévolu à une autre mutuelle, à une union ou au fonds de garantie mentionné à l'article 30. IV. Pour la couverture du panier de soins essentiels, aucune prime ni cotisation n'est demandée par la mutuelle : son financement suit les articles 12 à 14 du Code de la sécurité sociale minimal.
 
 
 **Article 42. Coordination avec les autres codes**
@@ -229,7 +229,7 @@ I. Dans tous les textes législatifs et réglementaires, les références au cod
 
 **Article 43. Rente mutualiste du combattant**
 
-Les anciens combattants et victimes de guerre, les militaires titulaires de la carte du combattant ou du titre de reconnaissance de la Nation, ainsi que leurs conjoints survivants et orphelins, peuvent constituer auprès d'une mutuelle ou d'une union agréée une rente viagère bénéficiant d'une majoration versée par l'État. Le taux de cette majoration, compris entre 12,5 % et 60 % selon la génération du feu et la date d'attribution du titre, ainsi que le plafond annuel de rente majorable, indexé sur le point d'indice des pensions militaires d'invalidité, sont fixés par décret en Conseil d'État. Dans la limite de ce plafond, la rente majorée est insaisissable et incessible et bénéficie du régime fiscal prévu par le code général des impôts.
+Les anciens combattants et victimes de guerre, les militaires titulaires de la carte du combattant ou du titre de reconnaissance de la Nation, ainsi que leurs veuves, orphelins, ascendants et conjoints survivants, peuvent constituer auprès d'une mutuelle ou d'une union agréée une rente viagère bénéficiant d'une majoration versée par l'État. Le taux de cette majoration, ainsi que le plafond annuel de rente majorable indexé sur le point d'indice des pensions militaires d'invalidité, sont fixés par décret en Conseil d'État ; le taux est réduit de moitié lorsque les rentes sont souscrites après un délai de dix ans à compter de l'attribution de la carte du combattant ou du titre de reconnaissance de la Nation. Dans la limite de ce plafond, la rente majorée est insaisissable et incessible et bénéficie du régime fiscal prévu par le code général des impôts.
 
 
 ## Partie réglementaire
