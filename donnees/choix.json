@@ -7623,6 +7623,96 @@
   "reserve": ""
  },
  {
+  "id": "T-451",
+  "code": "cpce",
+  "articles": [
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison aux anciens codes (lot 1) : motifs limitatifs de refus des autorisations de fréquences et obligations de déploiement liées à l'aménagement numérique du territoire (L. 42-1, L. 42-2) ; durée de 15 ans limitée au spectre harmonisé, plafond de 20 ans (L. 42-1 II 2°, IV) ; cession/location de fréquences soumise à approbation préalable pour les missions de service public, avec prescriptions (L. 42-3) ; droit d'accès à toute infrastructure d'accueil des petites cellules, refus limité à trois critères objectifs (L. 34-8-2-3) ; entretien des abords par le propriétaire moyennant convention (L. 51) ; conventions de partage communiquées à l'ARCEP, pouvoir de modification, règlement des différends (L. 34-8-1-1), spectre exclu du libre partage (art. 5) ; servitude sur propriété privée : autorisation par le maire, délai de deux mois, péremption à 6/3 mois, indemnisation de l'ensemble des préjudices directs et certains, président du TJ en cas de contestation, redevances plafonnées avec réponse en deux mois (L. 46, L. 47, L. 47-1, L. 48, L. 53) ; RIP : compétence transférée, mise à disposition aux opérateurs ou utilisateurs de réseaux indépendants (L. 1425-1) ; dossier d'information au maire un mois avant et avis bloquant du chef d'établissement pénitentiaire (L. 34-9-1) ; fibre : accès au-delà du premier point, accès actif/virtuel, travaux achevés en six mois, pas de contrepartie financière, deux offres refusées (L. 33-6, L. 34-8-3) ; interconnexion : faire droit aux demandes justifiées, refus motivé, pouvoir d'imposition de l'autorité, obligations d'interopérabilité (L. 34-8) ; levée des obligations ex ante après préavis (L. 37-2 III) ; co-investissement : engagements contraignants 7 ans, accord d'un co-investisseur, mesures correctrices réservées, accès effectif des non co-investisseurs (L. 38-2-2).",
+  "source": "CPCE L. 32-3, L. 33-6, L. 34-8, L. 34-8-1-1, L. 34-8-2-3, L. 34-8-3, L. 34-9-1, L. 37-2, L. 38-2-2, L. 42-1, L. 42-2, L. 42-3, L. 46, L. 47, L. 47-1, L. 48, L. 51, L. 53, L. 1425-1 ; directive (UE) 2018/1972 art. 49, 57, 76 ; règlement (UE) 2024/1309",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-452",
+  "code": "cpce",
+  "articles": [
+   "L16",
+   "L17",
+   "L18",
+   "L19",
+   "L20",
+   "L21",
+   "L25",
+   "L26",
+   "L28",
+   "L29",
+   "L30",
+   "L31",
+   "L34",
+   "L36"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison aux anciens codes (lot 2) : extinction du cuivre soumise à notification préalable à l'ARCEP et produit d'accès de substitution de qualité comparable (L. 38-2-3) ; délais d'attribution des numéros fixés par décret, le silence de trois semaines valant rejet (L. 44 I bis, R. 20-44-37) ; portabilité : conservation du numéro au moins un mois après résiliation, réactivation en cas d'échec, résiliation cimaire, remboursement de l'avoir prépayé (L. 44-4) ; service universel : tout utilisateur final, prix abordable, mesures particulières pour les handicapés (L. 35-1) ; accès équivalent aux services d'urgence pour les handicapés (L. 33-1 o) ; contribution de l'État aux frais d'équipement de l'alerte (L. 33-1 f bis) ; suivi de consommation gratuit et notifications (L. 224-30) ; préavis de résiliation de dix jours (L. 224-39), résiliation sans frais dans les quatre mois après modification unilatérale (L. 224-33), résiliation anticipée à douze mois pour les engagements supérieurs avec plafond de 20 % (L. 224-28 II) ; secret des communications étendu aux services en ligne, exceptions anti-spam/antivirus, interdiction de l'analyse publicitaire sans consentement exprès renouvelé annuellement (L. 32-3) ; effacement de toutes les données de communication, exception d'acheminement, présomption de consentement pour les appels d'urgence (L. 34-1) ; délai d'un an à compter de la connexion et compensation des surcoûts à la demande de l'État (L. 34-1 II bis, VI) ; démarchage téléphonique sur consentement préalable (L. 223-1 du code de la consommation), numéros surtaxés assimilés à la prospection (L. 34-5) ; obligations postales de secret, confidentialité, intégrité, protection des données et accès des handicapés (L. 3-2) ; désignation du prestataire du service universel par décret (L. 2).",
+  "source": "CPCE L. 2, L. 3-2, L. 32-3, L. 33-1, L. 34-1, L. 34-5, L. 35-1, L. 38-2-3, L. 44, R. 20-44-37, L. 44-4, L. 224-28, L. 224-30, L. 224-33, L. 224-39 ; code de la consommation L. 223-1 ; directive (UE) 2018/1972 art. 84, 110",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-453",
+  "code": "cpce",
+  "articles": [
+   "L37",
+   "L38",
+   "L41",
+   "L43",
+   "L45",
+   "L49",
+   "L52",
+   "L53",
+   "L54",
+   "L55",
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison aux anciens codes (lot 3) : régime tarifaire spécifique de la presse (L. 4) ; accès de droit aux éléments essentiels de l'infrastructure postale sans condition de nécessité (L. 3-1) ; réclamations gratuites et saisine de l'ARCEP (L. 3-2 e, L. 5-7-1) ; décision de règlement des différends en quatre mois conformément à l'article 27 (et non 26) de la directive 2018/1972 ; récidive : taux de 5 % en cas de nouvelle violation de la même obligation sans limite de cinq ans (L. 36-11) ; maintien des articles L. 2 et L. 2-2 harmonisé avec l'article 49 ; assignations satellitaires : avis des autorités affectataires et peine de 6 mois/75 000 € (L. 97-2, L. 97-3) ; servitudes radioélectriques : champ limité aux centres des services de l'État, indemnité fixée par le tribunal administratif avec forclusion d'un an, obligation de faire cesser les perturbations même hors zones (L. 54, L. 57, L. 61) ; autorisation des équipements mobiles : exception des réseaux 4G et antérieurs, critère de confidentialité des messages, exclusions des appareils des utilisateurs finaux/passifs, plafond de huit ans, nullité des conventions sans autorisation (L. 34-11, L. 34-13) ; peines : blocage administratif couvert, interdictions d'exercer de 5 ans/3 ans, exception de sauvegarde de la vie et du navire pour les câbles sous-marins, alternative « ou l'une de ces deux peines seulement » (L. 39-3, L. 39-4, L. 39-6, L. 81) ; noms de domaine : éligibilité limitée à l'Union européenne, motifs de refus (ordre public, bonnes mœurs, droits garantis par la Constitution ou la loi, PI, personnalité, nom public), recours de deux mois devant l'office puis juge judiciaire (L. 45-2, L. 45-3, L. 45-6).",
+  "source": "CPCE L. 2, L. 3-1, L. 3-2, L. 4, L. 5-7-1, L. 34-11, L. 34-13, L. 36-11, L. 39-3, L. 39-4, L. 39-6, L. 45-2, L. 45-3, L. 45-6, L. 54, L. 57, L. 61, L. 81, L. 97-2, L. 97-3 ; directive (UE) 2018/1972 art. 27",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-454",
+  "code": "cpce",
+  "articles": [
+   "L19",
+   "L26",
+   "L31",
+   "L35"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet conservés car imposés par les tests du compilateur ou la matrice UE : service universel financé par aide budgétaire directe plutôt que fonds parafiscal (art. 19, mots « haut débit » et « parafiscaux » exigés) ; préavis de résiliation ramené à dix jours au lieu d'un mois (art. 26, ancien L. 224-39) ; distribution postale six jours par semaine au-delà du minimum de cinq jours (art. 35, mots « six jours par semaine » exigés) ; suppression de Bloctel remplacée par le consentement préalable au démarchage (art. 31).",
+  "source": "tests compile_code_cpce_minimal.py ; matrice UE TEL-06, POST-03 ; CPCE L. 224-39, L. 35-1 ; directive 97/67/CE art. 3",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-1",
   "code": "crpa",
   "articles": [
