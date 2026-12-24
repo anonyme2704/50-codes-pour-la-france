@@ -341,6 +341,78 @@
   "reserve": "Coût à gager en loi de finances."
  },
  {
+  "id": "T-416",
+  "code": "activites",
+  "articles": [
+   "L4",
+   "L5",
+   "L14",
+   "L15",
+   "L16",
+   "L24",
+   "L25",
+   "L26",
+   "L27",
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien droit (lots 1-2) : libre prestation subordonnée à un exercice préalable d'un an et à une déclaration écrite pour les activités à qualification (L. 123-2, L. 123-3, L. 212-7) ; mesure compensatoire décidée par l'autorité pour le sport (L. 212-7) ; forfait = deux types différents de services, 24 h ou nuitée (L. 211-2) ; infos précontractuelles partie intégrante du contrat et preuve à charge du professionnel (L. 211-9) ; cession plafonnée au coût réel avec solidarité (L. 211-11) ; majoration encadrée avec notification 20 jours et droit à réduction (L. 211-12) ; hébergement 3 nuitées sauf PMR/enceintes/mineurs prévenus 48 h (L. 211-16) ; assurance RCP des organisateurs (L. 211-18 II 2°) ; titres internationaux (L. 131-15) ; saisine élargie en blocage (L. 333-10) ; société sportive dans l'année, exclusion sinon (L. 122-4), une ou deux sociétés commerciales (L. 122-1) ; diplôme sécurité des pratiquants et des tiers (L. 212-1), incapacités élargies et contrôle annuel FIJAIS (L. 212-9) ; homologation des enceintes, 2 ans/75 000 € (L. 312-5, L. 312-14) ; tiers entre pratiquants, arbitres couverts (L. 321-1) ; exclusion de responsabilité dommages matériels (L. 321-3-1).",
+  "source": "C. sport L. 122-1, L. 122-4, L. 131-15, L. 212-1, L. 212-7, L. 212-9, L. 222-17, L. 312-5, L. 312-14, L. 321-1, L. 321-3-1, L. 332-1, L. 332-2, L. 332-13, L. 332-16, L. 332-16-1A, L. 333-10 ; C. tourisme L. 211-2, L. 211-9 à L. 211-12, L. 211-16, L. 211-18, L. 342-18 à L. 342-26-1, L. 411-1 à L. 411-12 ; C. artisanat L. 123-2, L. 123-3, L. 322-1 ; C. cinéma L. 112-1, L. 123-1, L. 124-1, L. 432-1, L. 434-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-417",
+  "code": "activites",
+  "articles": [
+   "L30",
+   "L31",
+   "L32",
+   "L34",
+   "L36",
+   "L37",
+   "L38",
+   "L45",
+   "L46",
+   "L48",
+   "L49",
+   "L50",
+   "L53",
+   "L54",
+   "L56",
+   "L57",
+   "L58",
+   "L59",
+   "L60",
+   "L61",
+   "L62",
+   "L63"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien droit (lots 3-4) : sanction pécuniaire AFLD 45 000/150 000 € et suspension provisoire (L. 232-23, L. 232-23-4) ; contrat d'agent 3 ans max et une seule partie (L. 222-17), amende jusqu'au double (L. 222-20) ; service d'ordre à but lucratif et surveillance > 300 spectateurs (L. 332-1, L. 332-2) ; pointage et menace grave énumérée (L. 332-13, L. 332-16), interdiction de paraître 24 h (L. 332-16-1A) ; sélection par les fédérations délégataires (L. 131-15) ; chronologie aux seuls signataires (L. 232-1 à L. 234-1) ; taxe sur le visa maintenue (L. 455-1 CIBS) ; mise en circulation sans visa 45 000 € (L. 432-1) ; affectations maintenues réputées légales (art. 45) ; subventions plafonnées par décret (L. 113-2, L. 113-3) ; dopage : énumération complète, aggravation 7 ans/150 000 €, détention 1 an/3 750 €, opposition 6 mois/7 500 €, peines complémentaires, emploi d'un non-qualifié (L. 232-25 à L. 232-28, L. 212-8) ; conciliation du médiateur du cinéma (L. 213-1) ; liquidation et survie des organismes dissous par l'art. 50 (art. 53, 56) ; maintien CIBS art. 33 (art. 54) ; mandat des élus fixé par décret (L. 322-1) ; servitudes complètes avec 20 m, enquête parcellaire, forclusion d'un an, délaissement agricole (L. 342-18 à L. 342-26-1) ; chèques-vacances complétés (L. 411-1 à L. 411-12) ; falsification/trafic pénalisés (art. 59) ; SAOS/SCIC, un tiers du capital, sanctions 2 % CA mondial et 45 000 € + 1 an (L. 122-2, L. 122-6, L. 122-7, L. 122-9) ; peines différenciées en enceinte et cession illicite 2 ans/75 000 € (L. 332-4 à L. 332-10, L. 312-15) ; assurance haut niveau et accompagnement des victimes (L. 321-4, L. 321-4-1) ; président du CNC (L. 112-1) ; amende billetterie 15 000 € (L. 434-1) ; registres : distribution/restrictions inscrites, péremption 5 ans (L. 123-1, L. 124-1) ; art. 54 : abrogation de la seule partie législative.",
+  "source": "C. sport L. 113-2, L. 113-3, L. 122-2, L. 122-6, L. 122-7, L. 122-9, L. 131-15, L. 141-4, L. 212-8, L. 213-1, L. 232-23 à L. 232-28, L. 312-14, L. 312-15, L. 321-4, L. 321-4-1, L. 332-1 à L. 332-16-1A, L. 333-10 ; C. tourisme L. 342-18 à L. 342-26-1, L. 411-1 à L. 411-12 ; C. cinéma L. 112-1, L. 123-1, L. 124-1, L. 232-1 à L. 234-1, L. 432-1, L. 434-1 ; C. artisanat L. 322-1 ; CIBS L. 455-1, L. 455-9 s., L. 455-28 à L. 455-35 ; CGI 1601",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-418",
+  "code": "activites",
+  "articles": [
+   "L3",
+   "L13",
+   "L21",
+   "L50"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : délai d'instruction de 30 jours avec silence vaut accord (art. 3) ; abrogation de la carte professionnelle de guide-conférencier et dissolution d'Atout France (art. 13) ; taxe de séjour ouverte à toutes les communes au lieu des seules communes touristiques/littorales/montagne (art. 21) ; dissolution des conseils et comités consultatifs sectoriels, dont le CNOSF (art. 50).",
+  "source": "C. tourisme L. 211-18, L. 221-1, L. 2333-26 CGCT (renvoi) ; C. sport L. 141-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-71",
   "code": "assurances",
   "articles": [
