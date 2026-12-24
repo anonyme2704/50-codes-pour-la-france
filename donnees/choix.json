@@ -8896,6 +8896,81 @@
   "reserve": ""
  },
  {
+  "id": "T-459",
+  "code": "douanes",
+  "articles": [
+   "L2",
+   "L8",
+   "L9",
+   "L10",
+   "L15",
+   "L17",
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : territoire douanier défini, incluant Monaco par la convention de 1963 (L. 121-2) ; pas de délai de trente jours pour les entrepôts et régimes particuliers, décision de l'autorité douanière (art. 211 CDU) ; le contradictoire préalable de l'article 9 ne vise pas les contrôles, AMR et retenues (L. 311-2) ; remboursement des droits indûment acquittés sauf répercussion sur l'acheteur (L. 331-6), avec intérêts moratoires ; déclaration d'argent liquide aussi aux frontières intra-UE et retenue interne de 30 jours (L. 152-1 CMF, L. 427-41) ; retenue prolongeable à 90 jours puis consignation 12 mois, recours devant le président de la chambre de l'instruction (L. 152-4 II CMF, L. 427-45) ; amende égale à 50 % du montant non déclaré, sans condition d'intention (L. 152-4 I CMF) ; prohibition d'exporter des matériels de guerre hors UE sans autorisation (L. 2335-2 code de la défense) et peines nucléaires 5 ans/75 000 € à 30 ans/7,5 M€ (L. 1333-13-1 et suivants) ; contrôles en zone contiguë, ZEE et plateau continental (L. 121-4, L. 422-20).",
+  "source": "Code des douanes L. 121-2, L. 121-4, L. 311-2, L. 331-6, L. 422-20, L. 427-41, L. 427-45 ; CMF L. 152-1, L. 152-4 ; code de la défense L. 1333-13-1 à L. 1333-13-6, L. 2335-2 ; règlements (UE) 952/2013, 2018/1672",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-460",
+  "code": "douanes",
+  "articles": [
+   "L25",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L31",
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : visite en rayon des douanes : aires de stationnement d'autoroute et de péage, extension à 50 km sur les lignes internationales désignées (L. 422-2 4°-5°) ; raisons plausibles limitées à la liste des infractions des titres I et IV du livre V et du chapitre II du titre V du livre Ier CMF (L. 422-3) ; copie du procès-verbal remise à la personne et transmise au procureur (L. 422-4) ; visite domiciliaire : ordonnance du JLD réservée aux locaux d'habitation, fenêtre 6 h-21 h, présence de l'occupant ou de deux témoins, véhicules aménagés utilisés comme résidence, flagrant délit jamais sur locaux d'habitation à peine de nullité, délais de recours précisés (L. 422-5, L. 423-13, L. 423-14, L. 423-19, L. 423-24, L. 423-27) ; locaux professionnels entre 8 h et 20 h sans ordonnance (L. 422-5) ; retenue douanière : exclue pour les délits du titre III du livre V, régime des mineurs (CJPM), prolongation justifiée par les nécessités de l'enquête, droits selon le régime de garde à vue du CPP (L. 432-1, L. 432-2, L. 432-5, L. 432-12) ; droit à l'erreur : régularisation exclue pour les ressources propres de l'UE, limitée au délai de reprise, délai fixé par l'administration, sans intérêt de retard (L. 313-1) ; amende au plus 3 700 € quand aucun droit éludé (L. 515-2) ; transaction sur demande de l'auteur, interdite après jugement définitif, consentements du procureur/président de juridiction/Parquet européen (L. 613-1 à L. 613-4) ; recours : contestation sous 3 ans, décision sous 6 mois, saisine du tribunal judiciaire sous 2 mois avec suspension de la prescription, différé de paiement contre garanties (L. 331-1, L. 331-2, L. 332-2).",
+  "source": "Code des douanes L. 313-1, L. 331-1, L. 331-2, L. 332-2, L. 422-2 à L. 422-5, L. 423-13, L. 423-14, L. 423-19, L. 423-24, L. 423-27, L. 432-1, L. 432-2, L. 432-5, L. 432-12, L. 515-2, L. 613-1 à L. 613-4 ; code de la justice pénale des mineurs L. 311-1 à L. 311-5, L. 411-1, L. 413-1 à L. 413-15 ; règlement (UE) 952/2013 art. 22, 44, 45",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-461",
+  "code": "douanes",
+  "articles": [
+   "L33",
+   "L34",
+   "L35",
+   "L36",
+   "L46",
+   "L49",
+   "L50",
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : prescription : suspension par la contestation et interruption par procès-verbal jusqu'à 10 ans, reprise jusqu'à 10 ans pour fraude révélée par une procédure juridictionnelle, action publique pénale de 3 ans, amendes/confiscations comme les peines correctionnelles, 6 ans pour les contributions indirectes, recouvrement des AMR selon le LPF (L. 322-1 à L. 322-3, L. 612-1 à L. 612-3, L. 323-8) ; droit de communication : copie et saisie, personnes non identifiées pour la recherche de la fraude après avis CNIL, secret professionnel non opposable aux administrations publiques (L. 421-1, L. 421-3, L. 421-4) ; mainlevée sans garantie pour le propriétaire de bonne foi non poursuivi, frais de garde remboursés, exclusion des marchandises prohibées (L. 631-1, L. 631-3) ; indemnité de saisie non fondée au taux de l'intérêt légal sur la valeur des objets (L. 631-11) ; délits : amende de 2 fois la valeur (L. 513-1), manœuvres intentionnelles 5 ans/2 fois (L. 513-4, L. 513-8), bande organisée et marchandises dangereuses 10 ans/10 fois (L. 513-3, L. 513-5), biens à double usage 5 ans/3 fois (L. 513-2), blanchiment 10 ans/5 fois la somme, 10 fois en bande organisée (L. 513-12, L. 513-14), confiscation sous réserve des droits du propriétaire de bonne foi et pouvoir de réduction du juge (L. 542-1, L. 521-1), prohibées « à quelque titre que ce soit » avec restrictions et règles de qualité (L. 231-1), action pour les sanctions fiscales (L. 611-3) ; anonymat des agents : exceptions (poursuites, audition pénale), accès des juridictions à l'identité, témoignage et partie civile sous le numéro (L. 411-3, L. 411-9, L. 411-10) ; armes selon L. 435-1 et L. 214-2 CSI (L. 411-11, L. 411-12) ; peine de révélation d'identité des agents habilités 5 ans/75 000 €, 7 ans si violences (L. 513-23) ; refus d'obtempérer du conducteur 1 an/15 000 € + confiscation (L. 422-19, L. 513-17) ; dépistage interne : indices sérieux, consentement exprès écrit, refus puni 1 an/3 750 € (L. 422-17, L. 513-22) ; techniques spéciales : information pour la surveillance, autorisation pour les livraisons surveillées, infiltration limitée à la liste des délits graves, non-condamnation sur seules déclarations de l'agent infiltré (L. 427-3, L. 427-6, L. 427-14, L. 427-22).",
+  "source": "Code des douanes L. 231-1, L. 322-1 à L. 322-3, L. 323-8, L. 411-3, L. 411-9 à L. 411-12, L. 421-1, L. 421-3, L. 421-4, L. 422-17, L. 422-19, L. 427-3, L. 427-6, L. 427-14, L. 427-22, L. 513-1 à L. 513-5, L. 513-8, L. 513-12, L. 513-14, L. 513-17, L. 513-22, L. 513-23, L. 521-1, L. 542-1, L. 611-3, L. 612-1 à L. 612-3, L. 631-1, L. 631-3, L. 631-11 ; CSI L. 214-2, L. 435-1 ; règlement (UE) 2021/821",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-462",
+  "code": "douanes",
+  "articles": [
+   "L8",
+   "L10",
+   "L29",
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet : pas de délai chiffré pour les entrepôts et régimes particuliers (art. 8) ; remboursement des droits indûment perçus avec intérêts moratoires au taux légal, sans délai impératif de 30 jours supprimé (art. 10, test exige « intérêts moratoires ») ; amende forfaitaire au plus de 3 700 € quand aucun droit n'est éludé, dans une logique de proportionnalité (art. 29, ancien L. 515-2) ; transaction librement consentie par écrit après conseil d'un avocat, sur demande de l'auteur (art. 31, sans délai de réflexion chiffré).",
+  "source": "tests compile_code_douanes_minimal.py ; code des douanes L. 515-2 ; règlement (UE) 952/2013 art. 42",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-31",
   "code": "education",
   "articles": [
