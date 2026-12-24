@@ -146,7 +146,7 @@ Conformément à l'article 11 de la Déclaration des droits de l'homme et du cit
 
 5° les pratiques commerciales illicites et les produits dangereux ;
 
-6° les noms de domaine utilisés par une menace contre la défense ou la sécurité nationale, dans les conditions de l'article L. 2321-2-3 du code de la défense. Toute mesure est motivée, proportionnée et susceptible de recours devant le juge administratif. L'extension d'une décision de justice aux services qui reprennent le service bloqué en est l'exécution. Les dispositions qui organisent ces mesures demeurent en vigueur. Les injonctions relevant du 1° sont transmises sans délai à une personnalité qualifiée indépendante, désignée au sein de l'Autorité de régulation de la communication audiovisuelle et numérique. Celle-ci peut en saisir le juge administratif, qui statue en urgence. Le présent article s'applique sans préjudice des mesures prévues à l'article 66 du Code de la consommation minimal en application du règlement (UE) 2017/2394.
+6° les noms de domaine utilisés par une menace contre la défense ou la sécurité nationale, dans les conditions de l'article L. 2321-2-3 du code de la défense antérieur. Toute mesure est motivée, proportionnée et susceptible de recours devant le juge administratif. L'extension d'une décision de justice aux services qui reprennent le service bloqué en est l'exécution. Les dispositions qui organisent ces mesures demeurent en vigueur. Les injonctions relevant du 1° sont transmises sans délai à une personnalité qualifiée indépendante, désignée au sein de l'Autorité de régulation de la communication audiovisuelle et numérique. Celle-ci peut en saisir le juge administratif, qui statue en urgence. Le présent article s'applique sans préjudice des mesures prévues à l'article 66 du Code de la consommation minimal en application du règlement (UE) 2017/2394.
 
 
 **Article 25. Transparence contractuelle**
@@ -293,7 +293,7 @@ Le présent code entre en vigueur le premier jour du septième mois suivant sa p
 
 **Article 51. Coordination inter-codes**
 
-Les dispenses et droits prévus aux articles 6, 9 et 12 s'appliquent par dérogation au code de l'urbanisme, au code de la voirie routière et à la loi n° 65-557 du 10 juillet 1965, dans la limite des réserves qu'ils prévoient. Les missions de service public de La Poste prévues par la loi n° 90-568 du 2 juillet 1990, ainsi que par l'article L. 518-25 du code monétaire et financier, ne sont pas affectées par l'article 36.
+Les dispenses et droits prévus aux articles 6, 9 et 12 s'appliquent par dérogation au code de l'urbanisme, au code de la voirie routière et à la loi n° 65-557 du 10 juillet 1965, dans la limite des réserves qu'ils prévoient. Les missions de service public de La Poste prévues par la loi n° 90-568 du 2 juillet 1990, ainsi que par l'article 66 du code monétaire et financier minimal, ne sont pas affectées par l'article 36.
 
 
 **Article 52. Agence nationale des fréquences, fréquences de l'État et assignations satellitaires**

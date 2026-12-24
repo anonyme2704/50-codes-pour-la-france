@@ -538,7 +538,7 @@ Les agents chargés de la circulation régulent manuellement le trafic par injon
 
 **Article R. 6. Modalités d'écart latéral et de signalisation des manœuvres**
 
-L'écart latéral minimal pour dépasser un piéton, un cavalier, un animal, un attelage ou un engin à deux ou trois roues est de un mètre en agglomération et de un mètre cinquante hors agglomération. Le chevauchement d'une ligne continue pour dépasser un cycle ou un engin de déplacement personnel est autorisé dans les conditions de l'article 20 du code législatif. Les manœuvres sont annoncées préalablement par les feux indicateurs. Les modalités de mesure de l'écart latéral et les caractéristiques des dispositifs de signalisation des manœuvres sont précisées par l'instruction technique unique publiée en open data.
+L'écart latéral minimal pour dépasser un piéton, un cavalier, un animal, un attelage ou un engin à deux ou trois roues est de un mètre en agglomération et de un mètre cinquante hors agglomération. Le chevauchement d'une ligne continue pour dépasser un cycle ou un engin de déplacement personnel est autorisé dans les conditions de l'article 20 de la partie législative du présent code. Les manœuvres sont annoncées préalablement par les feux indicateurs. Les modalités de mesure de l'écart latéral et les caractéristiques des dispositifs de signalisation des manœuvres sont précisées par l'instruction technique unique publiée en open data.
 
 
 **Article R. 7. Modalités techniques de sécurité dans les tunnels et aux passages à niveau**
@@ -548,7 +548,7 @@ Dans les tunnels de plus de 500 mètres du réseau routier transeuropéen, les e
 
 **Article R. 8. Modalités d'homologation des équipements de sécurité**
 
-Les équipements essentiels de sécurité et les pneumatiques répondent aux exigences de l'article 51 du code législatif et du règlement (UE) 2019/2144. Seuls le gilet haute visibilité et le triangle de présignalisation sont requis, conformément à l'article 53 du code législatif. Les caractéristiques techniques, les modalités d'homologation et les conditions d'installation des dispositifs homologués adaptés aux enfants de moins de dix ans sont précisées par l'instruction technique unique publiée en open data. Les modalités de contrôle en bord de route sont celles prévues par la directive 2014/47/UE.
+Les équipements essentiels de sécurité et les pneumatiques répondent aux exigences de l'article 51 de la partie législative du présent code et du règlement (UE) 2019/2144. Seuls le gilet haute visibilité et le triangle de présignalisation sont requis, conformément à l'article 53 de la partie législative du présent code. Les caractéristiques techniques, les modalités d'homologation et les conditions d'installation des dispositifs homologués adaptés aux enfants de moins de dix ans sont précisées par l'instruction technique unique publiée en open data. Les modalités de contrôle en bord de route sont celles prévues par la directive 2014/47/UE.
 
 
 **Article R. 9. Modalités de notification et de restitution du véhicule en fourrière**
@@ -597,7 +597,7 @@ L'immatriculation d'un véhicule s'effectue instantanément en ligne. La convers
 
 **Article R. 16. Modalités de constatation et de traitement des contraventions**
 
-Les contraventions de première à cinquième classe sont celles des articles 64 à 68 du code législatif, avec les plafonds et retraits de points qui y sont fixés. Les excès de vitesse inférieurs à 20 km/h relèvent de la troisième classe sur les voies limitées à plus de 50 km/h et de la quatrième classe sur les voies limitées à 50 km/h ou moins, sans retrait de point en dessous de 5 km/h et avec un point à partir de 5 km/h. Le dépassement de 50 km/h ou plus est un délit, puni comme il est dit à l'article 68 du code législatif. Les modalités de constatation, de notification et de recouvrement des contraventions, ainsi que les barèmes de majoration, sont fixées par décret en Conseil d'État dans le respect de ces classes.
+Les contraventions de première à cinquième classe sont celles des articles 64 à 68 de la partie législative du présent code, avec les plafonds et retraits de points qui y sont fixés. Les excès de vitesse inférieurs à 20 km/h relèvent de la troisième classe sur les voies limitées à plus de 50 km/h et de la quatrième classe sur les voies limitées à 50 km/h ou moins, sans retrait de point en dessous de 5 km/h et avec un point à partir de 5 km/h. Le dépassement de 50 km/h ou plus est un délit, puni comme il est dit à l'article 68 de la partie législative du présent code. Les modalités de constatation, de notification et de recouvrement des contraventions, ainsi que les barèmes de majoration, sont fixées par décret en Conseil d'État dans le respect de ces classes.
 
 
 **Article R. 17. Modalités de constatation des délits routiers et d'échange transfrontalier**

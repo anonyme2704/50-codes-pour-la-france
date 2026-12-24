@@ -413,6 +413,19 @@
   "reserve": ""
  },
  {
+  "id": "T-512",
+  "code": "activites",
+  "articles": [
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Citation de l'article L. 211-11 du code de la sécurité intérieure écrite avec « antérieur » (article maintenu par le code minimal, art. 4).",
+  "source": "Code de la sécurité intérieure L. 211-11",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-71",
   "code": "assurances",
   "articles": [
@@ -5143,6 +5156,20 @@
   "reserve": ""
  },
  {
+  "id": "T-511",
+  "code": "cjf",
+  "articles": [
+   "L14",
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Harmonisation des articles 14, 21 et 48 : un élu local n'est justiciable que dans les seuls cas prévus aux articles 20 et 21 (inexécution d'une décision de justice, gestion de fait, ordre de réquisition avec avantage injustifié dans un intérêt personnel), comme dans l'ancien droit.",
+  "source": "CJF L. 131-2, L. 131-3, L. 131-4, L. 131-14, L. 131-15",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-24",
   "code": "cjpm",
   "articles": [
@@ -5779,6 +5806,19 @@
   "reserve": ""
  },
  {
+  "id": "T-513",
+  "code": "coj",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "L'organisme mentionné au premier alinéa de l'article L. 133-5-10 du code de la sécurité sociale (recouvrement) remplacé par l'organisme de recouvrement mentionné à l'article 48 du code de la sécurité sociale minimal (guichet unique fiscal et social).",
+  "source": "Code de la sécurité sociale L. 133-5-10 ; code de la sécurité sociale minimal art. 48",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "6-36",
   "code": "commande_publique",
   "articles": [
@@ -6028,6 +6068,19 @@
   "position": "",
   "regle": "Choix propres au projet conservés car imposés par les tests du compilateur et la matrice UE : seuil d'open data des données essentielles à 25 000 € HT (art. 11 ; l'ancien R. 2196-1 prévoit 40 000 €) ; interdiction réglementaire des clauses sociales/SPASER maintenue (art. 8, mot « SPASER » exigé) ; chiffre d'affaires minimal plafonné au double de la valeur estimée (art. 22 ; l'ancien R. 2142-7 prévoit une fois et demie, matrice UE MP-07 exige « double de la valeur estimée »).",
   "source": "tests compile_code_commande_publique_minimal.py ; matrice UE MP-07 ; CCP R. 2196-1, R. 2142-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-514",
+  "code": "commande_publique",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Citations des articles L. 1411-5, L. 1414-2 et L. 1411-7 du code général des collectivités territoriales écrites « du code ... antérieur » (articles maintenus) au lieu de « du même code ».",
+  "source": "CGCT L. 1411-5, L. 1411-7, L. 1414-2",
   "option": "",
   "reserve": ""
  },
@@ -7709,6 +7762,20 @@
   "position": "",
   "regle": "Choix propres au projet conservés car imposés par les tests du compilateur ou la matrice UE : service universel financé par aide budgétaire directe plutôt que fonds parafiscal (art. 19, mots « haut débit » et « parafiscaux » exigés) ; préavis de résiliation ramené à dix jours au lieu d'un mois (art. 26, ancien L. 224-39) ; distribution postale six jours par semaine au-delà du minimum de cinq jours (art. 35, mots « six jours par semaine » exigés) ; suppression de Bloctel remplacée par le consentement préalable au démarchage (art. 31).",
   "source": "tests compile_code_cpce_minimal.py ; matrice UE TEL-06, POST-03 ; CPCE L. 224-39, L. 35-1 ; directive 97/67/CE art. 3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-515",
+  "code": "cpce",
+  "articles": [
+   "L24",
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Art. 24 : citation de l'article L. 2321-2-3 du code de la défense écrite avec « antérieur » (régime maintenu par l'article 56 du code de la défense minimal). Art. 51 : renvoi à l'article 66 du code monétaire et financier minimal (missions de La Poste) au lieu de l'article L. 518-25 de l'ancien code.",
+  "source": "Code de la défense L. 2321-2-3 ; code monétaire et financier L. 518-25 ; code monétaire et financier minimal art. 66",
   "option": "",
   "reserve": ""
  },
@@ -10399,6 +10466,19 @@
   "position": "",
   "regle": "Choix propre au projet, sans position publique connue : abrogation des obligations prescriptives de sobriété (extinction des enseignes, plafonds de température, plans de sobriété : L. 241-1, R. 241-26) ; les mesures d'urgence de l'article 56 sont réservées (L. 143-6-2).",
   "source": "C. énergie antérieur : L. 241-1, R. 241-26, L. 143-6-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-516",
+  "code": "energie",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Sanctions de l'article L. 432-13 du code pénal (pantouflage) renvoyées à l'article 65 du code pénal minimal, qui les reprend (trois ans et 200 000 euros).",
+  "source": "Code pénal L. 432-13 ; code pénal minimal art. 65",
   "option": "",
   "reserve": ""
  },
@@ -14792,6 +14872,21 @@
   "position": "",
   "regle": "Choix propres au projet, sans position publique connue : abrogation des ZFE Crit'Air, open data kilométrique gratuit et délit autonome de fraude au compteur (2 ans / 30 000 €), exemption de l'entrave pour la seule participation à une manifestation régulièrement déclarée, droit à l'erreur de quinze jours pour manquements administratifs listés par décret, contestation numérique gratuite sans consignation avec amende civile de 450 € pour requête dilatoire, jugement en trente jours des recours sur le permis avec suspension d'exécution sauf alcool/stupéfiants/accident corporel, preuve de notification effective avant majoration, compétence exclusive de la loi pour toute nouvelle incrimination à points ou emprisonnement, abrogation des mentions publicitaires obligatoires L. 328-1 et L. 328-2.",
   "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-517",
+  "code": "route",
+  "articles": [
+   "R6",
+   "R8",
+   "R16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Partie réglementaire : « du code législatif » remplacé par « de la partie législative du présent code » (articles L. 20, 51, 53, 64 à 68).",
+  "source": "Code de la route, partie législative, art. L. 20, L. 51, L. 53, L. 64 à L. 68",
   "option": "",
   "reserve": ""
  },
