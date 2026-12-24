@@ -18915,5 +18915,87 @@
   "source": "CIBS art. L. 425-1 et suivants",
   "option": "Suppression de cette taxe.",
   "reserve": ""
+ },
+ {
+  "id": "T-507",
+  "code": "voirie",
+  "articles": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : définition du domaine public routier avec exception des voies ferrées et mission de veille de l'État (cohérence, sécurité, statistiques) (L. 111-1) ; dépenses d'entretien obligatoires (L. 141-8) (art. 1) ; mesures correctives obligatoires et certificat d'aptitude des auditeurs de sécurité routière (L. 118-6, L. 118-7) (art. 2) ; représentant de l'État et danger immédiat pour la fermeture d'un ouvrage, tunnels régis par décret en Conseil d'État (L. 118-2) (art. 3) ; accord de la collectivité intéressée (cinq mois), décret en Conseil d'État et compensation financière du reclassement (L. 123-2, L. 123-3), enquête publique en cas d'atteinte à la desserte ou à la circulation (L. 131-4, L. 141-3) (art. 4) ; transfert du sol des propriétés bâties à la destruction du bâtiment, interdiction d'empiéter et des travaux confortatifs sauf monument historique, priorité d'acquisition des riverains sur les parcelles déclassées, autorité de délivrance de l'alignement individuel avec consultation obligatoire du maire (L. 112-2, L. 112-3, L. 112-5, L. 112-6, L. 112-8) (art. 5) ; rétablissement de la desserte avant l'entrée en vigueur des interdictions d'accès existantes sur routes express et déviations, droits des riverains d'autoroutes soumis à décret en Conseil d'État (L. 122-2, L. 151-3, L. 152-2) (art. 6) ; permission de voirie / permis de stationnement à titre précaire et révocable, gaz rétabli (L. 113-2, L. 113-3) (art. 7) ; délai de deux mois et silence valant autorisation d'exécuter les travaux (L. 115-1) (art. 8) ; encadrement des préenseignes : déclaration préalable, hors agglomération, champ de l'ancien droit, compétence de l'autorité de voirie (L. 581-19 et L. 581-6 code de l'environnement, L. 411-6 code de la route) (art. 9).",
+  "source": "Code de la voirie routière L. 111-1, L. 112-2, L. 112-3, L. 112-5, L. 112-6, L. 112-8, L. 113-2, L. 113-3, L. 115-1, L. 118-2, L. 118-6, L. 118-7, L. 122-2, L. 123-2, L. 123-3, L. 131-4, L. 141-3, L. 141-8, L. 151-3, L. 152-2, L. 154-1 ; code de l'environnement L. 581-6, L. 581-19 ; code de la route L. 411-6, L. 228-2, L. 228-3-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-508",
+  "code": "voirie",
+  "articles": [
+   "L10",
+   "L11",
+   "L13",
+   "L14",
+   "L15",
+   "L17",
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : cession du chemin rural exclue en cas de demande d'entretien par association syndicale dans les deux mois, mise en demeure des riverains avec délai d'un mois (L. 161-10, L. 161-11 code rural) ; chemins et sentiers d'exploitation : propriété présumée des riverains, usage commun, entretien proportionné à l'intérêt, suppression au consentement de tous (L. 162-1 à L. 162-3 code rural) (art. 10) ; entretien dépense obligatoire (L. 141-8) (art. 11) ; obligation d'itinéraires cyclables lors des réalisations ou rénovations de voies urbaines hors autoroutes et voies rapides (L. 228-2 code de la route), continuité des aménagements piétons et cyclistes (L. 228-3-1), définition des véloroutes (L. 154-1) (art. 13) ; contributions spéciales pour détériorations anormales et exploitations de mines, carrières, forêts sur routes entretenues à l'état de viabilité (L. 131-8, L. 141-9) (art. 14) ; principe de gratuité de l'usage des autoroutes avec péage par décret couvrant en concession la rémunération et l'amortissement des capitaux investis (L. 122-4), modulations sans effet sur les recettes totales (L. 119-7 I), non-discrimination directe ou indirecte élargie (L. 119-5, L. 119-9) (art. 15) ; publication des contrats dans le respect des secrets protégés par la loi (L. 122-4-1) (art. 17) ; péage en flux libre : un seul avis par trajet de vingt-quatre heures au plus, indemnités forfaitaires minorée de 10 euros et pleine de 90 euros, délai de deux mois pour payer ou protester (R. 419-2, R. 49-8-4-1) (art. 18).",
+  "source": "Code de la voirie routière L. 119-5, L. 119-7, L. 119-9, L. 122-4, L. 122-4-1, L. 131-8, L. 141-8, L. 141-9, R. 419-2, R. 49-8-4-1 ; code rural L. 161-10, L. 161-11, L. 162-1 à L. 162-3 ; code de la route L. 154-1, L. 228-2, L. 228-3-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-509",
+  "code": "voirie",
+  "articles": [
+   "L19",
+   "L21",
+   "L22",
+   "L23",
+   "L25",
+   "L33",
+   "L38",
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : installations annexes commerciales du réseau autoroutier concédé avec publicité préalable et agrément de l'attributaire après avis de l'ART dans un délai d'un mois (L. 122-23, L. 122-24, L. 122-27) (art. 19) ; consultation obligatoire de l'ART avant modification tarifaire ou de durée (trois mois), pouvoirs de recueil de données et d'expertise (L. 122-8, L. 122-31) (art. 21) ; exonération de péage limitée aux véhicules d'intérêt général prioritaires en opération sur autoroutes concédées (L. 122-4-3) (art. 22) ; échange de données SET pour le constat du défaut de paiement et rémunération transparente des prestataires (L. 119-3) (art. 23) ; amende de quatrième classe pour le dépannage sans agrément (R. 421-10) (art. 25) ; exclusion de l'occupation sans titre du champ des manquements formels (art. 33) ; principe de gratuité des ouvrages d'art, encadrement du financement des ouvrages non prévus et modération tarifaire en cas de dépassement (L. 122-4, L. 153-1) (art. 38) ; répression poursuivie devant la juridiction judiciaire sous réserve des questions préjudicielles administratives (L. 116-1), procès-verbaux faisant foi jusqu'à preuve contraire (L. 116-2), action en réparation imprescriptible (L. 116-6) (art. 41).",
+  "source": "Code de la voirie routière L. 116-1, L. 116-2, L. 116-6, L. 119-3, L. 122-4, L. 122-4-3, L. 122-8, L. 122-23, L. 122-24, L. 122-27, L. 122-31, L. 153-1, R. 421-10",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-510",
+  "code": "voirie",
+  "articles": [
+   "L3",
+   "L4",
+   "L7",
+   "L16",
+   "L20",
+   "L26",
+   "L28",
+   "L32",
+   "L36",
+   "L39"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet (imposés par les tests du compilateur ou volontairement retenus et enregistrés ici) : inspection des ponts tous les trois ans et annuellement en état dégradé (art. 3, chiffre introuvable déclaré dans le lot) ; consultation électronique de quinze jours pour le classement/déclassement (art. 4, chiffre introuvable déclaré) ; permissions de voirie en trente jours avec silence valant accord (art. 7, test « trente jours », réforme express du titre) ; interdiction des prolongations de concession sans mise en concurrence et choix du Parlement entre gratuité, régie et nouvelle concession (art. 16, test « prolongation », réforme du titre) ; aucune écotaxe kilométrique sans loi de finances expresse (art. 20, test « loi de finances ») ; aucune surtaxe affectée sans vote exprès (art. 26, test « vote exprès ») ; abrogation des rapports périodiques au Parlement remplacés par l'open data (art. 28) ; contentieux des projets routiers en premier et dernier ressort dans un délai de dix mois (art. 32) ; amende administrative de 750 euros pour les manquements formels de voirie (art. 33) ; évaluation triennale open data (art. 36, chiffre introuvable déclaré) ; abrogation des 446 articles législatifs de l'ancien code (art. 39, test « abrog »), les actes réglementaires, plans d'alignement et servitudes demeurant en vigueur.",
+  "source": "tests compile_code_voirie_minimal.py ; code_voirie_minimal/exigences_ue.py ; lots voirie_lot1.md à voirie_lot3.md (chiffres introuvables déclarés)",
+  "option": "",
+  "reserve": ""
  }
 ]
