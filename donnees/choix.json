@@ -2879,6 +2879,19 @@
   "reserve": ""
  },
  {
+  "id": "T-519",
+  "code": "cgfp",
+  "articles": [
+   "R3"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manche red team / blue team (décision CETATEXT000055159946, CAA, candidat évincé d'un recrutement contractuel territorial) : rétablissement de l'entretien obligatoire des candidats présélectionnés (ancien CGFP R. 332-12 et R. 332-15) et du recours en annulation du recrutement dans les deux mois (délai de droit commun, CJA R. 421-1).",
+  "source": "CGFP R. 332-12, R. 332-15 ; CJA R. 421-1 ; décision CETATEXT000055159946",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-1",
   "code": "cgi",
   "articles": [
