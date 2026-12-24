@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Ébauche. Ce code a été testé sur vingt décisions de justice, mais n'a pas été comparé article par article à l'ancien droit. Des erreurs et des oublis sont probables.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative
@@ -18,92 +18,92 @@ Le procès civil assure la protection effective des droits subjectifs dans un d�
 
 **Article 2. Maîtrise du litige par les parties**
 
-Seules les parties introduisent l'instance, en déterminent l'objet et peuvent y mettre fin à tout moment par désistement, acquiescement ou transaction. Le juge tranche conformément aux règles de droit applicables.
+Seules les parties introduisent l'instance, hors les cas où la loi en dispose autrement, en déterminent l'objet et peuvent y mettre fin par désistement (lequel requiert l'acceptation du défendeur s'il a présenté une défense au fond ou une fin de non-recevoir, sauf refus sans motif légitime) ou, pour les droits dont elles ont la libre disposition, par acquiescement ou transaction. Le juge doit se prononcer sur tout ce qui est demandé et seulement sur ce qui est demandé ; il tranche conformément aux règles de droit applicables et donne ou restitue leur exacte qualification aux faits et actes litigieux, sauf accord exprès des parties sur des droits disponibles ou mission d'amiable compositeur.
 
 
 **Article 3. Impartialité et indépendance du juge**
 
-Toute cause est jugée par un tribunal indépendant et impartial. Tout juge présentant un conflit d'intérêts se déporte immédiatement ou peut être récusé par une partie.
+Toute cause est jugée par un tribunal indépendant et impartial. Tout juge qui suppose en sa personne une cause de récusation ou estime en conscience devoir s'abstenir se déporte immédiatement ; une partie peut demander la récusation d'un juge ou le renvoi pour cause de suspicion légitime pour tout motif faisant objectivement douter de son impartialité. À peine d'irrecevabilité, la demande est formée dès que la partie a connaissance de sa cause et en aucun cas après la clôture des débats.
 
 
 **Article 4. Principe du contradictoire**
 
-Nulle partie ne peut être jugée sans avoir été entendue ou appelée. Les parties se communiquent en temps utile leurs moyens de fait, leurs preuves et leurs moyens de droit ; le juge ne peut fonder sa décision sur un moyen relevé d'office sans avoir préalablement recueilli leurs observations.
+Nulle partie ne peut être jugée sans avoir été entendue ou appelée. Les parties se communiquent en temps utile leurs moyens de fait, leurs preuves et leurs moyens de droit ; le juge ne peut fonder sa décision sur un moyen relevé d'office sans avoir au préalable invité les parties à présenter leurs observations. Le juge ne peut retenir dans sa décision les moyens, explications et pièces invoqués ou produits par les parties que si celles-ci ont été à même d'en débattre contradictoirement.
 
 
 **Article 5. Intérêt et qualité à agir**
 
-L'action est ouverte à tous ceux qui ont un intérêt légitime au succès ou au rejet d'une prétention, sous réserve des cas dans lesquels la loi attribue le droit d'agir aux seules personnes qu'elle qualifie pour élever ou combattre une prétention, ou pour défendre un intérêt déterminé. Une association peut agir en défense des intérêts collectifs entrant dans son objet statutaire.
+L'action est ouverte à tous ceux qui ont un intérêt légitime au succès ou au rejet d'une prétention, sous réserve des cas dans lesquels la loi attribue le droit d'agir aux seules personnes qu'elle qualifie pour élever ou combattre une prétention, ou pour défendre un intérêt déterminé. Une association peut agir en défense des intérêts collectifs entrant dans son objet statutaire dans les cas et conditions prévus par la loi.
 
 
 **Article 6. Abus du droit d'agir en justice**
 
-Celui qui agit en justice de manière dilatoire ou abusive est condamné à une amende civile pouvant atteindre dix mille euros ainsi qu'à la réparation intégrale du préjudice et des frais de défense de son adversaire. L'amende civile est prononcée après que l'intéressé a été mis en mesure de présenter ses observations, par décision motivée tenant compte de la gravité du comportement et de ses ressources.
+Celui qui agit en justice de manière dilatoire ou abusive peut être condamné à une amende civile pouvant atteindre dix mille euros, sans préjudice des dommages-intérêts et des frais de défense qui seraient réclamés par son adversaire et alloués conformément à l'article 37. L'amende civile est prononcée après que l'intéressé a été mis en mesure de présenter ses observations, par décision motivée tenant compte de la gravité du comportement et de ses ressources.
 
 
 **Article 7. Compétence matérielle**
 
-Le tribunal judiciaire connaît de toutes les affaires civiles qui ne sont pas expressément attribuées par la loi au tribunal des activités économiques ou, jusqu'à sa suppression par le Code du travail minimal, au conseil de prud'hommes. Les incidents d'incompétence sont tranchés sans renvoi dilatoire par transfert numérique direct du dossier.
+Le tribunal judiciaire connaît de toutes les affaires civiles qui ne sont pas expressément attribuées par la loi au tribunal des activités économiques ou à la juridiction du travail. À peine d'irrecevabilité, l'exception d'incompétence est soulevée simultanément avec les autres exceptions, avant toute défense au fond ou fin de non-recevoir, motivée et accompagnée de la désignation de la juridiction revendiquée. La désignation s'impose aux parties et au juge de renvoi, auquel le dossier est transmis par voie numérique à défaut d'appel dans le délai de quinze jours prévu à l'article 39 ; toutefois, lorsque l'affaire relève d'une juridiction répressive, administrative, arbitrale ou étrangère, le juge renvoie seulement les parties à mieux se pourvoir.
 
 
 **Article 8. Compétence territoriale et représentation**
 
-La juridiction territorialement compétente est celle du domicile du défendeur, du lieu d'exécution du contrat ou du lieu du dommage, sauf clause attributive licite. La postulation territoriale des avocats est supprimée : tout avocat inscrit à un barreau français représente librement ses clients devant toute juridiction civile du territoire. Les dispositions contraires de la loi n° 71-1130 du 31 décembre 1971 cessent de s'appliquer.
+La juridiction territorialement compétente est celle du domicile du défendeur (ou de l'un d'eux en cas de pluralité), du lieu d'exécution du contrat, du lieu du fait dommageable ou du dommage subi en matière délictuelle, ou du domicile du créancier en matière d'aliments ; en matière réelle immobilière, la juridiction du lieu de situation de l'immeuble est seule compétente. Toute clause dérogeant aux règles de compétence territoriale est réputée non écrite, sauf entre commerçants et spécifiée de façon très apparente. La postulation territoriale des avocats est supprimée : tout avocat inscrit à un barreau français représente librement ses clients devant toute juridiction civile du territoire, à l'exception de la Cour de cassation devant laquelle demeurent applicables les règles relatives aux avocats au Conseil d'État et à la Cour de cassation. Les dispositions contraires de la loi n° 71-1130 du 31 décembre 1971 cessent de s'appliquer.
 
 
 **Article 9. Représentation sans avocat obligatoire**
 
-Devant le tribunal judiciaire statuant en première instance et le juge des référés, les parties peuvent se défendre elles-mêmes ou se faire assister ou représenter par un proche ou par toute personne habilitée par la loi, dans les litiges d'un montant inférieur ou égal à dix mille euros ou relevant de la compétence du juge des contentieux de la protection. Les règles de représentation obligatoire prévues par une loi spéciale demeurent applicables.
+Devant le tribunal judiciaire statuant en première instance et le juge des référés, les parties peuvent se défendre elles-mêmes ou se faire assister ou représenter par un proche (conjoint, concubin, partenaire lié par un pacte civil de solidarité, parent ou allié en ligne directe ou collatérale jusqu'au troisième degré inclus) ou par toute personne habilitée par la loi, le représentant non avocat justifiant d'un pouvoir spécial, dans les litiges relevant de la compétence du juge des contentieux de la protection ou d'un montant inférieur ou égal à dix mille euros, hors matières relevant de la compétence exclusive du tribunal judiciaire non dispensées du ministère d'avocat. Les règles de représentation obligatoire prévues par une loi spéciale demeurent applicables.
 
 
 **Article 10. Loyauté de la preuve et production de pièces**
 
-Il incombe à chaque partie de prouver les faits nécessaires au succès de sa prétention. Le juge peut ordonner sous astreinte la production d'une pièce décisive détenue par une partie ou un tiers, dans le respect du secret professionnel et du secret des affaires.
+Il incombe à chaque partie de prouver conformément à la loi les faits nécessaires au succès de sa prétention. Les parties sont tenues d'apporter leur concours aux mesures d'instruction, sauf au juge à tirer toute conséquence d'une abstention ou d'un refus. À la requête d'une partie, le juge peut ordonner sous astreinte la production d'un élément de preuve ou de tout document détenu par une partie ou par un tiers, s'il n'existe pas d'empêchement légitime, notamment le secret professionnel ou le secret des affaires ; le tiers peut demander la rétractation ou la modification de la décision et interjeter appel de la nouvelle décision dans les quinze jours de son prononcé.
 
 
 **Article 11. Égalité des armes, publicité des débats et audition du mineur**
 
-Les débats sont publics, sauf atteinte à la vie privée, au secret des affaires ou à l'intérêt d'un mineur. Les jugements sont toujours motivés de façon claire et compréhensible. Dans toute procédure le concernant, le mineur capable de discernement est informé par ses représentants légaux ou, à défaut, par le juge, de son droit à être entendu et à être assisté d'un avocat ; le juge vérifie que cette information a été délivrée et statue par décision motivée s'il refuse l'audition.
+Les débats sont publics, sauf en matière gracieuse, dans les cas où la loi impose la chambre du conseil, en cas d'atteinte à la vie privée, au secret des affaires ou à l'intérêt d'un mineur, sur demande conjointe de toutes les parties ou en cas de désordres de nature à troubler la sérénité de la justice. Les jugements sont toujours motivés de façon claire et compréhensible. Dans toute procédure le concernant, le mineur capable de discernement est informé par ses représentants légaux ou, à défaut, par le juge, de son droit à être entendu et à être assisté d'un avocat ; le juge vérifie que cette information a été délivrée ; cette audition est de droit lorsque le mineur en fait la demande, ne lui confère pas la qualité de partie et ne peut être refusée, par décision motivée, que pour absence de discernement ou parce que la procédure ne le concerne pas.
 
 
 **Article 12. Procédure dématérialisée**
 
-Les assignations, conclusions, pièces et décisions sont déposées et notifiées via le portail numérique unique de la justice civile. L'accès papier demeure garanti aux personnes physiques non représentées qui en font la demande. En cas d'indisponibilité du portail constatée par son gestionnaire, le délai qui expire pendant l'indisponibilité est prorogé au premier jour ouvrable suivant son rétablissement ; l'acte peut alors être accompli par tout moyen permettant d'en établir la date.
+Les assignations, conclusions, pièces et décisions sont déposées et notifiées via le portail numérique unique de la justice civile. La voie électronique est subordonnée au consentement exprès des personnes non représentées qui n'y sont pas légalement tenues, l'accès papier leur demeurant garanti. Lorsqu'un acte ne peut être transmis par voie électronique le dernier jour du délai pour une cause étrangère à son auteur, notamment en cas d'indisponibilité du portail, le délai est prorogé au premier jour ouvrable suivant ; l'acte peut alors être accompli par tout moyen permettant d'en établir la date.
 
 
 **Article 13. Visioconférence**
 
-Les audiences de mise en état, les plaidoiries civiles et les auditions de témoins ou d'experts peuvent se tenir par visioconférence sécurisée sur demande d'une partie ou décision du juge.
+Les audiences de mise en état et les plaidoiries civiles peuvent se tenir par visioconférence sécurisée sur décision du juge avec le consentement de l'ensemble des parties, et une audition individuelle à distance peut être autorisée sur demande motivée de l'intéressé. La visioconférence garantit la publicité des audiences publiques ou la confidentialité de la chambre du conseil ; tout enregistrement ou fixation des prises de vue et de son est interdit sauf disposition légale contraire.
 
 
 **Article 14. Saisine du juge**
 
-L'instance est introduite par assignation délivrée par commissaire de justice ou par requête numérique conjointe ou unilatérale, contenant l'exposé clair des faits, des prétentions chiffrées et des pièces justificatives.
+L'instance est introduite par assignation délivrée par commissaire de justice, par requête conjointe ou, dans les litiges d'un montant inférieur ou égal au seuil de dix mille euros prévu à l'article 28 et dans les matières fixées par la loi ou le règlement, par requête unilatérale, par voie numérique ou sur support papier conformément à l'article 12. L'acte contient l'objet de la demande, chiffré s'il y a lieu, l'exposé des moyens en fait et en droit et la liste des pièces justificatives ; l'assignation mentionne en outre les modalités de comparution et avertit le défendeur qu'à défaut de comparaître il s'expose à un jugement rendu sur les seuls éléments fournis par son adversaire.
 
 
 **Article 15. Signification et notification électroniques**
 
-Tout acte de procédure peut être notifié par lettre recommandée électronique qualifiée ou signification électronique certifiée produisant les mêmes effets que la signification par commissaire de justice. La lettre recommandée électronique qualifiée et la signification électronique répondent aux exigences du règlement (UE) n° 910/2014 modifié. La notification électronique à une personne physique non représentée est subordonnée à son consentement exprès ; elle est réputée faite à la date de la première consultation ou, à défaut, quinze jours après sa mise à disposition.
+Tout acte de procédure peut être notifié par lettre recommandée électronique qualifiée ou, par ministère de commissaire de justice lorsque la loi impose une signification, par signification électronique certifiée, répondant aux exigences du règlement (UE) n° 910/2014 modifié. La notification électronique à tout destinataire non représenté qui n'y est pas légalement tenu est subordonnée à son consentement exprès ; elle vaut notification ou signification à personne, selon le cas, si le destinataire en prend connaissance le jour de sa transmission et, à défaut de consultation, donne lieu à un avis postal simple sans valoir signification à personne pour l'application des articles 31 et 42.
 
 
 **Article 16. Signification des actes dans l'Union européenne**
 
-Conformément au règlement (UE) 2020/1784 relatif à la signification et à la notification dans les États membres des actes judiciaires et extrajudiciaires, la transmission transfrontalière des actes s'effectue directement par voie électronique sécurisée ou par voie postale recommandée dans toute l'Union européenne. Les dispositions du présent code s'appliquent sous réserve des règlements de l'Union européenne et des conventions internationales applicables en matière civile et commerciale ; ces textes prévalent en cas de conflit.
+Conformément au règlement (UE) 2020/1784 relatif à la signification et à la notification dans les États membres des actes judiciaires et extrajudiciaires, la transmission transfrontalière des actes dans l'Union européenne s'effectue entre entités d'origine et requises, ou directement par voie postale recommandée avec accusé de réception ou par voie électronique sécurisée sous réserve du consentement exprès prévu par ce règlement. Hors Union européenne et conventions internationales, l'acte destiné à une personne résidant à l'étranger est remis au parquet, et transmis par voie diplomatique par l'intermédiaire du ministre de la justice lorsqu'il vise un État étranger ou un bénéficiaire d'immunité de juridiction. Les dispositions du présent code s'appliquent sous réserve des règlements de l'Union européenne et des conventions internationales applicables en matière civile et commerciale ; ces textes prévalent en cas de conflit.
 
 
 **Article 17. Computation des délais et forclusion**
 
-Tous les délais de procédure s'expriment en jours calendaires, mois ou années et expirent le dernier jour à vingt-quatre heures, prorogés au premier jour ouvrable suivant s'il s'agit d'un samedi, d'un dimanche ou d'un jour férié. Le délai court à compter de l'acte, de l'événement ou de la notification qui le fait courir ; le jour de ce point de départ n'est pas compté. Les délais de comparution, d'appel, d'opposition et de pourvoi sont augmentés d'un mois pour les personnes demeurant outre-mer et de deux mois pour celles demeurant à l'étranger. Si le jugement n'a pas été notifié dans le délai de deux ans de son prononcé, la partie qui a comparu n'est plus recevable à exercer un recours à titre principal après l'expiration de ce délai de forclusion de deux ans, qui n'est pas augmenté des délais de distance.
+Sauf délai fixé en heures en cas d'urgence, les délais de procédure s'expriment en jours calendaires, mois ou années et expirent le dernier jour à vingt-quatre heures, prorogés au premier jour ouvrable suivant s'il s'agit d'un samedi, d'un dimanche ou d'un jour férié. Lorsqu'un délai est exprimé en jours, le jour de l'acte, de l'événement, de la décision ou de la notification qui le fait courir ne compte pas ; lorsqu'il est exprimé en mois ou en années, il expire le jour du dernier mois ou de la dernière année portant le même quantième ou, à défaut, le dernier jour du mois. Hors matière électorale sauf disposition légale contraire, les délais de comparution, d'appel, d'opposition, de tierce opposition notifiée, de recours en révision et de pourvoi en cassation sont augmentés d'un mois pour les personnes demeurant outre-mer et de deux mois pour celles demeurant à l'étranger. Si un jugement tranchant tout le principal ou mettant fin à l'instance n'a pas été notifié dans les deux ans de son prononcé, la partie qui a comparu n'est plus recevable à exercer un recours à titre principal après ce délai, qui n'est pas augmenté des délais de distance.
 
 
 **Article 18. Intervention volontaire ou forcée et jonction**
 
-Tout tiers justifiant d'un intérêt peut intervenir à l'instance ou y être appelé en garantie. Le juge peut joindre des instances connexes afin qu'il soit statué par un seul jugement.
+Tout tiers justifiant d'un intérêt peut intervenir volontairement à l'instance si sa demande se rattache aux prétentions originaires par un lien suffisant. Un tiers peut être mis en cause par une partie aux fins de condamnation, d'appel en garantie ou de déclaration de jugement commun, en temps utile pour faire valoir sa défense ; il ne peut décliner la compétence territoriale de la juridiction saisie, même en invoquant une clause attributive. Le juge peut joindre des instances connexes afin qu'il soit statué par un seul jugement, ou ordonner la disjonction d'une instance en plusieurs.
 
 
 **Article 19. Nullités des actes de procédure**
 
-La nullité d'un acte pour vice de forme ne peut être prononcée que si elle est prévue par la loi ou résulte de l'inobservation d'une formalité substantielle ou d'ordre public, et à charge pour celui qui l'invoque de prouver le grief concret que lui cause l'irrégularité ; l'irrégularité est couverte si elle est régularisée sans qu'aucun grief ne subsiste. Les irrégularités de fond (défaut de capacité d'ester en justice, défaut de pouvoir de représentation) entraînent la nullité sans preuve d'un grief, sauf régularisation avant que le juge statue.
+La nullité d'un acte pour vice de forme ne peut être prononcée que si elle est prévue par la loi ou résulte de l'inobservation d'une formalité substantielle ou d'ordre public, et à charge pour celui qui l'invoque de prouver le grief concret que lui cause l'irrégularité ; elle doit être invoquée simultanément contre les actes déjà faits et avant toute défense au fond ou fin de non-recevoir à peine d'irrecevabilité, et est couverte par régularisation ultérieure si aucune forclusion n'est intervenue et qu'aucun grief ne subsiste. Les irrégularités de fond (défaut de capacité d'ester en justice, défaut de pouvoir d'une partie représentant une personne morale ou une personne protégée, défaut de capacité ou de pouvoir de la personne assurant la représentation en justice) peuvent être proposées en tout état de cause sans texte exprès et entraînent la nullité sans preuve d'un grief, le juge pouvant relever d'office le défaut de capacité ; dans les cas où elle est susceptible d'être couverte, la nullité n'est pas prononcée si sa cause a disparu au moment où le juge statue.
 
 
 ### Livre II — Instruction, procédures rapides & jugement
@@ -111,62 +111,62 @@ La nullité d'un acte pour vice de forme ne peut être prononcée que si elle es
 
 **Article 20. Audience d'orientation et calendrier impératif**
 
-Dans les trente jours de l'enrôlement, le juge fixe un calendrier impératif comprenant deux échanges écrits au maximum et la date d'audience de plaidoirie. Sauf accord conjoint ou motif grave, aucun renvoi n'est accordé.
+Dans les trente jours de l'enrôlement, après avis des parties ou de leurs avocats, le juge fixe un calendrier d'instruction adapté à la nature, à l'urgence et à la complexité de l'affaire (en principe deux échanges écrits au maximum, sauf dérogation motivée) comportant la date des échanges, celle de la clôture de l'instruction et celle de l'audience de plaidoirie. Les délais fixés ne peuvent être prorogés qu'en cas de cause grave et dûment justifiée.
 
 
 **Article 21. Concentration des moyens et conclusions**
 
-Les parties présentent l'ensemble de leurs moyens dès leurs premières écritures, dans un format structuré et synthétique. Les conclusions tardives déposées après clôture sont écartées d'office ; sont toutefois recevables après clôture, sur décision motivée, les écritures justifiées par une cause grave révélée postérieurement, par une intervention, ou qui répondent à des écritures adverses tardives. Le juge relève d'office les moyens d'ordre public dans le respect de l'article 4.
+Les parties présentent leurs moyens dans un format structuré et synthétique, en distinguant formellement les moyens nouveaux dans leurs écritures ultérieures ; le juge ne statue que sur les prétentions énoncées au dispositif des dernières conclusions, les prétentions et moyens non repris étant réputés abandonnés. Après l'ordonnance de clôture, aucune conclusion ne peut être déposée ni aucune pièce produite aux débats, à peine d'irrecevabilité prononcée d'office ; demeurent toutefois recevables de plein droit l'intervention volontaire, la reprise d'instance, les accessoires échus non sérieusement contestables et les exceptions, incidents ou fins de non-recevoir dont la cause est révélée postérieurement, tandis que l'ordonnance de clôture ne peut être révoquée par décision motivée que s'il se révèle une cause grave depuis qu'elle a été rendue. Le juge relève d'office les moyens d'ordre public dans le respect de l'article 4.
 
 
 **Article 22. Délai de jugement en première instance**
 
-En matière civile ordinaire, le jugement intervient dans un délai cible de six mois à compter de la saisine. Les affaires simples sont jugées sur pièces sans audience si les parties y consentent.
+En matière civile ordinaire, le jugement intervient dans un délai cible indicatif de six mois à compter de la saisine. Sur accord exprès des parties, la procédure peut se dérouler sans audience ; toutefois, le tribunal peut décider de tenir une audience s'il estime ne pas pouvoir statuer au vu des seules preuves écrites ou si une partie en fait la demande.
 
 
 **Article 23. Pouvoirs du juge de la mise en état**
 
-Le juge de la mise en état veille au respect du calendrier, ordonne les mesures d'instruction utiles, accorde une provision lorsque l'obligation n'est pas sérieusement contestable et sanctionne les comportements dilatoires.
+Le juge de la mise en état veille au respect du calendrier, sanctionne les comportements dilatoires et est seul compétent jusqu'à son dessaisissement pour statuer sur les exceptions de procédure, les fins de non-recevoir et les incidents mettant fin à l'instance, ordonner même d'office toute mesure d'instruction ou mesure provisoire ou conservatoire, allouer une provision pour le procès ou une provision lorsque l'obligation n'est pas sérieusement contestable, et statuer sur les dépens et frais de l'article 37. Ses ordonnances n'ont pas autorité de la chose jugée au principal (sauf sur les exceptions, fins de non-recevoir et incidents mettant fin à l'instance), ne sont pas susceptibles d'opposition et ne sont immédiatement susceptibles d'appel dans les quinze jours de leur signification que dans les cas prévus par la loi.
 
 
 **Article 24. Mesures d'instruction avant procès**
 
-S'il existe un motif légitime de conserver ou d'établir avant tout procès la preuve de faits dont pourrait dépendre la solution d'un litige, le juge peut ordonner sur requête ou en référé toute mesure d'instruction légalement admissible.
+S'il existe un motif légitime de conserver ou d'établir avant tout procès la preuve de faits dont pourrait dépendre la solution d'un litige, le juge peut ordonner sur requête ou en référé toute mesure d'instruction légalement admissible. La juridiction territorialement compétente est, au choix du demandeur, celle susceptible de connaître du fond ou celle du lieu d'exécution de la mesure, et exclusivement celle du lieu de situation de l'immeuble lorsque la mesure porte sur un immeuble.
 
 
 **Article 25. Expertises judiciaires**
 
-Les parties peuvent librement choisir d'un commun accord tout expert qualifié, inscrit ou non sur une liste judiciaire. L'expert dépose son rapport dans un délai maximal de quatre mois, renouvelable une seule fois pour deux mois sur justification.
+Le juge désigne tout expert qualifié de son choix, le cas échéant sur proposition conjointe des parties, inscrit ou non sur une liste judiciaire ; l'expert accomplit sa mission avec conscience, objectivité et impartialité, de manière contradictoire, sans jamais porter d'appréciation d'ordre juridique. Il prend en considération les observations écrites des parties et mentionne dans son rapport la suite qu'il leur donne ; le juge n'est pas lié par ses constatations ou conclusions. L'expert dépose son rapport dans un délai cible de quatre mois, que le juge peut adapter ou proroger en fonction de la complexité de la mission ou des difficultés rencontrées. À défaut de consignation dans le délai imparti, la désignation est caduque sauf motif légitime ; la décision ordonnant l'expertise est susceptible d'appel autonome sur autorisation du premier président dans le mois pour motif grave et légitime.
 
 
 **Article 26. Attestations, témoignages et constats certifiés**
 
-Les attestations écrites ou électroniques signées, les auditions enregistrées et les constats établis par commissaire de justice ou horodatés par procédé cryptographique fiable font foi jusqu'à preuve contraire.
+Les constats établis par commissaire de justice font foi jusqu'à preuve contraire ; le juge apprécie souverainement la valeur probante des attestations écrites ou électroniques, des auditions enregistrées et des éléments horodatés. L'attestation mentionne l'identité, la demeure, la profession et les liens éventuels de son auteur avec les parties, indique qu'elle est établie en vue de sa production en justice avec connaissance des sanctions pénales réprimant la fausse attestation, et s'accompagne d'une pièce officielle d'identité comportant signature ; le juge peut toujours entendre son auteur. Les descendants ne peuvent jamais être entendus ni attester sur les griefs invoqués par les époux à l'appui d'une demande en divorce ou en séparation de corps.
 
 
 **Article 27. Référé**
 
-En cas d'urgence, de trouble manifestement illicite ou de dommage imminent, le juge des référés ordonne sous quinze jours — et sous quarante-huit heures en cas d'extrême urgence — toute mesure conservatoire, de remise en état, ou d'expulsion de squatteurs. En cas d'urgence, il ordonne les mesures qui ne se heurtent à aucune contestation sérieuse ou que justifie l'existence d'un différend. Même sans urgence, il peut accorder une provision ou ordonner l'exécution d'une obligation qui n'est pas sérieusement contestable.
+Même en présence d'une contestation sérieuse, le juge des référés prescrit sous quinze jours — et sous quarante-huit heures en cas d'extrême urgence, en veillant toujours à ce qu'un temps suffisant s'écoule pour préparer la défense — les mesures conservatoires ou de remise en état (y compris l'expulsion d'occupants sans droit ni titre) pour prévenir un dommage imminent ou faire cesser un trouble manifestement illicite. En cas d'urgence, il ordonne les mesures qui ne se heurtent à aucune contestation sérieuse ou que justifie l'existence d'un différend. Même sans urgence, il peut accorder une provision ou ordonner l'exécution d'une obligation qui n'est pas sérieusement contestable. L'ordonnance de référé est une décision provisoire dépourvue d'autorité de la chose jugée au principal, qui ne peut être modifiée ou rapportée en référé qu'en cas de circonstances nouvelles ; le délai d'appel ou, par dérogation à l'article 42, d'opposition est de quinze jours.
 
 
 **Article 28. Procédure de proximité**
 
-Les litiges civils d'un montant inférieur ou égal à dix mille euros sont instruits par requête numérique simple et jugés en soixante jours par un juge unique, sans formalisme excessif.
+Hors matières relevant de la compétence exclusive du tribunal judiciaire ou soumises par une loi spéciale à la représentation obligatoire, les litiges civils d'un montant inférieur ou égal à dix mille euros sont instruits par requête simple (numérique ou sur support papier conformément à l'article 12) et jugés par un juge unique dans un délai cible indicatif de soixante jours, sans formalisme excessif. À peine d'irrecevabilité pouvant être prononcée d'office, la demande tendant au paiement d'une somme n'excédant pas cinq mille euros ou relative à un trouble anormal de voisinage est précédée, sauf dispense légale, d'une tentative de conciliation, de médiation ou de procédure participative.
 
 
 **Article 29. Petits litiges européens**
 
-Conformément au règlement (CE) n° 861/2007 modifié par le règlement (UE) 2015/2421 instituant une procédure européenne de règlement des petits litiges pour les créances transfrontalières n'excédant pas cinq mille euros, la demande est traitée par procédure écrite accélérée sans obligation d'avocat et la décision est exécutoire dans toute l'Union européenne.
+Conformément au règlement (CE) n° 861/2007 modifié par le règlement (UE) 2015/2421 instituant une procédure européenne de règlement des petits litiges pour les créances transfrontalières n'excédant pas cinq mille euros, la demande est traitée par procédure écrite accélérée sans obligation d'avocat et la décision est exécutoire dans toute l'Union européenne. Lorsque le règlement (UE) n° 1215/2012 désigne les juridictions françaises sans autre précision, la juridiction territorialement compétente est celle du lieu où demeure le ou l'un des défendeurs ; le droit à réexamen prévu par l'article 18 du règlement (CE) n° 861/2007 s'exerce selon la procédure d'opposition ou selon des modalités similaires.
 
 
 **Article 30. Ordonnance sur requête non contradictoire**
 
-Lorsque les circonstances exigent qu'une mesure urgente ne soit pas prise contradictoirement (notamment pour prévenir la dissimulation de preuves ou d'actifs), le juge rend une ordonnance sur requête immédiatement exécutoire, dont toute personne à laquelle elle fait grief peut demander la rétractation en référé au juge qui l'a rendue. Lorsque l'ordonnance prescrit une mesure d'instruction avant procès et a été signifiée, la demande est formée dans le mois de la signification.
+Dans les cas spécifiés par la loi (notamment sur le fondement de l'article 24) ou lorsque les circonstances exigent qu'une mesure urgente ne soit pas prise contradictoirement, le juge rend une ordonnance sur requête, décision provisoire motivée et exécutoire au seul vu de la minute ; copie de la requête et de l'ordonnance est laissée à la personne à laquelle elle est opposée. À peine de caducité relevée d'office, l'ordonnance prescrivant une mesure d'instruction avant procès est exécutée dans les trois mois de sa date, sauf délai différent fixé par le juge. S'il n'est pas fait droit à la requête, appel peut être interjeté dans les quinze jours comme en matière gracieuse (sauf ordonnance du premier président). S'il y est fait droit, tout intéressé peut en référer au juge qui l'a rendue, même si le juge du fond est saisi ; lorsque l'ordonnance prescrit une mesure d'instruction avant procès et a été signifiée, cette demande est formée à peine d'irrecevabilité dans le mois de la signification.
 
 
 **Article 31. Injonction de payer**
 
-Toute créance contractuelle liquide et exigible justifiée par facture ou contrat peut faire l'objet d'une requête numérique d'injonction de payer traitée en quinze jours. En l'absence d'opposition dans le mois de la signification, l'ordonnance produit tous les effets d'un jugement exécutoire. L'ordonnance non signifiée dans les trois mois de sa date est non avenue. Si la signification n'a pas été faite à la personne du débiteur, l'opposition reste recevable pendant un mois à compter du premier acte signifié à sa personne ou de la première mesure rendant ses biens indisponibles.
+Toute créance ayant une cause contractuelle ou statutaire ou résultant d'effets de commerce ou d'une cession de créances professionnelles, justifiée par tout document probant, peut faire l'objet devant le juge du domicile du débiteur (compétence d'ordre public nonobstant toute clause contraire) d'une requête d'injonction de payer traitée dans un délai cible de quinze jours ; le rejet total ou partiel de la requête est sans recours pour le créancier, sauf à agir selon le droit commun. Le délai d'opposition d'un mois et l'opposition sont suspensifs d'exécution ; en l'absence d'opposition, l'ordonnance produit tous les effets d'un jugement contradictoire non susceptible d'appel. L'exécution en nature d'une obligation contractuelle peut également être demandée par requête en injonction de faire. L'ordonnance non signifiée dans les trois mois de sa date est non avenue. Si la signification n'a pas été faite à la personne du débiteur, l'opposition reste recevable pendant un mois à compter du premier acte signifié à sa personne ou de la première mesure rendant ses biens indisponibles.
 
 
 **Article 32. Actions de groupe**
@@ -176,105 +176,105 @@ Plusieurs personnes placées dans une situation similaire peuvent agir collectiv
 
 **Article 33. Délibéré, prononcé et motivation du jugement**
 
-Le jugement est rendu dans un délai maximal de trente jours après la clôture des débats. Il expose brièvement les faits, répond aux moyens déterminants et énonce un dispositif clair et exécutoire.
+Seuls les juges devant lesquels l'affaire a été débattue délibèrent en secret et statuent à la majorité des voix ; les décisions contentieuses sont prononcées publiquement ou mises à disposition au greffe selon les mêmes règles de publicité. Le jugement est rendu dans un délai cible de trente jours après la clôture des débats, prorogeable par avis motivé aux parties indiquant la nouvelle date. Il expose succinctement les prétentions respectives des parties et leurs moyens, est motivé et énonce la décision sous forme d'un dispositif clair.
 
 
 **Article 34. Autorité de la chose jugée et rectification**
 
-Le jugement a, dès son prononcé, l'autorité de la chose jugée relativement à la contestation qu'il tranche. Les erreurs matérielles ou omissions de statuer sont rectifiées sous quinze jours sur simple requête numérique.
+Le jugement qui tranche dans son dispositif tout ou partie du principal ou statue sur une exception, une fin de non-recevoir ou un incident a, dès son prononcé, l'autorité de la chose jugée relativement à la contestation qu'il tranche, à la différence des jugements avant dire droit. Le juge rectifie les erreurs matérielles, les omissions de statuer ainsi que les chefs ultra ou extra petita (ces deux derniers dans le délai d'un an après la force de chose jugée et sans porter atteinte à la chose jugée quant aux autres chefs) après avoir entendu les parties ou celles-ci appelées, dans un délai cible de quinze jours.
 
 
 **Article 35. Astreinte**
 
-Tout juge peut assortir sa décision d'une astreinte financière journalière destinée à en assurer l'exécution, liquidée par le juge de l'exécution dans les conditions de l'article 33 du Code des procédures civiles d'exécution minimal.
+Tout juge peut, même d'office, assortir sa décision d'une astreinte destinée à en assurer l'exécution, liquidée par le juge de l'exécution sauf si le juge qui l'a ordonnée reste saisi de l'affaire ou s'en est expressément réservé le pouvoir, dans les conditions de l'article 33 du Code des procédures civiles d'exécution minimal.
 
 
 **Article 36. Exécution provisoire de plein droit**
 
-Les décisions de première instance sont de droit exécutoires à titre provisoire, sauf si le juge en décide autrement par décision motivée. L'exécution provisoire est exclue de plein droit pour les décisions relatives à l'état des personnes, ainsi que pour celles ordonnant une démolition ou une mesure dont l'exécution aurait des conséquences irréversibles, sauf décision spécialement motivée. Le premier président de la cour d'appel ne peut arrêter l'exécution provisoire qu'en présence d'un moyen sérieux d'annulation ou de réformation et d'un risque de conséquences manifestement excessives.
+Les décisions de première instance sont de droit exécutoires à titre provisoire, à moins que la loi n'en dispose autrement ou que le juge ne l'écarte par décision motivée s'il l'estime incompatible avec la nature de l'affaire ; il ne peut toutefois l'écarter en référé, pour les mesures provisoires ou conservatoires ni pour les provisions accordées par le juge de la mise en état. Elle est exclue de plein droit pour les décisions relatives à l'état des personnes, sous réserve des mesures portant sur l'autorité parentale et les pensions alimentaires, exécutoires de droit à titre provisoire. L'exécution provisoire peut être aménagée par garantie ou consignation (hors aliments, rentes indemnitaires et provisions) ou rétablie en appel par le premier président. Le premier président (ou le juge en cas d'opposition) ne peut l'arrêter qu'en présence d'un moyen sérieux d'annulation ou de réformation et d'un risque de conséquences manifestement excessives, lesquelles doivent s'être révélées postérieurement à la décision si le demandeur a comparu en première instance sans formuler d'observations. En appel, le premier président ou le conseiller de la mise en état peut ordonner la radiation de l'affaire à la demande de l'intimé lorsque l'appelant n'exécute pas la décision exécutoire par provision, sauf conséquences manifestement excessives ou impossibilité d'exécuter.
 
 
 **Article 37. Dépens et frais non compris dans les dépens**
 
-La partie perdante est condamnée aux dépens, sauf décision motivée du juge. Le juge condamne en outre la partie tenue aux dépens ou qui perd son procès à payer à l'autre la somme qu'il détermine au titre des frais exposés et non compris dans les dépens, notamment les honoraires d'avocat. Les parties peuvent produire les justificatifs de ces sommes. Le juge tient compte de l'équité et de la situation économique de la partie condamnée ; il peut, même d'office, dire qu'il n'y a pas lieu à condamnation. La somme allouée à l'avocat du bénéficiaire de l'aide juridictionnelle, au titre des honoraires que celui-ci aurait exposés sans cette aide, ne peut être inférieure à la part contributive de l'État majorée de 50 %.
+La partie perdante est condamnée aux dépens, sauf décision motivée du juge. Le juge condamne en outre la partie tenue aux dépens ou qui perd son procès à payer à l'autre partie ou, le cas échéant, à l'avocat du bénéficiaire de l'aide juridictionnelle partielle ou totale la somme qu'il détermine au titre des frais exposés et non compris dans les dépens, notamment les honoraires d'avocat. Les parties peuvent produire les justificatifs de ces sommes. Le juge tient compte de l'équité ou de la situation économique de la partie condamnée ; il peut, même d'office, pour des raisons tirées des mêmes considérations, dire qu'il n'y a pas lieu à condamnation. La somme allouée à l'avocat du bénéficiaire de l'aide juridictionnelle, au titre des honoraires que celui-ci aurait exposés sans cette aide, ne peut être inférieure à la part contributive de l'État majorée de 50 %.
 
 
 **Article 38. Péremption d'instance après deux ans**
 
-L'instance est périmée de plein droit lorsqu'aucune des parties n'accomplit de diligence pendant deux ans.
+L'instance est périmée lorsqu'aucune des parties n'accomplit de diligence pendant deux ans ; la péremption est de droit mais doit, à peine d'irrecevabilité, être demandée ou opposée avant tout autre moyen, le juge pouvant la constater d'office après avoir invité les parties à présenter leurs observations. Elle n'éteint pas l'action en première instance, mais confère au jugement force de chose jugée en appel ou sur opposition, même sans notification.
 
 
 ### Livre III — Voies de recours, médiation & arbitrage
 
 
-**Article 39. Droit d'appel encadré, délai de trente jours et appel-compétence**
+**Article 39. Droit d'appel encadré, délai d'un mois et appel-compétence**
 
-L'appel est ouvert dans un délai de trente jours à compter de la notification du jugement pour les litiges dépassant cinq mille euros ou d'un montant indéterminé. L'appel tend à la réformation ou à l'annulation des chefs expressément critiqués. Lorsque le jugement statue exclusivement sur la compétence, l'appel est formé dans un délai de quinze jours à compter de la notification ; l'appelant saisit le premier président de la cour d'appel dans le même délai aux fins d'être autorisé à assigner à jour fixe, à peine de caducité de la déclaration d'appel.
+L'appel est ouvert dans un délai d'un mois en matière contentieuse (quinze jours en matière gracieuse et contre les ordonnances de référé) à compter de la notification du jugement pour les litiges dépassant cinq mille euros ou d'un montant indéterminé ; les jugements qui ne tranchent aucune partie du principal et ne mettent pas fin à l'instance ne sont pas immédiatement susceptibles d'appel, sauf disposition légale contraire. L'appel défère à la cour les chefs expressément critiqués et ceux qui en dépendent, la dévolution opérant pour le tout lorsqu'il tend à l'annulation du jugement ; à peine d'irrecevabilité relevée d'office, les parties ne peuvent soumettre de prétentions nouvelles en appel hors les exceptions légales (compensation, défense, intervention ou fait survenu ou révélé). Lorsque le jugement statue sur la compétence (même en ordonnant une mesure d'instruction ou provisoire), l'appel motivé à peine d'irrecevabilité est formé dans les quinze jours et l'appelant saisit le premier président dans le même délai aux fins d'assignation à jour fixe ou de fixation prioritaire, à peine de caducité. Le défendeur défaillant peut être relevé de la forclusion dans les deux mois du premier acte signifié à personne ou de la première mesure d'exécution s'il n'a pas eu connaissance du jugement sans faute de sa part.
 
 
 **Article 40. Appels dilatoires et filtrage**
 
-Les appels manifestement irrecevables ou dépourvus de moyen sérieux sont rejetés par ordonnance motivée sous soixante jours, assortie d'une amende civile d'un montant maximal de dix mille euros, prononcée dans les conditions de l'article 6, et de dommages-intérêts pour appel abusif.
+Les appels irrecevables sont déclarés tels par ordonnance motivée du conseiller de la mise en état (ou du président de chambre en procédure à bref délai), susceptible de déféré devant la cour, dans un délai cible de soixante jours. En cas d'appel principal dilatoire ou abusif, l'appelant peut être condamné à une amende civile d'un montant maximal de dix mille euros prononcée dans les conditions de l'article 6, sans préjudice des dommages-intérêts qui seraient réclamés par l'intimé.
 
 
 **Article 41. Délais en appel**
 
-La cour d'appel instruit le dossier selon un calendrier numérique strict avec un unique échange d'écritures par partie et statue dans un délai cible de six mois à compter de la remise des dernières conclusions. Sauf procédure à bref délai ou à jour fixe, l'appelant dispose d'un délai impératif de trois mois à compter de la déclaration d'appel pour remettre ses conclusions au greffe, à peine de caducité de la déclaration d'appel relevée d'office. L'intimé dispose d'un délai impératif de trois mois à compter de la notification des conclusions de l'appelant pour remettre ses conclusions et former, le cas échéant, appel incident, à peine d'irrecevabilité relevée d'office. Devant la cour d'appel de renvoi après cassation, ces délais sont réduits à deux mois à compter de la déclaration de saisine, les parties ne pouvant reprendre des conclusions déjà déclarées irrecevables avant l'arrêt de cassation.
+La cour d'appel instruit le dossier selon un calendrier numérique strict et statue dans un délai cible indicatif de six mois à compter de la remise des dernières conclusions. Sauf procédure à bref délai (deux mois à compter de l'avis de fixation) ou à jour fixe, l'appelant dispose d'un délai impératif de trois mois à compter de la déclaration d'appel pour remettre ses conclusions au greffe, à peine de caducité relevée d'office. L'intimé dispose de trois mois à compter de la notification des conclusions de l'appelant pour conclure et former appel incident, et l'intimé à un appel incident ou provoqué ainsi que les intervenants disposent du même délai de trois mois pour répliquer, à peine d'irrecevabilité relevée d'office ; ces sanctions sont prononcées après observations écrites des parties et peuvent être écartées en cas de force majeure. Devant la cour d'appel de renvoi après cassation, l'auteur de la déclaration de saisine conclut dans les deux mois de celle-ci et les parties adverses dans les deux mois de la notification de ses conclusions, à défaut de quoi elles sont réputées s'en tenir aux moyens et prétentions soumis avant l'arrêt cassé (sans pouvoir reprendre des conclusions déjà déclarées irrecevables).
 
 
 **Article 42. Opposition et tierce opposition**
 
-La partie condamnée par défaut sans avoir eu connaissance de la procédure peut former opposition sous trente jours. Tout tiers lésé par un jugement auquel il n'était pas partie peut former tierce opposition.
+La partie condamnée par défaut (jugement en dernier ressort lorsque la citation n'a pas été délivrée à personne) peut former opposition dans un délai d'un mois à compter de la notification du jugement ; nul n'est admis à former une nouvelle opposition après un second jugement par défaut. Tout tiers y ayant intérêt qui n'a été ni partie ni représenté au jugement (ou tout créancier ou ayant cause en cas de fraude à ses droits) peut former tierce opposition dans un délai de trente ans à compter du jugement, de deux mois après notification régulière au tiers, ou sans limitation de temps à titre incident ; la tierce opposition ne rétracte le jugement qu'à l'égard du tiers opposant, sauf indivisibilité exigeant la mise en cause de toutes les parties.
 
 
 **Article 43. Recours en révision en cas de fraude**
 
-Le recours en révision permet de rétracter un jugement passé en force de chose jugée lorsqu'il a été surpris par fraude, faux document ou témoignage mensonger judiciairement établi. Il est formé dans les deux mois du jour où la partie a eu connaissance de la cause de révision.
+Ouvert aux seules parties ou personnes représentées au jugement, le recours en révision permet de rétracter un jugement passé en force de chose jugée lorsqu'il a été surpris par fraude, recouvrement de pièces décisives retenues par le fait d'une partie, pièces reconnues ou judiciairement déclarées fausses, ou attestations, témoignages ou serments judiciairement déclarés faux, à condition que son auteur n'ait pu, sans faute de sa part, faire valoir cette cause avant que la décision passe en force de chose jugée. Il est formé dans les deux mois de la connaissance de sa cause, toutes les parties au jugement devant être appelées à peine d'irrecevabilité ; le jugement rendu sur révision n'est pas susceptible d'un nouveau recours en révision.
 
 
 **Article 44. Pourvoi en cassation, filtrage, retrait du rôle et renvoi après cassation**
 
-Le pourvoi en cassation est formé dans un délai de deux mois pour violation de la loi ou excès de pouvoir. La Cour de cassation écarte par décision brève les pourvois ne soulevant aucune question juridique sérieuse et peut statuer directement au fond pour mettre fin au litige. Lorsque le demandeur au pourvoi ne justifie pas avoir exécuté la décision attaquée, le premier président de la Cour de cassation ou son délégué peut ordonner le retrait du rôle de l'affaire, à moins que l'exécution ne soit de nature à entraîner des conséquences manifestement excessives ou que le demandeur ne soit dans l'impossibilité d'exécuter ; la réinscription au rôle est autorisée sur justification de l'exécution. Le premier président ou son délégué est également compétent pour constater la péremption de l'instance en cassation. En cas de cassation avec renvoi, la juridiction de renvoi est saisie par déclaration numérique remise à son greffe dans un délai de deux mois à compter de la notification de l'arrêt de cassation faite à la partie, à peine d'irrecevabilité relevée d'office ; l'instance se poursuit devant la juridiction de renvoi selon les règles de l'article 41.
+Le pourvoi en cassation, ouvert contre les seuls jugements rendus en dernier ressort et non suspensif d'exécution sauf disposition contraire, est formé dans un délai de deux mois à compter de la notification du jugement pour violation de la loi ou excès de pouvoir. La Cour de cassation peut décider qu'il n'y a pas lieu de statuer par une décision spécialement motivée lorsque le pourvoi est irrecevable ou manifestement pas de nature à entraîner la cassation, et peut statuer directement au fond pour mettre fin au litige. Hors les matières où le pourvoi est suspensif, le premier président de la Cour de cassation ou son délégué peut, à la demande du défendeur et après observations des parties, ordonner la radiation (retrait du rôle) de l'affaire lorsque le demandeur ne justifie pas avoir exécuté la décision attaquée, à moins que l'exécution ne soit de nature à entraîner des conséquences manifestement excessives ou que le demandeur ne soit dans l'impossibilité d'exécuter ; la réinscription au rôle est autorisée sur justification de l'exécution, sauf si la péremption est constatée. Le premier président ou son délégué est également compétent pour constater la péremption de l'instance en cassation. En cas de cassation avec renvoi, la juridiction de renvoi est saisie par déclaration remise à son greffe dans un délai de deux mois à compter de la notification de l'arrêt (qui court même contre celui qui notifie), à peine d'irrecevabilité relevée d'office conférant force de chose jugée au jugement de première instance ; devant une cour d'appel de renvoi, l'instance se poursuit selon les règles de l'article 41.
 
 
 **Article 45. Question prioritaire de constitutionnalité**
 
-À l'occasion de toute instance civile, une partie peut soutenir par écrit distinct et motivé qu'une disposition législative porte atteinte aux droits et libertés que la Constitution garantit, selon les règles organiques applicables.
+À l'occasion de toute instance civile, une partie peut soutenir, à peine d'irrecevabilité relevée d'office, par écrit distinct et motivé qu'une disposition législative porte atteinte aux droits et libertés que la Constitution garantit, selon les règles organiques applicables.
 
 
 **Article 46. Modes amiables**
 
-Les parties peuvent à tout moment convenir de recourir à un médiateur ou conciliateur librement choisi. Les échanges tenus en médiation sont strictement confidentiels et inopposables devant le juge, sauf accord contraire des parties, raisons impérieuses d'ordre public — notamment la protection de l'intérêt supérieur de l'enfant ou la prévention d'une atteinte à l'intégrité physique ou psychologique d'une personne — ou lorsque la révélation du contenu de l'accord issu de la médiation est nécessaire à sa mise en œuvre ou à son exécution.
+Les parties peuvent à tout moment convenir de recourir à un médiateur ou conciliateur librement choisi. L'accord amiable ne peut porter que sur des droits dont les parties ont la libre disposition, sous réserve des dispositions légales particulières ; le recours à la conciliation ou à la médiation conventionnelle interrompt le délai de péremption de l'instance en cours. Les échanges tenus et pièces élaborées au cours d'une médiation, d'une conciliation confiée à un conciliateur de justice ou d'une audience de règlement amiable sont strictement confidentiels et inopposables devant le juge (à l'exclusion des pièces préexistantes simplement produites), sauf accord contraire des parties, raisons impérieuses d'ordre public — notamment la protection de l'intérêt supérieur de l'enfant ou la prévention d'une atteinte à l'intégrité physique ou psychologique d'une personne — ou lorsque la révélation du contenu de l'accord est nécessaire à sa mise en œuvre ou à son exécution.
 
 
 **Article 47. Homologation des accords amiables**
 
-Tout accord issu d'une médiation, d'une transaction ou d'une procédure participative contresigné par avocats reçoit force exécutoire par apposition de la formule exécutoire au greffe ou homologation judiciaire dans un délai maximal de quinze jours.
+Tout accord issu d'une conciliation, d'une médiation, d'une transaction ou d'une procédure participative reçoit force exécutoire, dans un délai cible de quinze jours, soit par homologation judiciaire (le juge vérifiant la licéité de son objet et sa conformité à l'ordre public sans pouvoir en modifier les termes), soit, lorsqu'il est contresigné par les avocats de chacune des parties, par apposition de la formule exécutoire par le greffier après vérification de sa compétence et de la nature de l'acte. Lorsque l'accord concerne un mineur capable de discernement, il mentionne son information sur son droit d'être entendu et assisté d'un avocat, à peine de refus d'homologation et d'apposition de la formule exécutoire. Le refus d'homologation est motivé et susceptible d'appel ; tout tiers intéressé peut en référer au juge contre l'homologation et toute personne intéressée peut demander la suppression de la formule exécutoire apposée par le greffe.
 
 
 **Article 48. Convention d'arbitrage**
 
-La clause compromissoire et le compromis d'arbitrage sont valables en toutes matières patrimoniales disponibles. La convention d'arbitrage est totalement autonome par rapport au contrat principal ; le tribunal arbitral statue prioritairement sur sa propre compétence. La clause compromissoire ne peut être opposée à la partie qui n'a pas contracté dans le cadre de son activité professionnelle.
+La clause compromissoire et le compromis d'arbitrage sont valables en toutes matières patrimoniales disponibles, hors contestations intéressant les collectivités publiques et établissements publics (sauf dérogation légale ou réglementaire) et matières intéressant l'ordre public. En arbitrage interne, la convention d'arbitrage est écrite et le compromis détermine l'objet du litige à peine de nullité ; l'arbitrage international n'est soumis à aucune condition de forme. La convention d'arbitrage est totalement autonome par rapport au contrat principal : le tribunal arbitral statue prioritairement sur sa propre compétence et la juridiction étatique se déclare incompétente (sans pouvoir relever son incompétence d'office), sauf si le tribunal arbitral n'est pas encore saisi et si la convention est manifestement nulle ou inapplicable. Tant que le tribunal arbitral n'est pas constitué, la convention ne fait pas obstacle à la saisine du juge étatique aux fins de mesure d'instruction ou de mesure provisoire ou conservatoire. La clause compromissoire ne peut être opposée à la partie qui n'a pas contracté dans le cadre de son activité professionnelle.
 
 
 **Article 49. Procédure arbitrale et juge d'appui**
 
-Les parties et les arbitres déterminent librement les règles, la langue et le calendrier de l'arbitrage, dans le respect de l'égalité des parties et du contradictoire. Le juge d'appui n'intervient qu'en cas de blocage de constitution du tribunal arbitral.
+Les parties et les arbitres déterminent librement les règles, la langue et le calendrier de l'arbitrage, dans le respect de l'égalité des parties et du contradictoire. Avant d'accepter sa mission puis sans délai en cours d'instance, l'arbitre révèle toute circonstance susceptible d'affecter son indépendance ou son impartialité ; le tribunal arbitral tranche en droit et ne statue en amiable composition que si les parties lui ont expressément confié cette mission. En arbitrage interne, à défaut de délai conventionnel, la mission est limitée à six mois à compter de la saisine, prorogeable par accord des parties ou par le juge d'appui ; la partie qui, en connaissance de cause et sans motif légitime, s'abstient d'invoquer en temps utile une irrégularité est réputée y avoir renoncé. Le juge d'appui connaît des difficultés de constitution du tribunal arbitral, des différends relatifs au maintien ou à la révocation d'un arbitre et de la prorogation du délai, sauf nullité ou inapplicabilité manifeste de la convention.
 
 
 **Article 50. Exequatur et recours contre les sentences arbitrales**
 
-La sentence arbitrale a immédiatement autorité de la chose jugée et reçoit l'exequatur par ordonnance non contradictoire sous quinze jours. Le recours en annulation est porté devant la cour d'appel du lieu où la sentence a été rendue, dans un délai d'un mois à compter de sa notification, et est instruit selon la procédure d'appel prévue aux articles 39 et 41. Il n'est ouvert que si le tribunal arbitral s'est déclaré à tort compétent ou incompétent, a été irrégulièrement constitué, a statué sans se conformer à sa mission, a méconnu le contradictoire, si la sentence n'est pas motivée, ou si sa reconnaissance ou son exécution est contraire à l'ordre public, interne pour l'arbitrage interne et international pour l'arbitrage international.
+La sentence arbitrale a immédiatement autorité de la chose jugée et reçoit l'exequatur par ordonnance non contradictoire dans un délai cible de quinze jours, sauf contrariété manifeste à l'ordre public ; le refus d'exequatur est motivé et susceptible d'appel dans le délai d'un mois. Le recours en annulation (ou, en arbitrage interne si les parties l'ont prévu, l'appel) est porté devant la cour d'appel du lieu où la sentence a été rendue dans un délai d'un mois à compter de sa notification et instruit selon les articles 39 et 41 ; il est suspensif en arbitrage interne (sauf exécution provisoire) et non suspensif en arbitrage international (sous réserve du pouvoir du premier président ou du conseiller de la mise en état d'arrêter ou aménager l'exécution). Le recours en annulation n'est ouvert que si le tribunal arbitral s'est déclaré à tort compétent ou incompétent, a été irrégulièrement constitué, a statué sans se conformer à sa mission, a méconnu le contradictoire, si la reconnaissance ou l'exécution est contraire à l'ordre public (interne ou international selon le cas) ou, en arbitrage interne uniquement, si la sentence n'est pas motivée ou ne comporte pas la date, le nom des arbitres, les signatures requises ou la majorité des voix. En arbitrage international, les parties peuvent renoncer par convention spéciale au recours en annulation tout en conservant l'appel de l'ordonnance d'exequatur, et la décision statuant sur l'exequatur d'une sentence rendue à l'étranger est susceptible d'appel dans le mois ; la sentence est susceptible de recours en révision et, en arbitrage interne uniquement, de tierce opposition, mais non d'opposition ni de pourvoi en cassation.
 
 
 **Article 51. Reconnaissance des jugements européens**
 
-Les décisions rendues en matière civile et commerciale dans un autre État membre de l'Union européenne sont reconnues et exécutées directement en France sans déclaration constatant la force exécutoire, conformément au droit de l'Union. La reconnaissance ou l'exécution peut être refusée, à la demande de toute partie intéressée, pour les motifs et selon la procédure prévus par le règlement (UE) n° 1215/2012.
+Dans le champ d'application du règlement (UE) n° 1215/2012, les décisions rendues en matière civile et commerciale dans un autre État membre de l'Union européenne sont reconnues et exécutées directement en France sans déclaration constatant la force exécutoire, conformément au droit de l'Union. La reconnaissance ou l'exécution peut être refusée, à la demande de toute partie intéressée, pour les motifs et selon la procédure prévus par le règlement (UE) n° 1215/2012.
 
 
 **Article 52. Exequatur des jugements extra-européens**
 
-Un jugement étranger hors Union européenne reçoit l'exequatur en France dès lors que le tribunal d'origine avait un lien caractérisé avec le litige, que la décision respecte l'ordre public international français et qu'elle est exempte de fraude.
+Un jugement étranger hors Union européenne reçoit l'exequatur en France dès lors que le tribunal d'origine avait un lien caractérisé avec le litige, que la décision respecte l'ordre public international français et qu'elle est exempte de fraude. Les actes reçus par les officiers publics étrangers sont rendus exécutoires dans les cas et conditions prévus par la loi.
 
 
 **Article 53. Aide juridictionnelle**
@@ -287,22 +287,22 @@ Les personnes physiques disposant de ressources modestes bénéficient d'une pri
 
 **Article 54. Exécution forcée**
 
-L'exécution forcée des jugements, ordonnances, accords homologués et sentences revêtues de l'exequatur s'opère directement selon les règles du Code des procédures civiles d'exécution minimal.
+Le jugement n'est exécutoire qu'une fois passé en force de chose jugée ou assorti de l'exécution provisoire, sur présentation d'une expédition revêtue de la formule exécutoire sauf disposition légale contraire. L'exécution forcée des jugements, ordonnances, accords homologués ou revêtus de la formule exécutoire par le greffe, sentences revêtues de l'exequatur et autres titres exécutoires s'opère selon les règles du Code des procédures civiles d'exécution minimal.
 
 
 **Article 55. Responsabilité de l'État en cas de délai déraisonnable**
 
-Tout dépassement manifestement déraisonnable des délais de jugement civils imputable au fonctionnement du service public de la justice ouvre droit à une indemnisation forfaitaire rapide du justiciable.
+Tout dépassement déraisonnable des délais de jugement civils imputable au fonctionnement défectueux du service public de la justice ouvre droit à la réparation intégrale du préjudice subi par le justiciable, sans préjudice d'une indemnisation forfaitaire minimale.
 
 
 **Article 56. Publicité des décisions et délais civils**
 
-Les décisions civiles sont mises à la disposition du public dans les conditions prévues à l'article 6 du Code de l'organisation judiciaire minimal. Les délais réels de jugement, taux d'appel et taux d'infirmation par juridiction sont publiés mensuellement en données ouvertes gratuites.
+Les décisions civiles sont mises à la disposition du public dans les conditions prévues à l'article 6 du Code de l'organisation judiciaire minimal, avec occultation obligatoire des nom et prénoms des personnes physiques parties ou tiers et interdiction pénalement sanctionnée de réutiliser les données d'identité des magistrats et membres du greffe pour évaluer, analyser, comparer ou prédire leurs pratiques professionnelles. Les délais réels de jugement, taux d'appel et taux d'infirmation par juridiction sont publiés mensuellement en données ouvertes gratuites.
 
 
 **Article 57. Procédures familiales, commerciales et prud'homales**
 
-Les procédures devant le juge aux affaires familiales, le tribunal des activités économiques et la juridiction du travail suivent le tronc commun du présent code, sous réserve des règles particulières prévues par le code civil, le code de commerce et le code du travail.
+Les procédures devant le juge aux affaires familiales, le tribunal des activités économiques et la juridiction du travail suivent le tronc commun du présent code, sous réserve des règles particulières prévues par le code civil, le code de commerce et le code du travail. Devant le tribunal des activités économiques, les parties sont dispensées de représentation obligatoire par avocat lorsque la demande n'excède pas dix mille euros ou relève des procédures collectives ou du registre du commerce et des sociétés, et peuvent se faire représenter par toute personne munie d'un pouvoir spécial. En matière de divorce, à peine d'irrecevabilité, l'acte introductif d'instance n'indique ni le fondement juridique de la demande pour faute ni les faits à l'origine de celle-ci.
 
 
 **Article 58. Application aux instances nouvelles et transition des instances en cours**
@@ -312,12 +312,12 @@ Le présent code s'applique aux instances introduites après son entrée en vigu
 
 **Article 59. Abrogation ciblée de l'ancien Code de procédure civile**
 
-Les dispositions législatives contraires au présent code, issues de l'ancien code de procédure civile, sont abrogées à sa date d'entrée en vigueur. Les dispositions réglementaires du code de procédure civile demeurent applicables en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement par les décrets prévus à l'article 60.
+Les dispositions législatives contraires au présent code, notamment les dispositions législatives de procédure civile antérieures, sont abrogées à sa date d'entrée en vigueur, sans préjudice des règles maintenues par renvoi exprès dans le présent code. Les dispositions réglementaires du code de procédure civile demeurent applicables en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement par les décrets prévus à l'article 60.
 
 
 **Article 60. Entrée en vigueur et décrets d'application**
 
-Le présent code entre en vigueur six mois après sa promulgation. Des décrets en Conseil d'État fixent ses modalités d'application, notamment la procédure d'appel et de cassation et les téléprocédures. Jusqu'à l'entrée en vigueur du Code de l'organisation judiciaire minimal, les références du présent code au tribunal des activités économiques et à la chambre sociale du tribunal judiciaire s'entendent, là où ils ne sont pas institués, du tribunal de commerce et du conseil de prud'hommes.
+Le présent code entre en vigueur six mois après sa promulgation. Des décrets en Conseil d'État fixent ses modalités d'application, notamment la procédure d'appel et de cassation et les téléprocédures. Jusqu'à l'entrée en vigueur du Code de l'organisation judiciaire minimal, les références du présent code au tribunal des activités économiques et à la juridiction du travail s'entendent, là où ils ne sont pas institués, du tribunal de commerce et du conseil de prud'hommes.
 
 
 ## Partie réglementaire
@@ -328,7 +328,7 @@ Le présent code entre en vigueur six mois après sa promulgation. Des décrets 
 
 **Article R. 1. Textes d'application**
 
-1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire par un acte contraignant de l'Union européenne ou par les dispositions réglementaires que l'article 59 maintient et leurs textes d'application.
+1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire, par un acte contraignant de l'Union européenne ou par les dispositions réglementaires que l'article 59 maintient et leurs textes d'application.
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des justiciables ; le justiciable de bonne foi peut se prévaloir de son interprétation.
 
@@ -342,7 +342,7 @@ Le portail numérique unique de la justice civile permet le dépôt, la notifica
 
 **Article R. 3. Modalités de computation et de prorogation des délais**
 
-Les délais sont calculés selon les règles de l'article 17 de la partie législative, y compris les augmentations prévues pour les personnes demeurant outre-mer ou à l'étranger. Le greffe mentionne la date d'expiration dans l'acte de notification. Seuls les délais fixés par le juge, notamment ceux du calendrier de procédure et du dépôt du rapport d'expertise dans la limite prévue à l'article 25, peuvent être prorogés par le juge, sur demande motivée déposée sur le portail numérique avant leur expiration ; le juge statue dans les trois jours ouvrés. Les délais de recours et les autres délais fixés par la loi ne peuvent être prorogés. Le greffe consigne la décision dans le dossier numérique.
+Les délais sont calculés selon les règles de l'article 17 de la partie législative, y compris les augmentations prévues pour les personnes demeurant outre-mer ou à l'étranger. Le greffe mentionne la date d'expiration dans l'acte de notification. Seuls les délais fixés par le juge, notamment ceux du calendrier de procédure et du dépôt du rapport d'expertise dans les conditions de l'article 25, peuvent être prorogés par le juge, sur demande motivée déposée sur le portail numérique avant leur expiration ; le juge statue dans les trois jours ouvrés. Les délais de recours et les autres délais fixés par la loi ne peuvent être prorogés. Le greffe consigne la décision dans le dossier numérique.
 
 
 ### Livre II — Procédure de première instance
@@ -355,17 +355,17 @@ La requête numérique est déposée sur le portail unique avec un bordereau ré
 
 **Article R. 5. Modalités de tenue de l'audience d'orientation et de notification du calendrier**
 
-Le juge de la mise en état convoque les parties à l'audience d'orientation par voie numérique au moins sept jours avant sa tenue. L'audience peut se tenir par visioconférence selon les modalités techniques fixées par arrêté. Le calendrier fixé mentionne au maximum deux échanges écrits, leurs dates de dépôt et la date d'audience de plaidoirie. Le greffe notifie le calendrier par voie numérique dans les deux jours ouvrés et le verse au dossier. Toute demande de renvoi est déposée sur le portail avec les pièces justificatives.
+Le juge de la mise en état convoque les parties à l'audience d'orientation par voie numérique au moins sept jours avant sa tenue. L'audience peut se tenir par visioconférence selon les modalités techniques fixées par arrêté. Le calendrier fixé mentionne en principe au maximum deux échanges écrits, sauf dérogation motivée, leurs dates de dépôt et la date d'audience de plaidoirie. Le greffe notifie le calendrier par voie numérique dans les deux jours ouvrés et le verse au dossier. Toute demande de renvoi est déposée sur le portail avec les pièces justificatives.
 
 
 **Article R. 6. Modalités de suivi statistique du délai cible et de jugement sur pièces**
 
-Le greffe renseigne dans le système d'information de la juridiction la date de saisine, la date de clôture des débats et la date de mise à disposition du jugement. Le consentement des parties à un jugement sur pièces est recueilli par écrit ou par voie numérique et versé au dossier. Le jugement est rendu dans les trente jours de la clôture des débats. Le dépassement du délai cible de six mois est signalé au chef de juridiction ; les délais réels de jugement figurent dans les données publiées en application de l'article 56 de la partie législative.
+Le greffe renseigne dans le système d'information de la juridiction la date de saisine, la date de clôture des débats et la date de mise à disposition du jugement. Le consentement des parties à un jugement sur pièces est recueilli par écrit ou par voie numérique et versé au dossier. Le jugement est rendu dans le délai cible de trente jours prévu à l'article 33 de la partie législative. Le dépassement du délai cible de six mois est signalé au chef de juridiction ; les délais réels de jugement figurent dans les données publiées en application de l'article 56 de la partie législative.
 
 
 **Article R. 7. Modalités pratiques de la procédure de proximité**
 
-La requête numérique simple est déposée sur le portail unique au moyen du formulaire en ligne qu'il propose. Le greffe enregistre l'affaire et la transmet au juge unique dans les deux jours ouvrés. Les parties indiquent si elles se défendent elles-mêmes ou si elles se font assister ou représenter par un proche ou par toute personne habilitée par la loi. Le juge fixe la date d'audience de telle sorte que la décision soit rendue dans les soixante jours de la requête ; il peut recourir à la visioconférence ou à la conférence téléphonique. La décision est notifiée par voie électronique dans les deux jours.
+La requête numérique simple est déposée sur le portail unique au moyen du formulaire en ligne qu'il propose. Le greffe enregistre l'affaire et la transmet au juge unique dans les deux jours ouvrés. Les parties indiquent si elles se défendent elles-mêmes ou si elles se font assister ou représenter par un proche ou par toute personne habilitée par la loi. Le juge fixe la date d'audience de telle sorte que la décision soit rendue dans le délai cible de soixante jours prévu à l'article 28 ; il peut recourir à la visioconférence ou à la conférence téléphonique. La décision est notifiée par voie électronique dans les deux jours.
 
 
 **Article R. 8. Modalités de traitement numérique de l'injonction de payer**
@@ -380,7 +380,7 @@ La requête en référé est déposée sur le portail unique avec les pièces ju
 
 **Article R. 10. Modalités de désignation, de dépôt et de rémunération des experts**
 
-La demande de désignation d'un expert est déposée sur le portail unique ; elle mentionne, le cas échéant, l'expert choisi d'un commun accord par les parties, ses nom et qualifications. À défaut d'accord, le juge désigne l'expert. Le greffe notifie la décision de désignation à l'expert par voie numérique. L'expert dépose son rapport sur le portail dans le délai fixé par le juge, qui ne peut excéder quatre mois, renouvelable une seule fois pour deux mois sur demande motivée déposée avant l'expiration du délai. Le juge fixe la rémunération de l'expert au vu de son état de frais. Le greffe notifie le rapport aux parties.
+La demande de désignation d'un expert est déposée sur le portail unique ; elle mentionne, le cas échéant, l'expert choisi d'un commun accord par les parties, ses nom et qualifications. À défaut d'accord, le juge désigne l'expert. Le greffe notifie la décision de désignation à l'expert par voie numérique. L'expert dépose son rapport sur le portail dans le délai cible de quatre mois prévu à l'article 25, que le juge peut adapter ou proroger sur demande motivée déposée avant l'expiration du délai. Le juge fixe la rémunération de l'expert au vu de son état de frais. Le greffe notifie le rapport aux parties.
 
 
 **Article R. 11. Modalités de dépôt et d'exécution des mesures d'instruction in futurum**
@@ -395,7 +395,7 @@ Les attestations électroniques sont déposées sur le portail unique et signée
 
 **Article R. 13. Modalités techniques des audiences dématérialisées**
 
-La demande de tenue d'une audience par visioconférence est déposée sur le portail unique au moins sept jours avant la date fixée. Le greffe notifie aux parties le lien et les modalités de connexion au système sécurisé de visioconférence. Les parties dépourvues d'équipement adapté demandent au greffe, au moins cinq jours avant l'audience, l'accès à une salle mise à disposition par le tribunal. Le greffe consigne au dossier numérique le déroulement de l'audience et l'enregistrement des débats.
+La demande de tenue d'une audience par visioconférence est déposée sur le portail unique au moins sept jours avant la date fixée. Le greffe notifie aux parties le lien et les modalités de connexion au système sécurisé de visioconférence. Les parties dépourvues d'équipement adapté demandent au greffe, au moins cinq jours avant l'audience, l'accès à une salle mise à disposition par le tribunal. Le greffe consigne au dossier numérique le déroulement de l'audience.
 
 
 **Article R. 14. Modalités de notification électronique et de preuve de la remise**
@@ -410,7 +410,7 @@ La partie qui invoque une nullité dépose sur le portail unique un mémoire pr�
 
 **Article R. 16. Modalités de dépôt et de format des conclusions**
 
-Les conclusions sont déposées sur le portail unique dans un format structuré et synthétique, avec un bordereau de pièces numérotées, et présentent l'ensemble des moyens dès les premières écritures. Le greffe horodate le dépôt et le verse au dossier numérique. Les conclusions déposées après la clôture sont écartées d'office, sous réserve des écritures que le juge déclare recevables par décision motivée dans les cas prévus à l'article 21 de la partie législative. La demande de production de pièces ou le moyen relevé d'office est notifié par le greffe par voie numérique. L'amende civile est prononcée dans les conditions de l'article 6, après que l'intéressé a été mis en mesure de présenter ses observations, par décision motivée notifiée aux parties.
+Les conclusions sont déposées sur le portail unique dans un format structuré et synthétique, avec un bordereau de pièces numérotées, en distinguant formellement les moyens nouveaux dans les écritures ultérieures. Le greffe horodate le dépôt et le verse au dossier numérique. Les conclusions déposées après la clôture sont écartées d'office, sous réserve des écritures que le juge déclare recevables par décision motivée dans les cas prévus à l'article 21 de la partie législative. La demande de production de pièces ou le moyen relevé d'office est notifié par le greffe par voie numérique. L'amende civile est prononcée dans les conditions de l'article 6, après que l'intéressé a été mis en mesure de présenter ses observations, par décision motivée notifiée aux parties.
 
 
 **Article R. 17. Modalités d'exercice des pouvoirs du juge de la mise en état**
@@ -425,7 +425,7 @@ La demande d'intervention est formée par conclusions déposées sur le portail 
 
 **Article R. 19. Modalités de mise à disposition, de prononcé et de rectification du jugement**
 
-Le jugement est versé au dossier numérique et mis à disposition au greffe dans les trente jours de la clôture des débats. Le greffe notifie aux parties la date de mise à disposition par voie électronique. La requête en rectification est déposée sur le portail unique au moyen du formulaire prévu ; le greffe la transmet au juge, qui statue sans audience dans les quinze jours. La décision rectificative est versée au dossier numérique et notifiée dans les deux jours. Le greffe mentionne la rectification en marge du jugement.
+Le jugement est versé au dossier numérique et mis à disposition au greffe dans le délai cible de trente jours prévu à l'article 33 de la partie législative. Le greffe notifie aux parties la date de mise à disposition par voie électronique. La requête en rectification est déposée sur le portail unique au moyen du formulaire prévu ; le greffe la transmet au juge, qui statue sans audience dans les quinze jours. La décision rectificative est versée au dossier numérique et notifiée dans les deux jours. Le greffe mentionne la rectification en marge du jugement.
 
 
 **Article R. 20. Modalités de liquidation de l'astreinte et d'exécution provisoire**
@@ -448,7 +448,7 @@ Le greffe tient un registre numérique des instances et signale au juge de la mi
 
 **Article R. 23. Modalités de dépôt et de filtrage des appels**
 
-La déclaration d'appel est déposée sur le portail unique avec une copie du jugement et le bordereau des pièces. Le greffe enregistre l'appel et le transmet à la cour dans les trois jours ouvrés. Le calendrier numérique fixe un unique échange d'écritures par partie et les délais de remise des conclusions prévus à l'article 41 de la partie législative. L'ordonnance de rejet prévue à l'article 40 est motivée et notifiée par voie numérique ; l'amende civile qu'elle prononce l'est dans les conditions de l'article 6. Le greffe consigne au dossier numérique les dates de dépôt et de clôture.
+La déclaration d'appel est déposée sur le portail unique avec une copie du jugement et le bordereau des pièces. Le greffe enregistre l'appel et le transmet à la cour dans les trois jours ouvrés. Le calendrier numérique fixe les délais de remise des conclusions prévus à l'article 41 de la partie législative. L'ordonnance de rejet prévue à l'article 40 est motivée et notifiée par voie numérique ; l'amende civile qu'elle prononce l'est dans les conditions de l'article 6. Le greffe consigne au dossier numérique les dates de dépôt et de clôture.
 
 
 **Article R. 24. Modalités de dépôt des recours en opposition, tierce opposition et révision**
