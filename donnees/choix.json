@@ -4919,6 +4919,92 @@
   "reserve": ""
  },
  {
+  "id": "T-427",
+  "code": "cja",
+  "articles": [
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L7",
+   "L8",
+   "L9",
+   "L11",
+   "L12",
+   "L13",
+   "L14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison au CJA/CRPA (lot 1) : champ de l'incompatibilité consultatif/contentieux limité aux actes pris après avis (R. 122-21-1) ; exception de publicité des audiences (L. 731-1) ; avocat obligatoire seulement pour les conclusions en paiement (R. 431-2) ; collégialité de principe et juge unique dans les matières du décret (L. 3, L. 222-1, R. 222-13) ; indépendance du rapporteur public et dispense limitée (L. 7, R. 732-1) ; plafond du tiers pour les nominations hors concours et intégration après trois ans (L. 233-3 à L. 233-5) ; sanctions pénales de la déclaration d'intérêts (L. 131-8) ; open data en deux mois, interdiction de réutilisation prédictive des données des magistrats, occultation (R. 741-13, L. 10, R. 741-14, R. 741-15) ; médiation : exceptions de confidentialité, limite des droits disponibles, suspension des prescriptions avec minimum de six mois (L. 213-2, L. 213-3, L. 213-6) ; renvoi au CESEDA sans chiffres non vérifiés (L. 776-1) ; exemptions de l'intérêt à agir et condition d'un an pour les associations (L. 600-1-1, L. 600-1-2 du code de l'urbanisme).",
+  "source": "CJA R. 122-21-1, L. 3, L. 7, L. 10, L. 131-8, L. 213-2 à L. 213-6, L. 222-1, L. 231-5, L. 731-1, R. 222-13, R. 431-2, R. 612-6, R. 741-13 à R. 741-15, L. 776-1, R. 122-21-1 ; CRPA R. 421-1, R. 421-2, R. 421-5, R. 541-1 ; code de l'urbanisme L. 600-1-1, L. 600-1-2, L. 600-7, L. 77-15-2 (via L. 600-5)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-428",
+  "code": "cja",
+  "articles": [
+   "L15",
+   "L16",
+   "L18",
+   "L19",
+   "L21",
+   "L22",
+   "L23",
+   "L27",
+   "L28",
+   "L34",
+   "L35"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison au CJA/CRPA (lot 2) : recours abusif contre un permis : comportement abusif, préjudice au bénéficiaire, demande possible en appel (L. 600-7) ; régularisation en cours d'instance après constat que les autres moyens ne sont pas fondés, même après achèvement des travaux, avec suspension possible des parties non viciées (L. 77-15-2) ; référé-suspension : meilleurs délais, suspension de la décision ou de certains de ses effets (L. 521-1), mesures utiles même sans décision préalable (L. 521-3), ordonnances provisoires en dernier ressort (L. 523-1) ; référés précontractuel (interdiction de signer dès la saisine : L. 551-4, L. 551-9) et contractuel (violation des obligations de publicité, de mise en concurrence ou du délai de suspension, délais de 11/16 jours, exclusion si suspension respectée : L. 551-14, L. 551-15) ; référé-provision même sans demande au fond, montant fixé par le juge, garantie possible (R. 541-1) ; demande préalable en matière pécuniaire sauf exécution de contrat, décision explicite de rejet faisant courir à nouveau le délai, pas de borne d'un an (R. 421-1, R. 421-2, R. 421-5) ; contradiction adaptée à l'urgence, au secret défense et à la sécurité des personnes, acquiescement pur (L. 5, R. 612-6) ; astreinte facultative provisoire/définitive indépendante des dommages (L. 911-3, L. 911-6), liquidation selon L. 911-7 ; paiement des condamnations avec majoration de cinq points et paiement par le comptable assignataire (L. 911-9, loi n° 80-539) ; pourvoi en cassation dans les quinze jours sur question préjudicielle (R. 771-2-2) ; avis du Conseil d'État : saisine par le TA ou la CAA, délai de trois mois, sursis à statuer (L. 113-1).",
+  "source": "CJA L. 77-15-2, L. 521-1, L. 521-3, L. 523-1, L. 551-4, L. 551-9, L. 551-14, L. 551-15, L. 911-3, L. 911-6, L. 911-7, L. 911-9, L. 113-1, L. 5, R. 771-2-2 ; CRPA R. 421-1, R. 421-2, R. 421-5, R. 541-1, R. 612-6 ; code de l'urbanisme L. 600-7 ; loi n° 80-539 du 16 juillet 1980",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-429",
+  "code": "cja",
+  "articles": [
+   "L48",
+   "L49",
+   "L50",
+   "L51",
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison au CJA (lot 3) : serment public devant le vice-président du Conseil d'État ou son représentant, inamovibilité du serment (L. 12) ; conseillers d'État en service extraordinaire : cinq ans non renouvelable avant deux ans, fin de fonctions seulement pour motif disciplinaire (L. 121-5), fonctions juridictionnelles : vingt-cinq ans d'activité et comité de sélection (L. 121-4 III), sanctions limitées à l'avertissement et au blâme (L. 136-2), interdiction de mentionner la qualité (L. 121-7) ; nomination des conseillers d'État sur proposition du garde des sceaux avec quota de quatre sur cinq (L. 133-3) ; incompatibilités à délai de trois ans (fonctions électives, représentant de l'État, DGS > 100 000 hab.) et cinq ans (avocat) dans le ressort, présidence de conseil régional ou général sans condition de ressort (L. 231-5 à L. 231-7) ; pouvoir disciplinaire du Conseil supérieur des TA/CAA et avis conformes (L. 232-1, L. 232-2, L. 236-3).",
+  "source": "CJA L. 12, L. 121-4, L. 121-5, L. 121-7, L. 133-3, L. 136-2, L. 231-5, L. 231-5-1, L. 231-6, L. 231-7, L. 232-1, L. 232-2, L. 236-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-430",
+  "code": "cja",
+  "articles": [
+   "L11",
+   "L13",
+   "L17",
+   "L18",
+   "L21",
+   "L23",
+   "L27",
+   "L28",
+   "L29",
+   "L34",
+   "L36"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet (délais impératifs raccourcis, exigences projet FLEX-CJA-02 et tests du compilateur), sans position publique connue : open data des décisions en quinze jours (art. 11) ; délais de jugement cibles six mois au fond et soixante jours en éloignement (art. 13) ; référé-liberté en quarante-huit heures (art. 17) ; référé-suspension en quinze jours (art. 18) ; référé-provision en quinze jours (art. 21) ; mémoire en défense en trente jours (art. 23) ; astreinte exécutoire après trente jours (art. 27) ; paiement des condamnations en trente jours (art. 28, imposé par le test du compilateur) ; appel jugé en six mois (art. 29) ; Tribunal des conflits en soixante jours et question préjudicielle en trois mois (art. 34) ; expertise avec délai couperet de quatre mois (art. 36). L'ancien droit ne fixe aucun de ces délais chiffrés (R. 621-2, L. 511-1 : « dans les meilleurs délais » ; L. 911-9 : deux mois).",
+  "source": "CJA L. 511-1, R. 621-2, L. 911-9, R. 771-1, R. 771-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-cjf-1",
   "code": "cjf",
   "articles": [

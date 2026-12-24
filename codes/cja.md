@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative
@@ -18,22 +18,22 @@ Les juridictions administratives (tribunaux administratifs, cours administrative
 
 **Article 2. Séparation des fonctions consultatives et contentieuses**
 
-Un membre du Conseil d'État ayant participé à l'élaboration ou à l'examen consultatif d'un projet de loi, d'ordonnance ou de décret ne peut jamais siéger au contentieux pour juger de la légalité de cet acte ni des litiges qui en découlent.
+Un membre du Conseil d'État ayant participé à l'élaboration ou à l'examen consultatif d'un projet de loi, d'ordonnance ou de décret ne peut siéger au contentieux pour juger de la légalité de cet acte pris après avis du Conseil d'État s'il a pris part à la délibération de cet avis.
 
 
 **Article 3. Publicité des audiences et motivation des décisions**
 
-Les audiences sont publiques et les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret. Les jugements mentionnent le nom des juges qui les ont rendus.
+Les audiences sont publiques, sauf décision contraire du président de la formation de jugement lorsque la sauvegarde de l'ordre public, le respect de l'intimité des personnes ou un secret protégé par la loi l'exige ; les décisions sont rendues au nom du peuple français en langage clair, structuré et motivé en fait et en droit. Le délibéré des juges est secret. Les jugements mentionnent le nom des juges qui les ont rendus.
 
 
 **Article 4. Gratuité de la saisine et assistance d'avocat**
 
-La saisine des juridictions administratives est gratuite ; l'assistance d'un avocat demeure facultative pour les recours pour excès de pouvoir, les référés d'urgence et les litiges inférieurs à 10 000 euros, ainsi que dans les autres cas où il n'est pas obligatoire aujourd'hui, sous réserve des règles propres au pourvoi en cassation prévues à l'article 30.
+La saisine des juridictions administratives est gratuite ; l'assistance d'un avocat demeure facultative pour les recours pour excès de pouvoir, les référés d'urgence et les autres cas où il n'est pas obligatoire en droit antérieur, en particulier lorsque les conclusions ne tendent pas au paiement d'une somme d'argent, sous réserve des règles propres au pourvoi en cassation prévues à l'article 30.
 
 
 **Article 5. Juge unique et spécialisation**
 
-Les tribunaux administratifs recourent au juge unique spécialisé pour les contentieux simples, d'urgence, de permis de conduire, de prestations sociales et de séjour, réservant la formation collégiale aux questions nouvelles ou complexes.
+Les jugements sont rendus en formation collégiale ; par dérogation, le président du tribunal administratif ou le magistrat qu'il désigne statue seul dans les matières énumérées par décret en Conseil d'État, tenant à l'objet du litige ou à la nature des questions à juger.
 
 
 **Article 6. Autonomie de gestion des tribunaux administratifs**
@@ -43,17 +43,17 @@ Chaque président de tribunal administratif gère son budget, son calendrier d'a
 
 **Article 7. Intervention du rapporteur public**
 
-L'intervention du rapporteur public est réservée aux affaires collégiales soulevant une question de droit nouvelle ou importante.
+Un membre de la juridiction, chargé des fonctions de rapporteur public, expose publiquement et en toute indépendance son opinion sur les questions que présentent à juger les requêtes. Le président de la formation de jugement peut dispenser le rapporteur public d'exposer ses conclusions à l'audience dans les seules matières énumérées par décret en Conseil d'État.
 
 
 **Article 8. Recrutement des magistrats administratifs**
 
-Le recrutement des magistrats administratifs est largement ouvert aux avocats, juristes d'entreprise et universitaires justifiant d'une expérience professionnelle qualifiée.
+Le recrutement des magistrats administratifs est ouvert aux avocats, juristes d'entreprise et universitaires justifiant d'une expérience professionnelle qualifiée ; les nominations prononcées en dehors des concours ne peuvent excéder un tiers des places offertes aux concours, et les personnes ainsi nommées sont intégrées à l'issue de trois années de services effectifs.
 
 
 **Article 9. Déontologie, impartialité et déclaration d'intérêts**
 
-Tout magistrat administratif déclare ses intérêts et s'abstient immédiatement en cas de doute légitime sur son impartialité. La déclaration est remise à l'autorité hiérarchique dont il relève ; elle n'est pas rendue publique.
+Tout magistrat administratif déclare ses intérêts et s'abstient immédiatement en cas de doute légitime sur son impartialité. La déclaration est remise à l'autorité hiérarchique dont il relève ; elle n'est pas rendue publique. Le fait de ne pas adresser sa déclaration ou d'omettre d'en déclarer une partie substantielle est puni de trois ans d'emprisonnement et de 45 000 euros d'amende ; toute divulgation des déclarations est punie des peines prévues pour l'atteinte au secret professionnel.
 
 
 **Article 10. Procédure numérique et visioconférence**
@@ -63,12 +63,12 @@ Sur le modèle du règlement (UE) 2023/2844, qui ne régit que la coopération j
 
 **Article 11. Publication des décisions de justice**
 
-L'ensemble des décisions rendues par les juridictions administratives est publié gratuitement en open data dans un délai de quinze jours après anonymisation des données personnelles.
+L'ensemble des décisions rendues par les juridictions administratives est publié gratuitement en open data dans un délai de deux mois à compter de leur date, après anonymisation des données personnelles ; les données d'identité des magistrats et des membres du greffe ne peuvent faire l'objet d'une réutilisation ayant pour objet ou pour effet d'évaluer, d'analyser, de comparer ou de prédire leurs pratiques professionnelles, sous peine des sanctions pénales prévues ; le membre du Conseil d'État ou le magistrat concerné peut décider l'occultation de tout élément dont la divulgation porterait atteinte à la sécurité, au respect de la vie privée ou aux intérêts fondamentaux de la Nation, et toute personne intéressée peut demander l'occultation ou sa levée.
 
 
 **Article 12. Médiation**
 
-Les parties peuvent à tout moment recourir à une médiation confidentielle qui suspend les délais de recours et aboutit à un accord homologué ayant force exécutoire.
+Les parties peuvent à tout moment recourir à une médiation, confidentielle sauf raisons impérieuses d'ordre public, protection de l'intérêt supérieur de l'enfant ou nécessité de divulguer le contenu de l'accord pour sa mise en œuvre. La médiation interrompt les délais de recours contentieux et suspend les prescriptions ; à son terme, les délais de prescription recommencent à courir pour une durée qui ne peut être inférieure à six mois. L'accord auquel parviennent les parties, homologué par le juge, a force exécutoire mais ne peut porter atteinte à des droits dont les parties n'ont pas la libre disposition.
 
 
 ### Livre II — Procédure, référés et recours abusifs
@@ -76,22 +76,22 @@ Les parties peuvent à tout moment recourir à une médiation confidentielle qui
 
 **Article 13. Délais de jugement**
 
-Sous réserve des délais propres que fixent d'autres codes, notamment pour les autorisations de construire et les projets industriels, énergétiques et miniers, les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond et dans un délai de soixante jours sur les décisions d'éloignement. Le délai de soixante jours est indicatif. Son dépassement n'affecte pas la régularité du jugement. Le recours contre une décision d'éloignement est suspensif de son exécution jusqu'à ce que le juge ait statué, dans les conditions prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile. Lorsque l'étranger est placé en rétention administrative ou maintenu en zone d'attente, le juge administratif statue à juge unique dans les délais brefs fixés par le code de l'entrée et du séjour des étrangers et du droit d'asile, qui ne peuvent excéder quatre-vingt-seize heures en rétention et soixante-douze heures en zone d'attente. Le contentieux de l'urbanisme est jugé définitivement dans les deux ans de la saisine du tribunal, appel et cassation compris. Le dépassement de ce délai n'affecte pas la régularité de la décision.
+Sous réserve des délais propres que fixent d'autres codes, notamment pour les autorisations de construire et les projets industriels, énergétiques et miniers, les tribunaux administratifs statuent dans un délai cible de six mois sur les recours au fond et dans un délai de soixante jours sur les décisions d'éloignement. Le délai de soixante jours est indicatif. Son dépassement n'affecte pas la régularité du jugement. Le recours contre une décision d'éloignement est suspensif de son exécution jusqu'à ce que le juge ait statué, dans les conditions prévues par le code de l'entrée et du séjour des étrangers et du droit d'asile. Lorsque l'étranger est placé en rétention administrative ou maintenu en zone d'attente, le juge administratif statue à juge unique dans les délais brefs fixés par le code de l'entrée et du séjour des étrangers et du droit d'asile. Le contentieux de l'urbanisme est jugé définitivement dans les deux ans de la saisine du tribunal, appel et cassation compris. Le dépassement de ce délai n'affecte pas la régularité de la décision.
 
 
 **Article 14. Intérêt à agir**
 
-Nul ne peut contester une autorisation individuelle d'urbanisme, industrielle ou minière s'il ne justifie d'un intérêt suffisamment direct et certain, apprécié au regard de l'atteinte portée à ses conditions d'occupation, d'utilisation ou de jouissance. Une association n'est recevable que si ses statuts ont été déposés au moins un an avant l'affichage ou la publication de la demande. Toutefois, pour les projets soumis à évaluation environnementale ou à autorisation environnementale, les associations agréées de protection de l'environnement et celles qui remplissent les conditions de l'article 10 du Code de l'environnement minimal sont réputées justifier d'un intérêt à agir, conformément à l'article 9 de la convention d'Aarhus et à l'article 11 de la directive 2011/92/UE.
+Hormis l'État, les collectivités territoriales et leurs groupements, les associations et le pétitionnaire lui-même, nul ne peut contester une autorisation individuelle d'urbanisme, industrielle ou minière que s'il justifie d'un intérêt suffisamment direct et certain, apprécié au regard de l'atteinte portée à ses conditions d'occupation, d'utilisation ou de jouissance. Hors projets soumis à évaluation environnementale, une association n'est recevable à agir contre une décision relative à l'occupation ou l'utilisation des sols que si le dépôt de ses statuts en préfecture est intervenu au moins un an avant l'affichage en mairie de la demande du pétitionnaire, sans exigence d'intérêt individuel. Toutefois, pour les projets soumis à évaluation environnementale ou à autorisation environnementale, les associations agréées de protection de l'environnement et celles qui remplissent les conditions de l'article 10 du Code de l'environnement minimal sont réputées justifier d'un intérêt à agir, conformément à l'article 9 de la convention d'Aarhus et à l'article 11 de la directive 2011/92/UE.
 
 
 **Article 15. Sanction des recours abusifs**
 
-Le juge peut infliger à l'auteur d'un recours qu'il estime abusif une amende civile d'un montant maximal de 10 000 euros. Lorsque le recours est mis en œuvre dans des conditions excédant la défense de ses intérêts légitimes et causant un préjudice excessif au bénéficiaire d'une autorisation, le juge peut, sur conclusions de ce dernier, condamner son auteur à réparer ce préjudice. Ces sanctions ne peuvent rendre le coût d'un recours en matière environnementale prohibitif.
+Le juge peut infliger à l'auteur d'un recours qu'il estime abusif une amende civile d'un montant maximal de 10 000 euros. Lorsque le recours contre un permis est mis en œuvre dans des conditions qui traduisent un comportement abusif de la part du requérant et qui causent un préjudice au bénéficiaire du permis, celui-ci peut demander au juge, par un mémoire distinct pouvant être présenté pour la première fois en appel, de condamner l'auteur du recours à lui allouer des dommages et intérêts. Ces sanctions ne peuvent rendre le coût d'un recours en matière environnementale prohibitif.
 
 
 **Article 16. Cristallisation des moyens et régularisation**
 
-En matière d'urbanisme et d'environnement, et sauf délai différent fixé par un texte, aucun moyen nouveau ne peut être invoqué plus de deux mois après la communication aux parties du premier mémoire en défense. Dans les autres litiges, le juge peut fixer la date après laquelle les moyens nouveaux sont irrecevables. Lorsque un vice purement formel ou partiel affecte une autorisation, le juge sursoit à statuer pour permettre sa régularisation rapide au lieu d'annuler intégralement le projet.
+En matière d'urbanisme et d'environnement, et sauf délai différent fixé par un texte, aucun moyen nouveau ne peut être invoqué plus de deux mois après la communication aux parties du premier mémoire en défense. Dans les autres litiges, le juge peut fixer la date après laquelle les moyens nouveaux sont irrecevables. Lorsque, après avoir constaté que les autres moyens ne sont pas fondés, le juge estime qu'un vice n'affecte qu'une partie de l'autorisation ou est susceptible d'être régularisé, il peut, même après l'achèvement des travaux, limiter la portée de l'annulation à cette partie ou surseoir à statuer pour permettre la régularisation ; il détermine alors s'il y a lieu de suspendre l'exécution des parties de la décision non viciées.
 
 
 **Article 17. Référé-liberté**
@@ -101,12 +101,12 @@ Le juge des référés ordonne, sur demande justifiée par l'urgence, dans les q
 
 **Article 18. Référé-suspension**
 
-En cas d'urgence et de doute sérieux quant à la légalité d'une décision administrative, le juge des référés en suspend l'exécution dans un délai maximal de quinze jours. La demande n'est recevable que si la décision fait l'objet d'un recours en annulation ou en réformation ; la suspension prend fin au plus tard lorsqu'il est statué sur ce recours. En cas d'urgence, le juge des référés peut aussi ordonner toutes autres mesures utiles, sans faire obstacle à l'exécution d'une décision administrative. Ces ordonnances, comme celles prévues à l'article 20, sont provisoires et rendues en dernier ressort.
+En cas d'urgence et de doute sérieux quant à la légalité d'une décision administrative, le juge des référés se prononce dans les meilleurs délais et peut ordonner la suspension de l'exécution de cette décision, ou de certains de ses effets. La demande n'est recevable que si la décision fait l'objet d'un recours en annulation ou en réformation ; la suspension prend fin au plus tard lorsqu'il est statué sur ce recours. En cas d'urgence, sur simple requête recevable même en l'absence de décision administrative préalable, le juge des référés peut aussi ordonner toutes autres mesures utiles, sans faire obstacle à l'exécution d'une décision administrative. Ces ordonnances sont provisoires et rendues en dernier ressort.
 
 
 **Article 19. Référés précontractuel et contractuel**
 
-Conformément à la directive 2007/66/CE, tout candidat lésé dans une procédure de marché public ou de concession dispose d'un référé précontractuel suspensif avant signature et d'un référé contractuel efficace après signature en cas de violation grave des obligations de publicité ou du délai de suspension.
+Conformément à la directive 2007/66/CE, tout candidat lésé dans une procédure de marché public ou de concession dispose d'un référé précontractuel suspensif : le contrat ne peut être signé à compter de la saisine du juge jusqu'à la notification de sa décision. Le référé contractuel, ouvert en cas de violation grave des obligations de publicité, de mise en concurrence ou du délai de suspension dans les délais de onze ou seize jours selon le cas, n'est pas ouvert au demandeur ayant utilisé le référé précontractuel lorsque le pouvoir adjudicateur a respecté la suspension et s'est conformé à la décision juridictionnelle.
 
 
 **Article 20. Documents administratifs : saisine de la CADA avant le juge**
@@ -116,17 +116,17 @@ Le refus de communication d'un document administratif ou d'une donnée publique 
 
 **Article 21. Référé-provision**
 
-Le juge accorde en quinze jours une provision égale à la créance non sérieusement contestable détenue par une entreprise ou un citoyen contre une personne publique.
+Le juge des référés peut, même en l'absence d'une demande au fond, accorder dans les meilleurs délais une provision dont il fixe le montant à la créance non sérieusement contestable détenue par une entreprise ou un citoyen contre une personne publique ; il peut, même d'office, subordonner le versement de la provision à la constitution d'une garantie.
 
 
 **Article 22. Délai de recours**
 
-Sauf délai différent prévu par la loi, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication. Ce délai n'est opposable qu'à la condition d'avoir été mentionné, ainsi que les voies de recours, dans la notification de la décision. À défaut, le recours doit être exercé dans un délai raisonnable n'excédant pas un an, sauf circonstances particulières. Sauf disposition contraire de la loi, un recours administratif formé dans le délai de recours contentieux proroge ce dernier. Lorsqu'un recours administratif préalable obligatoire est prévu par la loi, le délai de recours contentieux de deux mois ne court qu'à compter de la notification de la décision expresse rendue sur ce recours ou, à défaut de réponse dans un délai de deux mois valant décision implicite de rejet, à compter de la naissance de cette décision implicite, sous réserve de l'accusé de réception mentionnant les voies et délais de recours. Les délais se computent conformément aux règles du code de procédure civile.
+Sauf délai différent prévu par la loi, le délai de recours contre une décision administrative est de deux mois à compter de sa notification ou publication. Lorsque la requête tend au paiement d'une somme d'argent, elle n'est recevable qu'après l'intervention de la décision prise par l'administration sur une demande préalablement formée devant elle ; ce délai n'est pas applicable à la contestation des mesures prises pour l'exécution d'un contrat. Lorsqu'une décision explicite de rejet intervient avant l'expiration de ce délai, elle fait à nouveau courir le délai de recours. Ce délai n'est opposable qu'à la condition d'avoir été mentionné, ainsi que les voies de recours, dans la notification de la décision. À défaut, le recours doit être exercé dans un délai raisonnable. Sauf disposition contraire de la loi, un recours administratif formé dans le délai de recours contentieux proroge ce dernier. Lorsqu'un recours administratif préalable obligatoire est prévu par la loi, le délai de recours contentieux de deux mois ne court qu'à compter de la notification de la décision expresse rendue sur ce recours ou, à défaut de réponse dans un délai de deux mois valant décision implicite de rejet, à compter de la naissance de cette décision implicite, sous réserve de l'accusé de réception mentionnant les voies et délais de recours. Les délais se computent conformément aux règles du code de procédure civile.
 
 
 **Article 23. Instruction contradictoire et délais**
 
-L'administration dispose de trente jours pour produire son mémoire en défense. Si elle ne produit pas malgré une mise en demeure, elle est réputée avoir acquiescé aux faits exposés par le requérant, sauf si ces faits sont contredits par les pièces du dossier. Le juge conserve le pouvoir de diriger l'instruction et d'apprécier la légalité de l'acte.
+L'instruction des affaires est contradictoire ; les exigences de la contradiction sont adaptées à celles de l'urgence, du secret de la défense nationale et de la protection de la sécurité des personnes. L'administration dispose de trente jours pour produire son mémoire en défense. Si elle ne produit pas malgré une mise en demeure, elle est réputée avoir acquiescé aux faits exposés dans les mémoires du requérant. Le juge conserve le pouvoir de diriger l'instruction et d'apprécier la légalité de l'acte.
 
 
 **Article 24. Question prioritaire de constitutionnalité**
@@ -149,12 +149,12 @@ Sauf disposition législative expresse, aucun recours administratif préalable o
 
 **Article 27. Injonction et astreinte**
 
-Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction assortie d'une astreinte journalière exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Le juge peut moduler ou supprimer l'astreinte lors de sa liquidation. En cas d'inexécution d'une décision, il peut aussi prononcer une astreinte. Il peut décider qu'une part de l'astreinte liquidée ne sera pas versée au requérant ; cette part est affectée au budget de l'État ou, lorsque l'État est débiteur, à une personne publique ou à un organisme d'intérêt général en lien avec le litige.
+Lorsque l'annulation d'une décision implique que l'administration prenne une mesure précise ou verse une somme, le juge prononce d'office une injonction qu'il peut assortir d'une astreinte journalière, provisoire ou définitive et indépendante des dommages et intérêts, exécutoire après trente jours. L'injonction n'est pas prononcée, ou elle est modifiée, lorsque son exécution est matériellement impossible, lorsqu'un changement de circonstances de droit ou de fait y fait obstacle, ou lorsqu'elle porterait une atteinte excessive à l'intérêt général. Lors de la liquidation, l'astreinte provisoire peut être modérée ou supprimée ; l'astreinte définitive ne peut être modifiée, sauf s'il est établi que l'inexécution provient d'un cas fortuit ou de force majeure. En cas d'inexécution d'une décision, il peut aussi prononcer une astreinte. Il peut décider qu'une part de l'astreinte liquidée ne sera pas versée au requérant ; cette part est affectée au budget de l'État ou, lorsque l'État est débiteur, à une personne publique ou à un organisme d'intérêt général en lien avec le litige.
 
 
 **Article 28. Paiement des condamnations des personnes publiques**
 
-Toute condamnation pécuniaire définitive d'une personne publique est payée dans un délai maximal de trente jours, assortie automatiquement d'intérêts majorés de cinq points au-delà.
+Toute condamnation pécuniaire définitive d'une personne publique est payée dans un délai maximal de trente jours ; à l'expiration de ce délai, le taux de l'intérêt légal est majoré de cinq points, sauf exonération ou réduction décidée par le juge de l'exécution ; à défaut de paiement, le comptable assignataire ou l'autorité de tutelle procède au paiement à la demande du créancier.
 
 
 **Article 29. Appel**
@@ -184,12 +184,12 @@ Sauf disposition contraire de la loi ou du droit de l'Union, et sauf suspension 
 
 **Article 34. Conflits de compétence**
 
-Tout conflit de compétence entre l'ordre administratif et l'ordre judiciaire est tranché en soixante jours par le Tribunal des conflits paritaire. Lorsqu'une juridiction judiciaire ou administrative est saisie d'une question sérieuse relevant de la compétence de l'autre ordre et nécessaire à la solution du litige, elle sursoit à statuer et transmet directement la question préjudicielle par décision motivée à la juridiction compétente de l'autre ordre, qui statue dans un délai de trois mois ; le sursis suspend l'instance au principal jusqu'à la notification de la décision rendue sur la question préjudicielle.
+Tout conflit de compétence entre l'ordre administratif et l'ordre judiciaire est tranché en soixante jours par le Tribunal des conflits paritaire. Lorsqu'une juridiction judiciaire ou administrative est saisie d'une question sérieuse relevant de la compétence de l'autre ordre et nécessaire à la solution du litige, elle sursoit à statuer et transmet directement la question préjudicielle par décision motivée à la juridiction compétente de l'autre ordre, qui statue dans un délai de trois mois ; le sursis suspend l'instance au principal jusqu'à la notification de la décision rendue sur la question préjudicielle ; le pourvoi en cassation contre les jugements statuant sur une question préjudicielle est présenté dans les quinze jours de leur notification.
 
 
 **Article 35. Demande d'avis au Conseil d'État**
 
-Un tribunal peut solliciter l'avis du Conseil d'État sur une question de droit nouvelle suscitant un contentieux de série ; l'avis est rendu sous soixante jours.
+Sur une question de droit nouvelle présentant une difficulté sérieuse et se posant dans de nombreux litiges, le tribunal administratif ou la cour administrative d'appel peut transmettre le dossier au Conseil d'État, qui examine la question dans un délai de trois mois ; il est sursis à toute décision au fond jusqu'à l'avis du Conseil d'État ou, à défaut, jusqu'à l'expiration de ce délai.
 
 
 **Article 36. Expertises**
@@ -257,27 +257,27 @@ Un décret en Conseil d'État fixe les règles de compétence, la composition de
 
 **Article 48. Serment des membres du Conseil d'État et des magistrats administratifs**
 
-Avant d'entrer en fonctions, tout membre du Conseil d'État et tout magistrat des tribunaux administratifs et des cours administratives d'appel prête serment, devant la juridiction à laquelle il est affecté ou devant le vice-président du Conseil d'État, d'exercer ses fonctions en toute indépendance, probité et impartialité, de garder le secret des délibérations et de se conduire en tout avec honneur et dignité.
+Avant d'entrer en fonctions, tout membre du Conseil d'État et tout magistrat des tribunaux administratifs et des cours administratives d'appel prêtent serment publiquement, devant le vice-président du Conseil d'État ou son représentant, d'exercer leurs fonctions en toute indépendance, probité et impartialité, de garder le secret des délibérations et de se conduire en tout avec honneur et dignité. Ils ne peuvent être relevés de leur serment.
 
 
 **Article 49. Conseillers d'État et maîtres des requêtes en service extraordinaire**
 
-Des personnalités qualifiées dans les différents domaines de l'activité nationale peuvent être nommées conseillers d'État en service extraordinaire pour exercer des fonctions consultatives, pour une durée de cinq ans non renouvelable immédiatement, ou des fonctions juridictionnelles dans les limites fixées par décret en Conseil d'État. Des maîtres des requêtes en service extraordinaire peuvent également être nommés dans les mêmes conditions pour une durée déterminée. Ils sont soumis aux mêmes obligations de déontologie, d'impartialité et de secret que les membres permanents du Conseil d'État.
+Des personnalités qualifiées dans les différents domaines de l'activité nationale peuvent être nommées conseillers d'État en service extraordinaire pour exercer des fonctions consultatives, pour une durée de cinq ans, non renouvelable avant l'expiration d'un délai de deux ans ; il ne peut être mis fin à leurs fonctions que pour motif disciplinaire et sur proposition de la commission supérieure du Conseil d'État. Les conseillers d'État en service extraordinaire exerçant des fonctions juridictionnelles justifient de vingt-cinq années au moins d'activité professionnelle et sont nommés sur proposition d'un comité présidé par le vice-président du Conseil d'État. Des maîtres des requêtes en service extraordinaire peuvent également être nommés dans les mêmes conditions pour une durée déterminée. Ils sont soumis aux mêmes obligations de déontologie, d'impartialité et de secret que les membres permanents du Conseil d'État ; les maîtres des requêtes et conseillers d'État en service extraordinaire ne peuvent se voir infliger que les sanctions d'avertissement et de blâme ; ceux qui exercent une activité professionnelle privée ne peuvent y mentionner leur qualité.
 
 
 **Article 50. Statut, nomination et discipline des membres du Conseil d'État**
 
-Les membres du Conseil d'État sont nommés par décret du Président de la République, en conseil des ministres pour les conseillers d'État, selon des voies d'accès garantissant la diversité des parcours, après avis du vice-président du Conseil d'État. Ils sont soumis au statut général des fonctionnaires sous réserve des règles propres au corps, notamment en matière de mobilité, d'avancement, d'incompatibilités, de limite d'âge et d'honorariat. Les sanctions disciplinaires sont prononcées par l'autorité investie du pouvoir de nomination sur proposition de la commission supérieure du Conseil d'État, sauf l'avertissement et le blâme, que le vice-président peut prononcer seul, selon une procédure garantissant le caractère contradictoire et les droits de la défense. Un décret en Conseil d'État précise les conditions de nomination, d'avancement et de discipline.
+Les membres du Conseil d'État sont nommés par décret du Président de la République, en conseil des ministres pour les conseillers d'État, sur la proposition du garde des sceaux, ministre de la justice ; dans la proportion de quatre sur cinq, les nominations dans le grade de conseiller d'État sont réservées aux maîtres des requêtes ayant accompli une mobilité statutaire. Ils sont soumis au statut général des fonctionnaires sous réserve des règles propres au corps, notamment en matière de mobilité, d'avancement, d'incompatibilités, de limite d'âge et d'honorariat. Les sanctions disciplinaires sont prononcées par l'autorité investie du pouvoir de nomination sur proposition de la commission supérieure du Conseil d'État, sauf l'avertissement et le blâme, que le vice-président peut prononcer seul, selon une procédure garantissant le caractère contradictoire et les droits de la défense. Un décret en Conseil d'État précise les conditions de nomination, d'avancement et de discipline.
 
 
 **Article 51. Statut, grades, incompatibilités, nomination et discipline des magistrats administratifs**
 
-Les magistrats des tribunaux administratifs et des cours administratives d'appel forment un corps régi par le statut général des fonctionnaires sous réserve des garanties d'indépendance et d'inamovibilité prévues par le présent code ; ils ne peuvent recevoir, sans leur consentement, une affectation nouvelle, même en avancement. Le corps comprend les grades de conseiller, premier conseiller et président. L'exercice de leurs fonctions est incompatible avec tout mandat parlementaire ou mandat électif local dans le ressort de la juridiction, ainsi qu'avec toute activité professionnelle ou publique de nature à porter atteinte à leur indépendance ou à leur impartialité ; ils résident dans le ressort de leur juridiction, sauf dérogation. Ils sont nommés par décret du Président de la République sur proposition du Conseil supérieur des tribunaux administratifs et cours administratives d'appel, qui statue également sur leur avancement, leurs mutations, leur détachement, leurs limites d'âge et, en formation disciplinaire, sur toute sanction dans le respect des droits de la défense.
+Les magistrats des tribunaux administratifs et des cours administratives d'appel forment un corps régi par le statut général des fonctionnaires sous réserve des garanties d'indépendance et d'inamovibilité prévues par le présent code ; ils ne peuvent recevoir, sans leur consentement, une affectation nouvelle, même en avancement. Le corps comprend les grades de conseiller, premier conseiller et président. L'exercice de leurs fonctions est incompatible avec tout mandat parlementaire ou mandat électif local dans le ressort de la juridiction, ainsi qu'avec toute activité professionnelle ou publique de nature à porter atteinte à leur indépendance ou à leur impartialité. Nul ne peut être nommé membre d'un tribunal administratif ou d'une cour administrative d'appel s'il exerce ou a exercé depuis moins de trois ans dans le ressort de la juridiction une fonction publique élective, une fonction de représentant de l'État ou de directeur général des services d'une collectivité territoriale de plus de 100 000 habitants, ni s'il y a exercé depuis moins de cinq ans la profession d'avocat. L'exercice des fonctions est en outre incompatible avec la présidence d'un conseil régional ou général, sans condition de ressort. Ils résident dans le ressort de leur juridiction, sauf dérogation. Ils sont nommés par décret du Président de la République sur proposition du Conseil supérieur des tribunaux administratifs et cours administratives d'appel, qui statue également sur leur avancement, leurs mutations, leur détachement, leurs limites d'âge et, en formation disciplinaire, sur toute sanction dans le respect des droits de la défense.
 
 
 **Article 52. Conseil supérieur des tribunaux administratifs et cours administratives d'appel**
 
-Le Conseil supérieur des tribunaux administratifs et cours administratives d'appel est présidé par le vice-président du Conseil d'État et comprend des membres de droit, des représentants élus des magistrats administratifs et des personnalités qualifiées indépendantes nommées par le Président de la République, le président de l'Assemblée nationale et le président du Sénat. Il exerce seul les attributions de proposition en matière de nomination, d'affectation, de promotion et de discipline des magistrats administratifs et est consulté sur toute question relative au statut, à l'organisation et au fonctionnement des tribunaux administratifs et des cours administratives d'appel. Un décret en Conseil d'État fixe les modalités d'élection et de fonctionnement du Conseil supérieur.
+Le Conseil supérieur des tribunaux administratifs et cours administratives d'appel est présidé par le vice-président du Conseil d'État et comprend des membres de droit, des représentants élus des magistrats administratifs et des personnalités qualifiées indépendantes nommées par le Président de la République, le président de l'Assemblée nationale et le président du Sénat. Il exerce le pouvoir disciplinaire à l'égard des magistrats des tribunaux administratifs et des cours administratives d'appel, statue en formation disciplinaire sur toute sanction, et est saisi pour avis conforme sur la nomination des magistrats en qualité de rapporteur public et de président d'un tribunal administratif, ainsi que sur tout licenciement pour insuffisance professionnelle ; il exerce par ailleurs des attributions de proposition en matière de nomination, d'affectation et de promotion, et est consulté sur toute question relative au statut, à l'organisation et au fonctionnement des tribunaux administratifs et des cours administratives d'appel. Un décret en Conseil d'État fixe les modalités d'élection et de fonctionnement du Conseil supérieur.
 
 
 ## Partie réglementaire
