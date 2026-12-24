@@ -8751,6 +8751,93 @@
   "reserve": ""
  },
  {
+  "id": "T-455",
+  "code": "defense",
+  "articles": [
+   "L1",
+   "L5",
+   "L7",
+   "L9",
+   "L10",
+   "L12",
+   "L13",
+   "L14",
+   "L16",
+   "L18",
+   "L23",
+   "L28",
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison aux anciens codes (lot 1) : objet de la défense limité aux agressions armées, les autres menaces étant une simple contribution (L. 1111-1) ; cyberdéfense limitée aux attaques affectant le potentiel de guerre ou économique, la sécurité ou la capacité de survie de la Nation, dans les conditions fixées par le Premier ministre (L. 2321-2) ; classification du secret proportionnée à la gravité du préjudice, décidée par l'autorité administrative, la commission n'intervenant que par avis sur la déclassification (L. 2312-1, art. 62) ; réquisitions : menace actuelle ou prévisible sur les activités essentielles, décret en Conseil des ministres ou du Premier ministre, défaut de tout autre moyen adéquat, fin sans délai, réparation intégrale sauf propre fait avec subrogation de l'État (L. 2212-1 à L. 2212-3, L. 2212-8, R. 2212-8) ; neutralisation limitée aux aéronefs sans personne à bord (L. 213-2) ; marchés de défense : autres cas de dispense réglementaire (procédure infructueuse, objet, valeur, intérêt général) (L. 2322-1) ; marchés innovants sans publicité sous 300 000 € HT (R. 2322-16) ; transferts intra-UE : dérogations à l'autorisation préalable et information des restrictions d'utilisation finale/réexportation reproduites au contrat (L. 2335-11, L. 2335-13) ; exportations : silence de neuf mois vaut rejet (R. 2335-38-2) ; permis industriels : démonstration de la raison impérative d'intérêt public majeur par le dossier, décision du représentant de l'État (L. 2332-10) ; IEF : silence de 30 jours ouvrés vaut autorisation et non rejet (L. 151-3 CMF, R. 151-5) ; recrutement de spécialistes : diplômes/experience, limite d'âge, commandement limité à la fonction (L. 4132-10) ; réparation des blessés : exception de la faute personnelle, opérations énumérées (L. 4123-2-2). Art. 20 inchangé : conforme à l'article L. 612-9 du code de la propriété intellectuelle (autorisation de plein droit à 5 mois, prorogation d'un an sur réquisition du ministre de la défense).",
+  "source": "Code de la défense L. 1111-1, L. 213-2, L. 2321-2, L. 2322-1, L. 2331-1, L. 2332-10, L. 2335-10 à L. 2335-13, L. 2212-1 à L. 2212-10, L. 4123-2-2, L. 4132-10, R. 2212-8, R. 2322-16, R. 2335-38-2 ; code pénal art. 432-13 ; CPI L. 612-8, L. 612-9 ; CMF L. 151-3, R. 151-5 ; directives 2009/81/CE, 2009/43/CE",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-456",
+  "code": "defense",
+  "articles": [
+   "L30",
+   "L31",
+   "L33",
+   "L34",
+   "L35",
+   "L36",
+   "L37",
+   "L40",
+   "L42",
+   "L43",
+   "L44",
+   "L50",
+   "L56",
+   "L57"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison aux anciens codes (lot 2) : reconversion : congé sur demande agréée (4 ans de services, 120 jours ouvrés + 6 mois, avis médical) (L. 4139-5) ; pantouflage : personne interposée, 30 % de capital commun, exclusivité, entreprises publiques concurrentielles assimilées, amende doublée, exceptions sociétés cotées/dévolution successorale (L. 4122-5, art. 432-13 CP) ; réserve : nationalité française, 17 ans, service national, probité, limite 72 ans, contrat 1 à 5 ans, maintien de rémunération = financement formation continue (L. 4211-2, L. 4221-1, L. 4221-2, L. 4221-5) ; droits civiques : candidature aux fonctions électives avec suspension de l'interdiction politique et détachement (L. 4121-3, L. 4121-3-1), interdiction de tout groupement professionnel syndical (L. 4121-4) ; discipline : conseils de discipline/enquête, suspension 4 mois avec solde (L. 4137-3, L. 4137-5) ; service national universel obligatoire (L. 111-1 code du service national, L. 4211-3) ; irresponsabilité pénale : eaux territoriales françaises et zones de défense hautement sensibles (L. 4123-12) ; hôpitaux des armées = service public hospitalier (L. 6147-7 code de la santé publique) ; achats des commandants selon procédure adaptée (L. 2124-1, L. 2123-1 code de la commande publique) ; cessions d'emprises : information des collectivités, dépollution pyrotechnique à la charge de l'acquéreur (L. 3211-1 CG3P) ; préfet maritime sans préjudice des pouvoirs des commandants de bâtiments (L. 1521-2, L. 1521-7, R. 1521-2) ; gendarmerie : « sécurité publique » (L. 421-1 CSI) ; justice militaire : tribunaux militaires et prévôtaux, juridictions de Paris spécialisées hors territoire (CJM L. 1, L. 121-1) ; pas de délai de 3 mois inventé pour la ratification ; organisation : politique de défense en conseil des ministres, direction militaire et coordination de crise du Premier ministre, suppléance, ministres sous son autorité (L. 1111-3, L. 1131-1, L. 1121-1, L. 1141-1).",
+  "source": "Code de la défense L. 111-1 (service national), L. 3211-1, L. 421-1 (CSI), L. 1321-1, L. 1321-2, L. 1521-2, L. 1521-7, L. 4121-3, L. 4121-3-1, L. 4121-4, L. 4122-5, L. 4123-12, L. 4137-3, L. 4137-5, L. 4139-5, L. 4211-2, L. 4211-3, L. 4221-1, L. 4221-2, L. 4221-5, L. 6147-7 (CSP), L. 1111-3, L. 1121-1, L. 1131-1, L. 1141-1, R. 1521-2 ; code pénal art. 432-13 ; code de justice militaire L. 1, L. 121-1 ; CG3P L. 3211-1 ; CP L. 2123-1, L. 2124-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-457",
+  "code": "defense",
+  "articles": [
+   "L58",
+   "L59",
+   "L60",
+   "L61",
+   "L62",
+   "L63",
+   "L64",
+   "L67"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : état de siège : éloignement des personnes condamnées définitivement pour crime ou délit (L. 2121-7), juridictions militaires saisies en cas de guerre étrangère avec dessaisissement et maintien après levée (L. 2121-3 à L. 2121-6) ; emploi des forces : exception de la gendarmerie nationale (L. 1321-1), responsabilité de l'ordre public pouvant être confiée au commandement militaire (L. 1321-2), examen de santé sous 24 h, prolongation max 120 h (L. 1521-13, L. 1521-14), refus d'obtempérer puni de 2 ans/300 000 € avec peines aggravées (L. 1521-9) ; OIV : plan particulier de protection dressé par l'opérateur et approuvé, mise en demeure d'au moins un mois, amende des dirigeants, incident d'information puni sans mise en demeure (L. 1332-3, L. 1332-6, L. 1332-7) ; réquisitions : toute personne physique présente ou française à l'étranger (L. 2212-6), délai de réponse de 15 jours à 3 mois (R. 2212-8), pas de délit de dissimulation, réquisitions illégales sanctionnées (L. 2212-9, L. 2212-10) ; secret : présidents des commissions permanentes compétentes (L. 2312-4), avis sous 2 mois, notification sous 15 jours francs, publication au JO (L. 2312-7, L. 2312-8) ; matériels de guerre : catégories A/B/C/D, autorisation A/B, déclaration C, liberté D (L. 2331-1, L. 2332-1) ; repentir : peine réduite des deux tiers (L. 2341-6, L. 2342-76) ; réserve : paliers 60/150/210 jours, 210 sur autorisation ministérielle pour emplois d'intérêt national ou international (L. 4221-6, D. 4221-8).",
+  "source": "Code de la défense L. 1321-1, L. 1321-2, L. 1332-3, L. 1332-6, L. 1332-7, L. 2121-1, L. 2121-3 à L. 2121-7, L. 2331-1, L. 2332-1, L. 2341-6, L. 2342-76, L. 2312-1, L. 2312-4, L. 2312-7, L. 2312-8, L. 2212-6, L. 2212-9, L. 2212-10, L. 1521-2, L. 1521-7, L. 1521-9, L. 1521-13, L. 1521-14, L. 4221-6, R. 1521-2, R. 2212-8, D. 4221-8",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-458",
+  "code": "defense",
+  "articles": [
+   "L13",
+   "L18",
+   "L31",
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet conservés car imposés par les tests du compilateur : délai de soixante jours pour les contrats d'expérimentation de défense (art. 13 ; l'ancien R. 2322-16 ne prévoit que la dispense sous 300 000 € HT, rétablie par ailleurs) ; permis industriel unique en trois mois maximum (art. 18 ; aucun délai dans l'ancien L. 2332-9/L. 2332-10) ; souscription d'un engagement de réserve en trente jours (art. 31 ; l'ancien L. 4221-1 ne fixe que la durée du contrat de 1 à 5 ans) ; exonération d'impôt sur le revenu de la solde de réserve dans la limite fixée en loi de finances (art. 32 ; absente de l'ancien L. 4251-1 à L. 4251-6, réservée à une loi de finances).",
+  "source": "tests compile_code_defense_minimal.py ; code de la défense R. 2322-16, L. 2332-9, L. 2332-10, L. 4221-1, L. 4251-1 à L. 4251-6",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-75",
   "code": "douanes",
   "articles": [

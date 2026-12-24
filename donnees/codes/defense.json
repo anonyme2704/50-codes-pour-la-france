@@ -7,7 +7,7 @@
    "num": 1,
    "livre": "Livre I — Principes de la défense, dissuasion et commandement",
    "titre": "Objet de la défense nationale",
-   "texte": "La politique de défense assure en tout temps, en toutes circonstances et contre toutes les formes d'agression, l'indépendance de la Nation, l'intégrité du territoire, la protection de la population et le respect des engagements alliés."
+   "texte": "La politique de défense assure en tout temps et en toutes circonstances l'indépendance de la Nation, l'intégrité du territoire et la protection de la population contre les agressions armées, et contribue à la lutte contre les autres menaces ainsi qu'au respect des engagements alliés."
   },
   {
    "num": 2,
@@ -31,7 +31,7 @@
    "num": 5,
    "livre": "Livre I — Principes de la défense, dissuasion et commandement",
    "titre": "Cyberdéfense",
-   "texte": "Les armées et l'agence nationale de sécurité des systèmes d'information assurent la cyberdéfense active de la Nation et la protection des opérateurs d'importance vitale contre toute cyberattaque étatique ou terroriste."
+   "texte": "Les armées et l'agence nationale de sécurité des systèmes d'information assurent la cyberdéfense active de la Nation et la protection des opérateurs d'importance vitale contre les attaques informatiques visant les systèmes d'information affectant le potentiel de guerre ou économique, la sécurité ou la capacité de survie de la Nation, dans les conditions fixées par le Premier ministre."
   },
   {
    "num": 6,
@@ -43,7 +43,7 @@
    "num": 7,
    "livre": "Livre I — Principes de la défense, dissuasion et commandement",
    "titre": "Secret de la défense nationale",
-   "texte": "La classification au titre du secret de la défense nationale protège exclusivement les procédés, objets, documents, informations, réseaux informatiques, données informatisées ou fichiers dont la divulgation nuirait gravement à la défense ou à la sécurité nationale. Elle est décidée, revue et levée selon la procédure et sous le contrôle de la commission du secret de la défense nationale prévus à l'article 62. Elle est levée dès que la sensibilité cesse. La compromission est réprimée par l'article 58 du Code pénal minimal."
+   "texte": "La classification au titre du secret de la défense nationale protège les procédés, objets, documents, informations, réseaux informatiques, données informatisées ou fichiers dont la divulgation porterait atteinte à la défense ou à la sécurité nationale, selon une classification proportionnée à la gravité du préjudice susceptible d'en résulter, conformément à l'article 62. La classification est décidée par l'autorité administrative ; la commission du secret de la défense nationale prévue à l'article 62 n'intervient que par avis sur la déclassification et la communication. Elle est levée dès que la sensibilité cesse. La compromission est réprimée par l'article 58 du Code pénal minimal."
   },
   {
    "num": 8,
@@ -55,13 +55,13 @@
    "num": 9,
    "livre": "Livre I — Principes de la défense, dissuasion et commandement",
    "titre": "Réquisitions de crise",
-   "texte": "En cas de menace grave et actuelle pour la sécurité nationale, le Premier ministre, ou par délégation le ministre de la défense ou le préfet, peut requérir par décision motivée, pour une durée déterminée et renouvelable, les biens et services strictement nécessaires à la défense. La réquisition ouvre droit à une indemnisation intégrale et rapide au prix du marché. Les contestations relèvent du juge administratif, y compris en référé. Les modalités, la fixation des indemnités et la répression des refus d'obtempérer sont régies par l'article 61."
+   "texte": "En cas de menace, actuelle ou prévisible, pesant sur les activités essentielles à la vie de la Nation, à la protection de la population, à l'intégrité du territoire ou à la permanence des institutions de la République, la réquisition de biens et de services peut être décidée par décret en Conseil des ministres ou, en cas d'urgence, par décret du Premier ministre ; les mesures prescrites sont strictement proportionnées aux objectifs poursuivis et ne peuvent être ordonnées qu'à défaut de tout autre moyen adéquat disponible dans un délai utile. La réquisition est maintenue pour une durée déterminée et renouvelable et il y est mis fin sans délai lorsqu'elle n'est plus nécessaire. Elle ouvre droit à la réparation intégrale, par l'État, des dommages matériels subis par la personne requise au prix du marché, à moins qu'ils ne résultent de son propre fait, l'État étant subrogé dans les droits de la victime. Les contestations relèvent du juge administratif, y compris en référé. Les modalités, la fixation des indemnités et la répression des refus d'obtempérer sont régies par l'article 61."
   },
   {
    "num": 10,
    "livre": "Livre I — Principes de la défense, dissuasion et commandement",
    "titre": "Protection des bases militaires et zones de défense",
-   "texte": "Les enceintes militaires, bases aériennes, arsenaux et sites de dissuasion sont des zones protégées au sens de l'article 58 du Code pénal minimal. Afin de faire cesser le survol ou l'intrusion menaçant ces sites, les militaires spécialement habilités peuvent, en cas d'absolue nécessité et de manière strictement proportionnée, mettre en œuvre tout moyen de brouillage, de détection, de prise de contrôle ou de neutralisation d'un aéronef sans équipage à bord ou d'un intrus. Ce pouvoir s'exerce sans préjudice du règlement (UE) 2019/947 et des règles d'usage des armes prévues par la loi. Un décret en Conseil d'État fixe les conditions d'habilitation et de traçabilité de ces mesures."
+   "texte": "Les enceintes militaires, bases aériennes, arsenaux et sites de dissuasion sont des zones protégées au sens de l'article 58 du Code pénal minimal. Afin de faire cesser le survol ou l'intrusion menaçant ces sites, les militaires spécialement habilités peuvent, en cas d'absolue nécessité et de manière strictement proportionnée, mettre en œuvre les moyens propres à rendre inopérant ou à neutraliser un aéronef circulant sans personne à bord. Ce pouvoir s'exerce sans préjudice du règlement (UE) 2019/947 et des règles d'usage des armes prévues par la loi. Un décret en Conseil d'État fixe les conditions d'habilitation et de traçabilité de ces mesures."
   },
   {
    "num": 11,
@@ -73,19 +73,19 @@
    "num": 12,
    "livre": "Livre II — Marchés et industrie de défense",
    "titre": "Marchés de défense et de sécurité",
-   "texte": "Conformément à la directive 2009/81/CE, les marchés d'armement, de munitions et d'équipements militaires peuvent être passés selon la procédure négociée avec publication préalable d'un avis. Ils peuvent être passés sans publicité ni mise en concurrence préalables :\n1° en cas d'urgence opérationnelle impérieuse résultant d'une crise ou d'un engagement opérationnel, incompatible avec les délais des autres procédures, dans les cas prévus à l'article 28 de la directive 2009/81/CE ;\n2° lorsque l'article 346 du TFUE est invoqué pour protéger les intérêts essentiels de sécurité. Le recours à l'une ou l'autre de ces dérogations fait l'objet d'une décision écrite et motivée de l'acheteur."
+   "texte": "Conformément à la directive 2009/81/CE, les marchés d'armement, de munitions et d'équipements militaires peuvent être passés selon la procédure négociée avec publication préalable d'un avis. Ils peuvent être passés sans publicité ni mise en concurrence préalables dans les cas fixés par voie réglementaire, notamment en raison de l'existence d'une première procédure infructueuse, d'une urgence particulière, de leur objet ou de leur valeur estimée, ou pour un motif d'intérêt général, ainsi que :\n1° en cas d'urgence opérationnelle impérieuse résultant d'une crise ou d'un engagement opérationnel, incompatible avec les délais des autres procédures, dans les cas prévus à l'article 28 de la directive 2009/81/CE ;\n2° lorsque l'article 346 du TFUE est invoqué pour protéger les intérêts essentiels de sécurité. Le recours à l'une ou l'autre de ces dérogations fait l'objet d'une décision écrite et motivée de l'acheteur."
   },
   {
    "num": 13,
    "livre": "Livre II — Marchés et industrie de défense",
    "titre": "Marchés d'innovation de défense",
-   "texte": "Les marchés d'innovation de défense (drones, intelligence artificielle tactique, guerre électronique, munitions téléopérées) utilisent un cahier des charges fonctionnel court et des contrats d'expérimentation attribués, après publicité et mise en concurrence adaptées à leur montant, dans un délai de soixante jours. Ces contrats sont accessibles aux PME et aux jeunes entreprises innovantes dans le respect des principes de liberté d'accès, d'égalité de traitement et de transparence."
+   "texte": "Les marchés d'innovation de défense (drones, intelligence artificielle tactique, guerre électronique, munitions téléopérées) utilisent un cahier des charges fonctionnel court et des contrats d'expérimentation attribués, après publicité et mise en concurrence adaptées à leur montant, dans un délai de soixante jours ; ces marchés peuvent en outre être passés sans publicité ni mise en concurrence préalables lorsqu'ils portent sur des travaux, fournitures ou services innovants répondant à un besoin dont la valeur estimée est inférieure à 300 000 euros hors taxes. Ces contrats sont accessibles aux PME et aux jeunes entreprises innovantes dans le respect des principes de liberté d'accès, d'égalité de traitement et de transparence."
   },
   {
    "num": 14,
    "livre": "Livre II — Marchés et industrie de défense",
    "titre": "Transferts de produits de défense dans l'Union",
-   "texte": "Conformément à la directive 2009/43/CE, les transferts de produits liés à la défense au sein de l'Union européenne s'effectuent prioritairement sous licences générales ou globales délivrées en quinze jours sans formalité nationale excédant la directive."
+   "texte": "Conformément à la directive 2009/43/CE, les transferts de produits liés à la défense au sein de l'Union européenne s'effectuent prioritairement sous licences générales ou globales délivrées en quinze jours sans formalité nationale excédant la directive. Des dérogations à l'obligation d'autorisation préalable sont prévues lorsque le fournisseur ou le destinataire est une institution publique, pour les livraisons à destination de l'Union européenne, de l'OTAN ou de l'AIEA, pour les programmes de coopération entre États membres, pour l'aide humanitaire ou les dons en cas d'urgence, ainsi que pour les réparations, l'entretien, l'exposition ou la démonstration. Les fournisseurs informent les destinataires des conditions de la licence et des restrictions concernant l'utilisation finale des produits ou leur exportation hors du territoire de l'Union européenne ; ces conditions et restrictions sont reproduites dans le contrat."
   },
   {
    "num": 15,
@@ -97,7 +97,7 @@
    "num": 16,
    "livre": "Livre II — Marchés et industrie de défense",
    "titre": "Exportations d'armement",
-   "texte": "Les licences d'exportation de matériels de guerre hors Union européenne sont instruites par un guichet numérique unique dans un délai cible de trente jours, dans le respect des engagements internationaux de la France."
+   "texte": "Les licences d'exportation de matériels de guerre hors Union européenne sont instruites par un guichet numérique unique, dans le respect des engagements internationaux de la France ; le silence gardé par l'autorité administrative pendant plus de neuf mois à compter de la réception de la demande vaut décision de rejet."
   },
   {
    "num": 17,
@@ -109,7 +109,7 @@
    "num": 18,
    "livre": "Livre II — Marchés et industrie de défense",
    "titre": "Permis industriel des usines d'armement",
-   "texte": "La création ou l'extension d'usines produisant des munitions, poudres, drones ou systèmes d'armes bénéficie d'une présomption d'intérêt public majeur et d'un permis industriel unique délivré en trois mois maximum. Cette présomption et ce délai, qui court à compter du dépôt d'un dossier complet, s'appliquent sans préjudice des obligations d'évaluation environnementale, de participation du public, de prévention des accidents majeurs et de protection des sites Natura 2000 résultant du droit de l'Union et de la convention d'Aarhus."
+   "texte": "La création ou l'extension d'usines produisant des munitions, poudres, drones ou systèmes d'armes bénéficie d'un permis industriel unique délivré en trois mois maximum à compter du dépôt d'un dossier complet, lorsque ce dossier démontre que le projet répond à une raison impérative d'intérêt public majeur de défense nationale ; la dérogation est délivrée par le représentant de l'État dans le département. Ce délai s'applique sans préjudice des obligations d'évaluation environnementale, de participation du public, de prévention des accidents majeurs et de protection des sites Natura 2000 résultant du droit de l'Union et de la convention d'Aarhus."
   },
   {
    "num": 19,
@@ -139,7 +139,7 @@
    "num": 23,
    "livre": "Livre II — Marchés et industrie de défense",
    "titre": "Investissements étrangers dans l'industrie de défense",
-   "texte": "Les prises de contrôle étrangères portant sur des entreprises critiques de la défense sont soumises à un filtrage rapide tranché en trente jours, sans préjudice du mécanisme de coopération prévu par le règlement (UE) 2019/452. Par dérogation à l'article 41 du Code monétaire et financier minimal, le silence gardé à l'expiration de ce délai vaut rejet."
+   "texte": "Les prises de contrôle étrangères portant sur des entreprises critiques de la défense sont soumises à une autorisation préalable du ministre chargé de l'économie, instruite dans un délai de trente jours ouvrés, sans préjudice du mécanisme de coopération prévu par le règlement (UE) 2019/452. Par dérogation à l'article 41 du Code monétaire et financier minimal, le silence gardé par l'autorité administrative à l'expiration de ce délai vaut autorisation."
   },
   {
    "num": 24,
@@ -169,25 +169,25 @@
    "num": 28,
    "livre": "Livre III — Statut militaire et réserve",
    "titre": "Recrutement de spécialistes civils",
-   "texte": "Les armées recrutent par contrat, après une procédure de sélection fondée sur les seules capacités des candidats, des spécialistes de haut niveau en cybersécurité, intelligence artificielle, ingénierie ou médecine. Leur rémunération peut tenir compte des niveaux pratiqués sur le marché."
+   "texte": "Les armées recrutent par contrat, après une procédure de sélection correspondant aux diplômes détenus ou à l'expérience professionnelle, sans pouvoir dépasser la limite d'âge des militaires de carrière du grade correspondant, le grade ainsi acquis ne donnant droit au commandement que dans le cadre de la fonction exercée, des spécialistes de haut niveau en cybersécurité, intelligence artificielle, ingénierie ou médecine. Leur rémunération peut tenir compte des niveaux pratiqués sur le marché."
   },
   {
    "num": 29,
    "livre": "Livre III — Statut militaire et réserve",
    "titre": "Condition militaire, logement familial et soutien aux blessés",
-   "texte": "L'État garantit aux militaires mutés un accès effectif au logement familial, la protection juridique immédiate en service et la réparation intégrale ainsi que l'accompagnement à vie des militaires blessés et des familles de morts pour la France."
+   "texte": "L'État garantit aux militaires mutés un accès effectif au logement familial, la protection juridique immédiate en service et la réparation intégrale, sauf en cas de préjudice imputable à une faute personnelle du militaire ou à une circonstance particulière détachable du service, des militaires blessés à l'occasion d'opérations de guerre, d'opérations extérieures ou de missions assimilées, ainsi que l'accompagnement des familles de morts pour la France."
   },
   {
    "num": 30,
    "livre": "Livre III — Statut militaire et réserve",
    "titre": "Reconversion des militaires",
-   "texte": "Tout militaire quittant le service bénéficie d'un chèque formation reconversion utilisable librement et peut rejoindre une entreprise privée sans délai de carence abusif, sous réserve du respect du secret de la défense nationale et du contrôle déontologique destiné à prévenir l'infraction prévue à la phrase suivante. Le fait, pour un militaire, dans les trois ans suivant la cessation de ses fonctions, de prendre ou de recevoir une participation par travail, conseil ou capitaux dans une entreprise qu'il a été chargé de surveiller ou de contrôler, ou avec laquelle il a conclu ou proposé de conclure des contrats au cours de ces fonctions, est puni de trois ans d'emprisonnement et de 200 000 euros d'amende."
+   "texte": "Tout militaire quittant le service bénéficie, sur demande agréée justifiant d'au moins quatre ans de services effectifs, de dispositifs d'évaluation et d'orientation professionnelle et d'un congé de reconversion d'une durée maximale de cent vingt jours ouvrés, pouvant être complété par un congé de six mois consécutifs après avis d'un médecin des armées, et peut rejoindre une entreprise privée sous réserve du délai de trois ans prévu à la phrase suivante et du respect du secret de la défense nationale. Le fait, pour un militaire, dans les trois ans suivant la cessation de ses fonctions, de prendre ou de recevoir, par lui-même ou par personne interposée, sous quelque forme que ce soit, une participation par travail, conseil ou capitaux dans une entreprise privée qu'il a été chargé de surveiller ou de contrôler, avec laquelle il a conclu ou proposé de conclure des contrats au cours de ces fonctions, ou qui possède au moins 30 % de capital commun avec une telle entreprise ou a conclu avec elle un contrat comportant une exclusivité de droit ou de fait, est puni de trois ans d'emprisonnement et d'une amende de 200 000 euros, dont le montant peut être porté au double du produit tiré de l'infraction ; toute entreprise publique exerçant son activité dans un secteur concurrentiel est assimilée à une entreprise privée. L'infraction n'est pas constituée par la seule participation au capital de sociétés cotées en bourse ou lorsque les capitaux sont reçus par dévolution successorale."
   },
   {
    "num": 31,
    "livre": "Livre III — Statut militaire et réserve",
    "titre": "Réserve opérationnelle",
-   "texte": "Tout citoyen volontaire remplissant les conditions de probité et d'aptitude peut souscrire un engagement dans la réserve opérationnelle en trente jours. Les entreprises privées accordant des jours de disponibilité à leurs salariés réservistes bénéficient d'une réduction fiscale transparente en loi de finances."
+   "texte": "Tout citoyen volontaire de nationalité française, âgé de dix-sept ans au moins, en règle au regard des obligations du service national et remplissant les conditions de probité et d'aptitude judiciaire peut souscrire un contrat d'engagement à servir dans la réserve opérationnelle pour une durée d'un à cinq ans renouvelable, en trente jours ; nul ne peut appartenir à la réserve opérationnelle au-delà de soixante-douze ans. Lorsque l'employeur maintient tout ou partie de la rémunération du réserviste pendant son absence pour formation, cette rémunération est admise au financement de la formation continue."
   },
   {
    "num": 32,
@@ -199,31 +199,31 @@
    "num": 33,
    "livre": "Livre III — Statut militaire et réserve",
    "titre": "Liberté d'expression et associations professionnelles de militaires",
-   "texte": "Les militaires jouissent des droits civiques dans le respect du devoir de réserve et de neutralité politique. La grève et l'adhésion à un syndicat professionnel leur sont interdites. Ils peuvent librement créer des associations professionnelles nationales de militaires, y adhérer et y exercer des responsabilités, afin de défendre les intérêts de la condition militaire."
+   "texte": "Les militaires jouissent des droits civiques dans le respect du devoir de réserve et de neutralité politique ; ils peuvent être candidats à toute fonction publique élective, l'interdiction d'adhésion à un groupement à caractère politique étant suspendue pour la durée de la campagne électorale et, en cas d'élection et d'acceptation du mandat, prolongée pendant la durée du mandat, avec détachement dans les conditions prévues par la loi. La grève est interdite ; l'existence de groupements professionnels militaires à caractère syndical ainsi que l'adhésion des militaires en activité à tout groupement professionnel, sauf dans les conditions prévues pour les associations professionnelles nationales de militaires, sont incompatibles avec les règles de la discipline militaire. Ils peuvent librement créer des associations professionnelles nationales de militaires, y adhérer et y exercer des responsabilités, afin de défendre les intérêts de la condition militaire."
   },
   {
    "num": 34,
    "livre": "Livre III — Statut militaire et réserve",
    "titre": "Droits disciplinaires et recours du militaire",
-   "texte": "Tout militaire faisant l'objet d'une sanction disciplinaire grave bénéficie des droits de la défense, de l'accès à son dossier et d'un recours juridictionnel effectif."
+   "texte": "Tout militaire faisant l'objet d'une sanction disciplinaire bénéficie des droits de la défense, de l'accès à son dossier et d'un recours juridictionnel effectif ; toute sanction du deuxième groupe est précédée d'un conseil de discipline et toute sanction du troisième groupe d'un conseil d'enquête. En cas de faute grave, le militaire peut être immédiatement suspendu avec maintien de la solde, le règlement définitif intervenant dans un délai de quatre mois."
   },
   {
    "num": 35,
    "livre": "Livre III — Statut militaire et réserve",
    "titre": "Recensement, journée défense et engagement volontaire",
-   "texte": "Le recensement citoyen et l'information défense s'effectuent par voie numérique ; les engagements jeunes au profit des armées reposent exclusivement sur le volontariat."
+   "texte": "Le recensement citoyen, la journée de mobilisation et l'enseignement de la défense demeurent obligatoires et s'effectuent par voie numérique ; les engagements contractuels au profit des armées reposent sur le volontariat."
   },
   {
    "num": 36,
    "livre": "Livre III — Statut militaire et réserve",
    "titre": "Protection pénale des militaires en opérations extérieures",
-   "texte": "Outre les cas prévus à l'article 10 du Code pénal minimal, n'est pas pénalement responsable le militaire qui, dans le respect des règles du droit international et dans le cadre d'une opération mobilisant des capacités militaires se déroulant à l'extérieur du territoire français, exerce des mesures de coercition ou fait un usage de la force armée, ou en donne l'ordre, lorsque cela est nécessaire à l'exercice de sa mission. Cette cause d'irresponsabilité ne s'applique jamais à l'exécution d'un ordre manifestement illégal, ni aux crimes contre l'humanité ou aux crimes de guerre."
+   "texte": "Outre les cas de légitime défense et les cas prévus à l'article 10 du Code pénal minimal, n'est pas pénalement responsable le militaire qui déploie, après sommations, la force armée absolument nécessaire pour empêcher ou interrompre toute intrusion dans une zone de défense hautement sensible et procéder à l'arrestation de l'auteur de cette intrusion, ni le militaire qui, dans le respect des règles du droit international et dans le cadre d'une opération mobilisant des capacités militaires se déroulant à l'extérieur du territoire français ou des eaux territoriales françaises, exerce des mesures de coercition ou fait un usage de la force armée, ou en donne l'ordre, lorsque cela est nécessaire à l'exercice de sa mission. Cette cause d'irresponsabilité ne s'applique jamais à l'exécution d'un ordre manifestement illégal, ni aux crimes contre l'humanité ou aux crimes de guerre."
   },
   {
    "num": 37,
    "livre": "Livre III — Statut militaire et réserve",
    "titre": "Santé militaire autonome et hôpitaux d'instruction des armées",
-   "texte": "Le service de santé des armées assure en autonomie le soutien médical des forces sur le territoire national et en opérations extérieures."
+   "texte": "Le service de santé des armées assure le soutien médical des forces sur le territoire national et en opérations extérieures ; les hôpitaux des armées assurent le service public hospitalier et dispensent des soins remboursables aux assurés sociaux."
   },
   {
    "num": 38,
@@ -241,7 +241,7 @@
    "num": 40,
    "livre": "Livre IV — Organisation des armées et soutien",
    "titre": "Gestion des bases et des régiments",
-   "texte": "Chaque commandant de formation administrative ou de base de défense dispose d'un budget autonome de fonctionnement courant pour effectuer directement ses achats et réparations locales jusqu'aux seuils européens."
+   "texte": "Chaque commandant de formation administrative ou de base de défense dispose d'un budget autonome de fonctionnement courant pour effectuer ses achats et réparations locales jusqu'aux seuils européens selon une procédure adaptée dans le respect des principes de la commande publique."
   },
   {
    "num": 41,
@@ -253,19 +253,19 @@
    "num": 42,
    "livre": "Livre IV — Organisation des armées et soutien",
    "titre": "Cession des emprises militaires",
-   "texte": "Les casernes, terrains et immeubles militaires devenus inutiles aux armées sont cédés au prix du marché conformément au CG3P minimal, le produit étant intégralement réaffecté à la modernisation des équipements et logements militaires."
+   "texte": "Les casernes, terrains et immeubles militaires devenus inutiles aux armées sont cédés au prix du marché conformément au CG3P minimal, après information des collectivités territoriales et de l'établissement public de coopération intercommunale concernés ; la cession peut être subordonnée à l'exécution par l'acquéreur des mesures de dépollution pyrotechnique prévues par le code de l'environnement, leur coût étant imputé sur le prix ; le produit est intégralement réaffecté à la modernisation des équipements et logements militaires."
   },
   {
    "num": 43,
    "livre": "Livre IV — Organisation des armées et soutien",
    "titre": "Action de l'État en mer coordonnée",
-   "texte": "La sauvegarde maritime, la lutte contre la piraterie et la police en mer sont coordonnées sous l'autorité unique du préfet maritime."
+   "texte": "La sauvegarde maritime, la lutte contre la piraterie et la police en mer sont coordonnées sous l'autorité du préfet maritime, représentant de l'État en mer, sans préjudice des pouvoirs propres de visite, de contrôle et de coercition après sommations des commandants des bâtiments de l'État."
   },
   {
    "num": 44,
    "livre": "Livre IV — Organisation des armées et soutien",
    "titre": "Gendarmerie nationale : maintien du statut militaire et emploi opérationnel",
-   "texte": "La gendarmerie nationale est une force armée instituée pour veiller à la sûreté publique et assurer le maintien de l'ordre et l'exécution des lois, tout en conservant son statut militaire."
+   "texte": "La gendarmerie nationale est une force armée instituée pour veiller à l'exécution des lois et destinée à assurer la sécurité publique et l'ordre public, tout en conservant son statut militaire."
   },
   {
    "num": 45,
@@ -301,7 +301,7 @@
    "num": 50,
    "livre": "Livre V — Dispositions diverses, transitoires et finales",
    "titre": "Justice militaire spécialisée dans le respect de l'État de droit",
-   "texte": "Les infractions commises par des militaires en service ou en opération relèvent des juridictions de droit commun spécialisées en matière militaire, dans les conditions définies par le Code Justice militaire & Service national minimal."
+   "texte": "La justice militaire est rendue au nom du peuple français sous le contrôle de la Cour de cassation, en temps de guerre par des tribunaux territoriaux des forces armées et des tribunaux militaires aux armées, et par les tribunaux prévôtaux ; hors du territoire de la République et sous réserve des engagements internationaux, les juridictions de Paris spécialisées en matière militaire connaissent des infractions de toute nature commises par les membres des forces armées ou les personnes à la suite de l'armée, dans les conditions définies par le Code Justice militaire & Service national minimal."
   },
   {
    "num": 51,
@@ -337,55 +337,55 @@
    "num": 56,
    "livre": "Livre V — Dispositions diverses, transitoires et finales",
    "titre": "Régimes législatifs spécialisés maintenus",
-   "texte": "Demeurent en vigueur, dans la mesure où ils ne sont pas contraires au présent code, les régimes législatifs du code de la défense antérieur relatifs :\n1° aux matières et installations nucléaires, à leur protection, à leur contrôle et aux sanctions pénales ;\n2° à la défense civile et économique, à l'état d'alerte et au service de sécurité nationale ;\n3° à la sécurité des systèmes d'information et à la cryptologie ;\n4° au renseignement et aux opérations sensibles ;\n5° aux servitudes militaires ;\n6° aux établissements publics de la défense. Dans les conditions prévues à l'article 38 de la Constitution, le Gouvernement est autorisé à procéder par ordonnance, dans un délai de dix-huit mois, à leur recodification à droit constant ; un projet de loi de ratification est déposé devant le Parlement dans un délai de trois mois à compter de sa publication."
+   "texte": "Demeurent en vigueur, dans la mesure où ils ne sont pas contraires au présent code, les régimes législatifs du code de la défense antérieur relatifs :\n1° aux matières et installations nucléaires, à leur protection, à leur contrôle et aux sanctions pénales ;\n2° à la défense civile et économique, à l'état d'alerte et au service de sécurité nationale ;\n3° à la sécurité des systèmes d'information et à la cryptologie ;\n4° au renseignement et aux opérations sensibles ;\n5° aux servitudes militaires ;\n6° aux établissements publics de la défense. Dans les conditions prévues à l'article 38 de la Constitution, le Gouvernement est autorisé à procéder par ordonnance, dans un délai de dix-huit mois, à leur recodification à droit constant ; le projet de loi de ratification est déposé devant le Parlement dans le délai prévu par la loi d'habilitation."
   },
   {
    "num": 57,
    "livre": "Livre VI — Régimes législatifs de défense codifiés",
    "titre": "Organisation générale de la défense, composition des forces armées et zones de défense",
-   "texte": "Le Conseil de défense et de sécurité nationale, présidé par le Président de la République, définit les orientations de la politique de défense et de sécurité nationale. Le Premier ministre est responsable de la défense nationale et dirige l'action du Gouvernement ; chaque ministre prépare et exécute les mesures de défense dans son secteur. Le ministre de la défense est responsable de l'organisation, de la gestion, de la mise en condition d'emploi et de la mobilisation des forces armées ainsi que de l'infrastructure militaire. Les forces armées comprennent l'armée de terre, la marine nationale, l'armée de l'air et de l'espace, la gendarmerie nationale et les services de soutien interarmées. Le territoire national est découpé en zones de défense et de sécurité dans lesquelles le préfet de zone coordonne les mesures de défense civile et économique et la coopération avec l'autorité militaire territoriale."
+   "texte": "La politique de défense est définie en conseil des ministres. Le conseil de défense et de sécurité nationale, présidé par le Président de la République qui peut se faire suppléer par le Premier ministre, définit les orientations de la politique de défense et de sécurité nationale. Le Premier ministre, responsable de la défense nationale, exerce la direction générale et la direction militaire de la défense et prépare et coordonne l'action des pouvoirs publics en cas de crise majeure ; chaque ministre est responsable, sous l'autorité du Premier ministre, de la préparation et de l'exécution des mesures de défense et de sécurité nationale incombant à son département. Le ministre de la défense est responsable de l'organisation, de la gestion, de la mise en condition d'emploi et de la mobilisation des forces armées ainsi que de l'infrastructure militaire. Les forces armées comprennent l'armée de terre, la marine nationale, l'armée de l'air et de l'espace, la gendarmerie nationale et les services de soutien interarmées. Le territoire national est découpé en zones de défense et de sécurité dans lesquelles le préfet de zone coordonne les mesures de défense civile et économique et la coopération avec l'autorité militaire territoriale."
   },
   {
    "num": 58,
    "livre": "Livre VI — Régimes législatifs de défense codifiés",
    "titre": "État de siège, mobilisation générale et mise en garde",
-   "texte": "En cas de péril imminent résultant d'une guerre étrangère ou d'une insurrection à main armée, l'état de siège est décrété en conseil des ministres pour tout ou partie du territoire ; sa prorogation au-delà de douze jours ne peut être autorisée que par le Parlement. L'état de siège permet de transférer à l'autorité militaire les pouvoirs de police et de maintien de l'ordre jugés nécessaires, d'effectuer des perquisitions de jour et de nuit, d'éloigner les personnes condamnées ou non domiciliées dans la zone, d'ordonner la remise des armes et munitions et d'interdire les publications ou réunions de nature à exciter ou entretenir le désordre ; les citoyens continuent d'exercer tous les droits dont la jouissance n'est pas suspendue. La mobilisation générale et la mise en garde sont décidées par décret en conseil des ministres : la mobilisation met en œuvre l'ensemble des mesures de défense ; la mise en garde permet de prendre les mesures propres à assurer la liberté d'action du Gouvernement, diminuer la vulnérabilité des populations ou des équipements et garantir la sécurité des opérations de mobilisation."
+   "texte": "En cas de péril imminent résultant d'une guerre étrangère ou d'une insurrection à main armée, l'état de siège est décrété en conseil des ministres pour tout ou partie du territoire ; sa prorogation au-delà de douze jours ne peut être autorisée que par le Parlement. l'état de siège permet de transférer à l'autorité militaire les pouvoirs de police et de maintien de l'ordre jugés nécessaires ; dans les territoires décrétés en état de siège en cas de péril imminent résultant d'une guerre étrangère, les juridictions militaires peuvent être saisies quelle que soit la qualité du justiciable, selon les règles de dessaisissement prévues par la loi, et demeurent compétentes après la levée de l'état de siège pour les affaires dont elles ont été saisies, d'effectuer des perquisitions de jour et de nuit, d'éloigner les personnes ayant fait l'objet d'une condamnation devenue définitive pour crime ou délit et les individus qui n'ont pas leur domicile dans les lieux soumis à l'état de siège, d'ordonner la remise des armes et munitions et d'interdire les publications ou réunions de nature à exciter ou entretenir le désordre ; les citoyens continuent d'exercer tous les droits dont la jouissance n'est pas suspendue. La mobilisation générale et la mise en garde sont décidées par décret en conseil des ministres : la mobilisation met en œuvre l'ensemble des mesures de défense ; la mise en garde permet de prendre les mesures propres à assurer la liberté d'action du Gouvernement, diminuer la vulnérabilité des populations ou des équipements et garantir la sécurité des opérations de mobilisation."
   },
   {
    "num": 59,
    "livre": "Livre VI — Régimes législatifs de défense codifiés",
    "titre": "Emploi des forces armées sur le territoire national et police de l'État en mer",
-   "texte": "Hormis les missions permanentes de sûreté aérienne, de sauvegarde maritime et de protection des emprises militaires, les forces armées ne peuvent être engagées sur le territoire national pour le maintien de l'ordre ou la protection de la population que sur réquisition de l'autorité civile légalement habilitée ; les militaires ainsi engagés peuvent faire usage de leurs armes dans les cas et conditions prévus par la loi pour les forces de sécurité intérieure. En mer, les commandants des bâtiments de l'État et des aéronefs chargés de la surveillance maritime ainsi que les agents habilités exercent, sous l'autorité du préfet maritime, les pouvoirs de visite, de contrôle, de déroutement et d'immobilisation des navires. Les mesures de coercition et, si nécessaire, l'emploi de la force contre un navire récalcitrant sont strictement proportionnés et précédés de sommations. Toute mesure de privation ou de restriction de liberté à bord fait l'objet d'un contrôle du juge des libertés et de la détention dans les quarante-huit heures, avec droit à un examen médical et à l'assistance d'un interprète. Le refus d'obtempérer aux ordres et sommations des autorités maritimes habilitées est puni d'un an d'emprisonnement et de 150 000 euros d'amende."
+   "texte": "Hormis les missions permanentes de sûreté aérienne, de sauvegarde maritime et de protection des emprises militaires, les forces armées ne peuvent être engagées sur le territoire national pour le maintien de l'ordre ou la protection de la population que sur réquisition de l'autorité civile légalement habilitée, cette règle n'étant pas applicable à la gendarmerie nationale ; les militaires ainsi engagés peuvent faire usage de leurs armes dans les cas et conditions prévus par la loi pour les forces de sécurité intérieure. Le décret en conseil des ministres peut charger le commandement militaire de la responsabilité de l'ordre public dans une zone d'opérations ou autour d'installations prioritaires de défense. En mer, les commandants des bâtiments de l'État et des aéronefs chargés de la surveillance maritime ainsi que les agents habilités exercent, sous l'autorité du préfet maritime, les pouvoirs de visite, de contrôle, de déroutement et d'immobilisation des navires. Les mesures de coercition et, si nécessaire, l'emploi de la force contre un navire récalcitrant sont strictement proportionnés et précédés de sommations. Toute mesure de privation ou de restriction de liberté à bord fait l'objet d'un contrôle du juge des libertés et de la détention dans les quarante-huit heures, avec droit à un examen de santé par une personne qualifiée dans un délai de vingt-quatre heures, à un examen médical et à l'assistance d'un interprète ; la prolongation au-delà de quarante-huit heures ne peut excéder une durée maximale de cent vingt heures, renouvelable. Le refus d'obtempérer aux injonctions des autorités maritimes habilitées est puni de deux ans d'emprisonnement et de 300 000 euros d'amende, avec les peines aggravées prévues lorsque les faits ont exposé des personnes à un risque."
   },
   {
    "num": 60,
    "livre": "Livre VI — Régimes législatifs de défense codifiés",
    "titre": "Protection des installations d'importance vitale et des zones protégées militaires",
-   "texte": "Les opérateurs publics ou privés exploitant des établissements, installations ou ouvrages d'importance vitale dont l'indisponibilité risquerait de diminuer gravement le potentiel de guerre ou économique, la sécurité ou la capacité de survie de la Nation mettent en œuvre un plan de sécurité et des mesures de protection physique et numérique définis par l'autorité administrative, sous le contrôle de l'État. Le manquement aux obligations de sécurité après mise en demeure est puni de 150 000 euros d'amende. Les terrains, bâtiments, installations, aéronefs ou navires présentant un intérêt pour la défense nationale peuvent être classés zones protégées par l'autorité administrative ; leur accès est réglementé et soumis à contrôle d'identité et vérification des effets, et des dispositifs de surveillance peuvent être autorisés à leurs abords dans le respect de la vie privée. L'intrusion non autorisée dans une zone protégée est réprimée par l'article 58 du Code pénal minimal."
+   "texte": "Les opérateurs publics ou privés exploitant des établissements, installations ou ouvrages d'importance vitale dont l'indisponibilité risquerait de diminuer gravement le potentiel de guerre ou économique, la sécurité ou la capacité de survie de la Nation mettent en œuvre un plan particulier de protection dressé par l'opérateur et approuvé par l'autorité administrative, ainsi que des mesures de protection physique et numérique, sous le contrôle de l'État. Les arrêtés de mise en demeure fixent un délai qui ne peut être inférieur à un mois. Est puni d'une amende de 150 000 euros le fait, pour les dirigeants des opérateurs, de manquer aux obligations de sécurité à l'expiration de ce délai, le manquement à l'obligation d'informer des incidents de sécurité étant puni sans mise en demeure. Les terrains, bâtiments, installations, aéronefs ou navires présentant un intérêt pour la défense nationale peuvent être classés zones protégées par l'autorité administrative ; leur accès est réglementé et soumis à contrôle d'identité et vérification des effets, et des dispositifs de surveillance peuvent être autorisés à leurs abords dans le respect de la vie privée. L'intrusion non autorisée dans une zone protégée est réprimée par l'article 58 du Code pénal minimal."
   },
   {
    "num": 61,
    "livre": "Livre VI — Régimes législatifs de défense codifiés",
    "titre": "Régime des réquisitions militaires, indemnisation et sanctions",
-   "texte": "En complément de l'article 9, la réquisition peut porter sur l'usage ou la propriété de biens mobiliers ou immobiliers, sur les services d'entreprises ou de personnes physiques majeures ainsi que sur les moyens de transport, de communication ou d'énergie strictement nécessaires aux besoins de la défense. Elle fait l'objet d'un ordre écrit et motivé précisant sa nature, son étendue et sa durée, accompagné d'un état descriptif contradictoire lors de la prise de possession. L'indemnité, qui répare l'intégralité du préjudice matériel direct et certain au prix du marché, est proposée dans les trois mois et, à défaut d'accord amiable, fixée par le juge administratif. Le refus d'exécuter une réquisition légalement ordonnée ou la dissimulation de biens requis est puni de cinq ans d'emprisonnement et de 500 000 euros d'amende."
+   "texte": "En complément de l'article 9, la réquisition peut porter sur l'usage ou la propriété de biens mobiliers ou immobiliers, sur les services de toute personne physique présente sur le territoire national ou de nationalité française ne résidant pas sur le territoire national, ainsi que sur les moyens de transport, de communication ou d'énergie strictement nécessaires aux besoins de la défense. Elle fait l'objet d'un ordre écrit et motivé précisant sa nature, son étendue et sa durée, accompagné d'un état descriptif contradictoire lors de la prise de possession. L'indemnité, qui répare l'intégralité du préjudice matériel direct et certain au prix du marché, fait l'objet, à l'initiative de l'autorité requérante, d'une évaluation du montant des dommages notifiée à la personne requise à qui est imparti un délai de quinze jours au moins et de trois mois au plus pour l'accepter ou la refuser ; à défaut d'accord amiable, elle est fixée par le juge administratif. Le fait de ne pas déférer aux mesures légalement ordonnées est puni de cinq ans d'emprisonnement et de 500 000 euros d'amende ; le fait pour un fonctionnaire ou agent de l'autorité publique de procéder à des réquisitions illégales est puni des peines prévues par le code pénal."
   },
   {
    "num": 62,
    "livre": "Livre VI — Régimes législatifs de défense codifiés",
    "titre": "Secret de la défense nationale et Commission du secret de la défense nationale",
-   "texte": "En complément de l'article 7, les informations et supports classifiés au titre du secret de la défense nationale font l'objet d'une classification proportionnée à la gravité du préjudice susceptible de résulter de leur divulgation ; seules les personnes habilitées ayant besoin d'en connaître y ont accès. La Commission du secret de la défense nationale, autorité administrative indépendante composée de personnalités qualifiées et de parlementaires, rend un avis motivé sur les demandes de déclassification et de communication d'informations classifiées adressées par les juridictions françaises ou par les commissions d'enquête parlementaires. Elle peut prendre connaissance de toute information classifiée pertinente ; l'autorité administrative notifie sa décision motivée à la juridiction ou à la commission requérante dans les quinze jours suivant l'avis de la commission."
+   "texte": "En complément de l'article 7, les informations et supports classifiés au titre du secret de la défense nationale font l'objet d'une classification proportionnée à la gravité du préjudice susceptible de résulter de leur divulgation ; seules les personnes habilitées ayant besoin d'en connaître y ont accès. La Commission du secret de la défense nationale, autorité administrative indépendante composée de personnalités qualifiées et de parlementaires, rend un avis motivé sur les demandes de déclassification et de communication d'informations classifiées adressées par les juridictions françaises ou par le président d'une des commissions permanentes de l'Assemblée nationale ou du Sénat chargées des affaires de sécurité intérieure, de la défense ou des finances. Elle peut prendre connaissance de toute information classifiée pertinente ; la commission émet son avis dans un délai de deux mois à compter de sa saisine ; l'autorité administrative notifie sa décision motivée à la juridiction ou à la commission requérante dans le délai de quinze jours francs à compter de la réception de l'avis ou à l'expiration du délai de deux mois, et le sens de l'avis est publié au Journal officiel."
   },
   {
    "num": 63,
    "livre": "Livre VI — Régimes législatifs de défense codifiés",
    "titre": "Matériels de guerre, armes, munitions et explosifs : régime administratif et sanctions",
-   "texte": "La fabrication, le commerce, l'intermédiation, l'importation, l'exportation, le transfert intra-européen et le transit des matériels de guerre, armes, munitions et de leurs éléments essentiels, ainsi que la production, le stockage, le transport et le commerce des produits explosifs, sont soumis à autorisation administrative préalable, traçabilité et contrôle de l'État, sans préjudice des articles 14 et 16 et du code de la sécurité intérieure. Les opérateurs tiennent un registre des opérations et se soumettent aux inspections des agents habilités, qui peuvent prononcer des mesures conservatoires de suspension ou de saisie en cas de manquement grave. La fabrication, le commerce ou l'intermédiation sans autorisation de matériels de guerre, d'armes ou de munitions sont punis de sept ans d'emprisonnement et de 100 000 euros d'amende. La fabrication sans autorisation d'explosifs, ainsi que l'importation, l'exportation ou le transfert sans autorisation de ces matériels ou d'explosifs, sont punis de cinq ans d'emprisonnement et de 75 000 euros d'amende. Ces peines sont portées à dix ans d'emprisonnement et 500 000 euros d'amende lorsque les faits sont commis en bande organisée, avec confiscation obligatoire des matériels."
+   "texte": "La fabrication, le commerce, l'intermédiation, l'importation, l'exportation, le transfert intra-européen et le transit des matériels de guerre, armes, munitions et de leurs éléments essentiels, ainsi que la production, le stockage, le transport et le commerce des produits explosifs, sont classés en catégories A, B, C et D selon leur dangerosité ; la fabrication, le commerce, l'intermédiation, l'importation, l'exportation, le transfert intra-européen et le transit des matériels relevant des catégories A et B sont soumis à autorisation administrative préalable, ceux des catégories C et D énumérées par décret à simple déclaration, les autres matériels de la catégorie D étant libres, avec traçabilité et contrôle de l'État, sans préjudice des articles 14 et 16 et du code de la sécurité intérieure. Les opérateurs tiennent un registre des opérations et se soumettent aux inspections des agents habilités, qui peuvent prononcer des mesures conservatoires de suspension ou de saisie en cas de manquement grave. La fabrication, le commerce ou l'intermédiation sans autorisation de matériels de guerre, d'armes ou de munitions sont punis de sept ans d'emprisonnement et de 100 000 euros d'amende. La fabrication sans autorisation d'explosifs, ainsi que l'importation, l'exportation ou le transfert sans autorisation de ces matériels ou d'explosifs, sont punis de cinq ans d'emprisonnement et de 75 000 euros d'amende. Ces peines sont portées à dix ans d'emprisonnement et 500 000 euros d'amende lorsque les faits sont commis en bande organisée, avec confiscation obligatoire des matériels."
   },
   {
    "num": 64,
    "livre": "Livre VI — Régimes législatifs de défense codifiés",
    "titre": "Interdiction des armes biologiques, chimiques, mines antipersonnel et armes à sous-munitions",
-   "texte": "Conformément aux engagements internationaux de la France, sont prohibés sur le territoire national et par tout ressortissant français à l'étranger la mise au point, la fabrication, la détention, le stockage, l'acquisition, la cession, l'importation, l'exportation, le transfert, le transit, l'emploi et le financement délibéré des armes biologiques ou à toxines, des armes chimiques, des mines antipersonnel et des armes à sous-munitions. Les activités pacifiques, de recherche médicale, de protection ou de déminage portant sur des agents biologiques ou produits chimiques réglementés sont soumises à déclaration, autorisation et vérifications, y compris par les inspecteurs des organisations internationales compétentes. La violation de ces prohibitions est punie de dix ans d'emprisonnement et de 150 000 euros d'amende pour les mines antipersonnel et les armes à sous-munitions, et de vingt ans de réclusion criminelle et 3 000 000 euros d'amende pour les armes biologiques et chimiques. Pour les armes biologiques, ces peines sont portées à trente ans et 5 000 000 euros en bande organisée. L'emploi d'une arme chimique, la conception d'une installation qui en fabrique et la direction d'un groupement qui s'y consacre sont punis de la réclusion criminelle à perpétuité et de 7 500 000 euros d'amende. Ces peines s'appliquent sans préjudice de la responsabilité pénale des personnes morales et de la destruction des matériels aux frais du condamné."
+   "texte": "Conformément aux engagements internationaux de la France, sont prohibés sur le territoire national et par tout ressortissant français à l'étranger la mise au point, la fabrication, la détention, le stockage, l'acquisition, la cession, l'importation, l'exportation, le transfert, le transit, l'emploi et le financement délibéré des armes biologiques ou à toxines, des armes chimiques, des mines antipersonnel et des armes à sous-munitions. Les activités pacifiques, de recherche médicale, de protection ou de déminage portant sur des agents biologiques ou produits chimiques réglementés sont soumises à déclaration, autorisation et vérifications, y compris par les inspecteurs des organisations internationales compétentes. La violation de ces prohibitions est punie de dix ans d'emprisonnement et de 150 000 euros d'amende pour les mines antipersonnel et les armes à sous-munitions, et de vingt ans de réclusion criminelle et 3 000 000 euros d'amende pour les armes biologiques et chimiques. Pour les armes biologiques, ces peines sont portées à trente ans et 5 000 000 euros en bande organisée. L'emploi d'une arme chimique, la conception d'une installation qui en fabrique et la direction d'un groupement qui s'y consacre sont punis de la réclusion criminelle à perpétuité et de 7 500 000 euros d'amende. Ces peines s'appliquent sans préjudice de la responsabilité pénale des personnes morales et de la destruction des matériels aux frais du condamné. La peine privative de liberté encourue par l'auteur ou le complice est réduite des deux tiers si, ayant averti l'autorité administrative ou judiciaire, il a permis de faire cesser l'infraction."
   },
   {
    "num": 65,
@@ -403,7 +403,7 @@
    "num": 67,
    "livre": "Livre VI — Régimes législatifs de défense codifiés",
    "titre": "Organisation, engagement et emploi de la réserve militaire",
-   "texte": "En complément des articles 31 et 32, la réserve militaire comprend la réserve opérationnelle, formée des volontaires sous contrat d'engagement à servir dans la réserve et des anciens militaires soumis à une obligation de disponibilité pendant cinq ans après leur départ du service actif, ainsi que la réserve citoyenne de défense et de sécurité composée de collaborateurs bénévoles. Le réserviste opérationnel sert dans la limite annuelle fixée par décret, portée jusqu'à deux cent dix jours en cas de nécessité opérationnelle ou de crise ; son employeur ne peut s'opposer à son absence pour les jours prévus par la loi moyennant un préavis d'un mois, sauf clause plus favorable. Durant ses périodes d'activité, le réserviste bénéficie du statut militaire, de la solde afférente à son grade, de la protection fonctionnelle et du régime de réparation des dommages subis en service."
+   "texte": "En complément des articles 31 et 32, la réserve militaire comprend la réserve opérationnelle, formée des volontaires sous contrat d'engagement à servir dans la réserve et des anciens militaires soumis à une obligation de disponibilité pendant cinq ans après leur départ du service actif, ainsi que la réserve citoyenne de défense et de sécurité composée de collaborateurs bénévoles. Le réserviste opérationnel sert dans une limite de soixante jours par année civile fixée par décret, pouvant être portée à cent cinquante jours pour les besoins des forces et à deux cent dix jours, sur autorisation préalable du ministre de la défense, pour les emplois présentant un intérêt de portée nationale ou internationale ; son employeur ne peut s'opposer à son absence pour les jours prévus par la loi moyennant un préavis d'un mois, sauf clause plus favorable. Durant ses périodes d'activité, le réserviste bénéficie du statut militaire, de la solde afférente à son grade, de la protection fonctionnelle et du régime de réparation des dommages subis en service."
   },
   {
    "num": 68,
