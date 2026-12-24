@@ -13103,6 +13103,101 @@
   "reserve": ""
  },
  {
+  "id": "T-495",
+  "code": "pi",
+  "articles": [
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L11",
+   "L12",
+   "L14",
+   "L15",
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : règles des œuvres de collaboration (désaccord tranché par la juridiction civile, exploitation séparée des genres différents) et de l'œuvre composite (L. 113-3, L. 113-2) (art. 2) ; épuisement dans l'UE ou l'EEE (L. 122-3-1), retransmission par câble réservée à un OGC (L. 132-20-1) (art. 3) ; œuvres posthumes (25 ans) et révélation d'identité (L. 123-3, L. 123-4) (art. 4) ; droit de divulgation et exercice posthume (L. 121-2, L. 121-3), restriction du droit moral au logiciel (L. 121-7) (art. 5) ; conditions de la décompilation pour interopérabilité (L. 122-6-1 IV) (art. 6) ; révision pour lésion de plus de sept douzièmes en cas de cession forfaitaire (L. 131-5) (art. 7) ; mention de l'auteur et de la source pour citations et revues de presse, lois du genre pour la parodie, limites de la liberté de panorama (voie publique, personnes physiques, pas d'usage commercial) (L. 122-5 3°, 4°, 11°) (art. 8) ; limite de l'exception de fouille pour les organismes liés à une entreprise (L. 122-5-3 II) (art. 9) ; exclusions de la copie privée (œuvres d'art, logiciels hors sauvegarde, bases de données électroniques, L. 122-5 2°) et limite de l'enregistrement à distance (L. 311-4) (art. 10) ; résiliation du phonogramme et rémunération de 20 % incessible, dispense des très petits producteurs (L. 212-3-5, L. 212-3-7) (art. 11) ; part appropriée et équitable des journalistes fixée par accord ou commission (L. 218-5) (art. 12) ; interdiction des extractions répétées non substantielles et exceptions (L. 342-2, L. 342-3) (art. 14) ; collège des sanctions, retrait d'agrément, publication et récidive 5 %/500 000 € (L. 327-14) (art. 15) ; droit de suite inaliénable, exception des ventes à l'auteur depuis moins de 3 ans et <= 10 000 € (L. 122-8) (art. 16).",
+  "source": "Code de la propriété intellectuelle L. 113-2, L. 113-3, L. 121-2, L. 121-3, L. 121-7, L. 122-3-1, L. 122-5, L. 122-5-3, L. 122-6-1, L. 123-3, L. 123-4, L. 131-5, L. 132-20-1, L. 212-3-5, L. 212-3-7, L. 218-5, L. 311-4, L. 327-14, L. 342-2, L. 342-3, L. 122-8 ; directives 2001/29/CE, 2006/115/CE, 2006/116/CE, 2014/26/UE, 2019/790, 2001/84/CE",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-496",
+  "code": "pi",
+  "articles": [
+   "L17",
+   "L18",
+   "L19",
+   "L20",
+   "L21",
+   "L22",
+   "L23",
+   "L24",
+   "L28",
+   "L30",
+   "L32",
+   "L33",
+   "L36",
+   "L37",
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : présentations d'informations non brevetables, réserve de l'article L. 611-17, séquence totale ou partielle d'un gène, brevetabilité de la matière biologique (L. 611-10, L. 611-17, L. 611-18) (art. 17) ; état de la technique, activité inventive, délai de grâce de six mois, droit de priorité de douze mois, délivrance après le seul rapport de recherche (L. 611-11, L. 611-13, L. 611-14, L. 612-3, L. 612-7, L. 612-14, L. 612-17) (art. 18) ; écrit à peine de nullité pour les inventions de salarié (L. 611-7) (art. 19) ; exportation, transbordement, détention et produit direct du procédé (L. 613-2, L. 613-3), exemption Bolar pour tout médicament et préparation officinale (L. 613-5) (art. 20) ; motifs légitimes à l'épuisement du brevet (L. 613-6) (art. 21) ; opposabilité avant inscription aux tiers de mauvaise foi, notification de l'offre de cession de la quote-part (3 mois), interdiction des limitations territoriales de cession de marque (L. 613-9, L. 613-29, L. 714-1) (art. 22) ; importation OMC comme exploitation, abandon de plus de trois ans, intérêt économique considérable du brevet dépendant, licences d'office santé et défense (L. 613-11, L. 613-15, L. 613-16, L. 613-19) (art. 23) ; opposition dans les neuf mois de la publication au BOPI, nullité pour protection accrue et amende civile (R. 613-44, L. 613-25) (art. 24) ; liste complète des droits antérieurs (L. 711-3) (art. 28) ; nom commercial/enseigne/domaine de portée locale antérieur et publicité comparative illicite (L. 713-6, L. 713-3-1) (art. 30) ; usages assimilés et usage tardif de circonstance (L. 714-5, L. 716-3) (art. 32) ; déposant d'une marque de certification (L. 715-2) (art. 33) ; exceptions des dessins et modèles (L. 513-6) (art. 36) ; exclusion « must-fit » et exception des ensembles modulaires (L. 511-8) (art. 37) ; délais de dépôt des topographies (2 ans/15 ans) et durées des obtentions végétales (25/30 ans) (L. 622-1, L. 622-6, L. 623-13) (art. 41).",
+  "source": "Code de la propriété intellectuelle L. 511-8, L. 513-6, L. 611-7, L. 611-10, L. 611-11, L. 611-13, L. 611-14, L. 611-17, L. 611-18, L. 612-3, L. 612-7, L. 612-14, L. 612-17, L. 613-2, L. 613-3, L. 613-5, L. 613-6, L. 613-9, L. 613-11, L. 613-15, L. 613-16, L. 613-19, L. 613-25, L. 622-1, L. 622-6, L. 623-13, L. 711-3, L. 713-3-1, L. 713-6, L. 714-1, L. 714-5, L. 715-2, L. 716-3 ; R. 613-44 ; Convention sur le brevet européen ; règlement (CE) 2100/94 ; directive 87/54/CEE",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-497",
+  "code": "pi",
+  "articles": [
+   "L43",
+   "L44",
+   "L45",
+   "L46",
+   "L48",
+   "L58",
+   "L59",
+   "L60"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : licencié exclusif d'un brevet (information préalable du titulaire), licencié non exclusif autorisé par le contrat, organismes de défense professionnelle (L. 615-2, L. 331-1) (art. 43) ; droit d'information sauf empêchement légitime (L. 331-1-2) (art. 44) ; injonction pour actes vraisemblables (L. 521-6) (art. 45) ; somme forfaitaire supérieure aux redevances et non exclusive du préjudice moral (L. 331-1-3, L. 521-7, L. 615-7, L. 716-4-10) (art. 46) ; marque contrefaisante : 4 ans et 400 000 € (L. 716-9), circonstances aggravantes (bande organisée, réseau en ligne, marchandises dangereuses : 7 ans et 750 000 €, L. 521-10, L. 615-14), fermeture de l'établissement (5 ans max, L. 521-10, L. 335-5, L. 716-11-1), peines du contournement des mesures techniques maintenues (L. 335-3-1, L. 335-3-2) (art. 48) ; auteurs de l'œuvre préexistante assimilés, pas de cession des droits graphiques et théâtraux, exception de recherche des EPST/EPCSC, accord exprès du journaliste hors titre de presse (L. 113-7, L. 132-24, L. 131-3-1, L. 132-40) (art. 58) ; prêt en bibliothèque : contribution par usager sauf bibliothèques scolaires, taux de 6 % fixé par la loi, part retraite complémentaire plafonnée à la moitié (L. 133-3, L. 133-4) (art. 59) ; usurpation du titre de conseil en propriété industrielle (L. 422-1, renvoi paraphrasé au Code pénal minimal) (art. 60).",
+  "source": "Code de la propriété intellectuelle L. 113-7, L. 131-3-1, L. 132-24, L. 132-40, L. 133-3, L. 133-4, L. 331-1, L. 331-1-2, L. 331-1-3, L. 335-3-1, L. 335-3-2, L. 335-5, L. 422-1, L. 521-6, L. 521-7, L. 521-10, L. 615-2, L. 615-7, L. 615-14, L. 716-4-10, L. 716-9, L. 716-11-1 ; directive 2004/48/CE ; Code pénal art. 433-17",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-498",
+  "code": "pi",
+  "articles": [
+   "L1",
+   "L13",
+   "L15",
+   "L16",
+   "L25",
+   "L38",
+   "L47",
+   "L52",
+   "L53",
+   "L54"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet (imposés par les tests du compilateur ou volontairement retenus et enregistrés ici) : équilibre constitutionnel propriété / liberté d'expression (art. 1) ; liberté de panorama et parodie maintenues (art. 8) ; fouille de textes et de données libre, y compris pour l'entraînement de l'IA, sans rémunération nationale (art. 9, contre une rémunération dans l'ancien droit) ; copie privée avec rémunération pour copie privée et 25 % à la création (art. 10, test) ; exemption des jeunes PME plateformes (< 3 ans, < 10 M€) (art. 13, test) ; suppression des commissions administratives paritaires (art. 16) ; brevet européen à effet unitaire et Juridiction unifiée (art. 25, règlement 1257/2012) ; clause de réparation des pièces détachées visibles avec maintien transitoire jusqu'au 9 décembre 2032 (art. 38, directive 2024/2823) ; blocage judiciaire uniquement sur décision de l'autorité judiciaire, avec réponse graduée par l'ARCOM (art. 47, test) ; redevances INPI plafonnées aux coûts et consentement à l'impôt (art. 52, test) ; non-rétroactivité des titres et contrats en cours (art. 53, test) ; abrogation de l'ancien CPI (art. 54).",
+  "source": "tests compile_code_pi_minimal.py ; code_pi_minimal/exigences_ue.py ; directives (UE) 2019/790, 2024/2823 ; règlement (UE) 1257/2012 ; CC 2006-540 DC, CC 2009-580 DC",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-44",
   "code": "proc_civ_exec",
   "articles": [
