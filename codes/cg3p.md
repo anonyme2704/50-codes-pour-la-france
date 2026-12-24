@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative
@@ -13,7 +13,7 @@
 
 **Article 1. Principes de gestion du patrimoine public**
 
-Les personnes publiques gèrent leur patrimoine immobilier et mobilier dans l'intérêt exclusif des contribuables, selon les principes de sobriété, de transparence et d'interdiction de cession à vil prix sans contrepartie d'intérêt général.
+Les personnes publiques gèrent leur patrimoine immobilier et mobilier dans l'intérêt exclusif des contribuables, selon les principes de sobriété, de transparence et d'interdiction de cession à vil prix sans contrepartie d'intérêt général. Le présent code s'applique aux biens et droits appartenant à l'État, aux collectivités territoriales et à leurs groupements, ainsi qu'aux établissements publics, et aux autres personnes publiques dans les conditions fixées par les textes qui les régissent.
 
 
 **Article 2. Inventaire national des biens publics**
@@ -23,22 +23,22 @@ L'État et chaque collectivité territoriale publient en open data, avec mise à
 
 **Article 3. Définition du domaine public**
 
-Relèvent du domaine public, inaliénable et imprescriptible, les biens d'une personne publique qui sont soit affectés à l'usage direct du public, soit affectés à un service public, pourvu qu'ils fassent dans ce cas l'objet d'un aménagement indispensable à l'exécution des missions de ce service. Les biens qui ne remplissent pas ces conditions, notamment les bureaux administratifs non ouverts au public, les logements de fonction et les réserves foncières, relèvent du domaine privé.
+Relèvent du domaine public, inaliénable et imprescriptible, les biens d'une personne publique qui sont soit affectés à l'usage direct du public, soit affectés à un service public, pourvu qu'ils fassent dans ce cas l'objet d'un aménagement indispensable à l'exécution des missions de ce service. Les biens qui ne remplissent pas ces conditions, notamment les bureaux administratifs non ouverts au public, à l'exclusion de ceux formant un ensemble indivisible avec des biens immobiliers appartenant au domaine public, les logements de fonction et les réserves foncières, relèvent du domaine privé.
 
 
 **Article 4. Vente des immeubles de l'État devenus inutiles**
 
-Les immeubles du domaine privé de l'État qui ne sont plus utiles aux services publics peuvent être vendus. L'État choisit de les céder ou de les conserver ; aucune vente n'est obligatoire. La vente a lieu avec publicité et mise en concurrence, sauf exception prévue par la loi, et jamais à vil prix.
+Les immeubles du domaine privé de l'État qui ne sont plus utiles aux services publics peuvent être vendus. L'État choisit de les céder ou de les conserver ; aucune vente n'est obligatoire. La vente a lieu avec publicité et mise en concurrence, sauf exception prévue par la loi, et jamais à vil prix sans contrepartie d'intérêt général ; par dérogation prévue par la loi, l'État peut céder à un prix inférieur à la valeur vénale des terrains destinés à des programmes comportant majoritairement des logements sociaux, la décote pouvant atteindre 100 % de la valeur vénale. Avant toute cession d'un immeuble, l'État en informe les collectivités territoriales et l'établissement public de coopération intercommunale à fiscalité propre du territoire ; il peut subordonner la cession à des mesures ou travaux de dépollution à la charge de l'acquéreur, dont le coût réel, déterminé par une expertise contradictoire, s'impute sur le prix de vente.
 
 
 **Article 5. Déclassement des biens désaffectés**
 
-Tout bien du domaine public qui n'est plus affecté à un service public ou à l'usage direct du public est déclassé par acte administratif motivé, publié sur la plateforme prévue à l'article 29 et susceptible de recours dans les conditions de droit commun. Le déclassement d'un immeuble affecté à un service public peut être prononcé avant sa désaffectation effective lorsque les nécessités du service le justifient. L'acte fixe alors le délai de désaffectation, qui ne peut excéder trois ans, ou six ans en cas d'opération de construction, restauration ou réaménagement. Il est assorti d'une étude d'impact sur la continuité du service. L'acte de cession comporte une clause résolutoire, applicable si la désaffectation n'intervient pas dans ce délai.
+Tout bien du domaine public qui n'est plus affecté à un service public ou à l'usage direct du public est déclassé par acte administratif motivé, publié sur la plateforme prévue à l'article 29 et susceptible de recours dans les conditions de droit commun. Le déclassement d'un immeuble du domaine public artificiel affecté à un service public ne peut être prononcé avant sa désaffectation effective que si celle-ci a été décidée ; il peut alors être prononcé en vue de permettre un échange avec un bien d'une personne privée ou relevant du domaine privé d'une personne publique, dans les conditions fixées par décret en Conseil d'État. L'acte fixe alors le délai de désaffectation, qui ne peut excéder trois ans, ou six ans en cas d'opération de construction, restauration ou réaménagement. Il est assorti d'une étude d'impact pluriannuelle et donne lieu à une délibération motivée de l'organe délibérant, avec des clauses relatives à la libération de l'immeuble par le service public ou à la reconstitution des espaces affectés à l'usage direct du public. L'acte de cession comporte une clause résolutoire de plein droit si la désaffectation n'intervient pas dans ce délai ; pour les collectivités territoriales, l'acte doit à peine de nullité comporter une clause organisant les conséquences de la résolution et provisionner les pénalités.
 
 
 **Article 6. Cession des biens des collectivités territoriales**
 
-Les collectivités territoriales cèdent librement leurs biens du domaine privé par enchères publiques ou gré à gré au prix du marché ; la consultation préalable du service des Domaines n'est obligatoire qu'au-delà de 500 000 euros et rendue sous trente jours (silence = accord). Toute cession de gré à gré est précédée d'une publicité permettant la manifestation d'offres concurrentes, sauf cession à une autre personne publique ou motif d'intérêt général dûment justifié. En deçà du seuil mentionné au premier alinéa, la valeur vénale est établie par tout expert indépendant ou par référence aux transactions comparables. Une cession à un prix inférieur à la valeur vénale n'est légale que si la délibération ou la décision motive l'intérêt général poursuivi et l'existence de contreparties suffisantes. Elle doit en outre respecter les articles 107 et 108 du TFUE et les règlements d'exemption ou de minimis applicables.
+Les collectivités territoriales cèdent librement leurs biens du domaine privé par enchères publiques ou gré à gré au prix du marché ; l'avis de l'autorité compétente de l'État est requis pour les cessions d'immeubles ou de droits réels immobiliers des collectivités territoriales, de leurs groupements et de leurs établissements publics, avec une dispense en deçà de 500 000 euros (choix propre au projet) ; il est réputé donné à l'issue d'un mois à compter de la saisine. Toute cession par une commune de plus de 2 000 habitants, un département ou une région donne lieu à une délibération motivée de l'organe délibérant portant sur les conditions de la vente et ses caractéristiques essentielles. Toute cession de gré à gré est précédée d'une publicité permettant la manifestation d'offres concurrentes, sauf cession à une autre personne publique ou motif d'intérêt général dûment justifié. La valeur vénale est établie par tout expert indépendant ou par référence aux transactions comparables. Une cession à un prix inférieur à la valeur vénale n'est légale que si la délibération ou la décision motive l'intérêt général poursuivi et l'existence de contreparties suffisantes. Elle doit en outre respecter les articles 107 et 108 du TFUE et les règlements d'exemption ou de minimis applicables.
 
 
 **Article 7. Offres d'acquisition ou de bail sur les biens vacants**
@@ -53,7 +53,7 @@ Les administrations publiques ne peuvent louer de bureaux privés tant que des s
 
 **Article 9. Vente des biens mobiliers réformés**
 
-Les véhicules, matériels informatiques et biens mobiliers publics réformés sont vendus rapidement aux enchères électroniques ouvertes au public ou cédés gratuitement à des œuvres caritatives.
+Les véhicules, matériels informatiques et biens mobiliers publics réformés sont vendus rapidement aux enchères électroniques ouvertes au public ou cédés gratuitement dans les seuls cas et plafonds prévus par décret en Conseil d'État ; hors ces cas, l'aliénation du domaine mobilier de l'État ne peut être réalisée ni à titre gratuit ni à un prix inférieur à la valeur vénale.
 
 
 **Article 10. Acquisitions immobilières publiques**
@@ -68,16 +68,16 @@ Les personnes publiques exercent les droits de préemption que la loi leur attri
 
 **Article 12. Biens sans maître**
 
-Sont présumés sans maître les biens relevant d'une succession ouverte depuis plus de trente ans sans héritier connu, ainsi que les immeubles sans propriétaire connu pour lesquels la taxe foncière n'a pas été acquittée depuis plus de trois ans. L'incorporation est précédée :
+Sont présumés sans maître les biens relevant d'une succession ouverte depuis plus de trente ans sans successible présenté, délai ramené à dix ans pour les biens situés dans une grande opération d'urbanisme, une opération de revitalisation de territoire, une zone France ruralités revitalisation ou un quartier prioritaire de la politique de la ville, ainsi que les immeubles sans propriétaire connu pour lesquels la taxe foncière n'a pas été acquittée depuis plus de trois ans ou a été acquittée par un tiers. L'incorporation est précédée :
 
-1° d'une recherche des ayants droit, consignée et numérisée ;
+1° d'une recherche des ayants droit, consignée et numérisée, avec notification au dernier domicile et à la dernière résidence du dernier propriétaire connu, à l'habitant ou à l'exploitant et au tiers ayant acquitté les taxes foncières, ainsi qu'au représentant de l'État dans le département ;
 
-2° d'un affichage en mairie et d'une publication sur la plateforme prévue à l'article 29, pendant six mois. Le propriétaire ou ses ayants droit qui se font connaître avant l'expiration du délai de prescription acquisitive obtiennent la restitution du bien. Si le bien a été aliéné ou affecté à un service public, ils obtiennent une indemnité égale à sa valeur vénale au jour de la demande.
+2° d'un affichage en mairie et d'une publication sur la plateforme prévue à l'article 29, pendant six mois. La commune ou l'établissement public de coopération intercommunale à fiscalité propre peut, par délibération de son organe délibérant, incorporer le bien dans son domaine ; à défaut de délibération dans un délai de six mois, la propriété est attribuée à l'État, avec transfert possible au Conservatoire de l'espace littoral et des rivages lacustres ou à un conservatoire d'espaces naturels agréé. Le propriétaire ou ses ayants droit qui se font connaître avant l'expiration du délai de prescription acquisitive obtiennent la restitution du bien. Si le bien a été aliéné ou remis à un service ou établissement public utilisateur, ils obtiennent une indemnité représentant la valeur de l'immeuble au jour de l'acte d'aliénation ou du procès-verbal de remise effective, fixée à défaut d'accord amiable par le juge compétent en matière d'expropriation ; la restitution du bien est subordonnée au paiement des charges éludées et des dépenses nécessaires à sa conservation.
 
 
 **Article 13. Dons et legs**
 
-Les dons et legs consentis à l'État, aux communes ou aux hôpitaux sont acceptés par simple délibération dans le respect des charges souhaitées par le donateur.
+Les dons et legs faits à l'État sont acceptés par l'autorité compétente dans les formes et conditions fixées par décret en Conseil d'État ; ceux grevés de charges à un établissement public le sont par arrêté du ou des ministres de tutelle ; les communes, départements et régions les acceptent dans les conditions fixées par le code général des collectivités territoriales, par délibération. Lorsque le don ou le legs donne lieu à des réclamations des héritiers légaux, l'autorisation de l'accepter est donnée par décret en Conseil d'État.
 
 
 ### Livre II — Occupation et protection du domaine public
@@ -85,37 +85,37 @@ Les dons et legs consentis à l'État, aux communes ou aux hôpitaux sont accept
 
 **Article 14. Mise en concurrence des occupations économiques**
 
-Conformément à l'article 12 de la directive 2006/123/CE, lorsque le nombre d'autorisations d'occupation économique du domaine public (plages, kiosques, emplacements commerciaux, ports) est limité par la rareté de l'espace, la sélection des titulaires s'effectue selon une procédure impartiale et transparente avec publicité préalable et sans renouvellement automatique. Le présent article s'applique également aux autorisations limitées en raison de la rareté des ressources naturelles. L'autorisation est délivrée pour une durée limitée et proportionnée à l'amortissement des investissements. Elle ne peut faire l'objet d'un renouvellement automatique ni accorder d'avantage au titulaire sortant ou à des personnes qui lui sont liées.
+Conformément à l'article 12 de la directive 2006/123/CE, lorsque le nombre d'autorisations d'occupation économique du domaine public (plages, kiosques, emplacements commerciaux, ports) est limité par la rareté de l'espace, la sélection des titulaires s'effectue selon une procédure impartiale et transparente avec publicité préalable et sans renouvellement automatique ; lorsque l'occupation est de courte durée ou que le nombre d'autorisations n'est pas limité, une publicité préalable permettant la manifestation d'un intérêt pertinent suffit. Peuvent être délivrées sans procédure de sélection préalable, en cas d'urgence pour une durée n'excédant pas un an, en exécution d'un contrat de la commande publique, ou pour le seul objet de prolonger une autorisation existante ; une délivrance à l'amiable est possible après publicité des considérations de droit et de fait qui la motivent. Le présent article s'applique également aux autorisations limitées en raison de la rareté des ressources naturelles. L'autorisation est délivrée pour une durée fixée de manière à ne pas restreindre la libre concurrence au-delà de ce qui est nécessaire pour assurer l'amortissement des investissements projetés et une rémunération équitable et suffisante des capitaux investis, sans pouvoir excéder les limites prévues, le cas échéant, par la loi. Elle ne peut faire l'objet d'un renouvellement automatique ni accorder d'avantage au titulaire sortant ou à des personnes qui lui sont liées.
 
 
 **Article 15. Concessions emportant occupation du domaine public**
 
-Conformément à la directive 2014/23/UE, toute concession emportant occupation du domaine public et transfert de risque d'exploitation est attribuée selon les règles de transparence et d'égalité de traitement du Code de la commande publique minimal.
+Conformément à la directive 2014/23/UE, toute concession emportant occupation du domaine public et transfert de risque d'exploitation est attribuée selon les règles de transparence et d'égalité de traitement du Code de la commande publique minimal. En cas d'urgence, le titre peut être délivré sans procédure de sélection préalable pour une durée n'excédant pas un an, ou pour le seul objet de prolonger une autorisation existante.
 
 
 **Article 16. Redevances d'occupation du domaine public**
 
-Toute occupation privative économique du domaine public donne lieu à une redevance transparente publiée en open data et proportionnée aux avantages retirés, la gratuité étant réservée aux œuvres caritatives et manifestations non lucratives.
+Toute occupation ou utilisation du domaine public donne lieu au paiement d'une redevance transparente publiée en open data et proportionnée aux avantages retirés. Peuvent être délivrées gratuitement les occupations énumérées par la loi (service public bénéficiant gratuitement à tous, conservation du domaine public lui-même, paix, sécurité et ordre publics ou contrôle aux frontières dans les aéroports, ports et gares, infrastructure de transport public ferroviaire ou guidé, pêche professionnelle), ainsi que les associations à but non lucratif concourant à la satisfaction d'un intérêt général, la végétalisation et les associations de la loi de 1901 ; lorsque l'occupation est autorisée par un contrat de la commande publique, les modalités de la redevance sont fonction de l'économie générale du contrat.
 
 
 **Article 17. Droits réels et baux emphytéotiques**
 
-Les personnes publiques peuvent librement consentir des autorisations d'occupation constitutives de droits réels ou des baux emphytéotiques d'une durée pouvant atteindre soixante-dix ans, librement hypothécables pour financer des constructions, énergies ou logements.
+Les personnes publiques peuvent consentir, en vue de la réalisation d'une opération d'intérêt général relevant de leur compétence ou de l'affectation à une association cultuelle d'un édifice du culte ouvert au public, des autorisations d'occupation constitutives de droits réels ou des baux emphytéotiques d'une durée pouvant atteindre soixante-dix ans ; ces titres ne sont pas applicables au domaine public naturel et ne peuvent avoir pour objet l'exécution de travaux ou la prestation de services rémunérés pour le compte d'un acheteur ou d'une autorité concédante. Les droits et ouvrages ne peuvent être cédés qu'à une personne agréée par l'autorité compétente, en vue d'une utilisation compatible avec l'affectation du domaine public occupé, et transmis au conjoint ou aux héritiers agréés dans un délai de six mois à compter du décès ; ils ne peuvent être hypothéqués que pour garantir les emprunts contractés en vue de financer la réalisation, la modification ou l'extension des ouvrages situés sur la dépendance occupée, le contrat d'hypothèque devant être approuvé par la personne publique à peine de nullité ; les hypothèques s'éteignent au plus tard à l'expiration du titre d'occupation.
 
 
 **Article 18. Indemnisation en cas de résiliation anticipée pour motif d'intérêt général**
 
-La résiliation avant terme pour motif d'intérêt général d'une concession, d'un bail emphytéotique ou d'une autorisation constitutive de droits réels ouvre droit à l'indemnisation intégrale des investissements non amortis, régulièrement autorisés. L'indemnisation du manque à gagner n'est due que si le titre le stipule ; elle est alors plafonnée par celui-ci. Le retrait des autres autorisations d'occupation, précaires et révocables, n'ouvre droit à indemnité qu'au titre des investissements non amortis expressément autorisés.
+En cas de retrait avant terme d'une concession, d'un bail emphytéotique ou d'une autorisation constitutive de droits réels, pour un motif autre que l'inexécution de ses clauses et conditions, le titulaire bénéficie de l'indemnisation intégrale du préjudice direct, matériel et certain né de l'éviction anticipée, les règles de détermination de l'indemnité pouvant être précisées dans le titre ; les droits des créanciers régulièrement inscrits à la date du retrait sont reportés sur cette indemnité, et la partie de la redevance versée d'avance correspondant à la période restant à courir est restituée. À l'issue du titre, les ouvrages doivent être démolis par le titulaire à moins que leur maintien n'ait été prévu expressément par le titre ; les ouvrages dont le maintien est accepté deviennent de plein droit et gratuitement la propriété de la personne publique, francs et quittes de tous privilèges et hypothèques. Le retrait des autres autorisations d'occupation, précaires et révocables, n'ouvre droit à indemnité qu'au titre des investissements non amortis expressément autorisés.
 
 
 **Article 19. Terrasses commerciales et étals sur la voirie**
 
-L'autorisation d'installer une terrasse commerciale ou un étal sur la voirie est délivrée par le maire en quinze jours (silence = accord) selon un règlement local simple et transparent. Le silence ne vaut pas accord dans le périmètre mentionné à la première phrase de l'article 2 du Code du patrimoine minimal et dans les sites classés ou inscrits, ni lorsque l'occupation compromet la sécurité de la circulation. Tout refus est motivé. L'autorisation, expresse ou tacite, est précaire, révocable et soumise à redevance.
+L'autorisation d'installer une terrasse commerciale ou un étal sur la voirie est délivrée par le maire en quinze jours (silence = accord) selon un règlement local simple et transparent, moyennant des droits fixés par un tarif dûment établi et sans gêne pour la circulation et la liberté du commerce. Le silence ne vaut pas accord dans le périmètre mentionné à la première phrase de l'article 2 du Code du patrimoine minimal et dans les sites classés ou inscrits, ni lorsque l'occupation compromet la sécurité de la circulation. Tout refus est motivé. L'autorisation, expresse ou tacite, est précaire, révocable et soumise à redevance.
 
 
 **Article 20. Permissions de voirie pour les réseaux et bornes de recharge**
 
-Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'énergie ou de bornes de recharge sont accordées dans un délai maximal de trente jours (silence = accord), dans le respect du règlement (UE) 2024/1309 ; tout refus est motivé et notifié dans ce délai. Le silence ne vaut pas accord dans le périmètre mentionné à la première phrase de l'article 2 du Code du patrimoine minimal et dans les sites classés ou inscrits, ni lorsque l'occupation compromet la sécurité de la circulation. L'autorisation, expresse ou tacite, est précaire, révocable et soumise à redevance. Sur le domaine public routier, le silence vaut également rejet dans les cas prévus à l'article 7 du Code de la voirie routière minimal.
+Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'énergie ou de bornes de recharge sont accordées dans un délai maximal de trente jours (silence = accord), dans le respect du règlement (UE) 2024/1309 et du principe d'égalité entre tous les opérateurs ; tout refus est motivé et notifié dans ce délai. Le silence ne vaut pas accord dans le périmètre mentionné à la première phrase de l'article 2 du Code du patrimoine minimal et dans les sites classés ou inscrits, ni lorsque l'occupation compromet la sécurité de la circulation. L'autorisation, expresse ou tacite, est précaire, révocable et soumise à redevance. Sur le domaine public routier, le silence vaut également rejet dans les cas prévus à l'article 7 du Code de la voirie routière minimal. La redevance respecte l'égalité entre tous les opérateurs et son montant maximum est fixé par décret en Conseil d'État.
 
 
 **Article 21. Accès au rivage de la mer**
@@ -135,12 +135,12 @@ L'exploitation économique d'un bien public est soumise aux mêmes obligations f
 
 **Article 24. Occupation sans droit ni titre**
 
-Toute occupation sans droit ni titre d'un bien d'une personne publique, du domaine public ou privé, donne lieu à une mise en demeure de quitter les lieux dans les quarante-huit heures. À défaut, le juge des référés, saisi, statue dans les quarante-huit heures et l'évacuation est exécutée sans délai. Le juge administratif des référés est seul compétent pour ordonner l'expulsion d'un occupant sans titre du domaine public, sous réserve de l'article 41 du Code de la voirie routière minimal pour le domaine public routier ; le juge judiciaire des référés est seul compétent pour ordonner l'expulsion d'un occupant sans titre du domaine privé.
+Toute occupation sans droit ni titre d'un bien d'une personne publique, du domaine public ou privé, donne lieu à une mise en demeure de quitter les lieux dans les quarante-huit heures. À défaut, le juge des référés, saisi sur simple requête recevable même en l'absence de décision administrative préalable, statue dans les quarante-huit heures et l'évacuation est exécutée sans délai. En outre, l'occupant sans titre est astreint à une redevance égale à la valeur locative réelle des locaux occupés, majorée de 50 % pour les six premiers mois et de 100 % au-delà. Le juge administratif des référés est seul compétent pour ordonner l'expulsion d'un occupant sans titre du domaine public, sous réserve de l'article 41 du Code de la voirie routière minimal pour le domaine public routier ; le juge judiciaire des référés est seul compétent pour ordonner l'expulsion d'un occupant sans titre du domaine privé.
 
 
 **Article 25. Contraventions de grande voirie**
 
-Les atteintes à l'intégrité ou à la conservation du domaine public, même par négligence, constituent des contraventions de grande voirie, constatées par les officiers et agents de police judiciaire et les agents assermentés du gestionnaire et poursuivies devant le tribunal administratif par le préfet ou l'autorité gestionnaire. Elles donnent lieu à réparation intégrale du coût des travaux et à une amende proportionnée, dont le montant ne peut excéder celui prévu pour les contraventions de la cinquième classe.
+Les atteintes à l'intégrité ou à l'utilisation du domaine public, ou à une servitude administrative, même par négligence, constituent des contraventions de grande voirie pour les dépendances du domaine public autres que la voirie routière ; elles sont constatées par les agents de l'État assermentés, les officiers et agents de police judiciaire et les agents des douanes, poursuivies et réprimées par voie administrative devant le tribunal administratif par le préfet ou l'autorité gestionnaire. Elles donnent lieu à réparation intégrale du coût des travaux et à une amende proportionnée, qui ne peut excéder le montant de l'amende prévue pour les contraventions de la cinquième classe, sous réserve des textes spéciaux édictant des amendes d'un montant plus élevé.
 
 
 ### Livre III — Gestion patrimoniale, outre-mer et contentieux
@@ -153,12 +153,12 @@ Le Conseil de l'immobilier de l'État et les commissions consultatives domaniale
 
 **Article 27. Transferts de biens entre personnes publiques**
 
-Les personnes publiques peuvent librement transférer entre elles la propriété de leurs biens par simple convention amiable. Le transfert gratuit n'est permis que si le bien demeure affecté à un service public ou à l'usage direct du public. À défaut, il est consenti à la valeur vénale.
+Les personnes publiques peuvent céder à l'amiable, sans déclassement préalable, entre elles des biens destinés à l'exercice des compétences de la personne publique qui les acquiert et qui relèveront de son domaine public ; elles peuvent aussi les échanger entre elles, ou après déclassement avec des biens appartenant à des personnes privées ou relevant du domaine privé d'une personne publique, dans des conditions préservant la continuité du service public. Hors ces cas, le transfert gratuit n'est permis que si le bien demeure affecté à un service public ou à l'usage direct du public ; à défaut, il est consenti à la valeur vénale.
 
 
 **Article 28. Location des immeubles du domaine privé**
 
-La location des immeubles du domaine privé des personnes publiques relève intégralement du droit commun du Code civil et du Code de commerce minimal.
+La location des immeubles du domaine privé des personnes publiques relève du droit commun du Code civil et du Code de commerce minimal, sous réserve des baux portant sur des biens ruraux, soumis au statut du fermage et du métayage, et des baux réels immobiliers régis par le Code de la construction et de l'habitation.
 
 
 **Article 29. Plateforme nationale des ventes et autorisations**
@@ -173,27 +173,27 @@ Dans les départements et régions d'outre-mer, la régularisation et la cession
 
 **Article 31. Logements de fonction**
 
-La concession gratuite de logement de fonction par une personne publique est strictement limitée aux agents soumis à une astreinte physique immédiate de sécurité ; tous les autres logements sont vendus ou loués au prix du marché. La valeur du marché est établie selon les modalités de l'article 6.
+Une concession de logement peut être accordée gratuitement par nécessité absolue de service, notamment pour des raisons de sûreté, de sécurité ou de responsabilité, y compris lorsque l'agent est soumis à une astreinte physique immédiate de sécurité et ne peut accomplir normalement son service sans être logé sur son lieu de travail ou à proximité immédiate ; la liste des fonctions concernées est fixée par arrêtés conjoints du ministre chargé du domaine et des ministres intéressés. Les autres logements peuvent faire l'objet d'une convention d'occupation précaire avec astreinte, moyennant une redevance égale à 50 % de la valeur locative réelle des locaux occupés, ou être attribués moyennant redevance ; à défaut, ils sont vendus ou loués au prix du marché. La valeur du marché est établie selon les modalités de l'article 6.
 
 
 **Article 32. Compétence juridictionnelle et recours**
 
-Relèvent de la juridiction administrative les litiges relatifs aux autorisations ou contrats comportant occupation du domaine public, quelle que soit leur forme ou leur dénomination, accordés ou conclus par les personnes publiques ou leurs concessionnaires et délégataires, ainsi que les litiges relatifs au déclassement, aux redevances domaniales et aux contraventions de grande voirie. Les litiges relatifs à la gestion, à la location et à la cession des biens du domaine privé relèvent de la juridiction judiciaire, sous réserve des recours contre les actes administratifs détachables. Le juge compétent s'efforce de statuer dans un délai de quarante-cinq jours sur tout litige relatif à une vente publique, une autorisation d'occupation ou une résiliation domaniale. Les intéressés peuvent saisir le juge des référés compétent dans les conditions de droit commun.
+Relèvent de la juridiction administrative les litiges relatifs aux autorisations ou contrats comportant occupation du domaine public, quelle que soit leur forme ou leur dénomination, accordés ou conclus par les personnes publiques ou leurs concessionnaires et délégataires, ainsi que les litiges relatifs au déclassement, aux redevances domaniales et aux contraventions de grande voirie. Sont également portés devant la juridiction administrative les litiges relatifs aux cessions des biens immobiliers de l'État, aux baux emphytéotiques passés par les personnes publiques et à la location et à l'administration des établissements d'eaux minérales sur le domaine de l'État. Les litiges relatifs à la répression des infractions à la police de la conservation du domaine public routier relèvent de la juridiction judiciaire, et les contestations relatives aux indemnités dues en raison de l'établissement des servitudes de halage et de marchepied sont jugées par le juge de l'expropriation. Les autres litiges relatifs à la gestion, à la location et à la cession des biens du domaine privé relèvent de la juridiction judiciaire, sous réserve des recours contre les actes administratifs détachables. Les intéressés peuvent saisir le juge des référés compétent dans les conditions de droit commun.
 
 
 **Article 33. Insaisissabilité des biens publics et exécution des décisions de justice**
 
-Les biens des personnes publiques sont insaisissables. Lorsqu'une décision juridictionnelle passée en force de chose jugée condamne une personne publique au paiement d'une somme d'argent, celle-ci est payée dans un délai de trente jours. À défaut, et si les crédits sont insuffisants, l'autorité de tutelle ou le représentant de l'État procède au mandatement d'office ou à l'inscription d'office des crédits nécessaires.
+Les biens des personnes publiques sont insaisissables. Lorsqu'une décision juridictionnelle passée en force de chose jugée condamne une personne publique au paiement d'une somme d'argent, cette somme doit être ordonnancée dans un délai de deux mois à compter de la notification de la décision de justice, l'ordonnancement complémentaire dans un délai de quatre mois. À défaut de mandatement ou d'ordonnancement dans ce délai, le représentant de l'État dans le département ou l'autorité de tutelle procède au mandatement d'office ; pour l'État, le comptable assignataire procède au paiement à la demande du créancier.
 
 
 **Article 34. Publicité foncière et sécurité des actes notariés et administratifs**
 
-Les cessions immobilières publiques sont publiées au fichier immobilier dans les mêmes conditions de sécurité juridique que les ventes entre personnes privées. Les personnes publiques peuvent recevoir et authentifier en la forme administrative les actes concernant leurs droits immobiliers, en vue de leur publication au fichier immobilier.
+Les cessions immobilières publiques sont publiées au fichier immobilier dans les mêmes conditions de sécurité juridique que les ventes entre personnes privées. Les personnes publiques ont qualité pour passer en la forme administrative leurs actes d'acquisition d'immeubles, de droits réels immobiliers ou de fonds de commerce, en vue de leur publication au fichier immobilier ; elles peuvent aussi procéder à ces acquisitions par acte notarié.
 
 
 **Article 35. Régularisation des dépassements d'occupation**
 
-Tout dépassement mineur d'une autorisation d'occupation sans danger pour la circulation fait l'objet d'une mise en demeure de régularisation sous quinze jours.
+Tout dépassement d'une autorisation d'occupation demeure une contravention de grande voirie, constatée, poursuivie et réprimée par voie administrative, punie d'une amende pouvant atteindre le montant de l'amende prévue pour les contraventions de la cinquième classe.
 
 
 **Article 36. Bilan annuel des cessions immobilières**
@@ -211,7 +211,7 @@ Les produits de cession immobilière de l'État sont retracés en loi de finance
 
 **Article 38. Libre administration patrimoniale des collectivités territoriales**
 
-Les communes, départements et régions gèrent, valorisent et cèdent librement leur patrimoine dans le respect du présent code.
+Les communes, départements et régions gèrent, valorisent et cèdent librement leur patrimoine dans le respect du présent code. Toute cession d'immeubles ou de droits réels immobiliers par une commune de plus de 2 000 habitants, un département ou une région donne lieu à une délibération motivée de l'organe délibérant au vu de l'avis de l'autorité compétente de l'État, réputé donné à l'issue d'un mois à compter de la saisine. Le bilan annuel des acquisitions et cessions opérées sur le territoire d'une commune de plus de 2 000 habitants donne lieu chaque année à une délibération du conseil municipal.
 
 
 **Article 39. Continuité des concessions, baux et titres d'occupation en cours**
@@ -226,7 +226,7 @@ Aucun texte n'ajoute une formalité de mise en concurrence ou une servitude doma
 
 **Article 41. Sanctions des manquements formels**
 
-Les manquements aux obligations déclaratives, de publicité ou de forme prévues par le présent code, sans atteinte matérielle au domaine, sont punis d'une amende administrative d'un montant maximal de 1 500 euros. La destruction volontaire d'un bien du domaine public est punie des peines prévues à l'article 50 du Code pénal minimal. Est puni de deux ans d'emprisonnement et de 30 000 euros d'amende le fait, commis en bande organisée au sens de l'article 81 du Code pénal minimal, de l'occuper sans titre ou de percevoir une contrepartie pour cette occupation.
+Les manquements aux obligations déclaratives, de publicité ou de forme prévues par le présent code, sans atteinte matérielle au domaine, sont punis d'une amende ne pouvant excéder le montant de l'amende prévue pour les contraventions de la cinquième classe. La destruction volontaire d'un bien du domaine public est punie des peines prévues par le Code pénal minimal. L'occupation sans titre d'une dépendance du domaine public se commet chaque journée et peut donner lieu, lorsqu'elle compromet l'accès à cette dépendance, son exploitation ou sa sécurité, à une amende pour chaque jour où l'occupation est constatée.
 
 
 **Article 42. Articulation avec les autres codes**
@@ -251,7 +251,7 @@ Le présent code entre en vigueur six mois après sa promulgation.
 
 **Article 46. Dispositions transitoires**
 
-I. Les dispositions réglementaires prises pour l'application des articles abrogés par l'article 44 demeurent en vigueur jusqu'à leur abrogation expresse, en tant qu'elles ne sont pas contraires au présent code. II. Jusqu'à l'entrée en vigueur des codes auxquels renvoient les articles 15, 28 et 42, les dispositions législatives auxquelles ils se substituent demeurent applicables. III. Les régimes particuliers du domaine public maritime, fluvial, aéroportuaire, culturel et des collectivités d'outre-mer demeurent régis par les textes spéciaux en vigueur, en tant qu'ils ne sont pas contraires au présent code. Demeurent en vigueur à ce titre les articles L. 2111-4 à L. 2111-17, L. 2124-1 à L. 2124-35, L. 2131-1 à L. 2132-29 et L. 5111-1 à L. 5114-10 du code antérieur (rivage de la mer, domaine fluvial, servitudes, cinquante pas géométriques). IV. Jusqu'à la mise en service de la plateforme prévue à l'article 29, fixée par décret au plus tard dix-huit mois après la promulgation, les procédures existantes demeurent applicables.
+I. Les dispositions réglementaires prises pour l'application des articles abrogés par l'article 44 demeurent en vigueur jusqu'à leur abrogation expresse, en tant qu'elles ne sont pas contraires au présent code. II. Jusqu'à l'entrée en vigueur des codes auxquels renvoient les articles 15, 28 et 42, les dispositions législatives auxquelles ils se substituent demeurent applicables. III. Les régimes particuliers du domaine public maritime, fluvial, aéroportuaire, culturel et des collectivités d'outre-mer demeurent régis par les textes spéciaux en vigueur, en tant qu'ils ne sont pas contraires au présent code. Demeurent en vigueur à ce titre les articles L. 2111-4 à L. 2111-17, L. 2124-1 à L. 2124-35, L. 2131-1 à L. 2132-29 et L. 5111-1 à L. 5114-10 du code antérieur (rivage de la mer, domaine fluvial, servitudes, cinquante pas géométriques). IV. Jusqu'à la mise en service de la plateforme prévue à l'article 29, fixée par décret, les procédures existantes demeurent applicables.
 
 
 ## Partie réglementaire

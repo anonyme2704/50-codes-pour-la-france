@@ -1838,6 +1838,91 @@
   "reserve": ""
  },
  {
+  "id": "T-419",
+  "code": "cg3p",
+  "articles": [
+   "L1",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L9",
+   "L12",
+   "L13",
+   "L14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien CGPPP/CGCT (lot 1) : champ d'application (L. 1-2) ; exclusion des bureaux indivisibles avec le domaine public (L. 2211-1) ; décote jusqu'à 100 % pour logement social (L. 3211-7), information préalable des CT/EPCI et subordination à dépollution (L. 3211-1) ; déclassement anticipé seulement si désaffectation décidée, échange possible, étude pluriannuelle, clause résolutoire de plein droit et provision (L. 2141-2, L. 2141-3) ; avis de l'État requis sans seuil (dispense < 500 000 € : choix propre), réputé donné après un mois, délibération motivée communes > 2 000 hab./départements/régions (L. 3221-1, L. 1311-12, L. 2241-1, L. 3213-2, L. 4221-4) ; aliénation du domaine mobilier ni gratuite ni sous la valeur vénale hors cas décrétés (L. 3211-18, L. 3212-2) ; biens sans maître : délai 10 ans en GOU/ORT/ZRR/QPV, taxe payée par un tiers, notifications élargies, attribution commune/EPCI puis État, indemnité au jour de l'aliénation par le juge de l'expropriation (L. 1123-1, L. 1123-3, L. 2222-20) ; dons et legs : formes selon les personnes publiques, décret en CE pour réclamations d'héritiers (L. 1121-1 à L. 1121-6) ; sélection avec publicité même si nombre non limité, dérogations urgence/commande/prolongation/amiable, durée avec rémunération équitable (L. 2122-1-1 à L. 2122-2).",
+  "source": "CGPPP L. 1-2, L. 1121-1 à L. 1121-6, L. 1123-1, L. 1123-3, L. 1212-1, L. 1311-12, L. 2122-1-1 à L. 2122-2, L. 2141-2, L. 2141-3, L. 2211-1, L. 2222-20, L. 3211-1, L. 3211-7, L. 3211-18, L. 3212-2, L. 3221-1 ; CGCT L. 2241-1, L. 3213-2, L. 4221-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-420",
+  "code": "cg3p",
+  "articles": [
+   "L15",
+   "L16",
+   "L17",
+   "L18",
+   "L19",
+   "L20",
+   "L24",
+   "L25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien CGPPP (lot 2) : dérogation urgence ≤ 1 an et prolongation (L. 2122-1-2) ; redevance pour toute occupation, liste légale de gratuité (L. 2125-1 et s.) ; AOT/BEA conditionnés à l'intérêt général, exclus du domaine naturel, agrément de cession, hypothèque limitée et approuvée, extinction à l'expiration (L. 1311-2, L. 1311-5, L. 1311-8, L. 2122-6 à L. 2122-8, L. 1311-3, L. 1311-6) ; retrait avant terme : indemnisation intégrale du préjudice direct, report aux créanciers, restitution de la redevance, démolition des ouvrages (L. 2122-9, L. 1311-7, L. 2125-6) ; terrasses : droits de voirie sans gêne pour la circulation (L. 2213-6 CGCT) ; redevance de voirie avec égalité entre opérateurs et plafond réglementaire ; expulsion : redevance d'occupation à la valeur locative majorée de 50 % puis 100 % (R. 2124-74) ; contraventions de grande voirie : utilisation du domaine et servitudes, agents de l'État/douanes, amende 5e classe sauf textes spéciaux (L. 2132-2, L. 2132-21, L. 2132-23, L. 2132-26).",
+  "source": "CGPPP L. 1311-2, L. 1311-3, L. 1311-5 à L. 1311-8, L. 2122-1-2, L. 2122-6 à L. 2122-9, L. 2125-1 et s., L. 2125-6, L. 2132-2, L. 2132-21, L. 2132-23, L. 2132-26, R. 2124-74 ; CGCT L. 2213-6",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-421",
+  "code": "cg3p",
+  "articles": [
+   "L27",
+   "L28",
+   "L31",
+   "L32",
+   "L33",
+   "L34",
+   "L35",
+   "L38",
+   "L41",
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien droit (lot 3) : transferts sans déclassement si compétences de l'acquéreur et échanges (L. 3112-1 à L. 3112-3) ; baux ruraux au statut du fermage, baux réels immobiliers au CCH (L. 2222-5, L. 2222-5-1) ; logement de fonction par nécessité absolue de service, liste par arrêtés conjoints, convention précaire à 50 % de la valeur locative (R. 2124-65, R. 2124-68, R. 2124-70) ; compétence administrative élargie (cessions de l'État, BEA, eaux minérales) et judiciaire pour la police du domaine routier et les servitudes de halage (L. 3231-1, L. 2331-1, L. 2331-2) ; ordonnancement en deux mois, mandatement d'office (loi n° 80-539) ; forme administrative pour acquisitions + acte notarié + fonds de commerce (L. 1212-1) ; dépassement d'occupation = contravention de grande voirie (L. 2132-2, L. 2132-26) ; délibération motivée au vu de l'avis de l'État et bilan annuel pour les CT (L. 3211-14, L. 2241-1, L. 3213-2) ; occupation sans titre : amende par jour, amende 5e classe, renvoi pénal corrigé (L. 2132-27, L. 2132-26) ; délai de 18 mois supprimé (art. 46 IV).",
+  "source": "CGPPP L. 1212-1, L. 2132-2, L. 2132-26, L. 2132-27, L. 2222-5, L. 2222-5-1, L. 2331-1, L. 2331-2, L. 3112-1 à L. 3112-3, L. 3211-14, L. 3231-1, R. 2124-65, R. 2124-68, R. 2124-70 ; CGCT L. 2241-1, L. 3213-2 ; loi n° 80-539 du 16 juillet 1980",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-422",
+  "code": "cg3p",
+  "articles": [
+   "L6",
+   "L7",
+   "L19",
+   "L20",
+   "L24",
+   "L29",
+   "L31",
+   "L36",
+   "L37",
+   "L43"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, sans position publique connue : dispense de l'avis des Domaines en deçà de 500 000 euros (art. 6) ; réponse sous soixante jours aux offres sur friches (art. 7) ; terrasses et étals en quinze jours avec silence valant accord (art. 19) ; permissions de voirie réseaux en trente jours avec silence valant accord (art. 20) ; expulsion des squats en quarante-huit heures (art. 24) ; plateforme domaniale nationale unique obligatoire (art. 29) ; logement de fonction gratuit limité à l'astreinte physique immédiate de sécurité (art. 31) ; bilan annuel de la Cour des comptes (art. 36) ; affectation prioritaire des produits de cession au désendettement (art. 37) ; rapport triennal (art. 43).",
+  "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-23",
   "code": "cgct",
   "articles": [
