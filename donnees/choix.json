@@ -12712,6 +12712,98 @@
   "reserve": ""
  },
  {
+  "id": "T-487",
+  "code": "penitentiaire",
+  "articles": [
+   "L1",
+   "L2",
+   "L4",
+   "L5",
+   "L7",
+   "L8",
+   "L9",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15",
+   "L16",
+   "L17",
+   "L19",
+   "L20",
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : justice restaurative rétablie (L. 1) et cohérence avec l'activité obligatoire de l'article 15 (art. 1) ; suppression de la purge contentieuse de soixante jours sans base (art. 2) ; quartiers spécifiques avec programme adapté au lieu de l'isolement total (L. 224-1, L. 211-4) (art. 4) ; placement en haute sécurité : ministre de la justice après avis du JAP, procédure contradictoire avec avocat (L. 224-5, L. 224-6), destruction des enregistrements non transmis à quatre-vingt-dix jours (L. 223-4) (art. 5) ; investigations corporelles internes proscrites sauf impératif motivé par un médecin extérieur (L. 225-3) (art. 7) ; encellulement individuel de jour et de nuit en maison d'arrêt, cellule individuelle pour les prévenus (L. 213-2, L. 213-3) (art. 8) ; anonymisation par le chef d'établissement ou le directeur du SPIP en cas de danger pour la vie ou l'intégrité physique (L. 113-3-1) (art. 9) ; durée de la période de sûreté définie (moitié de la peine, 18 ans pour la perpétuité, jusqu'aux deux tiers ou 22 ans, imputation des réductions) (art. 132-23 C. pén.) (art. 11) ; direction et greffe réservées à l'administration (L. 111-3) (art. 12) ; éloignement exécuté par les autorités compétentes, non par l'administration pénitentiaire (D. 215-20) (art. 13) ; visite annuelle minimale des magistrats (L. 131-1) (art. 14) ; rémunération indexée sur le SMIC (L. 412-20) (art. 15) ; aucun prélèvement pour frais d'entretien sur le produit du travail (L. 412-20) (art. 16) ; ateliers privés soumis à habilitation et marché public (L. 111-3, L. 412-3) (art. 17) ; compte nominatif en trois parts (L. 332-1) (art. 19) ; TIG : délai fixé par la juridiction dans la limite de dix-huit mois (art. 131-22 C. proc. pén.) (art. 20) ; fréquences minimales de visites (3/semaine prévenus, 1/semaine condamnés, 1/trimestre en UVF) et motifs légaux de refus (L. 341-2, L. 341-3, L. 341-7, L. 341-8) (art. 22).",
+  "source": "Code pénitentiaire L. 1, L. 111-3, L. 113-3-1, L. 131-1, L. 211-4, L. 213-2, L. 213-3, L. 223-4, L. 224-1, L. 224-5, L. 224-6, L. 225-3, L. 332-1, L. 341-2, L. 341-3, L. 341-7, L. 341-8, L. 412-3, L. 412-20 ; D. 215-20 ; code pénal art. 132-23 ; code de procédure pénale art. 131-22 ; décision-cadre 2008/909/JAI ; directive 2008/115/CE",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-488",
+  "code": "penitentiaire",
+  "articles": [
+   "L23",
+   "L24",
+   "L25",
+   "L29",
+   "L31",
+   "L34",
+   "L35",
+   "L40",
+   "L44",
+   "L48",
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : correspondances protégées aussi avec les autorités et aumôniers (L. 345-4), interception téléphonique autorisée par le garde des sceaux avec recours devant le juge administratif (L. 223-1, L. 223-3) (art. 23) ; liberté de culte sans autres limites que sécurité et bon ordre, plus de placement automatique (L. 351-1) (art. 24) ; introduction d'objets = faute disciplinaire du premier degré, renvoi vérifié à l'article 63 du Code pénal minimal pour la corruption (R. 232-4, art. 432-11 C. pén.) (art. 25) ; DDSE ouverte à tout délit puni d'emprisonnement, 15 jours à 6 mois, manquement grave = emprisonnement pour la durée restante (art. 131-4-1 C. proc. pén.) (art. 29) ; information des victimes sur demande à la libération (L. 512-1) (art. 31) ; pas de délai de six mois ni de nullité du placement en rétention (art. 34) ; référé dans les quarante-huit heures (L. 521-2 CJA) (art. 35) ; réseau social = faute du deuxième degré (R. 232-5 2° bis) (art. 40) ; commission disciplinaire avec membre extérieur et deux assesseurs, cellule de 20 jours portée à 30 en cas de violence physique (L. 231-1, R. 234-2) (art. 44) ; surveillance des femmes par des personnels féminins, accouchement sans entraves (R. 211-1, L. 322-10, L. 226-2) (art. 48) ; protection effective de l'intégrité physique, responsabilité sans faute de l'État, intérêt des victimes et identité de genre (L. 6, L. 7, L. 8) (art. 51).",
+  "source": "Code pénitentiaire L. 6, L. 7, L. 8, L. 223-1, L. 223-3, L. 226-2, L. 231-1, L. 322-10, L. 345-4, L. 351-1, L. 512-1 ; R. 211-1, R. 232-4, R. 232-5, R. 234-2 ; code pénal art. 432-11 ; code de procédure pénale art. 131-4-1 ; code de justice administrative L. 521-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-489",
+  "code": "penitentiaire",
+  "articles": [
+   "L53",
+   "L54",
+   "L55",
+   "L56",
+   "L57"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : critères de répartition (catégorie pénale, âge, santé, personnalité) et établissement du mandat (L. 211-4, L. 212-1), bilan de personnalité après observation pluridisciplinaire (L. 212-9), encellulement individuel de jour et de nuit pour les mineurs (art. 53) ; vidéosurveillance des espaces collectifs limitée au risque d'atteinte à l'intégrité physique et des cellules soumise aux conditions et à la procédure contradictoire (L. 223-6, L. 223-8, L. 223-9) ; usage de la force limité à la légitime défense, la tentative d'évasion et la résistance, arme à feu en cas d'absolue nécessité (L. 227-1) ; isolement de trois mois renouvelable après débat contradictoire, à la demande ou d'office, avis judiciaire au-delà d'un an, sans recours administratif préalable obligatoire (L. 213-8) (art. 54) ; information orale en langue compréhensible avec livret d'accueil (L. 311-1), affiliation au régime général de sécurité sociale (L. 324-1), enfant jusqu'à 18 mois avec dépassement possible (D. 216-22, D. 216-23) (art. 55) ; créanciers d'aliments, pécule insaisissable, aide en nature ou numéraire (L. 332-1, L. 332-2, L. 333-1), fréquences de visites et téléphone des prévenues (L. 341-2/3/8, L. 345-6), vote par correspondance organisé avant chaque scrutin (L. 363-1 à L. 363-3) (art. 56) ; rémunération indexée sur le SMIC et aucun prélèvement pour frais d'entretien (L. 412-20) (art. 57).",
+  "source": "Code pénitentiaire L. 211-4, L. 212-1, L. 212-9, L. 213-8, L. 223-6, L. 223-8, L. 223-9, L. 227-1, L. 311-1, L. 324-1, L. 332-1, L. 332-2, L. 333-1, L. 341-2, L. 341-3, L. 341-8, L. 345-6, L. 363-1, L. 363-2, L. 363-3, L. 412-20 ; D. 216-22, D. 216-23",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-490",
+  "code": "penitentiaire",
+  "articles": [
+   "L2",
+   "L3",
+   "L5",
+   "L11",
+   "L20",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L33",
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet (imposés par les tests du compilateur ou volontairement retenus et enregistrés ici) : 20 000 places nouvelles avec permis unique en trois mois (art. 2) ; centres de courtes peines à exécution immédiate pour les peines fermes jusqu'à deux ans (art. 3) ; quartier de haute sécurité étanche inspiré du 41-bis avec parloirs sous hygiaphone (art. 5) ; TIG exécuté dans les soixante jours (art. 20, contre un délai fixé par la juridiction dans la limite de dix-huit mois) ; abrogation des crédits automatiques de réduction de peine avec réduction exceptionnelle plafonnée à dix pour cent (art. 27) ; fin de la libération sous contrainte de plein droit aux deux tiers (art. 28, contre D. 422-4-1) ; rétention de sûreté et bracelet GPS pour les criminels dangereux (art. 29, 30) ; appel suspensif du parquet dans les vingt-quatre heures avec décision de la chambre de l'application des peines en quinze jours (art. 33) ; exécution des peines sur le territoire de la République, sans location de places à l'étranger (art. 42).",
+  "source": "tests compile_code_penitentiaire_minimal.py ; code pénitentiaire D. 422-4-1 ; code de procédure pénale art. 131-22, art. 131-4-1 ; décision-cadre 2008/909/JAI",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-46",
   "code": "pensions",
   "articles": [

@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Ébauche. Ce code a été testé sur vingt décisions de justice, mais n'a pas été comparé article par article à l'ancien droit. Des erreurs et des oublis sont probables.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative
@@ -13,12 +13,12 @@
 
 **Article 1. Finalité du service public pénitentiaire**
 
-Le service public pénitentiaire assure l'exécution effective et intégrale des peines privatives de liberté prononcées par la justice, garantit la sécurité des citoyens et des personnels, et veille à des conditions matérielles dignes permettant le travail et la réinsertion des détenus volontaires.
+Le service public pénitentiaire assure l'exécution effective et intégrale des peines privatives de liberté prononcées par la justice, garantit la sécurité des citoyens et des personnels, et veille à des conditions matérielles dignes permettant l'exercice d'une activité et la réinsertion des personnes détenues. Le service public pénitentiaire concourt à la mise en œuvre de mesures de justice restaurative.
 
 
 **Article 2. Création de places de prison**
 
-L'État crée 20 000 places de prison nouvelles, en plus des places existantes : au moins 10 000 sont mises en service dans les cinq ans et la totalité dans les dix ans suivant l'entrée en vigueur du présent code. La construction et l'extension d'établissements pénitentiaires modulaires et de centres de courtes peines sont reconnues d'intérêt public majeur, bénéficient d'un permis unique en trois mois, d'une purge contentieuse en soixante jours et de l'ouverture libre aux partenariats public-privé de conception-construction-maintenance.
+L'État crée 20 000 places de prison nouvelles, en plus des places existantes : au moins 10 000 sont mises en service dans les cinq ans et la totalité dans les dix ans suivant l'entrée en vigueur du présent code. La construction et l'extension d'établissements pénitentiaires modulaires et de centres de courtes peines sont reconnues d'intérêt public majeur, bénéficient d'un permis unique en trois mois et de l'ouverture libre aux partenariats public-privé de conception-construction-maintenance.
 
 
 **Article 3. Centres de détention pour courtes peines**
@@ -28,12 +28,12 @@ Des centres de détention pour courtes peines, à discipline stricte, assurent l
 
 **Article 4. Séparation des catégories de détenus**
 
-Les établissements pénitentiaires séparent strictement les prévenus des condamnés, les primo-délinquants des multirécidivistes, et isolent totalement les chefs de gangs, narcotrafiquants et détenus radicalisés.
+Les établissements pénitentiaires séparent strictement les prévenus des condamnés. Les personnes détenues dangereuses, notamment les chefs de gangs, narcotrafiquants et détenus radicalisés, sont placées dans des quartiers spécifiques bénéficiant d'un programme adapté de prise en charge.
 
 
 **Article 5. Quartiers de haute sécurité**
 
-Les dirigeants et membres actifs de gangs criminels, de réseaux de narcotrafic en bande organisée et les détenus terroristes sont placés en quartier de haute sécurité étanche : cellule individuelle isolée, limitation stricte des contacts, parloirs sous hygiaphone intégralement enregistrés (hors avocat), filtrage systématique des courriers et fouilles intégrales ciblées, sous contrôle périodique du juge. Le placement, d'une durée maximale d'un an renouvelable, est décidé par décision motivée au regard du risque individuel ; il est susceptible de recours devant le juge. Les enregistrements et données de correspondance sont conservés au plus six mois, sauf procédure judiciaire, dans les conditions du titre III de la loi n° 78-17 du 6 janvier 1978.
+Les dirigeants et membres actifs de gangs criminels, de réseaux de narcotrafic en bande organisée et les détenus terroristes sont placés en quartier de haute sécurité étanche : cellule individuelle isolée, limitation stricte des contacts, parloirs sous hygiaphone intégralement enregistrés (hors avocat), filtrage systématique des courriers et fouilles intégrales ciblées, sous contrôle périodique du juge. Le placement, d'une durée maximale d'un an renouvelable, est décidé par le ministre de la justice après avis du juge de l'application des peines, par décision motivée au regard du risque individuel ; il n'intervient qu'après une procédure contradictoire au cours de laquelle la personne intéressée, qui peut être assistée de son avocat, présente ses observations orales ou écrites. Il est susceptible de recours devant le juge. Les données et enregistrements qui ne sont transmis à aucune autorité judiciaire sont détruits dans les quatre-vingt-dix jours de leur recueil, dans les conditions du titre III de la loi n° 78-17 du 6 janvier 1978.
 
 
 **Article 6. Téléphones, drogues et drones en détention**
@@ -43,17 +43,17 @@ Tout établissement pénitentiaire est équipé de brouilleurs de téléphonie m
 
 **Article 7. Fouilles et discipline**
 
-Les surveillants procèdent aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité. Les fouilles intégrales sont justifiées par la présomption d'une infraction ou par les risques que le comportement du détenu fait courir ; elles ne sont réalisées qu'en cas d'insuffisance des moyens de détection électronique. Leur nature et leur fréquence sont strictement adaptées à ces nécessités et à la personnalité de la personne détenue. Toute agression contre un agent ou un codétenu peut entraîner un placement préventif en quartier disciplinaire, dans les conditions de l'article 44, et donne lieu à poursuite pénale prioritaire.
+Les surveillants procèdent aux fouilles de cellules, contrôles et palpations nécessaires à la sécurité. Les fouilles intégrales sont justifiées par la présomption d'une infraction ou par les risques que le comportement du détenu fait courir ; elles ne sont réalisées qu'en cas d'insuffisance des moyens de détection électronique. Leur nature et leur fréquence sont strictement adaptées à ces nécessités et à la personnalité de la personne détenue. Les investigations corporelles internes sont proscrites, sauf impératif spécialement motivé ; elles ne sont alors réalisées que par un médecin n'exerçant pas au sein de l'établissement pénitentiaire et requis à cet effet par l'autorité judiciaire. Toute agression contre un agent ou un codétenu peut entraîner un placement préventif en quartier disciplinaire, dans les conditions de l'article 44, et donne lieu à poursuite pénale prioritaire.
 
 
 **Article 8. Encellulement individuel**
 
-L'encellulement individuel de nuit constitue la règle de construction de tous les nouveaux établissements.
+L'encellulement individuel de nuit constitue la règle de construction de tous les nouveaux établissements. Les personnes prévenues sont placées en cellule individuelle ; dans les maisons d'arrêt, les personnes condamnées bénéficient de l'encellulement individuel de jour et de nuit.
 
 
 **Article 9. Sécurité et protection des agents pénitentiaires**
 
-Les agents pénitentiaires bénéficient d'équipements de protection adaptés, d'un armement approprié pour les escortes et périmètres extérieurs, de l'anonymisation de leur identité dans les procédures et de la protection fonctionnelle immédiate. L'anonymisation est autorisée par le procureur de la République lorsque la révélation de l'identité met en danger l'agent ou ses proches ; la juridiction saisie peut ordonner la communication de l'identité lorsqu'elle est indispensable à l'exercice des droits de la défense.
+Les agents pénitentiaires bénéficient d'équipements de protection adaptés, d'un armement approprié pour les escortes et périmètres extérieurs, de l'anonymisation de leur identité dans les procédures et de la protection fonctionnelle immédiate. L'anonymisation est autorisée par le chef de l'établissement pénitentiaire ou le directeur du service pénitentiaire d'insertion et de probation lorsque la révélation de l'identité est susceptible de mettre en danger la vie ou l'intégrité physique de l'agent ou de ses proches ; la juridiction saisie peut ordonner la communication de l'identité lorsqu'elle est indispensable à l'exercice des droits de la défense.
 
 
 **Article 10. Visioconférence**
@@ -63,22 +63,22 @@ Les consultations médicales courantes et les audiences des détenus à haut ris
 
 **Article 11. Permissions de sortir des auteurs d'infractions graves**
 
-Les détenus condamnés pour crimes violents, violences graves, narcotrafic ou terrorisme ne bénéficient d'aucune permission de sortir ni d'activité extérieure récréative durant leur période de sûreté.
+La période de sûreté est, pour une condamnation à une peine privative de liberté non assortie du sursis d'au moins dix ans prononcée pour les infractions prévues par la loi, de la moitié de la peine, ou de dix-huit ans en cas de réclusion criminelle à perpétuité ; la juridiction peut porter ces durées jusqu'aux deux tiers de la peine ou à vingt-deux ans. Pendant la période de sûreté, le condamné ne bénéficie d'aucune permission de sortir, semi-liberté, placement à l'extérieur ou libération conditionnelle, et les réductions de peine sont imputées sur la partie de la peine excédant cette durée. Les détenus condamnés pour crimes violents, violences graves, narcotrafic ou terrorisme ne bénéficient d'aucune permission de sortir ni d'activité extérieure récréative durant leur période de sûreté.
 
 
 **Article 12. Missions confiées au secteur privé**
 
-Les fonctions de garde, de surveillance et de discipline relèvent exclusivement des agents publics ; la construction, l'entretien immobilier, la restauration, la blanchisserie et la gestion des ateliers peuvent être délégués au secteur privé sur contrats de performance conclus conformément au code de la commande publique.
+Les fonctions de direction, de surveillance, de garde, de discipline et de greffe relèvent exclusivement de l'administration pénitentiaire ; la construction, l'entretien immobilier, la restauration, la blanchisserie et la gestion des ateliers peuvent être délégués au secteur privé sur contrats de performance conclus conformément au code de la commande publique.
 
 
 **Article 13. Transfèrement des détenus étrangers**
 
-L'État engage, pour tout condamné ressortissant d'un État membre de l'Union européenne, la procédure de transfèrement vers son pays d'origine prévue par la décision-cadre 2008/909/JAI du 27 novembre 2008, sous réserve des motifs de refus qu'elle prévoit ; il l'engage pour les ressortissants d'États tiers en application des conventions internationales. Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou d'une décision de retour, l'identification consulaire est engagée six mois avant la fin de peine et l'éloignement est exécuté dès la levée d'écrou dans le respect de la directive 2008/115/CE, des voies de recours prévues par la loi et de l'interdiction d'éloigner vers un État où l'intéressé encourt un risque réel de traitements contraires à l'article 3 de la Convention européenne des droits de l'homme.
+L'État engage, pour tout condamné ressortissant d'un État membre de l'Union européenne, la procédure de transfèrement vers son pays d'origine prévue par la décision-cadre 2008/909/JAI du 27 novembre 2008, sous réserve des motifs de refus qu'elle prévoit ; il l'engage pour les ressortissants d'États tiers en application des conventions internationales. Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou d'une décision de retour, l'éloignement est mis en œuvre dès la levée d'écrou par les autorités compétentes, dans le respect de la directive 2008/115/CE, des voies de recours prévues par la loi et de l'interdiction d'éloigner vers un État où l'intéressé encourt un risque réel de traitements contraires à l'article 3 de la Convention européenne des droits de l'homme.
 
 
 **Article 14. Contrôle des conditions de détention**
 
-Les magistrats et le contrôleur général des lieux de privation de liberté visitent librement les établissements pour vérifier le respect de la dignité humaine et de l'intégrité physique.
+Le premier président de la cour d'appel, le procureur général, le président de la chambre de l'instruction, le président du tribunal judiciaire, le procureur de la République, le juge des libertés et de la détention, le juge d'instruction, le juge de l'application des peines et le juge des enfants visitent au moins une fois par an chaque établissement pénitentiaire de leur ressort ; le contrôleur général des lieux de privation de liberté visite librement les établissements pour vérifier le respect de la dignité humaine et de l'intégrité physique.
 
 
 ### Livre II — Travail, réinsertion, santé et droits des détenus
@@ -86,17 +86,17 @@ Les magistrats et le contrôleur général des lieux de privation de liberté vi
 
 **Article 15. Activité obligatoire et travail des condamnés**
 
-Toute personne détenue condamnée est tenue d'exercer au moins l'une des activités proposées par le chef d'établissement et le service pénitentiaire d'insertion et de probation, adaptée à son âge, à ses capacités, à sa personnalité et à son handicap. Si elle ne maîtrise pas les enseignements fondamentaux ou la langue française, cet apprentissage est prioritaire. Le travail est volontaire : la personne détenue qui souhaite travailler en fait la demande et le chef d'établissement la classe ou refuse de la classer par décision motivée, susceptible de recours. Le travail est exercé dans le cadre du contrat d'emploi pénitentiaire, selon une rémunération horaire plancher fixée par décret.
+Toute personne détenue condamnée est tenue d'exercer au moins l'une des activités proposées par le chef d'établissement et le service pénitentiaire d'insertion et de probation, adaptée à son âge, à ses capacités, à sa personnalité et à son handicap. Si elle ne maîtrise pas les enseignements fondamentaux ou la langue française, cet apprentissage est prioritaire. Le travail est volontaire : la personne détenue qui souhaite travailler en fait la demande et le chef d'établissement la classe ou refuse de la classer par décision motivée, susceptible de recours. Le travail est exercé dans le cadre du contrat d'emploi pénitentiaire, selon une rémunération horaire dont le taux, fixé par décret, est indexé sur le salaire minimum de croissance.
 
 
 **Article 16. Répartition de la rémunération du travail**
 
-La rémunération du travail pénitentiaire est répartie prioritairement vers l'indemnisation des parties civiles (victimes), le pécule de libération et une contribution transparente aux frais d'entretien, selon des quotités fixées par décret en Conseil d'État dans la limite, pour cette contribution, de 10 % de la rémunération excédant la part insaisissable.
+La rémunération du travail pénitentiaire est répartie entre l'indemnisation des parties civiles (victimes) et le pécule de libération, selon des quotités fixées par décret en Conseil d'État ; aucun prélèvement pour frais d'entretien n'est opéré sur le produit du travail.
 
 
 **Article 17. Ateliers d'entreprises en détention**
 
-Toute entreprise peut implanter un atelier de production au sein d'un établissement pénitentiaire par convention conclue dans le respect du code de la commande publique.
+Toute entreprise habilitée peut implanter un atelier de production au sein d'un établissement pénitentiaire, dans le cadre d'un marché public conclu dans le respect du code de la commande publique.
 
 
 **Article 18. Formation professionnelle qualifiante et apprentissage des savoirs de base**
@@ -106,12 +106,12 @@ Les détenus ne maîtrisant pas la lecture, l'écriture ou un métier suivent un
 
 **Article 19. Saisie du compte nominatif au profit des victimes**
 
-Les sommes versées sur le compte nominatif d'un détenu sont affectées à l'indemnisation des parties civiles dans la limite d'une fraction fixée par décret en Conseil d'État. Une part insaisissable garantit l'hygiène, la correspondance et les frais de défense. Le détenu est informé de chaque prélèvement et peut le contester devant le juge de l'application des peines.
+Le compte nominatif est divisé en trois parts : la première, sur laquelle seules les parties civiles et les créanciers d'aliments peuvent faire valoir leurs droits ; la deuxième, affectée au pécule de libération, qui ne peut faire l'objet d'aucune voie d'exécution ; la troisième, laissée à la libre disposition du détenu. Le détenu est informé de chaque prélèvement et peut le contester devant le juge de l'application des peines.
 
 
 **Article 20. Travail d'intérêt général**
 
-Les peines de travail d'intérêt général sont exécutées dans les soixante jours. En cas d'inexécution injustifiée, le juge de l'application des peines, après débat contradictoire, peut ordonner la mise à exécution de tout ou partie de l'emprisonnement fixé par la juridiction.
+La juridiction qui prononce la peine de travail d'intérêt général fixe le délai de son exécution dans la limite de dix-huit mois. En cas d'inexécution injustifiée, le juge de l'application des peines, après débat contradictoire, peut ordonner la mise à exécution de tout ou partie de l'emprisonnement fixé par la juridiction.
 
 
 **Article 21. Santé en détention et soins psychiatriques sécurisés**
@@ -121,22 +121,22 @@ Les détenus bénéficient de soins médicaux et psychiatriques assurés par des
 
 **Article 22. Maintien des liens familiaux**
 
-Sous réserve des impératifs de sécurité et du régime de l'article 5, les détenus respectant le règlement intérieur bénéficient de visites familiales contrôlées.
+Sous réserve des impératifs de sécurité et du régime de l'article 5, les personnes prévenues peuvent recevoir des visites au moins trois fois par semaine et les personnes condamnées au moins une fois par semaine ; toute personne détenue peut bénéficier à sa demande d'au moins une visite trimestrielle en unité de vie familiale ou parloir familial. Un permis de visite ne peut être refusé aux membres de la famille d'une personne condamnée que pour des motifs liés au maintien du bon ordre et de la sécurité ou à la prévention des infractions.
 
 
 **Article 23. Confidentialité des échanges avec l'avocat**
 
-La correspondance et les entretiens entre un détenu et son avocat demeurent strictement confidentiels en toutes circonstances. L'administration met à disposition des locaux et lignes non soumis à l'enregistrement ni au brouillage pour ces échanges. Hors les échanges avec l'avocat, toute interception, écoute ou enregistrement administratif des communications téléphoniques en détention n'est autorisé que pour des motifs de sécurité ou de prévention des infractions, sous le contrôle du juge administratif et, lorsque les éléments recueillis sont versés à une procédure pénale, sous le contrôle de régularité de l'autorité judiciaire.
+La correspondance et les entretiens entre un détenu et son avocat demeurent strictement confidentiels en toutes circonstances. Ne peuvent être ni contrôlées ni retenues les correspondances échangées avec les autorités administratives et judiciaires et les aumôniers agréés. L'administration met à disposition des locaux et lignes non soumis à l'enregistrement ni au brouillage pour ces échanges. Hors les échanges avec l'avocat, toute interception, écoute ou enregistrement des communications téléphoniques en détention n'est autorisée, pour prévenir les évasions et assurer la sécurité et le bon ordre, que sur autorisation du garde des sceaux, ministre de la justice ; cette décision peut faire l'objet d'un recours devant le juge administratif et le relevé des opérations est tenu à la disposition du procureur de la République.
 
 
 **Article 24. Liberté de culte**
 
-Les détenus exercent librement leur culte dans le respect de la sécurité ; tout acte de prosélytisme radical ou d'intimidation religieuse entraîne placement immédiat en quartier d'isolement.
+Les détenus ont droit à la liberté d'opinion, de conscience et de religion et exercent le culte de leur choix sans autres limites que celles imposées par la sécurité et le bon ordre de l'établissement ; tout placement à l'isolement répond aux conditions et garanties de l'article 54.
 
 
 **Article 25. Corruption et introduction d'objets en détention**
 
-La corruption d'un agent pénitentiaire est punie des peines de l'article 63 du Code pénal minimal. L'introduction illicite d'objets en détention est punie de cinq ans d'emprisonnement.
+La corruption d'un agent pénitentiaire est punie des peines de l'article 63 du Code pénal minimal. L'introduction illicite d'objets en détention constitue une faute disciplinaire du premier degré, sanctionnée dans les conditions de l'article 44, sans préjudice des poursuites pénales.
 
 
 **Article 26. Préparation à la sortie**
@@ -159,7 +159,7 @@ Aucune libération anticipée n'est automatique. La libération conditionnelle n
 
 **Article 29. Surveillance électronique**
 
-La détention à domicile sous surveillance électronique (bracelet GPS) est réservée aux délits non violents ou aux fins de peine méritées. Tout arrachement ou manquement grave permet au juge de l'application des peines d'ordonner l'incarcération provisoire du condamné ; le débat contradictoire sur la révocation se tient dans un délai de quinze jours, faute de quoi l'intéressé est remis sous surveillance électronique.
+Lorsqu'un délit est puni d'une peine d'emprisonnement, la juridiction peut prononcer la détention à domicile sous surveillance électronique pour une durée comprise entre quinze jours et six mois. En cas de manquement grave à ses obligations, le juge de l'application des peines peut ordonner l'emprisonnement du condamné pour la durée de la peine restant à exécuter.
 
 
 **Article 30. Suivi socio-judiciaire et rétention de sûreté**
@@ -169,7 +169,7 @@ La détention à domicile sous surveillance électronique (bracelet GPS) est ré
 
 **Article 31. Information des victimes avant une libération**
 
-Toute victime d'un crime ou d'un délit violent qui le souhaite est informée au moins quinze jours avant la libération ou la permission de son agresseur.
+Le service pénitentiaire d'insertion et de probation peut être chargé d'informer, à leur demande, les victimes ou parties civiles de la libération des personnes condamnées pour une infraction grave.
 
 
 **Article 32. Suspension de peine pour motif médical**
@@ -184,12 +184,12 @@ L'appel formé par le procureur de la République dans les vingt-quatre heures d
 
 **Article 34. Éloignement des détenus étrangers**
 
-Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou d'une décision de retour, l'administration pénitentiaire et les services de police engagent l'identification consulaire six mois avant la fin de peine afin d'exécuter l'éloignement dès la levée d'écrou dans les conditions prévues à l'article 13. La levée d'écrou intervient sans délai à l'expiration de la peine ; la décision de placement en rétention administrative est notifiée immédiatement à la sortie de l'établissement, toute retenue sans titre au-delà de la levée d'écrou entraînant la nullité du placement en rétention.
+Pour tout détenu étranger faisant l'objet d'une interdiction du territoire ou d'une décision de retour, les autorités compétentes engagent l'identification consulaire avant la fin de peine afin d'exécuter l'éloignement dès la levée d'écrou dans les conditions prévues à l'article 13. La levée d'écrou intervient sans délai à l'expiration de la peine ; aucune retenue au-delà de la levée d'écrou n'est possible sans titre.
 
 
 **Article 35. Recours des détenus**
 
-Tout détenu dispose d'un recours juridictionnel effectif devant le juge judiciaire ou le juge administratif des référés, qui statue dans un délai de quinze jours, pour faire cesser des conditions matérielles contraires à la dignité humaine. Lorsque le requérant présente des allégations circonstanciées, personnelles et actuelles de conditions indignes, le juge vérifie leur bien-fondé, enjoint à l'administration pénitentiaire d'y mettre fin dans un délai qu'il fixe — au besoin par transfèrement ou sous astreinte — et, en cas d'inexécution ou de persistance de l'atteinte, ordonne la mise en liberté ou l'aménagement de peine pour les détenus relevant de sa compétence. Le juge judiciaire compétent est le juge des libertés et de la détention pour les personnes en détention provisoire et le juge de l'application des peines pour les personnes condamnées.
+Tout détenu dispose d'un recours juridictionnel effectif devant le juge judiciaire ou le juge administratif des référés, qui statue dans un délai de quarante-huit heures en référé, pour faire cesser des conditions matérielles contraires à la dignité humaine. Lorsque le requérant présente des allégations circonstanciées, personnelles et actuelles de conditions indignes, le juge vérifie leur bien-fondé, enjoint à l'administration pénitentiaire d'y mettre fin dans un délai qu'il fixe — au besoin par transfèrement ou sous astreinte — et, en cas d'inexécution ou de persistance de l'atteinte, ordonne la mise en liberté ou l'aménagement de peine pour les détenus relevant de sa compétence. Le juge judiciaire compétent est le juge des libertés et de la détention pour les personnes en détention provisoire et le juge de l'application des peines pour les personnes condamnées.
 
 
 **Article 36. Dossier pénitentiaire numérique**
@@ -214,7 +214,7 @@ Les communes peuvent librement accueillir des condamnés en travail d'intérêt 
 
 **Article 40. Usage des réseaux sociaux en détention**
 
-Toute publication sur un réseau social réalisée depuis un établissement pénitentiaire constitue une faute disciplinaire de premier degré, sanctionnée dans les conditions de l'article 44, sans préjudice des poursuites pénales.
+Toute publication sur un réseau social réalisée depuis un établissement pénitentiaire constitue une faute disciplinaire du deuxième degré, sanctionnée dans les conditions de l'article 44, sans préjudice des poursuites pénales.
 
 
 ### Livre IV — Budget et dispositions finales
@@ -237,7 +237,7 @@ Les dispositions des articles 11, 27 et 28, la rétention de sûreté prévue à
 
 **Article 44. Procédure disciplinaire contradictoire**
 
-Aucune sanction disciplinaire ne peut être prononcée sans que le détenu ait été informé des faits reprochés et du droit qu'il a de se taire, et mis en mesure de présenter ses observations, assisté s'il le souhaite d'un avocat, devant une commission présidée par le chef d'établissement. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables ; la sanction de cellule disciplinaire ne peut excéder trente jours. Les sanctions sont proportionnées à la gravité des faits et à la personnalité de leur auteur, et susceptibles de recours devant le juge administratif. Un décret en Conseil d'État fixe la liste des fautes et des sanctions.
+Aucune sanction disciplinaire ne peut être prononcée sans que le détenu ait été informé des faits reprochés et du droit qu'il a de se taire, et mis en mesure de présenter ses observations, assisté s'il le souhaite d'un avocat, devant une commission présidée par le chef d'établissement et comprenant au moins un membre extérieur à l'administration pénitentiaire ainsi que deux assesseurs. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables ; la sanction de cellule disciplinaire ne peut excéder vingt jours, portée à trente jours en cas d'acte de violence physique contre les personnes. Les sanctions sont proportionnées à la gravité des faits et à la personnalité de leur auteur, et susceptibles de recours devant le juge administratif. Un décret en Conseil d'État fixe la liste des fautes et des sanctions.
 
 
 **Article 45. Places de prison outre-mer**
@@ -257,7 +257,7 @@ Le présent code s'applique sans préjudice des dispositions du Code pénal mini
 
 **Article 48. Dignité et protection des femmes détenues et détenus vulnérables**
 
-Les femmes détenues sont hébergées dans des quartiers ou établissements strictement séparés.
+Les femmes détenues sont hébergées dans des quartiers ou établissements strictement séparés et ne sont surveillées que par des personnels féminins. Tout accouchement ou examen gynécologique se déroule sans entraves et hors la présence du personnel pénitentiaire.
 
 
 **Article 49. Abrogation des dispositions contraires**
@@ -275,7 +275,7 @@ Le présent code entre en vigueur six mois après sa promulgation, sous réserve
 
 **Article 51. Principes du service public pénitentiaire et droits fondamentaux**
 
-L'administration pénitentiaire garantit à toute personne détenue le respect de sa dignité et de ses droits fondamentaux. L'exercice des droits civils, civiques et sociaux ne peut faire l'objet que des restrictions inhérentes à la détention, prévues par la loi et strictement proportionnées aux exigences de sécurité, de maintien du bon ordre et de prévention des infractions. L'administration met en œuvre des mesures de prévention du suicide et veille à la prise en charge adaptée des personnes vulnérables, notamment en situation de handicap ou de grossesse.
+L'administration pénitentiaire garantit à toute personne détenue le respect de sa dignité et de ses droits, et assure à chaque personne détenue une protection effective de son intégrité physique en tous lieux collectifs et individuels. Même en l'absence de faute, l'État est tenu de réparer le dommage résultant du décès d'une personne détenue causé par des violences commises au sein d'un établissement pénitentiaire par une autre personne détenue. L'exercice des droits civils, civiques et sociaux ne peut faire l'objet que des restrictions inhérentes à la détention, prévues par la loi et strictement proportionnées aux exigences de sécurité, de maintien du bon ordre, de prévention des infractions et de protection de l'intérêt des victimes, en tenant compte de l'âge, de l'état de santé, du handicap, de l'identité de genre et de la personnalité de chaque personne détenue. L'administration met en œuvre des mesures de prévention du suicide et veille à la prise en charge adaptée des personnes vulnérables, notamment en situation de handicap ou de grossesse.
 
 
 **Article 52. Acteurs, établissements, statut des personnels, réserve et contrôles**
@@ -285,27 +285,27 @@ Le service public pénitentiaire est assuré par les établissements pénitentia
 
 **Article 53. Écrou, affectation, encellulement, mineurs et parcours d'exécution**
 
-Nul ne peut être incarcéré sans titre de détention régulier inscrit au registre d'écrou, ni retenu au-delà de l'expiration de ce titre. L'affectation et le transfèrement des personnes détenues sont décidés par l'administration pénitentiaire selon leur catégorie pénale, leur profil de dangerosité et leur parcours d'exécution de peine, sous réserve des nécessités de l'instruction judiciaire. Chaque arrivant bénéficie d'une évaluation pluridisciplinaire de sa situation pénale, sanitaire et sociale. Les mineurs détenus sont hébergés dans des établissements ou quartiers dédiés, strictement séparés des majeurs, bénéficient de l'encellulement individuel de nuit et d'un suivi éducatif permanent par la protection judiciaire de la jeunesse.
+Nul ne peut être incarcéré sans titre de détention régulier inscrit au registre d'écrou, ni retenu au-delà de l'expiration de ce titre. L'affectation des personnes condamnées s'effectue compte tenu de leur catégorie pénale, de leur âge, de leur état de santé et de leur personnalité ; leur régime de détention prend en compte leur personnalité, leur santé, leur dangerosité et leurs efforts de réinsertion. Pour les personnes détenues en vertu d'un mandat, l'établissement est celui indiqué sur le mandat. Dès leur accueil et à l'issue d'une période d'observation pluridisciplinaire, chaque arrivant fait l'objet d'un bilan de personnalité. Les mineurs détenus sont hébergés dans des établissements ou quartiers dédiés, strictement séparés des majeurs, et bénéficient de l'encellulement individuel de jour et de nuit.
 
 
 **Article 54. Sécurité, isolement administratif, usage de la force et régime disciplinaire**
 
-L'administration pénitentiaire assure la surveillance et le renseignement pénitentiaire nécessaires au maintien de l'ordre et à la prévention des évasions et des infractions ; la vidéosurveillance peut être déployée dans les espaces collectifs et, à titre exceptionnel et motivé pour prévenir un risque imminent de suicide ou d'évasion, en cellule de protection d'urgence. Les personnels ne font usage de la force et des moyens de contrainte qu'en cas d'absolue nécessité et de manière strictement proportionnée, notamment pour prévenir une évasion, repousser une violence ou maîtriser une résistance. Le placement à l'isolement administratif, par mesure de protection ou de sécurité, est décidé par décision motivée pour une durée maximale de trois mois, renouvelable après avis médical dans la limite fixée par décret en Conseil d'État, et susceptible de recours. Il ne peut être renouvelé qu'après un débat contradictoire, au cours duquel la personne détenue, qui peut être assistée de son avocat, présente ses observations ; au-delà d'un an, il ne peut être prolongé qu'après avis de l'autorité judiciaire. Toute sanction disciplinaire prononcée dans les conditions de l'article 44 fait l'objet d'un recours administratif préalable obligatoire avant la saisine du juge administratif ; la personne placée en cellule disciplinaire bénéficie d'un suivi médical.
+L'administration pénitentiaire assure la surveillance et le renseignement pénitentiaire nécessaires au maintien de l'ordre et à la prévention des évasions et des infractions ; la vidéosurveillance peut être déployée dans les espaces collectifs présentant un risque d'atteinte à l'intégrité physique des personnes et, à titre exceptionnel, dans les cellules des personnes placées sous main de justice faisant l'objet d'une mesure d'isolement dont l'évasion ou le suicide pourrait avoir un impact important sur l'ordre public, après une procédure contradictoire au cours de laquelle la personne, assistée de son avocat, présente ses observations ; en cas d'urgence, le garde des sceaux peut décider d'un placement provisoire de cinq jours au plus. Les personnels ne font usage de la force qu'en se limitant à ce qui est strictement nécessaire et en cas de légitime défense, de tentative d'évasion ou de résistance par la violence ou par inertie physique aux ordres donnés ; ils peuvent faire usage d'une arme à feu en cas d'absolue nécessité et de manière strictement proportionnée. Le placement à l'isolement, par mesure de protection ou de sécurité, soit à la demande de la personne détenue, soit d'office, est décidé par décision motivée pour une durée maximale de trois mois ; il ne peut être renouvelé pour la même durée qu'après un débat contradictoire au cours duquel la personne détenue, qui peut être assistée de son avocat, présente ses observations, et ne peut être prolongé au-delà d'un an qu'après avis de l'autorité judiciaire. Il est susceptible de recours, notamment devant le juge des référés. La personne placée en cellule disciplinaire bénéficie d'un suivi médical.
 
 
 **Article 55. Accès au droit, défense, hygiène, santé et protection sociale**
 
-Dès son arrivée, toute personne détenue reçoit information écrite de ses droits, du règlement intérieur et des voies de recours ; elle accède gratuitement à un point d'accès au droit, communique librement avec son avocat et bénéficie de l'aide juridictionnelle dans les conditions de droit commun. L'établissement garantit des conditions d'hygiène, de salubrité, d'alimentation équilibrée et au moins une heure de promenade quotidienne à l'air libre. La prise en charge sanitaire relève du service public hospitalier dans le respect absolu du secret médical et de la continuité des soins ; les personnes détenues sont affiliées à l'assurance maladie et maternité, couvertes contre les accidents du travail et acquièrent des droits à la retraite au titre du travail pénitentiaire. Les mères détenues peuvent conserver auprès d'elles leur enfant jusqu'à l'âge de dix-huit mois dans des locaux adaptés.
+Dès son arrivée, toute personne détenue est informée oralement, dans une langue compréhensible par elle, et par la remise d'un livret d'accueil, de ses droits, du règlement intérieur et des voies de recours ; elle accède gratuitement à un point d'accès au droit, communique librement avec son avocat et bénéficie de l'aide juridictionnelle dans les conditions de droit commun. L'établissement garantit des conditions d'hygiène, de salubrité, d'alimentation équilibrée et au moins une heure de promenade quotidienne à l'air libre. La prise en charge sanitaire relève du service public hospitalier dans le respect absolu du secret médical et de la continuité des soins ; les personnes détenues sont affiliées au régime général de la sécurité sociale, y compris pour les assurances maladie, maternité, invalidité et décès, sont couvertes contre les accidents du travail et acquièrent des droits à la retraite au titre du travail pénitentiaire. Les mères détenues peuvent conserver auprès d'elles leur enfant jusqu'à l'âge de dix-huit mois dans des locaux adaptés ; cette limite peut être reculée sur décision du directeur interrégional des services pénitentiaires après avis d'une commission consultative.
 
 
 **Article 56. Biens, compte nominatif, liens extérieurs, vote et vie en détention**
 
-Les documents d'identité et effets personnels non autorisés en cellule sont conservés par l'établissement et restitués à la libération ; le compte nominatif comporte une part disponible, une part affectée aux parties civiles et un pécule de libération, et les personnes dépourvues de ressources suffisantes bénéficient d'une aide matérielle pour l'hygiène et la correspondance. Sous réserve des nécessités de sécurité et des articles 5 et 22, les personnes détenues maintiennent leurs liens familiaux par les parloirs, les unités de vie familiale, la correspondance écrite et le téléphone, les échanges avec l'avocat et les autorités judiciaires ou de contrôle n'étant ni lus ni écoutés. Elles accèdent aux aumôniers agréés, aux médias écrits et audiovisuels dans le respect du droit à l'image et de la vie privée, et exercent leur droit de vote par correspondance, procuration ou permission de sortir lorsqu'elles n'en ont pas été privées par décision judiciaire.
+Les documents d'identité et effets personnels non autorisés en cellule sont conservés par l'établissement et restitués à la libération ; le compte nominatif comporte trois parts, dont une sur laquelle seules les parties civiles et les créanciers d'aliments peuvent faire valoir leurs droits et une affectée au pécule de libération, insaisissable, et les personnes dont les ressources sont insuffisantes reçoivent une aide en nature, pouvant être versée en numéraire, destinée à leurs conditions matérielles d'existence. Sous réserve des nécessités de sécurité et des articles 5 et 22, les personnes détenues maintiennent leurs liens familiaux par les parloirs, au moins trois fois par semaine pour les prévenues et une fois par semaine pour les condamnées, par les unités de vie familiale ou parloirs familiaux au moins une fois par trimestre, la correspondance écrite et le téléphone, les prévenues ne pouvant téléphoner que sur autorisation du magistrat chargé du dossier ; les échanges avec l'avocat et les autorités judiciaires ou de contrôle ne sont ni lus ni écoutés. Elles accèdent aux aumôniers agréés, aux médias écrits et audiovisuels dans le respect du droit à l'image et de la vie privée, et exercent leur droit de vote par correspondance, organisé avant chaque scrutin, lorsqu'elles n'en ont pas été privées par décision judiciaire.
 
 
 **Article 57. Contrat d'emploi pénitentiaire, enseignement et activités**
 
-Le contrat d'emploi pénitentiaire fixe les droits et obligations liés au travail en détention, la durée du travail, les repos, la rémunération minimale et les règles d'hygiène et de sécurité ; sa suspension ou sa résiliation intervient selon une procédure contradictoire et les litiges relèvent du juge administratif. En complément du travail, l'administration pénitentiaire organise avec l'éducation nationale, les régions et les partenaires habilités des actions d'enseignement scolaire et universitaire, de formation professionnelle et des activités culturelles et sportives.
+le contrat d'emploi pénitentiaire fixe les droits et obligations liés au travail en détention, la durée du travail, les repos, la rémunération minimale indexée sur le salaire minimum de croissance et les règles d'hygiène et de sécurité ; le produit du travail ne peut faire l'objet d'aucun prélèvement pour frais d'entretien ; sa suspension ou sa résiliation intervient selon une procédure contradictoire et les litiges relèvent du juge administratif. En complément du travail, l'administration pénitentiaire organise avec l'éducation nationale, les régions et les partenaires habilités des actions d'enseignement scolaire et universitaire, de formation professionnelle et des activités culturelles et sportives.
 
 
 **Article 58. Préparation de la sortie, levée d'écrou et suivi en milieu ouvert**
