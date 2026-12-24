@@ -11881,6 +11881,92 @@
   "reserve": ""
  },
  {
+  "id": "T-483",
+  "code": "patrimoine",
+  "articles": [
+   "L1",
+   "L2",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L10",
+   "L13",
+   "L14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : définition légale du patrimoine rétablie (biens matériels + patrimoine culturel immatériel et linguistique, L. 1) (art. 1) ; l'ABF et l'autorité compétente tiennent compte des objectifs nationaux d'énergies renouvelables et de rénovation énergétique, sans pouvoir s'opposer à l'isolation adaptée (L. 632-2 I), recours au préfet de région avec silence de trente jours valant rejet (art. 2) ; objectifs EnR dans les abords et SPR (L. 632-2 I) (art. 4) ; exceptions au silence valant rejet de L. 231-4 CRPA réintégrées (art. 5) ; indemnité du classement d'office : préjudice direct, matériel et certain, demande dans les six mois, juge de l'expropriation (L. 621-6), instance de classement à effets pendant douze mois (L. 621-7) (art. 6) ; suppression du délai inventé de soixante jours (L. 621-8) (art. 7) ; architecte titulaire du diplôme « architecture et patrimoine » (R. 621-26) (art. 8) ; espaces ruraux et paysages formant ensemble cohérent (L. 631-1) (art. 10) ; opérateur non contrôlé directement ou indirectement (L. 523-8) (art. 13) ; prescriptions de diagnostic d'un mois (deux si étude d'impact) et de fouille de trois mois (L. 522-2) (art. 14).",
+  "source": "Code du patrimoine L. 1, L. 621-6, L. 621-7, L. 621-8, L. 631-1, L. 632-2, L. 522-2, L. 523-8 ; R. 621-26 ; code du code du patrimoine et de la communication L. 231-1, L. 231-4 (code du CRPA)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-484",
+  "code": "patrimoine",
+  "articles": [
+   "L16",
+   "L17",
+   "L18",
+   "L19",
+   "L21",
+   "L22",
+   "L23",
+   "L24",
+   "L25",
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : subvention de fouille totale ou partielle, de droit pour les logements (L. 524-14) (art. 16) ; déchéance après deux notifications d'un an (L. 541-5), L. 531-16 inexistant (art. 17) ; déclaration immédiate au maire et amende de 3 750 € (L. 531-14, L. 544-3) (art. 18) ; présomption de prescriptions dans les zones de la carte archéologique (L. 522-5) (art. 19) ; peines : amende 7 500 € (L. 544-1), 2 ans et 4 500 € portée au double du prix de vente en cas d'appropriation (L. 544-4) (art. 21) ; restitution UE : imprescriptible possible, action en retour, renonciation après trois ans (L. 112-9, L. 112-10, L. 112-14) (art. 22) ; suspension de l'instruction du certificat (L. 111-3-1) (art. 23) ; certificat de la convention de 1970, interdiction des biens partis illicitement (résolution CSNU), dépôt en musée et insaisissabilité (L. 111-8, L. 111-9, L. 111-10, L. 111-11) (art. 24) ; définition complète des trésors nationaux (L. 111-1), sortie hors territoire douanier (L. 111-2, L. 111-7), avis de mutation dans les trois mois, nullités (L. 121-2 à L. 121-4) (art. 25) ; préemption sur toute vente publique ou de gré à gré, avis quinze jours avant, décision dans les quinze jours (L. 123-1) (art. 27).",
+  "source": "Code du patrimoine L. 111-1 à L. 111-11, L. 112-9, L. 112-10, L. 112-14, L. 121-2, L. 121-3, L. 121-4, L. 123-1, L. 522-5, L. 524-14, L. 531-14, L. 541-5, L. 544-1, L. 544-3, L. 544-4 ; directive 2014/60/UE ; règlements (CE) 116/2009 et (UE) 2019/880",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-485",
+  "code": "patrimoine",
+  "articles": [
+   "L30",
+   "L31",
+   "L32",
+   "L33",
+   "L34",
+   "L35",
+   "L41",
+   "L43",
+   "L47",
+   "L53",
+   "L54"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : redevance de réutilisation plafonnée aux coûts pour la numérisation commercialisée (L. 324-2) (art. 30) ; droits d'entrée favorables à l'accès au public le plus large (L. 442-6, L. 441-2) (art. 31) ; délais de communicabilité 25/50/75/100/120 ans avec prolongation pour la défense (L. 213-2), définition des archives publiques (L. 211-4), détenteur en raison de ses fonctions (L. 214-3) (art. 32) ; dépôt légal à la charge aussi de l'imprimeur (L. 132-2, R. 132-6), amende 75 000 € (L. 133-1) (art. 33) ; accès libre et gratuit aux bibliothèques, collections pluralistes sans censure (L. 320-3, L. 320-4, L. 310-4) (art. 34) ; exclusivité de numérisation : 10 ans réexamen 3 ans, 15 ans réexamens 11e/13e (L. 325-1 à L. 325-3) (art. 35) ; amende administrative 6 000 €/30 000 €, sans délai de trois mois (L. 642-1) (art. 41) ; exception de la RAP (art. 43) ; peines des travaux sans autorisation renvoyées au code de l'urbanisme (L. 641-1, L. 480-4 C. urb.) (art. 47) ; conventions du CMN avec des personnes publiques seulement (R. 141-3) (art. 53) ; fondation : acquisition amiable seulement, label limité, conservation dix ans et publicité (L. 143-2, L. 143-2-1, L. 621-18) (art. 54).",
+  "source": "Code du patrimoine L. 132-2, L. 133-1, L. 143-2, L. 143-2-1, L. 211-4, L. 213-2, L. 214-3, L. 310-4, L. 320-3, L. 320-4, L. 324-2, L. 325-1 à L. 325-3, L. 621-18, L. 641-1, L. 642-1 ; R. 132-6, R. 141-3 ; code de l'urbanisme L. 480-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-486",
+  "code": "patrimoine",
+  "articles": [
+   "L2",
+   "L5",
+   "L12",
+   "L14",
+   "L15",
+   "L26",
+   "L33"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet (imposés par les tests du compilateur et enregistrés ici) : avis de l'ABF dans les deux mois (art. 2) ; silence de l'administration valant accord en trente jours, au lieu de deux mois (art. 5, contre L. 231-1 CRPA) ; jugement du tribunal administratif en quarante-cinq jours (art. 12) ; délais couperets de quarante-cinq et quatre-vingt-dix jours pour diagnostic et fouille, au lieu des délais conventionnels (art. 14, contre L. 523-7) ; taxe d'archéologie préventive maintenue au CGI (235 ter ZG) et redevance RAP maintenue (art. 15) ; certificat d'exportation délivré en quinze jours, au lieu d'un délai fixé par décret (art. 26, contre L. 111-5) ; dispense de dépôt papier sous cinq cents exemplaires (art. 33). Par ailleurs, les réformes de simplification du projet sont maintenues : panneaux solaires (art. 4), fin du monopole des architectes en chef (art. 8), suppression des CTRA (art. 20), des CNPA/CRPA (art. 36) et de la tutelle des DRAC (art. 37), dépénalisation des travaux mineurs (art. 41, avec l'exception de l'art. 6), open data (art. 19, 30, 32, 42), libre administration (art. 44), trente mois pour l'offre d'achat sur trésor national (art. 25).",
+  "source": "tests compile_code_patrimoine_minimal.py ; code du CRPA L. 231-1 ; code du patrimoine L. 111-5, L. 523-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-9",
   "code": "penal",
   "articles": [
