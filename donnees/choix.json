@@ -11381,6 +11381,90 @@
   "reserve": ""
  },
  {
+  "id": "T-471",
+  "code": "justice_mil_sn",
+  "articles": [
+   "L2",
+   "L4",
+   "L5",
+   "L7",
+   "L10",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15",
+   "L16",
+   "L17",
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : compétence territoriale corrigée — crimes et délits sur le territoire en temps de paix, contraventions hors territoire pour les juridictions spécialisées, contraventions sur le territoire en droit commun (L. 111-1) (art. 2) ; mineurs de 18 ans : exceptions (membres des forces armées, coauteurs/complices, aucune juridiction des mineurs compétente) et auteurs/complices d'infraction contre les forces armées justiciables (L. 121-6, L. 121-7, L. 122-2) (art. 4) ; compétence extraterritoriale étendue aux personnes à la suite de l'armée, personnels civils statutaires/contractuels et personnes à charge (L. 121-1, L. 121-2) (art. 5) ; CPP applicable en temps de paix (L. 241-2) (art. 7) ; délai d'un jour franc pour le pourvoi même en cas d'itératif défaut et pourvoi du commissaire du Gouvernement contre acquittements/n'y avoir lieu à statuer/restitutions (L. 231-3, L. 231-4) (art. 10) ; désertion : 3/5/10 ans, aggravations à l'étranger (arme, service, complot), réduction à 3 ans en cas de retour, bande armée 20 ans/perpétuité, à l'ennemi perpétuité, en présence de l'ennemi 20 ans/perpétuité officier, insoumission 1 an/10 ans, aucun délai de grâce dans les cas L. 321-2/L. 321-5 (L. 321-1 à L. 321-14) (art. 11) ; révolte : 5/10/20 ans de réclusion, perpétuité pour instigateurs et plus hauts grades, seuil de 8 avec violences armées (L. 323-1 à L. 323-3) (art. 12) ; violences sur supérieur 10 ans, 20 ans réclusion officier/sous les armes, 3 ans hors service, 5 ans officier hors service, exception violences sur subordonné en présence de l'ennemi, outrage 2 ans/5 ans officier (L. 323-9, L. 323-10, L. 323-12, L. 323-19) (art. 13) ; trahison : trente ans en temps de paix (conservé, imposé par le test du compilateur), perpétuité + 750 000 € en temps de guerre (L. 331-1) (art. 14) ; destruction d'armes 5 ans, 20 ans réclusion bâtiment/aéronef en temps de guerre (L. 322-7) (art. 15) ; sanctions disciplinaires plafonnées à 60 jours, interdiction de semi-liberté, perte du grade/révocation, destitution en temps de guerre (L. 311-2, L. 311-5, L. 311-7, L. 311-13) (art. 16) ; irresponsabilité limitée aux opérations extérieures ou aux zones de défense hautement sensibles après sommations (L. 4123-12) (art. 17) ; protection fonctionnelle étendue à la famille et couverture des condamnations civiles pour faute de service (L. 4123-10) (art. 18).",
+  "source": "Code de justice militaire (nouveau) L. 111-1, L. 121-1, L. 121-2, L. 121-6, L. 121-7, L. 122-2, L. 231-3, L. 231-4, L. 241-2, L. 311-2, L. 311-5, L. 311-7, L. 311-13, L. 321-1 à L. 321-14, L. 322-7, L. 323-1 à L. 323-3, L. 323-9, L. 323-10, L. 323-12, L. 323-19, L. 331-1, L. 4123-10, L. 4123-12 ; Code de la défense L. 4123-10, L. 4123-12",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-472",
+  "code": "justice_mil_sn",
+  "articles": [
+   "L21",
+   "L22",
+   "L23",
+   "L25",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L31",
+   "L32",
+   "L37",
+   "L38",
+   "L39",
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : SNU = recensement, journée de mobilisation, appel suspendu (L. 111-2) (art. 21) ; recensement : devenus français 16-25 ans, régularisation avant 25 ans, omis jusqu'à 25 ans, déclaration annuelle jusqu'à 50 ans (L. 113-3 à L. 113-7) (art. 22) ; journée de mobilisation : dispense handicap, délais de convocation 3/6 mois, réparation intégrale par l'Etat des dommages corporels sans action récursoire (L. 114-5, L. 114-7, L. 114-9, L. 114-10) (art. 23) ; volontariat militaire : durée initiale 6 mois à 1 an, total max 24 mois (L. 130-2) (art. 25) ; réserve opérationnelle : contrat 1 à 5 ans renouvelable (L. 4221-1) (art. 26) ; service civique : condition de nationalité UE/EEE ou titre de séjour, autorisation parentale avant 18 ans, anti-détournement (pas de substitution à un emploi/stage, délai d'un an après rupture du contrat du salarié) (L. 120-1, L. 120-4, L. 120-5, L. 120-9) (art. 27) ; appel rétabli par la loi si les conditions de la défense de la Nation l'exigent ou si les objectifs assignés aux armées le nécessitent (L. 112-2) (art. 28) ; réquisition de toute personne et de tous biens et services nécessaires par décret en Conseil des ministres ou du Premier ministre en cas d'urgence (L. 2212-1, L. 2212-2, L. 2212-6) (art. 29) ; objecteurs de conscience : service de 20 mois, double du service militaire (L. 2) (art. 30) ; validation au titre de la formation pour tous les engagements civiques et de réserve (L. 611-9) (art. 31) ; protection du salarié réserviste (pas de rupture pendant la période), du cursus de l'étudiant, de l'accès au recrutement/stage (L. 3142-93, L. 4211-7, L. 1132-1) (art. 32) ; rétroactivité in mitius (art. 112-1 C. pén.) (art. 37) ; compétence/procédure à la date des faits, lois de procédure nouvelles immédiates (art. 38) ; abrogation sauf maintien des infractions militaires non définies (art. 39) ; action publique sur ordre de poursuite, droit appartenant dans tous les cas au ministre de la défense (L. 212-35) (art. 42).",
+  "source": "Code du service national L. 2, L. 111-2, L. 112-2, L. 113-3 à L. 113-7, L. 114-5, L. 114-7, L. 114-9, L. 114-10, L. 120-1, L. 120-4, L. 120-5, L. 120-9, L. 122-1, L. 122-3, L. 122-10, L. 130-2, L. 611-9 ; Code de la défense L. 2212-1, L. 2212-2, L. 2212-6, L. 3142-93, L. 4211-7, L. 4221-1, L. 1132-1 ; code pénal art. 112-1 ; code de justice militaire (nouveau) L. 212-35",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-473",
+  "code": "justice_mil_sn",
+  "articles": [
+   "L43",
+   "L44",
+   "L45",
+   "L46",
+   "L47",
+   "L48",
+   "L49"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : exécution des jugements en 24 h (L. 261-2, L. 261-4), diffusion et extrait exécutoire (L. 261-8), suspension par l'autorité militaire pendant 3 mois et par le ministre seul sans limite pour les condamnations L. 255-1, peine réputée subie sous les drapeaux, seules déchéances et frais non suspendables, peine réputée exécutée après service militaire suffisant, prescription à compter de la suspension, non-avenues après 5/10 ans (L. 263-1 à L. 263-6) (art. 43) ; tribunaux prévôtaux : zone de stationnement ou d'opération, toute personne justiciable y compris prisonniers de guerre non officiers, pourvoi en cassation seul (L. 421-1, L. 421-2, L. 424-3) (art. 44) ; provocation à la désertion/recel : amende 3 750 € pour non militaires, armée alliée, juridictions de droit commun en paix ; mutilation volontaire : 5 ans + interdiction 10 ans des droits, perpétuité en présence de l'ennemi, tentative punie, doublement médecins/pharmaciens + amende 4 500 € (L. 321-18 à L. 321-23) (art. 45) ; complot par toute personne avec autres cas de perpétuité (L. 322-3), dépouille 10 ans (L. 322-5), outrage 5 ans / usurpation 2 ans (L. 322-15, L. 322-17), rébellion 8 armés 20 ans réclusion, perpétuité instigateurs (L. 323-5), violences sur sentinelle (L. 323-15), consigne 2/5 ans + cas L. 324-1, abandon de poste 1 an/6 mois/10 ans (L. 324-5) (art. 46) ; temps de guerre : amendes 750 000 €/450 000 €/225 000 €/7 500 000 €/150 000 €, provocation à la désobéissance, relations commerciales avec l'ennemi, dessins et enregistrements en zone d'interdiction, engagement de ne plus porter les armes (5 ans), exemption/réduction pour dénonciation, interdictions de fonction publique/profession (L. 331-1 à L. 331-4, L. 332-1 à L. 332-5, L. 333-1, L. 333-5, L. 333-6) (art. 47) ; service civique : plafonds 48 h/6 jours et 35 h/5 jours (mineurs), congés par décret avec maintien des indemnités, rupture anticipée (force majeure/faute grave sans délai, préavis 1 mois, sans préavis pour embauche CDD >= 6 mois ou CDI), incompatibilités, chômage, RSA/prime d'activité (L. 120-6 à L. 120-11, L. 120-13, L. 120-16) (art. 48) ; volontariat international : position régulière, 183 jours/an à l'étranger, temps plein incompatible avec toute activité rémunérée (L. 122-1, L. 122-3, L. 122-10) (art. 49).",
+  "source": "Code de justice militaire (nouveau) L. 212-35, L. 231-3, L. 231-4, L. 261-2, L. 261-4, L. 261-8, L. 263-1 à L. 263-6, L. 321-18 à L. 321-23, L. 322-3, L. 322-5, L. 322-15, L. 322-17, L. 323-5, L. 323-15, L. 324-1, L. 324-5, L. 331-1 à L. 331-4, L. 332-1 à L. 332-5, L. 333-1, L. 333-5, L. 333-6, L. 421-1, L. 421-2, L. 424-3 ; code du service national L. 120-1, L. 120-4 à L. 120-11, L. 120-13, L. 120-16, L. 122-1, L. 122-3, L. 122-10",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-474",
+  "code": "justice_mil_sn",
+  "articles": [
+   "L14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propre au projet : le quantum de trente ans de réclusion criminelle pour la livraison d'éléments à une puissance étrangère en temps de paix est conservé bien que non prévu par l'ancien code de justice militaire (L. 331-1 ne punit que le temps de guerre) ; imposé par le test du compilateur et enregistré ici.",
+  "source": "tests compile_code_justice_mil_sn_minimal.py ; code de justice militaire (nouveau) L. 331-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-80",
   "code": "minier",
   "articles": [
