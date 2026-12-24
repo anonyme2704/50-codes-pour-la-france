@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative
@@ -13,7 +13,7 @@
 
 **Article 1. Droit à l'exécution**
 
-Tout créancier muni d'un titre exécutoire peut, dans les conditions prévues par le présent code, contraindre son débiteur défaillant à exécuter ses obligations et pratiquer toute mesure conservatoire nécessaire à la sauvegarde de ses droits. L'exécution d'une décision de justice exécutoire à titre provisoire n'a lieu qu'aux risques du créancier : en cas d'infirmation ou de modification ultérieure du titre, celui-ci est tenu de plein droit de rétablir le débiteur dans ses droits en nature ou par équivalent et de réparer l'intégralité du préjudice causé par cette exécution, sans que le débiteur ait à prouver une faute.
+Tout créancier muni d'un titre exécutoire peut, dans les conditions prévues par le présent code, contraindre son débiteur défaillant à exécuter ses obligations et pratiquer toute mesure conservatoire nécessaire à la sauvegarde de ses droits. L'exécution forcée et les mesures conservatoires ne sont pas applicables aux personnes qui bénéficient d'une immunité d'exécution. Sous réserve de la règle selon laquelle, en cas d'exécution par provision, la vente forcée ne peut intervenir qu'après une décision définitive passée en force de chose jugée, l'exécution d'un titre exécutoire à titre provisoire a lieu aux risques du créancier : en cas d'infirmation ou de modification ultérieure du titre, celui-ci rétablit le débiteur dans ses droits en nature ou par équivalent.
 
 
 **Article 2. Titres exécutoires**
@@ -22,22 +22,32 @@ Constituent des titres exécutoires :
 
 1° les décisions des juridictions judiciaires et administratives lorsqu'elles ont force exécutoire, ainsi que les accords et transactions homologués ;
 
-2° les actes et jugements étrangers et les sentences arbitrales déclarés exécutoires, ou exécutoires de plein droit en vertu du droit de l'Union ou d'un engagement international ;
+2° les actes et les jugements étrangers ainsi que les sentences arbitrales déclarés exécutoires par une décision non susceptible d'un recours suspensif d'exécution, ou exécutoires de plein droit en vertu du droit de l'Union ou d'un engagement international ;
 
-3° les actes notariés revêtus de la formule exécutoire ;
+2° bis les décisions rendues par la juridiction unifiée du brevet ;
 
-4° les accords de médiation, de conciliation ou de procédure participative contresignés par avocats et revêtus de la formule exécutoire ;
+3° les extraits de procès-verbaux de conciliation signés par le juge et les parties ;
 
-5° le titre délivré par le commissaire de justice en cas de non-paiement d'un chèque ;
+4° les actes notariés revêtus de la formule exécutoire ;
 
-6° les titres délivrés par les personnes morales de droit public qualifiés comme tels par la loi ;
+4° bis les accords par lesquels les époux consentent mutuellement à leur divorce ou à leur séparation de corps ;
 
-7° tout autre titre auquel la loi attribue ce caractère.
+5° les accords de médiation, de conciliation ou de procédure participative contresignés par avocats et revêtus de la formule exécutoire, ainsi que les accords entre créancier et débiteur prévus par la loi ;
+
+6° les décisions auxquelles la loi attache les effets d'un jugement ;
+
+7° le titre délivré par le commissaire de justice en cas de non-paiement d'un chèque ;
+
+8° le titre délivré par le greffier du tribunal de commerce ;
+
+9° les titres délivrés par les personnes morales de droit public qualifiés comme tels par la loi ;
+
+10° tout autre titre auquel la loi attribue ce caractère.
 
 
 **Article 3. Choix et proportionnalité des mesures**
 
-Le créancier choisit librement les mesures propres à assurer l'exécution de sa créance. L'exécution ne peut excéder ce qui se révèle nécessaire pour obtenir le paiement de l'obligation, sous peine de dommages-intérêts en cas d'abus manifeste. Cette responsabilité pour abus est sans préjudice de la responsabilité de plein droit attachée à l'exécution aux risques du créancier d'un titre exécutoire provisoire ultérieurement infirmé prévue à l'article 1er.
+Le créancier choisit librement les mesures propres à assurer l'exécution de sa créance. L'exécution ne peut excéder ce qui se révèle nécessaire pour obtenir le paiement de l'obligation ; le juge de l'exécution peut ordonner la mainlevée de toute mesure inutile ou abusive et condamner le créancier à des dommages-intérêts en cas d'abus de saisie. Cette responsabilité pour abus est sans préjudice de la responsabilité de plein droit attachée à l'exécution aux risques du créancier d'un titre exécutoire provisoire ultérieurement infirmé prévue à l'article 1er.
 
 
 **Article 4. Concours de la force publique**
@@ -52,47 +62,47 @@ Le refus de l'État de prêter son concours ouvre droit à réparation. Le créa
 
 **Article 6. Commissaires de justice**
 
-Les commissaires de justice ont seuls qualité pour procéder à l'exécution forcée et aux saisies conservatoires sur l'ensemble du territoire national, sans monopole territorial de ressort. Le recouvrement amiable demeure ouvert à la concurrence libre.
+Les commissaires de justice ont qualité pour procéder à l'exécution forcée et aux saisies conservatoires sur l'ensemble du territoire national, sans monopole territorial de ressort, sans préjudice des autres personnes habilitées par la loi dans les domaines qu'elle fixe. Ils sont tenus de prêter leur ministère ou leur concours, sauf si la mesure requise leur paraît illicite ou si les frais paraissent manifestement dépasser la créance réclamée. Le recouvrement amiable, exercé dans des conditions fixées par décret en Conseil d'État, demeure ouvert à la concurrence libre ; les frais de recouvrement entrepris sans titre exécutoire restent à la charge du créancier.
 
 
 **Article 7. Frais d'exécution**
 
-Les frais de l'exécution forcée sont à la charge du débiteur, sauf s'ils n'étaient manifestement pas nécessaires. Les tarifs réglementés des actes de contrainte sont plafonnés et publiés en ligne ; les honoraires de recouvrement amiable sont librement négociés.
+Les frais de l'exécution forcée sont à la charge du débiteur, sauf s'il est manifeste qu'ils n'étaient pas nécessaires au moment où ils ont été exposés ; toute stipulation contraire est réputée non écrite, sauf disposition législative contraire. Les contestations sont tranchées par le juge. Les tarifs réglementés des actes de contrainte sont plafonnés et publiés en ligne ; les honoraires de recouvrement amiable sont librement négociés.
 
 
 **Article 8. Portée de l'obligation et responsabilité des tiers**
 
-Les tiers ne peuvent faire obstacle aux procédures engagées en vue de l'exécution ou de la conservation des créances. Tout tiers saisi qui s'abstient sans motif légitime de fournir les renseignements requis ou fait une déclaration mensongère est condamné aux dommages-intérêts et, le cas échéant, au paiement des causes de la saisie.
+Les tiers ne peuvent faire obstacle aux procédures engagées en vue de l'exécution ou de la conservation des créances. Tout tiers saisi qui s'abstient sans motif légitime de fournir les renseignements requis ou fait une déclaration mensongère peut être condamné au paiement d'une amende civile, sans préjudice de dommages-intérêts, et, s'il ne procède pas aux versements requis, condamné à payer les sommes dues au créancier. Celui qui, sans motif légitime, se soustrait à l'obligation de concours peut être contraint d'y satisfaire, au besoin à peine d'astreinte, sans préjudice de dommages-intérêts.
 
 
 **Article 9. Prescription des titres exécutoires**
 
-L'exécution des titres exécutoires judiciaires et arbitraux peut être poursuivie pendant dix ans, délai interrompu par tout acte d'exécution forcée ou reconnaissance de dette. Le recouvrement des créances périodiques échues postérieurement au titre se prescrit selon le délai applicable à la créance concernée. L'inscription d'une sûreté judiciaire provisoire ou d'une mesure conservatoire mentionnée à l'article 23 interrompt la prescription de l'action en paiement ; toutefois, la caducité ou la radiation de la mesure ou du commandement de saisie immobilière prévu à l'article 21 prive rétroactivement l'acte de son effet interruptif.
+L'exécution des titres exécutoires judiciaires et arbitraux peut être poursuivie pendant dix ans, sauf si l'action en recouvrement des créances qui y sont constatées se prescrit par un délai plus long ; le délai de l'article 2232 du code civil n'est pas applicable. Le délai est interrompu par une mesure conservatoire ou un acte d'exécution forcée. L'inscription d'une sûreté judiciaire provisoire ou d'une mesure conservatoire mentionnée à l'article 23 interrompt la prescription de l'action en paiement ; la caducité ou la radiation de la mesure ou du commandement de saisie immobilière prévu à l'article 21 ne prive pas le commandement de son effet interruptif de prescription.
 
 
 **Article 10. Accès aux informations patrimoniales**
 
-Muni d'un titre exécutoire ou d'une autorisation délivrée au titre du règlement (UE) n° 655/2014, le commissaire de justice obtient par voie électronique, auprès de l'administration fiscale, du fichier des comptes bancaires et du système d'immatriculation des véhicules, les seules informations nécessaires à la localisation des actifs du débiteur. Ces données ne peuvent être utilisées à d'autres fins que l'exécution du titre concerné ; elles sont conservées au plus jusqu'à l'extinction de la procédure. Chaque consultation est journalisée et le débiteur en est informé au plus tard lors du premier acte d'exécution. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés, précise les modalités d'application du présent article.
+Muni d'un titre exécutoire ou d'une autorisation délivrée au titre du règlement (UE) n° 655/2014, le commissaire de justice obtient par voie électronique, auprès de l'administration fiscale, du fichier des comptes bancaires et du système d'immatriculation des véhicules, les seules informations nécessaires à la localisation des actifs du débiteur. Ces données ne peuvent être utilisées que dans la seule mesure nécessaire à l'exécution du titre concerné ; elles ne peuvent en aucun cas être communiquées à des tiers ni faire l'objet d'un traitement de données à caractère personnel, sous peine des sanctions pénales prévues pour le délit de violation du secret professionnel. Elles sont conservées au plus jusqu'à l'extinction de la procédure. Chaque consultation est journalisée et le débiteur en est informé au plus tard lors du premier acte d'exécution. Un décret en Conseil d'État, pris après avis de la Commission nationale de l'informatique et des libertés, précise les modalités d'application du présent article.
 
 
 **Article 11. Principe de saisissabilité de tous les biens du débiteur**
 
-Tous les biens corporels, incorporels, immobiliers, créances et actifs numériques appartenant au débiteur sont saisissables, à l'exception de ceux que la loi déclare expressément insaisissables.
+Tous les biens corporels, incorporels, immobiliers, créances et actifs numériques appartenant au débiteur sont saisissables, même lorsqu'ils sont détenus par des tiers, y compris les créances conditionnelles, à terme ou à exécution successive. Ne peuvent être saisis, outre les biens que la loi déclare insaisissables, les biens que la loi rend incessibles, les provisions, sommes et pensions à caractère alimentaire, sauf pour le paiement des aliments déjà fournis par le saisissant, et les biens déclarés insaisissables par le testateur ou le donateur.
 
 
 **Article 12. Biens de première nécessité et outils de travail insaisissables**
 
-Sont insaisissables les vêtements, literie, denrées alimentaires, équipements ménagers essentiels, objets indispensables aux personnes handicapées et les instruments de travail nécessaires à l'exercice personnel de l'activité professionnelle du débiteur.
+Sont insaisissables les vêtements, la literie, les denrées alimentaires, les équipements ménagers essentiels, les objets indispensables aux personnes handicapées ou destinés aux soins des personnes malades, ainsi que les biens mobiliers nécessaires à la vie et au travail du saisi et de sa famille, si ce n'est pour le paiement de leur prix, et les instruments de travail nécessaires à l'exercice personnel de l'activité professionnelle du débiteur.
 
 
 **Article 13. Solde bancaire insaisissable**
 
-Lors de toute saisie sur compte bancaire d'une personne physique, l'établissement teneur de compte laisse automatiquement à disposition du débiteur, sans formalité, une somme à caractère alimentaire égale au montant forfaitaire du minimum vital légal. Le solde bancaire insaisissable est laissé une seule fois par débiteur et par mois, quel que soit le nombre de comptes ou de saisies, sur le compte désigné selon les modalités fixées par voie réglementaire ; l'établissement qui manque à cette obligation est tenu de restituer la somme et de réparer le préjudice causé.
+Lors de toute saisie sur compte bancaire d'une personne physique, l'établissement teneur de compte laisse automatiquement à disposition du débiteur, sans formalité, une somme à caractère alimentaire égale au montant forfaitaire du minimum vital légal, dans la limite du solde créditeur du ou des comptes au jour de la saisie. Le solde bancaire insaisissable est laissé à disposition à chaque saisie, sans demande du débiteur ; en cas de pluralité de comptes, la mise à disposition est opérée au regard de l'ensemble des soldes créditeurs ; l'établissement qui manque à cette obligation est tenu de restituer la somme et de réparer le préjudice causé.
 
 
 **Article 14. Exécution contre les personnes publiques**
 
-Toute condamnation pécuniaire définitive prononcée contre l'État, une collectivité territoriale ou un établissement public est mandatée et payée sous trente jours, à défaut de quoi il est procédé au mandatement d'office dans les conditions de l'article 33 du Code général de la propriété des personnes publiques minimal, avec intérêts majorés.
+Toute condamnation pécuniaire passée en force de chose jugée prononcée contre l'État, une collectivité territoriale ou un établissement public, dont le montant est fixé par la décision elle-même, doit être ordonnancée dans un délai de deux mois à compter de la notification de la décision, et dans un délai de quatre mois lorsque les crédits limitatifs sont insuffisants ; à défaut, le représentant de l'État dans le département ou l'autorité de tutelle procède au mandatement d'office.
 
 
 ### Livre II — Saisies et mesures conservatoires
@@ -100,27 +110,27 @@ Toute condamnation pécuniaire définitive prononcée contre l'État, une collec
 
 **Article 15. Saisie-attribution et suspension des saisies sur preuve du paiement**
 
-La saisie-attribution sur compte bancaire s'opère par voie électronique sécurisée entre le commissaire de justice et la banque. Elle emporte attribution immédiate de la créance disponible au créancier saisissant, sous réserve du solde bancaire insaisissable de l'article 13 et d'un délai de contestation d'un mois. La saisie est dénoncée au débiteur par acte de commissaire de justice dans les huit jours, à peine de caducité ; la contestation formée dans le mois diffère le paiement, sauf décision du juge. La notification au tiers saisi d'une décision de justice ordonnant la mainlevée de la saisie-attribution met immédiatement fin à l'effet attributif et libère sans délai les sommes saisies, l'appel interjeté contre cette décision n'étant pas suspensif conformément à l'article 35. La preuve du paiement intégral des sommes réclamées, remise au commissaire de justice, suspend de plein droit toute saisie, quelle qu'en soit la nature : aucune somme ni aucun bien n'est remis au créancier ou vendu. Le créancier qui conteste ce paiement saisit le juge de l'exécution dans les quinze jours ; à défaut, la mainlevée est acquise de plein droit. Les frais des actes accomplis après le paiement restent à sa charge.
+Tout créancier muni d'un titre exécutoire constatant une créance liquide et exigible peut pratiquer la saisie-attribution sur compte bancaire, par voie électronique sécurisée entre le commissaire de justice et la banque. Elle emporte attribution immédiate de la créance disponible ainsi que de tous ses accessoires au créancier saisissant, sous réserve du solde bancaire insaisissable de l'article 13 et d'un délai de contestation d'un mois. La saisie est dénoncée au débiteur par acte de commissaire de justice dans les huit jours, à peine de caducité ; la contestation formée dans le mois diffère le paiement, sauf décision du juge. La notification au tiers saisi d'une décision de justice ordonnant la mainlevée de la saisie-attribution met immédiatement fin à l'effet attributif et libère sans délai les sommes saisies, l'appel interjeté contre cette décision n'étant pas suspensif conformément à l'article 35. La preuve du paiement intégral des sommes réclamées, remise au commissaire de justice, suspend de plein droit toute saisie, quelle qu'en soit la nature : aucune somme ni aucun bien n'est remis au créancier ou vendu. Le créancier qui conteste ce paiement saisit le juge de l'exécution dans les quinze jours ; à défaut, la mainlevée est acquise de plein droit. Les frais des actes accomplis après le paiement restent à sa charge.
 
 
 **Article 16. Saisie-vente et mise en demeure préalable pour les petites sommes**
 
-Tout créancier muni d'un titre exécutoire peut faire saisir et vendre les biens meubles corporels du débiteur après commandement de payer de huit jours. Le débiteur dispose de trente jours pour vendre amiablement les biens au meilleur prix avant vente aux enchères publiques ou numériques. Lorsque la somme réclamée en principal est inférieure à 500 euros, aucun acte d'exécution forcée, quelle qu'en soit la nature, n'est accompli avant l'expiration d'un délai de trente jours suivant une mise en demeure restée sans réponse. Cette règle ne s'applique pas au recouvrement des pensions alimentaires. Dans un local servant à l'habitation du débiteur, la saisie-vente pour une créance non alimentaire inférieure à un montant fixé par décret n'est possible qu'avec l'autorisation du juge, ou si la créance ne peut être recouvrée par saisie d'un compte ou des rémunérations.
+Tout créancier muni d'un titre exécutoire peut faire saisir et vendre les biens meubles corporels du débiteur après commandement de payer de huit jours. Le débiteur dispose d'un délai d'un mois à compter de la saisie pour vendre amiablement les biens ; si le créancier établit que les propositions de vente amiable sont insuffisantes, les biens sont enlevés pour être vendus aux enchères publiques ou numériques. Lorsque la somme réclamée en principal est inférieure à 500 euros, aucun acte d'exécution forcée, quelle qu'en soit la nature, n'est accompli avant l'expiration d'un délai de trente jours suivant une mise en demeure restée sans réponse. Cette règle ne s'applique pas au recouvrement des pensions alimentaires. Dans un local servant à l'habitation du débiteur, la saisie-vente pour une créance non alimentaire inférieure à un montant fixé par décret n'est possible qu'avec l'autorisation du juge, ou si la créance ne peut être recouvrée par saisie d'un compte ou des rémunérations.
 
 
 **Article 17. Saisie des rémunérations par commissaire de justice**
 
-La saisie des rémunérations est mise en œuvre directement par le commissaire de justice, un mois après la signification d'un commandement de payer, selon un barème progressif protégeant la fraction insaisissable du salaire. Le commandement est inscrit au registre numérique des saisies des rémunérations ; il invite le débiteur à convenir des modalités de paiement, et l'accord suspend la saisie. Le procès-verbal de saisie est signifié à l'employeur dans les trois mois du commandement, à peine de caducité. Le débiteur peut à tout moment contester la mesure devant le juge de l'exécution ; la contestation suspend la saisie si elle est formée dans le mois de la signification du commandement.
+La saisie des rémunérations est mise en œuvre directement par le commissaire de justice, un mois après la signification d'un commandement de payer, selon un barème progressif protégeant la fraction insaisissable du salaire. Le commandement est inscrit au registre numérique des saisies des rémunérations ; il invite le débiteur à convenir des modalités de paiement ; le procès-verbal d'accord suspend la saisie lorsqu'il intervient avant la signification du procès-verbal de saisie, et la procédure reprend en cas de non-respect de l'accord ou d'acte d'intervention d'un autre créancier saisissant. Le procès-verbal de saisie est signifié à l'employeur dans les trois mois du commandement, à peine de caducité, sauf si un procès-verbal d'accord est établi dans ce délai. Le débiteur peut à tout moment contester la mesure devant le juge de l'exécution ; la contestation suspend la saisie si elle est formée dans le mois de la signification du commandement.
 
 
 **Article 18. Saisie des véhicules terrestres à moteur**
 
-Le commissaire de justice peut procéder à la saisie d'un véhicule par déclaration numérique au registre des immatriculations (interdisant toute cession) ou par immobilisation matérielle suivie de vente amiable ou aux enchères.
+Le commissaire de justice peut procéder à la saisie d'un véhicule par déclaration numérique au registre des immatriculations (interdisant toute cession) ou par immobilisation matérielle suivie de vente amiable ou aux enchères ; le débiteur peut demander au juge la levée de l'immobilisation du véhicule.
 
 
 **Article 19. Saisie des droits d'associés et valeurs mobilières**
 
-Les parts sociales, actions, obligations et instruments financiers sont saisis par notification électronique à la société émettrice ou au teneur de compte, puis réalisés sur le marché réglementé ou par cession amiable ou enchères sous trente jours.
+Les parts sociales, actions, obligations et instruments financiers sont saisis par notification électronique à la société émettrice ou au teneur de compte, puis réalisés sur le marché réglementé ou par cession amiable ou enchères. Le montant de la mise à prix est fixé par le créancier poursuivant ; le débiteur peut, en cas d'insuffisance manifeste, saisir le juge de l'exécution pour qu'il fixe une mise à prix en rapport avec la valeur vénale des droits et les conditions du marché. Seuls les créanciers saisissants ou opposants s'étant manifestés avant la vente sont admis à faire valoir leurs droits sur le prix.
 
 
 **Article 20. Saisie des crypto-actifs et actifs numériques**
@@ -130,17 +140,17 @@ Les actifs numériques détenus auprès d'un prestataire de services sur crypto-
 
 **Article 21. Saisie immobilière**
 
-La saisie immobilière débute par un commandement publié au registre foncier numérique. Dans un délai de deux mois suivant cette publication, le créancier poursuivant assigne le débiteur à comparaître à l'audience d'orientation, à peine de caducité du commandement qui perd alors rétroactivement tout effet interruptif de prescription. Lorsque le débiteur réside dans un autre État membre de l'Union européenne, la signification ou notification transfrontalière des actes s'effectue conformément au règlement (UE) 2020/1784. À l'audience d'orientation tenue sous soixante jours, le juge autorise la vente amiable (délai de quatre mois) ou ordonne la vente forcée. Dans le jugement d'orientation, le juge de l'exécution mentionne le montant retenu pour la créance du poursuivant et fixe la mise à prix de l'immeuble en cas de vente forcée ; le bien ne peut être adjugé sur une mise à prix inférieure à celle ainsi fixée, sauf carence d'enchères légalement constatée.
+La saisie immobilière débute par un commandement publié au registre foncier numérique. Dans un délai de deux mois suivant cette publication, le créancier poursuivant assigne le débiteur à comparaître à l'audience d'orientation, à peine de caducité du commandement ; l'assignation est délivrée dans un délai compris entre un et trois mois avant la date de l'audience, et la caducité du commandement ne prive pas celui-ci de son effet interruptif de prescription. Lorsque le débiteur réside dans un autre État membre de l'Union européenne, la signification ou notification transfrontalière des actes s'effectue conformément au règlement (UE) 2020/1784. À l'audience d'orientation, le juge autorise la vente amiable ou ordonne la vente forcée. Le montant de la mise à prix de l'immeuble est fixé par le créancier poursuivant ; à défaut d'enchère, celui-ci est déclaré adjudicataire d'office à ce montant ; le débiteur peut, en cas d'insuffisance manifeste de la mise à prix, saisir le juge de l'exécution pour qu'il en fixe une autre en rapport avec la valeur vénale de l'immeuble et les conditions du marché.
 
 
 **Article 22. Enchères immobilières**
 
-Les ventes forcées immobilières se déroulent aux enchères publiques simultanément en salle et sur plateforme numérique nationale sécurisée, accessibles à tout enchérisseur justifiant d'une garantie bancaire, afin d'obtenir le meilleur prix pour le débiteur et les créanciers.
+L'adjudication de l'immeuble a lieu aux enchères publiques à l'audience du juge, retransmises sur une plateforme numérique nationale sécurisée ; toute personne peut se porter enchérisseur si elle justifie de garanties de paiement, afin d'obtenir le meilleur prix pour le débiteur et les créanciers.
 
 
 **Article 23. Saisies conservatoires et sûretés judiciaires**
 
-Toute personne dont la créance paraît fondée en son principe peut, s'il existe des circonstances susceptibles d'en menacer le recouvrement, obtenir du juge sous quarante-huit heures l'autorisation de pratiquer une saisie conservatoire ou d'inscrire une sûreté judiciaire provisoire, dispensée d'autorisation préalable lorsque le créancier se prévaut d'un titre exécutoire ou d'une créance de loyer impayé résultant d'un bail écrit. La mesure est caduque à défaut d'engagement d'une procédure permettant l'obtention d'un titre exécutoire dans le mois de son exécution ; le juge de l'exécution peut en ordonner la mainlevée à tout moment si les conditions ne sont pas réunies. La publicité provisoire d'une sûreté judiciaire doit être confirmée par une publicité définitive dans un délai de deux mois à compter du jour où le titre constatant les droits du créancier est passé en force de chose jugée, à peine de caducité et de radiation de l'inscription ; l'inscription provisoire régulière interrompt la prescription conformément à l'article 9.
+Toute personne dont la créance paraît fondée en son principe peut, s'il existe des circonstances susceptibles d'en menacer le recouvrement, obtenir du juge l'autorisation de pratiquer une saisie conservatoire ou d'inscrire une sûreté judiciaire provisoire, dispensée d'autorisation préalable lorsque le créancier se prévaut d'un titre exécutoire, d'une décision de justice non encore force exécutoire, ou en cas de défaut de paiement d'une lettre de change acceptée, d'un billet à ordre, d'un chèque, des provisions de copropriété ou d'un loyer resté impayé résultant d'un contrat écrit de louage d'immeubles. La mesure est caduque à défaut d'engagement d'une procédure permettant l'obtention d'un titre exécutoire dans le mois de son exécution ; le juge de l'exécution peut en ordonner la mainlevée à tout moment si les conditions ne sont pas réunies. La publicité provisoire d'une sûreté judiciaire doit être confirmée par une publicité définitive dans un délai de deux mois à compter du jour où le titre constatant les droits du créancier est passé en force de chose jugée, à peine de caducité et de radiation de l'inscription ; l'inscription provisoire régulière interrompt la prescription conformément à l'article 9.
 
 
 **Article 24. Saisie conservatoire européenne des comptes bancaires**
@@ -150,17 +160,17 @@ Conformément au règlement (UE) n° 655/2014 portant création d'une procédure
 
 **Article 25. Saisie-appréhension et délivrance forcée**
 
-Le propriétaire ou créancier d'une obligation de délivrance d'un bien meuble déterminé obtient sa remise forcée par le commissaire de justice sur présentation du titre exécutoire.
+Le propriétaire ou créancier d'une obligation de délivrance d'un bien meuble déterminé obtient sa remise forcée par le commissaire de justice sur présentation du titre exécutoire, sauf si le débiteur s'offre à en effectuer le transport à ses frais ; lorsque le meuble se trouve entre les mains d'un tiers dans les locaux d'habitation de ce dernier, il ne peut être appréhendé que sur autorisation du juge de l'exécution.
 
 
 **Article 26. Distribution des deniers**
 
-Les sommes recouvrées sont reversées au créancier dans un délai maximal de quinze jours après expiration du délai de contestation, ou distribuées entre créanciers selon leur rang publié au registre unique des sûretés dans un délai de trente jours. Tout créancier ou débiteur dispose d'un délai de quinze jours à compter de sa notification pour contester le projet de distribution amiable devant le juge de l'exécution.
+Les sommes recouvrées sont reversées au créancier après expiration du délai de contestation, ou distribuées entre créanciers selon leur rang. Le projet de distribution amiable est établi et notifié dans un délai d'un mois suivant l'expiration du délai imparti aux créanciers pour actualiser leur créance ; la contestation motivée est formée par acte d'avocat à avocat auprès de la partie poursuivante dans les quinze jours suivant la réception de la notification, à défaut de quoi le projet est réputé accepté et soumis au juge de l'exécution aux fins d'homologation. Si la distribution du prix n'intervient pas dans le délai fixé par voie réglementaire, son versement ou sa consignation produit, à l'égard du débiteur, tous les effets d'un paiement.
 
 
 **Article 27. Procédure de paiement direct des pensions alimentaires**
 
-Dès le premier mois d'impayé d'une pension alimentaire fixée par titre exécutoire, le créancier obtient le prélèvement direct sur le salaire ou les comptes bancaires du débiteur sans frais avancés, ceux-ci étant à la charge du débiteur.
+Dès le premier mois d'impayé d'une pension alimentaire fixée par titre exécutoire, le créancier peut obtenir, par l'intermédiaire d'un commissaire de justice et sans frais avancés pour lui, le prélèvement direct sur le salaire ou les comptes bancaires du débiteur. La demande vaut, par préférence à tous autres créanciers, attribution au bénéficiaire des sommes au fur et à mesure qu'elles deviennent exigibles. La procédure s'étend aux termes échus des six derniers mois avant la notification de la demande, réglés par fractions égales sur une période de douze mois, ainsi qu'à la contribution aux charges du mariage, à la rente viagère et aux subsides.
 
 
 ### Livre III — Expulsions, astreintes et juge de l'exécution
@@ -168,22 +178,22 @@ Dès le premier mois d'impayé d'une pension alimentaire fixée par titre exécu
 
 **Article 28. Conditions de l'expulsion d'un local**
 
-Hors les cas d'occupation illicite sans droit ni titre de l'article 29, l'expulsion d'un immeuble ou d'un lieu habité ne peut être poursuivie qu'en vertu d'une décision de justice ou d'un procès-verbal de conciliation exécutoire et après signification d'un commandement de quitter les lieux. L'expulsion d'un lieu habité par la personne expulsée ou par un occupant de son chef n'a lieu qu'à l'expiration d'un délai de deux mois suivant ce commandement. Ce délai ne s'applique pas aux occupants entrés à l'aide de manœuvres, menaces, voies de fait ou contrainte. Le juge peut le réduire ou le supprimer, notamment en cas de mauvaise foi ; il peut le proroger de trois mois au plus lorsque l'expulsion aurait des conséquences d'une exceptionnelle dureté. Dès le commandement, le commissaire de justice saisit le préfet en vue du relogement ; à défaut, le délai est suspendu.
+Hors les cas d'occupation illicite sans droit ni titre de l'article 29, l'expulsion d'un immeuble ou d'un lieu habité ne peut être poursuivie qu'en vertu d'une décision de justice ou d'un procès-verbal de conciliation exécutoire et après signification d'un commandement de quitter les lieux. L'expulsion d'un lieu habité par la personne expulsée ou par un occupant de son chef n'a lieu qu'à l'expiration d'un délai de deux mois suivant ce commandement. Ce délai ne s'applique pas lorsque le juge qui ordonne l'expulsion constate que les occupants sont entrés dans les locaux à l'aide de manœuvres, de menaces, de voies de fait ou de contrainte. Le juge peut le réduire ou le supprimer, notamment en cas de mauvaise foi ; il peut le proroger de trois mois au plus lorsque l'expulsion aurait des conséquences d'une exceptionnelle dureté. Dès le commandement, le commissaire de justice saisit le préfet en vue du relogement ; à défaut, le délai est suspendu.
 
 
 **Article 29. Évacuation des occupants sans droit ni titre**
 
-I. En cas d'introduction et de maintien dans le domicile d'autrui ou dans un local à usage d'habitation à l'aide de manœuvres, menaces, voies de fait ou contrainte, le propriétaire ou le titulaire du droit de jouissance peut, après avoir déposé plainte, justifié de son droit et fait constater l'occupation par un officier de police judiciaire, demander au préfet de mettre l'occupant en demeure de quitter les lieux. Le préfet statue dans les quarante-huit heures, en prenant en compte la situation personnelle et familiale de l'occupant ; il ne peut refuser que si ces conditions ne sont pas réunies ou pour un motif impérieux d'intérêt général. Le délai d'exécution de la mise en demeure ne peut être inférieur à vingt-quatre heures. L'occupant peut, dans ce délai, saisir le juge administratif des référés, qui statue dans les quarante-huit heures ; ce recours est suspensif. À défaut de départ, le préfet fait procéder sans délai à l'évacuation forcée. II. Dans les autres cas d'occupation sans droit ni titre, l'expulsion est ordonnée par le juge judiciaire selon l'article 28 ; lorsque l'occupant est entré par l'un des procédés mentionnés au I, le juge des référés statue dans les quarante-huit heures. III. Les occupants entrés par l'un de ces procédés ne bénéficient ni de la trêve hivernale ni des délais prévus aux articles 28, 30 et 32.
+I. En cas d'introduction et de maintien dans le domicile d'autrui ou dans un local à usage d'habitation à l'aide de manœuvres, menaces, voies de fait ou contrainte, le propriétaire ou le titulaire du droit de jouissance peut, après avoir déposé plainte, justifié de son droit et fait constater l'occupation par un officier de police judiciaire, demander au préfet de mettre l'occupant en demeure de quitter les lieux. Le préfet statue dans les quarante-huit heures, en prenant en compte la situation personnelle et familiale de l'occupant ; il ne peut refuser que si ces conditions ne sont pas réunies ou pour un motif impérieux d'intérêt général. Le délai d'exécution de la mise en demeure ne peut être inférieur à vingt-quatre heures. L'occupant peut, dans ce délai, saisir le juge administratif des référés, qui statue dans les quarante-huit heures ; ce recours est suspensif. À défaut de départ, le préfet fait procéder sans délai à l'évacuation forcée. II. Dans les autres cas d'occupation sans droit ni titre, l'expulsion est ordonnée par le juge judiciaire selon l'article 28 ; lorsque l'occupant est entré par l'un des procédés mentionnés au I, le juge des référés statue dans les quarante-huit heures. III. Les occupants entrés par l'un de ces procédés ne bénéficient pas des délais prévus aux articles 28, 30 et 32 ; la trêve hivernale ne s'applique pas lorsque l'expulsion a été prononcée pour une introduction sans droit ni titre dans le domicile d'autrui à l'aide de manœuvres, le juge pouvant la supprimer ou la réduire pour les autres lieux.
 
 
 **Article 30. Expulsion pour impayés et trêve hivernale**
 
-Pour un locataire titulaire d'un bail régulier résilié pour impayé, le commandement de quitter les lieux ouvre le délai de deux mois prévu à l'article 28. Il est sursis à toute expulsion non exécutée à la date du 1er novembre de chaque année jusqu'au 31 mars de l'année suivante, sauf si le relogement des intéressés est assuré dans des conditions suffisantes respectant l'unité et les besoins de la famille. Ce sursis ne bénéficie pas aux occupants entrés à l'aide de manœuvres, menaces, voies de fait ou contrainte mentionnés à l'article 29. Il n'ouvre au propriétaire aucun droit à indemnité.
+Pour un locataire titulaire d'un bail régulier résilié pour impayé, le commandement de quitter les lieux ouvre le délai de deux mois prévu à l'article 28. Il est sursis à toute expulsion non exécutée à la date du 1er novembre de chaque année jusqu'au 31 mars de l'année suivante, sauf si le relogement des intéressés est assuré dans des conditions suffisantes respectant l'unité et les besoins de la famille. Ce sursis ne s'applique pas lorsque la mesure d'expulsion a été prononcée en raison d'une introduction sans droit ni titre dans le domicile d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte ; le juge peut supprimer ou réduire le sursis pour les autres lieux.
 
 
 **Article 31. Sort des meubles laissés sur place**
 
-Les meubles laissés dans les lieux sont inventoriés et la personne expulsée est sommée de les retirer dans les deux mois. Passé ce délai, les biens qui ont une valeur marchande sont vendus aux enchères ; le produit, après déduction des frais et de la créance du bailleur, lui revient. Les autres sont réputés abandonnés, sauf les papiers et documents personnels, conservés deux ans. Les contestations sont portées devant le juge de l'exécution.
+Les meubles se trouvant sur les lieux sont remis, aux frais de la personne expulsée, en un lieu qu'elle désigne ; à défaut, ils sont laissés sur place ou entreposés. La personne expulsée est sommée de les retirer dans un délai de deux mois non renouvelable à compter de la remise ou de la signification du procès-verbal d'expulsion. Passé ce délai, les biens qui ont une valeur marchande sont vendus aux enchères ; le produit, après déduction des frais et de la créance du bailleur, lui revient. Les autres sont réputés abandonnés, sauf les papiers et documents personnels, conservés deux ans. La contestation de l'absence de valeur marchande est portée devant le juge de l'exécution dans le mois de la remise ou de la signification du procès-verbal, à peine d'irrecevabilité ; elle suspend le délai de deux mois.
 
 
 **Article 32. Délais accordés par le juge à l'occupant**
@@ -193,32 +203,32 @@ Le juge qui ordonne l'expulsion, puis le juge de l'exécution, peuvent accorder 
 
 **Article 33. Astreinte**
 
-Le juge de l'exécution connaît de la liquidation des astreintes et statue sous trente jours. L'astreinte définitive ne peut être modérée, sauf cause étrangère ou disproportion manifeste entre son montant liquidé et l'enjeu du litige.
+Le juge de l'exécution connaît de la liquidation des astreintes. Le taux de l'astreinte définitive ne peut jamais être modifié lors de sa liquidation ; l'astreinte provisoire ou définitive est supprimée en tout ou partie s'il est établi que l'inexécution ou le retard provient d'une cause étrangère. Les astreintes fixées pour obliger l'occupant d'un local à quitter les lieux ont toujours un caractère provisoire, révisées et liquidées une fois l'expulsion exécutée, et leur montant liquidé ne peut excéder la somme compensatrice du préjudice effectivement causé.
 
 
 **Article 34. Compétence exclusive du juge de l'exécution (JEX)**
 
-Le juge de l'exécution connaît de manière exclusive des difficultés relatives aux titres exécutoires et des contestations qui s'élèvent à l'occasion de l'exécution forcée. Il ne peut ni modifier le dispositif de la décision servant de fondement aux poursuites ni en suspendre l'exécution ; il peut toutefois, après signification du commandement ou de l'acte de saisie, accorder les délais prévus à l'article 32 du présent code et à l'article 63 du Code civil minimal. Lorsqu'il statue sur une mesure d'exécution fondée sur un contrat conclu entre un professionnel et un consommateur et que ce caractère n'a pas déjà été examiné par une décision revêtue de l'autorité de la chose jugée, le juge de l'exécution relève d'office le caractère abusif des clauses contractuelles, après avoir invité les parties à présenter leurs observations, et fixe le montant de la créance dans la limite des demandes.
+Le juge de l'exécution connaît de manière exclusive des difficultés relatives aux titres exécutoires et des contestations qui s'élèvent à l'occasion de l'exécution forcée, même si elles portent sur le fond du droit, à moins qu'elles n'échappent à la compétence des juridictions de l'ordre judiciaire. Il autorise les mesures conservatoires, connaît des contestations relatives à leur mise en œuvre et des demandes en réparation fondées sur l'exécution ou l'inexécution dommageables des mesures d'exécution forcée ou des mesures conservatoires. Il ne peut ni modifier le dispositif de la décision servant de fondement aux poursuites ni en suspendre l'exécution ; il peut toutefois, après signification du commandement ou de l'acte de saisie, accorder les délais prévus à l'article 32 du présent code et à l'article 63 du Code civil minimal. Lorsqu'il statue sur une mesure d'exécution fondée sur un contrat conclu entre un professionnel et un consommateur et que ce caractère n'a pas déjà été examiné par une décision revêtue de l'autorité de la chose jugée, le juge de l'exécution relève d'office le caractère abusif des clauses contractuelles, après avoir invité les parties à présenter leurs observations, et fixe le montant de la créance dans la limite des demandes.
 
 
 **Article 35. Procédure devant le juge de l'exécution**
 
-Le juge de l'exécution statue dans le respect impératif du principe du contradictoire, après convocation et audition des parties ou de leurs représentants, dans un délai maximal de trente jours. La saisine du juge de l'exécution et l'appel de ses décisions n'ont pas d'effet suspensif, sous réserve de la suspension sur preuve du paiement prévue à l'article 15 ; le premier président peut ordonner le sursis à exécution en présence de moyens sérieux d'annulation ou de réformation, ou lorsque l'exécution risque d'entraîner des conséquences manifestement excessives.
+Le juge de l'exécution statue dans le respect impératif du principe du contradictoire, après convocation et audition des parties ou de leurs représentants, dans un délai maximal de trente jours. La saisine du juge de l'exécution et l'appel de ses décisions n'ont pas d'effet suspensif, sous réserve de la suspension sur preuve du paiement prévue à l'article 15 ; le délai d'appel est de quinze jours à compter de la notification. En cas d'appel, le premier président de la cour d'appel peut accorder le sursis à exécution en présence de moyens sérieux d'annulation ou de réformation ; jusqu'au prononcé de son ordonnance, la demande suspend les poursuites, et l'auteur d'une demande manifestement abusive peut être condamné à une amende civile de 10 000 euros au plus ; l'ordonnance n'est pas susceptible de pourvoi.
 
 
 **Article 36. Sanction de l'organisation frauduleuse d'insolvabilité**
 
-Tout acte par lequel un débiteur dissimule ses actifs ou transfère ses biens à des proches en fraude des droits de ses créanciers est déclaré inopposable au créancier par le juge. Le juge peut aviser le ministère public des faits susceptibles de recevoir une qualification pénale.
+Tout acte par lequel le débiteur, même avant la décision judiciaire constatant sa dette, diminue ou dissimule tout ou partie de ses actifs ou de ses revenus en fraude des droits de ses créanciers est déclaré inopposable à ceux-ci par le juge, à charge pour le créancier d'établir, s'il s'agit d'un acte à titre onéreux, que le tiers cocontractant avait connaissance de la fraude. Le juge peut aviser le ministère public des faits susceptibles de recevoir une qualification pénale.
 
 
 **Article 37. Médiation et échéancier amiable d'exécution**
 
-À tout moment, le commissaire de justice peut formaliser un échéancier amiable entre le créancier et le débiteur ; tout manquement à une échéance reprend immédiatement l'exécution forcée sans nouvelle procédure.
+Le commissaire de justice peut formaliser un procès-verbal d'accord sur un échéancier amiable ; l'accord ne suspend l'exécution que s'il intervient avant la signification du procès-verbal de saisie, et la procédure reprend en cas de non-respect de l'accord ou d'acte d'intervention d'un autre créancier saisissant, sans nouvelle procédure.
 
 
 **Article 38. Interdiction des violences et respect des heures légales**
 
-Aucune mesure d'exécution ne peut être pratiquée entre vingt et une heures et six heures ni les dimanches et jours fériés, sauf autorisation spéciale du juge en cas de nécessité impérieuse. Cette restriction ne s'applique pas à l'évacuation prévue au I de l'article 29. En l'absence de l'occupant ou s'il refuse l'accès, le commissaire de justice n'entre dans un local qu'en présence du maire, d'un conseiller ou fonctionnaire municipal délégué, d'une autorité de police ou de gendarmerie ou, à défaut, de deux témoins majeurs indépendants.
+Aucune mesure d'exécution ne peut être pratiquée les dimanches et jours fériés, ni commencée avant six heures et après vingt et une heures, sauf autorisation du juge en cas de nécessité impérieuse et seulement dans les lieux qui ne servent pas à l'habitation. Cette restriction ne s'applique pas à l'évacuation prévue au I de l'article 29. En l'absence de l'occupant ou s'il refuse l'accès, le commissaire de justice n'entre dans un local qu'en présence du maire, d'un conseiller ou fonctionnaire municipal délégué, d'une autorité de police ou de gendarmerie ou, à défaut, de deux témoins majeurs qui ne sont au service ni du créancier ni du commissaire de justice ; dans les mêmes conditions, il peut être procédé à l'ouverture des meubles.
 
 
 ### Livre IV — Exécution numérique, européenne et dispositions finales
@@ -241,7 +251,7 @@ Le ministère de l'intérieur et le ministère de la justice publient chaque tri
 
 **Article 42. Publicité des ventes forcées**
 
-Les publicités légales de ventes forcées et d'enchères s'effectuent exclusivement sur le portail national numérique gratuit.
+Les publicités légales de ventes forcées et d'enchères s'effectuent exclusivement sur le portail national numérique gratuit ; la vente forcée est annoncée à l'initiative du créancier poursuivant dans un délai compris entre un et deux mois avant l'audience d'adjudication.
 
 
 **Article 43. Transition des procédures d'exécution en cours**
@@ -265,7 +275,7 @@ Le présent code s'applique sous réserve :
 
 1° de l'arrêt ou de la suspension des poursuites individuelles prévus par les articles 125, 126 et 133 du Code de commerce minimal et par l'article 61 du Code de la consommation minimal ;
 
-2° des insaisissabilités prévues par d'autres textes, notamment de la séparation des patrimoines de l'entrepreneur prévue à l'article 14 du Code de commerce minimal. Les mesures d'exécution non régies par le présent code, notamment la saisie-revendication, la saisie des comptes joints et la distribution du prix, sont régies par voie réglementaire.
+2° des insaisissabilités prévues par d'autres textes, notamment de la séparation des patrimoines de l'entrepreneur prévue à l'article 14 du Code de commerce minimal. La saisie-revendication et la saisie des comptes joints sont régies par les textes qui les instituent ; la distribution du prix est réglée à l'article 26. À l'encontre d'un entrepreneur individuel, l'exécution ne peut porter que sur les biens du patrimoine sur lequel le créancier dispose d'un droit de gage général ; le débiteur peut demander que l'exécution soit poursuivie en priorité sur son patrimoine professionnel, et le créancier qui s'y oppose en établissant que cette proposition met en péril le recouvrement de sa créance ne peut voir sa responsabilité recherchée, sauf intention de nuire.
 
 
 ## Partie réglementaire

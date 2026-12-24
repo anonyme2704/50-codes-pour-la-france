@@ -13354,6 +13354,100 @@
   "reserve": ""
  },
  {
+  "id": "T-499",
+  "code": "proc_civ_exec",
+  "articles": [
+   "L1",
+   "L2",
+   "L3",
+   "L6",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : immunité d'exécution rétablie (L. 111-1), réserve de la vente forcée en cas d'exécution par provision (L. 311-4), rétablissement en nature ou par équivalent aux risques du créancier (L. 111-10) (art. 1) ; liste complète des titres exécutoires (juridiction unifiée du brevet, PV de conciliation, divorce, accords, greffier du tribunal de commerce, L. 111-3) et condition du recours suspensif (art. 2) ; mainlevée de la mesure abusive et abus de saisie (L. 121-2) (art. 3) ; autres personnes habilitées par la loi et obligation de prêter ministère (L. 122-1, L. 122-3), recouvrement amiable réglementé et sans titre à la charge du créancier (L. 124-1, L. 111-8) (art. 6) ; stipulation contraire réputée non écrite (L. 111-8) (art. 7) ; amende civile, paiement des sommes dues et astreinte contre le tiers récalcitrant (L. 212-14, R. 211-5, L. 123-1) (art. 8) ; prescription décennale avec délai plus long et exclusion de l'article 2232 du code civil, effet interruptif du commandement conservé malgré la caducité (L. 111-4, R. 221-5) (art. 9) ; pas de communication des données à des tiers, sanction pénale (L. 152-3) (art. 10) ; biens détenus par des tiers, créances conditionnelles, exceptions des biens incessibles, pensions alimentaires et libéralités (L. 112-1, L. 112-2) (art. 11) ; biens nécessaires à la vie et au travail sauf paiement de leur prix, soins (L. 112-2 5°-7°) (art. 12) ; SBI à chaque saisie dans la limite du solde créditeur, montant forfaitaire du RSA (L. 162-2, R. 162-2) (art. 13) ; condamnations contre les personnes publiques ordonnancées en deux mois (quatre si crédits insuffisants), mandatement d'office par le représentant de l'État (loi n° 80-539, art. 1er) (art. 14) ; saisie-attribution : créance liquide et exigible, accessoires (L. 211-1, L. 211-2) (art. 15).",
+  "source": "Code des procédures civiles d'exécution L. 111-1, L. 111-3, L. 111-4, L. 111-8, L. 111-10, L. 112-1, L. 112-2, L. 121-2, L. 122-1, L. 122-3, L. 124-1, L. 152-3, L. 162-2, L. 211-1, L. 211-2, L. 212-14, L. 123-1, L. 311-4, R. 162-2, R. 211-5, R. 221-5 ; loi n° 80-539 du 16 juillet 1980 art. 1er ; code civil art. 2232, 1341-2 ; code pénal art. 226-21",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-500",
+  "code": "proc_civ_exec",
+  "articles": [
+   "L16",
+   "L17",
+   "L18",
+   "L19",
+   "L21",
+   "L22",
+   "L23",
+   "L25",
+   "L26",
+   "L27",
+   "L28",
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : vente amiable d'un mois, enlèvement si propositions insuffisantes (L. 221-3) (art. 16) ; accord suspendant la saisie des rémunérations seulement avant signification du PV, reprise en cas de non-respect ou d'intervention, caducité des trois mois non applicable si accord (L. 212-3, L. 212-6) (art. 17) ; levée de l'immobilisation du véhicule par le juge (L. 223-2) (art. 18) ; mise à prix des valeurs mobilières fixée par le poursuivant avec recours pour insuffisance manifeste, créanciers manifestés avant la vente (L. 233-1, L. 233-2) (art. 19) ; saisie immobilière : caducité du commandement sans perte de l'effet interruptif, assignation entre un et trois mois avant l'audience, mise à prix fixée par le créancier poursuivant avec adjudicataire d'office à défaut d'enchère et recours pour insuffisance manifeste (R. 311-11, R. 221-5, R. 322-4, L. 322-6) (art. 21) ; adjudication à l'audience du juge et garanties de paiement (L. 322-5, L. 322-7) (art. 22) ; dispense d'autorisation élargie (lettre de change, billet à ordre, chèque, provisions de copropriété, loyer bail écrit) (L. 511-2) (art. 23) ; saisie-appréhension : transport aux frais du débiteur, autorisation du JEX si meuble chez un tiers (L. 222-1) (art. 25) ; distribution : contestation par acte d'avocat à avocat dans les quinze jours, réputé accepté puis homologation, délai d'un mois, effet libératoire de la consignation (R. 332-4, R. 332-5, L. 334-1) (art. 26) ; paiement direct des pensions : préférence, demande par commissaire de justice, six derniers termes sur douze mois, autres créances alimentaires (L. 213-1, L. 213-2, L. 213-4, L. 213-5) (art. 27) ; exclusion des deux mois constatée par le juge (L. 412-1) (art. 28) ; trêve hivernale exclue seulement pour le domicile, juge pouvant la supprimer ailleurs (L. 412-6) (art. 29).",
+  "source": "Code des procédures civiles d'exécution L. 211-1 à L. 213-6, L. 221-3, L. 222-1, L. 223-2, L. 233-1, L. 233-2, L. 311-4, L. 322-5 à L. 322-7, L. 334-1, L. 412-1, L. 412-6, L. 511-2, R. 212-6, R. 221-5, R. 311-11, R. 322-4, R. 322-26, R. 332-4, R. 332-5 ; règlement (UE) 2020/1784",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-501",
+  "code": "proc_civ_exec",
+  "articles": [
+   "L30",
+   "L31",
+   "L33",
+   "L34",
+   "L35",
+   "L36",
+   "L37",
+   "L38",
+   "L42",
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : trêve hivernale du 1er novembre au 31 mars avec exclusion pour le domicile (L. 412-6) (art. 30) ; meubles : remise au lieu désigné, délai de deux mois non renouvelable, contestation dans le mois suspensive (L. 433-1, R. 433-2, R. 433-3) (art. 31) ; astreinte : taux définitif jamais modifié, suppression pour cause étrangère, astreinte d'expulsion toujours provisoire et plafonnée au préjudice effectif (L. 131-4, L. 421-1, L. 421-2) (art. 33) ; compétence du JEX étendue au fond du droit, mesures conservatoires et réparation (L. 213-6 COJ) (art. 34) ; procédure JEX : appel de quinze jours, sursis par le premier président pour moyens sérieux, suspension des poursuites, amende civile de 10 000 € si demande abusive, ordonnance non susceptible de pourvoi (R. 121-20, R. 121-22) (art. 35) ; fraude paulienne : acte quelconque même avant la décision, preuve de la connaissance du tiers pour les actes onéreux (art. 1341-2, 314-7 C. civ.) (art. 36) ; échéancier amiable suspendant seulement avant signification du PV (L. 212-3) (art. 37) ; horaires d'exécution limités aux lieux non habités, témoins indépendants, ouverture des meubles (L. 141-1, L. 142-1) (art. 38) ; publicité de la vente forcée entre un et deux mois avant l'audience (R. 322-31) (art. 42) ; saisie-revendication législative, priorité sur le patrimoine professionnel de l'entrepreneur individuel avec immunité du créancier sauf intention de nuire (L. 222-2, L. 161-1) (art. 46).",
+  "source": "Code des procédures civiles d'exécution L. 131-4, L. 141-1, L. 142-1, L. 161-1, L. 222-2, L. 332-4, L. 333-1, L. 412-6, L. 421-1, L. 421-2, L. 433-1, R. 121-20, R. 121-22, R. 322-31, R. 332-4, R. 332-5, R. 433-2, R. 433-3 ; code de l'organisation judiciaire L. 213-6 ; code civil art. 1341-2, 314-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-502",
+  "code": "proc_civ_exec",
+  "articles": [
+   "L4",
+   "L10",
+   "L13",
+   "L16",
+   "L20",
+   "L24",
+   "L29",
+   "L33",
+   "L35",
+   "L41",
+   "L44"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet (imposés par les tests du compilateur ou volontairement retenus et enregistrés ici) : silence du préfet de deux mois valant refus de concours de la force publique (art. 4, test) ; accès numérique aux informations patrimoniales (fisc, comptes bancaires, véhicules) avec journalisation et avis CNIL (art. 10, test 655/2014) ; SBI automatique égal au montant forfaitaire du minimum vital (art. 13, test) ; saisie des crypto-actifs selon le règlement (UE) 2023/1114 (art. 20, test) ; OESC du règlement (UE) 655/2014 (art. 24, test) ; expulsion des squatteurs en quarante-huit heures avec prise en compte de la situation personnelle et familiale (art. 29, test) ; procédure JEX en trente jours sans effet suspensif (art. 35, test) ; open data des délais de concours de la force publique (art. 41, test) ; abrogation de l'ancien code (art. 44, test). Par ailleurs retenus comme réformes du projet : plateforme numérique unique, enchères immobilières numériques, portail de publicité, pénalités contre les tiers récalcitrants.",
+  "source": "tests compile_code_proc_civ_exec_minimal.py ; code_proc_civ_exec_minimal/exigences_ue.py ; règlements (UE) 655/2014, 2020/1784, 2023/1114",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-56",
   "code": "proc_civ",
   "articles": [
