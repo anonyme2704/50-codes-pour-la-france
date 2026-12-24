@@ -5946,6 +5946,92 @@
   "reserve": ""
  },
  {
+  "id": "T-447",
+  "code": "commande_publique",
+  "articles": [
+   "L1",
+   "L3",
+   "L4",
+   "L7",
+   "L8",
+   "L9",
+   "L11",
+   "L13",
+   "L14",
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : formalités aussi prévues par les décrets d'application (L. 2124-1) ; distinction personnes morales de droit public / de droit privé avec trois conditions alternatives a) b) c) (L. 1211-1) et condition d'affectation substantielle des droits spéciaux avec liste des secteurs (L. 1212-1, L. 1212-3) ; exclusions nationales rétablies : transferts de compétences, subventions, occupation domaniale (L. 1100-1) ; immeubles existants et R&D non entièrement rémunérés soumis aux mêmes règles (L. 2512-5) ; quasi-régie soumise au titre II sous trois conditions cumulatives incluant l'absence de capitaux privés (L. 2511-1) ; coopération entre pouvoirs adjudicateurs soumise au titre II si intérêt général exclusif et moins de 20 % sur le marché concurrentiel (L. 2511-6) ; contrats subventionnés à plus de 50 % (L. 2100-2) ; centrales d'achat étrangères : condition anti-abus et loi applicable (L. 2113-5) ; limitation du nombre de lots par opérateur (L. 2113-10) ; accessibilité générale des spécifications techniques (R. 2111-6) ; mention de marque et « ou équivalent » + ordre de préférence des normes (R. 2111-7, R. 2111-9) ; voie électronique pour toute passation, documents gratuits dès 60 000 € HT, contrat écrit dès 25 000 € HT, données essentielles publiées dans les deux mois (L. 2132-2, R. 2132-7, R. 2132-2, R. 2112-1, R. 2196-1) ; calcul de la valeur estimée (R. 2121-1 à R. 2121-7) ; lots < 80 000 € HT fournitures/services et < 1 000 000 € HT travaux dans la limite de 20 % (R. 2123-1) ; dispense lots innovants < 80 000 € HT (R. 2122-9-1) ; délais minimaux réels 35/30/15 jours en ouverte et 30/25/15/10 en restreinte (R. 2161-2, R. 2161-3, R. 2161-8).",
+  "source": "Code de la commande publique L. 1100-1, L. 1211-1, L. 1212-1, L. 1212-3, L. 2100-2, L. 2113-5, L. 2113-10, L. 2124-1, L. 2511-1, L. 2511-6, L. 2512-5, L. 2132-2, R. 2111-6, R. 2111-7, R. 2111-9, R. 2112-1, R. 2121-1 à R. 2121-7, R. 2122-9-1, R. 2123-1, R. 2132-2, R. 2132-7, R. 2161-2, R. 2161-3, R. 2161-8, R. 2196-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-448",
+  "code": "commande_publique",
+  "articles": [
+   "L17",
+   "L18",
+   "L20",
+   "L21",
+   "L25",
+   "L26",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : procédure négociée : non-modification substantielle des conditions initiales (R. 2122-2), marché limité aux prestations strictement nécessaires en cas d'urgence (R. 2122-1), dispense livres non scolaires < 90 000 € HT (R. 2122-9, loi n° 81-766) ; accords-cadres 4 ans / 8 ans entités adjudicatrices et interdiction du recours abusif (L. 2125-1, R. 2162-1) ; exclusions : travail dissimulé/illégal (exclusion 3 ans), recel, personne morale du dirigeant condamné (L. 2141-4, L. 2141-1), exception de régularisation fiscale (L. 2141-2), exclusions facultatives mesure d'exclusion administrative, plan de vigilance, BEGES (L. 2141-5, L. 2141-7-1, L. 2141-7-2) ; self-cleaning réservé aux exclusions pénales/travail/administratives et autorisation exceptionnelle pour raisons impérieuses d'intérêt général (L. 2141-6-1, L. 2141-6) ; variantes interdites sauf mention contraire en procédure formalisée par un pouvoir adjudicateur (R. 2151-8) ; marchés réservés : proportion minimale réglementaire d'au moins 50 %, établissement pénitentiaire, ESS (L. 2113-12, L. 2113-13, L. 2113-13-1, L. 2113-15, R. 2113-7) ; motifs du rejet communiqués à tout candidat/soumissionnaire dans les 15 jours (R. 2181-2) ; conservation par voie réglementaire et exception de rapport pour les marchés subséquents sans remise en concurrence (L. 2184-1, R. 2184-1) ; principe de continuité du service public (L. 6 2°) ; sous-traitance déclarée tout au long de l'exécution, tâches essentielles pouvant être exigées en direct, contrôle des prix anormalement bas, caution/délégation au sous-traitant de rang suivant (L. 2193-3, L. 2193-4, L. 2193-8, L. 2193-9, L. 2193-14) ; seuil de paiement direct de 10 % pour services/travaux/fournitures avec pose ou installation des services de la défense (R. 2193-10) ; paiement direct obligatoire même en procédure collective (L. 2193-12) ; portail public de facturation et exceptions défense/CDC/transports/SNCF/secret (L. 2192-5, L. 2192-6, L. 2392-2).",
+  "source": "Code de la commande publique L. 6, L. 2125-1, L. 2141-1, L. 2141-2, L. 2141-4, L. 2141-5, L. 2141-6, L. 2141-6-1, L. 2141-7-1, L. 2141-7-2, L. 2184-1, L. 2192-5, L. 2192-6, L. 2193-3, L. 2193-4, L. 2193-8, L. 2193-9, L. 2193-12, L. 2193-14, L. 2392-2, L. 2113-12 à L. 2113-15, R. 2113-7, R. 2122-1, R. 2122-2, R. 2122-9, R. 2142-7, R. 2151-8, R. 2162-1, R. 2181-2, R. 2184-1, R. 2193-10 ; loi n° 81-766 du 10 août 1981 ; loi n° 75-1334 du 31 décembre 1975",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-449",
+  "code": "commande_publique",
+  "articles": [
+   "L32",
+   "L33",
+   "L34",
+   "L36",
+   "L38",
+   "L39",
+   "L40",
+   "L41",
+   "L42",
+   "L44",
+   "L47",
+   "L48",
+   "L50",
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : mêmes délais de paiement et intérêts pour les concessions (L. 3133-10, L. 3133-13, R. 3133-10, R. 3133-28), renonciation aux intérêts moratoires réputée non écrite (L. 2192-14), indemnisation complémentaire et paiement des intérêts dans les 45 jours (L. 2192-13, R. 2192-36) ; modification : condition d'impossibilité de changement de titulaire (R. 2194-2), cumul et non-contournement (R. 2194-3, R. 2194-9), définition de la modification substantielle (R. 2194-7), juste rémunération des travaux supplémentaires (L. 2194-3) ; résiliation : information en cours d'exécution et exception du redressement judiciaire (L. 2195-4) ; suspension des prescriptions par conciliation/médiation (L. 2197-3, L. 2197-4), renvoi arbitrage (L. 3137-4) ; système de qualification servant à sélectionner en restreinte/négociée (R. 2162-35) ; concession : perte potentielle ni purement théorique ni négligeable (L. 1121-1), négociation excluant objet/critères/conditions minimales (L. 3124-1), plafond de 20 ans pour eau/assainissement/déchets sauf examen préalable (L. 3114-8), modifications ne changeant pas la nature globale et résiliation pour force majeure (L. 3135-1, L. 3136-2) ; exclusions de souveraineté complétées : organisation internationale, accord international, stationnement de troupes, forces hors UE, contrats mixtes (L. 2515-1, L. 3215-1, L. 1330-1) ; référé précontractuel : procédure accélérée au fond, délai de vingt jours supprimé (ord. n° 2009-515, art. 1441-1) ; référé contractuel : nullité si aucune publicité requise, double condition pour la violation du délai de suspension (L. 551-18), pénalité plafonnée à 20 % HT versée au Trésor (L. 551-22) ; art. 50 limité aux autorisations préalables pour lever la contradiction avec les articles 6 et 54 ; art. 56 IV : renvoi corrigé vers l'article 52.",
+  "source": "Code de la commande publique L. 6 5°, L. 1121-1, L. 1330-1, L. 2192-13, L. 2192-14, L. 2194-3, L. 2195-4, L. 2197-3, L. 2197-4, L. 2392-2, L. 2515-1, L. 3114-8, L. 3124-1, L. 3133-10, L. 3133-13, L. 3135-1, L. 3136-2, L. 3136-3, L. 3137-4, L. 3215-1, L. 551-18, L. 551-22, R. 2162-35, R. 2192-36, R. 2194-2, R. 2194-3, R. 2194-7, R. 2194-9, R. 3133-10, R. 3133-28 ; ordonnance n° 2009-515 du 7 mai 2009, art. 1441-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-450",
+  "code": "commande_publique",
+  "articles": [
+   "L8",
+   "L11",
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet conservés car imposés par les tests du compilateur et la matrice UE : seuil d'open data des données essentielles à 25 000 € HT (art. 11 ; l'ancien R. 2196-1 prévoit 40 000 €) ; interdiction réglementaire des clauses sociales/SPASER maintenue (art. 8, mot « SPASER » exigé) ; chiffre d'affaires minimal plafonné au double de la valeur estimée (art. 22 ; l'ancien R. 2142-7 prévoit une fois et demie, matrice UE MP-07 exige « double de la valeur estimée »).",
+  "source": "tests compile_code_commande_publique_minimal.py ; matrice UE MP-07 ; CCP R. 2196-1, R. 2142-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "6-3",
   "code": "commerce",
   "articles": [
