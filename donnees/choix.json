@@ -9261,6 +9261,163 @@
   "reserve": ""
  },
  {
+  "id": "T-408",
+  "code": "energie",
+  "articles": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15",
+   "L16",
+   "L17",
+   "L18",
+   "L19",
+   "L20",
+   "L21",
+   "L22",
+   "L23",
+   "L24",
+   "L25",
+   "L26",
+   "L27",
+   "L28"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Lots 1 et 2 (art. 1 à 28) comparés à l'ancien code : PPE non opposable aux projets privés ; minoration PEG du capital d'EDF (L. 111-67) ; maintien de L. 321-17-3 (taxe combustible nucléaire affectée au GRT) ; TRV élargis aux propriétaires uniques et syndicats de copropriétaires (L. 337-7) ; PPA avec déclaration art. 20 ou délégation (L. 333-1 I 2°, L. 443-1) et carve-out de la taxe L. 336-2 ; autoconsommation : déclaration préalable au gestionnaire (L. 315-7), non activité principale pour les non-ménages (L. 315-1), proximité par arrêté (L. 315-2) ; stocks au quart des importations nettes (L. 642-4), contrôles par agents assermentés aux heures d'ouverture avec avis en temps utile et autorisation du JLD (L. 142-13, L. 142-23), amende jusqu'au quadruple de la rémunération (L. 642-10) ; REMIT aussi sur le mécanisme de capacité (L. 131-2) ; critère de défaillance et bilans électriques (L. 141-7, L. 141-8) ; changement de fournisseur en un jour ouvrable (L. 111-92-2) et indemnité de résiliation plafonnée à la perte économique directe (L. 332-2) ; offre dynamique sur demande avec consentement et alerte (L. 332-7) et maintien d'ordre public du code de la consommation (L. 332-1, L. 442-1) ; changement d'agrégateur en 21 jours (L. 338-3), versement aux fournisseurs des sites effacés (L. 271-3) ; dérogations stockage (L. 352-2, L. 353-7) ; données gaz et temps réel (L. 453-7, L. 341-4) ; médiateur pour non professionnels et microentreprises (L. 122-1) ; accès GNL et garanties gaz 12 mois (L. 111-97, L. 445-8) ; PME dans les CER (L. 291-1) ; FDR désigné par le ministre (L. 333-3, L. 443-9-2) ; fin de l'obligation d'achat et du guichet ouvert (L. 314-1, L. 314-18) ; cohérence hydro art. 22/60 (L. 511-5) ; accès GNL et stockages (L. 111-97, L. 421-5) ; ITO et exemption 100 000 clients aussi pour le gaz (L. 111-9, L. 111-57) ; barème d'indemnités par décret et réfaction 40/60 % (L. 342-8, L. 342-11) ; nouvelle délibération sous 2 mois (L. 341-3, L. 452-3) ; renouvellement par moitié, parité, art. L. 432-13 du code pénal (L. 132-2) ; lignes directes et réseaux fermés soumis à autorisation, durée 20 ans, peine 1 an / 150 000 € (L. 343-1 à L. 343-4, L. 344-1 à L. 344-11).",
+  "source": "C. énergie antérieur : L. 111-67, L. 111-97, L. 131-2, L. 142-13, L. 142-23, L. 141-7, L. 141-8, L. 142-31, L. 315-1, L. 315-2, L. 315-7, L. 321-17-3, L. 333-1, L. 333-3, L. 336-2, L. 337-7, L. 338-3, L. 341-3, L. 341-4, L. 342-8, L. 342-11, L. 343-1 à L. 343-4, L. 344-1 à L. 344-11, L. 352-2, L. 353-7, L. 443-1, L. 443-9-2, L. 445-8, L. 453-7, L. 511-5, L. 111-9, L. 111-57, L. 132-2, L. 122-1, L. 124-5, L. 271-2, L. 271-3, L. 291-1, L. 292-1, L. 314-1, L. 314-18, L. 332-1, L. 332-2, L. 332-7, L. 337-7, L. 421-5, L. 442-1, L. 642-4, L. 642-10, L. 452-3, L. 111-92-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-409",
+  "code": "energie",
+  "articles": [
+   "L29",
+   "L30",
+   "L31",
+   "L32",
+   "L33",
+   "L34",
+   "L35",
+   "L36",
+   "L37",
+   "L38",
+   "L39",
+   "L40",
+   "L41",
+   "L42",
+   "L43",
+   "L44",
+   "L45",
+   "L46",
+   "L47",
+   "L48",
+   "L49",
+   "L50",
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Lot 3 (art. 29 à 51) comparé à l'ancien code : consultation du public et servitudes indemnisées ≥ 130 kV (L. 323-3, L. 323-10) ; indemnisation des coupures selon décret (L. 322-12) ; zones d'accélération par délibération, hors parcs nationaux et réserves naturelles (L. 141-5-3) ; garanties d'origine : 1 GO = 1 MWh, 12 mois, annulation à l'usage, GO UE reconnues, non-cumul achat/complément, émission d'office État (L. 311-20 à L. 311-24, L. 314-14) ; aides subordonnées à la durabilité (L. 281-3) ; chaleur fatale déclarée au-delà de 3 500 kW (L. 711-1) ; audits : moyenne 3 ans, certification accréditée, auditeurs indépendants (L. 233-1, L. 233-2, R. 233-1) ; centres de données : exemption armées/protection civile/OIV (L. 236-1 II), valorisation chaleur fatale ≥ 1 MW (L. 236-2), informations au public ; 1,9 % / 2021, exclusions et exemptions des collectivités, rénovation 3 % hors logements sociaux, inventaire biennal hors défense (L. 235-2 à L. 235-4) ; accès aux données de chaleur (L. 241-9-1) ; stockage CO2 soumis à autorisation (art. 6 dir. 2009/31/CE) ; inexécution d'une décision du comité sanctionnée sans mise en demeure (L. 134-28), prescription 3 ans (L. 134-33) ; répartition des sanctions CRE / autorité administrative, plafonds 8 %/10 % et 2 %/4 %, plafonds en euros, interdiction d'accès ≤ 1 an (L. 134-27, L. 142-31, L. 142-32, L. 233-4, L. 236-3) ; champ des différends élargi, délai 4 mois, astreintes (L. 134-19 à L. 134-22) ; recommandations annuelles sur les prix (L. 134-15-1) ; art. 50 : abrogation de la seule partie législative, décrets des articles maintenus préservés ; recours de pleine juridiction contre la sanction ministérielle (L. 142-18).",
+  "source": "C. énergie antérieur : L. 134-19 à L. 134-33, L. 141-5-3, L. 142-18, L. 142-31, L. 142-32, L. 143-6-2, L. 233-1, L. 233-2, L. 235-2 à L. 235-4, L. 236-1, L. 236-2, L. 241-1, L. 241-9-1, L. 281-3, L. 311-20 à L. 311-24, L. 314-14, L. 322-12, L. 323-3, L. 323-10, L. 711-1, R. 233-1, R. 241-26",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-410",
+  "code": "energie",
+  "articles": [
+   "L53",
+   "L58",
+   "L60",
+   "L63"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Lot 4 (art. 52 à 63) relu et comparé : minoration PEG du capital d'EDF et maintien de L. 161-1 et L. 161-2 (statut des IEG) à l'article 53 ; colonnes montantes post-ELAN au réseau public, revendication ou transfert gratuit pour les autres (L. 346-1 à L. 346-4) ; contrôles selon les horaires applicables, visite et saisie sur autorisation du JLD en cas de refus ou d'habitation (L. 142-22, L. 142-23).",
+  "source": "C. énergie antérieur : L. 111-67, L. 142-22, L. 142-23, L. 161-1, L. 161-2, L. 346-1 à L. 346-4, L. 511-5",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-411",
+  "code": "energie",
+  "articles": [
+   "L5",
+   "L20"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propre au projet, sans position publique connue : exercice de la fourniture et conclusion de PPA après simple déclaration auprès de l'autorité de régulation, au lieu de l'autorisation ministérielle de l'ancien droit (L. 333-1, L. 443-1) ; le producteur non fournisseur déclare (art. 20) ou délègue à un fournisseur tiers.",
+  "source": "C. énergie antérieur : L. 333-1 I, L. 443-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-412",
+  "code": "energie",
+  "articles": [
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propre au projet, sans position publique connue : fin de l'obligation d'achat et du complément de rémunération en guichet ouvert pour tout nouveau projet (L. 314-1, L. 314-18) ; les contrats en cours se poursuivent (art. 50).",
+  "source": "C. énergie antérieur : L. 314-1, L. 314-18",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-413",
+  "code": "energie",
+  "articles": [
+   "L25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propre au projet, sans position publique connue : délais de raccordement de 30 jours en BT et 90 jours en HT, au lieu des délais de l'article L. 342-8 (un mois ≤ 3 kVA, douze mois sinon).",
+  "source": "C. énergie antérieur : L. 342-8",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-414",
+  "code": "energie",
+  "articles": [
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propre au projet, sans position publique connue : abrogation du classement obligatoire des réseaux de chaleur et de froid (L. 712-1 à L. 712-3) ; le raccordement reste volontaire.",
+  "source": "C. énergie antérieur : L. 712-1 à L. 712-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-415",
+  "code": "energie",
+  "articles": [
+   "L39"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propre au projet, sans position publique connue : abrogation des obligations prescriptives de sobriété (extinction des enseignes, plafonds de température, plans de sobriété : L. 241-1, R. 241-26) ; les mesures d'urgence de l'article 56 sont réservées (L. 143-6-2).",
+  "source": "C. énergie antérieur : L. 241-1, R. 241-26, L. 143-6-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-41",
   "code": "environnement",
   "articles": [
