@@ -5068,6 +5068,81 @@
   "reserve": ""
  },
  {
+  "id": "T-431",
+  "code": "cjf",
+  "articles": [
+   "L3",
+   "L6",
+   "L7",
+   "L8",
+   "L9",
+   "L10",
+   "L14",
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison au CJF (lot 1) : certification des comptes de l'État et de la Sécurité sociale, compte rendu au Parlement pour les autres administrations, rapport remis au plus tard le 30 juin (L. 111-14, LO. 132-2-1) ; publication soumise à la réserve du CRPA et gel électoral du 3e mois (L. 143-6, L. 243-6), à l'issue de la phase contradictoire (cohérence art. 30) ; inamovibilité de tous les membres de la Cour (L. 120-1) et tour extérieur à vingt ans d'activité (L. 122-3) ; contrôle de tout bénéficiaire de concours financier public et des personnes morales contrôlantes (L. 133-3, L. 111-6, L. 111-7), droit de communication sans secret opposable (L. 141-5) ; saisine par toutes les commissions parlementaires compétentes et les présidents d'assemblées (L. 132-5, L. 132-6), rapport dans un délai maximal de douze mois (L. 132-6) ; sanctions pénales de la déclaration d'intérêts (3 ans, 45 000 €, L. 120-11), interdiction de se prévaloir de son appartenance (L. 120-5), déclaration patrimoniale à la HATVP (L. 120-13) ; tutelle passible des mêmes sanctions (L. 131-9) ; amende plafonnée à six mois du traitement indiciaire brut de l'indice le plus élevé (L. 131-16), cumul plafonné (L. 131-19), occultation préalable des noms et occultation renforcée (L. 142-1-11), amendes attribuées au budget de l'État (L. 131-20).",
+  "source": "CJF L. 111-6, L. 111-7, L. 111-14, L. 120-1, L. 120-5, L. 120-11, L. 120-13, L. 122-3, L. 131-9, L. 131-16, L. 131-19, L. 131-20, L. 133-3, L. 141-5, L. 142-1-11, L. 143-6, L. 243-6, LO. 132-2-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-432",
+  "code": "cjf",
+  "articles": [
+   "L18",
+   "L20",
+   "L21",
+   "L22",
+   "L25",
+   "L26",
+   "L27",
+   "L30",
+   "L33",
+   "L36"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison au CJF/CGCT (lot 2) : déféré élargi (DRFiP, inspections générales, Agence anticorruption : L. 142-1-1 10°, 13°, 15°) ; sanction de l'inexécution d'une décision de justice pour tout justiciable, astreinte comprise (L. 131-14) ; avantage injustifié à soi-même, à autrui ou à une personne morale, intérêt personnel direct ou indirect sans exigence de préjudice (L. 131-12) ; ingérence limitée au recouvrement de recettes publiques avec réserve pénale (L. 131-15) ; amende sur le traitement indiciaire brut de référence (L. 131-16, L. 131-18) ; prescription : saisine du ministère public dans les 5/10 ans avec actes interruptifs (L. 142-1-3) ; CRC inamovibles, consentement pour affectation, service national (L. 220-1) ; examen de gestion (régularité, économie des moyens, résultats) et demande motivée (L. 211-3), interdiction de juger l'opportunité politique ; contrôle budgétaire : propositions à la collectivité dans les 30 jours avec nouvelle délibération, préfet ensuite (L. 1612-5 CGCT), déficit constaté ≥ 10 %/5 % (L. 1612-14 CGCT) ; procédure contradictoire : entretien préalable, deux délais d'un mois, audition à la demande (L. 243-1, L. 243-2, L. 243-5, L. 143-0-2, L. 243-3) ; droit de communication général sur pièces et sur place (L. 262-44, L. 272-42, L. 141-5), déliement du secret professionnel des agents financiers (L. 141-9, L. 241-11) ; experts : interdiction de connaître l'affaire même indirectement (L. 141-6, L. 241-6).",
+  "source": "CJF L. 131-10, L. 131-12, L. 131-14, L. 131-15, L. 131-16, L. 131-18, L. 142-1-1, L. 142-1-3, L. 211-3, L. 220-1, L. 241-6, L. 241-11, L. 243-1 à L. 243-5, L. 143-0-2, L. 262-44, L. 272-42, L. 141-5, L. 141-6, L. 141-9 ; CGCT L. 1612-5, L. 1612-14, L. 232-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-433",
+  "code": "cjf",
+  "articles": [
+   "L40",
+   "L48",
+   "L49",
+   "L51",
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison au CJF (lot 3) : occultation préalable des nom et prénoms des personnes physiques parties ou tiers, occultation renforcée sécurité/vie privée, interdiction pénalement sanctionnée de réutilisation prédictive des données des magistrats et du greffe (L. 142-1-11) ; non-justiciabilité des administrateurs non rémunérés des organismes de protection sociale et associations de bienfaisance (L. 131-2 16°-17°) ; exonérations : délibération préalable avec lien direct (L. 131-6), ordre écrit préalable d'une autorité informée, circonstances exceptionnelles ou force majeure (L. 131-8) ; comptable non responsable sur réquisition régulière de l'ordonnateur (L. 131-7) ; non-production des comptes sans exigence de connaissance (L. 131-13 1°) ; dirigeants responsables des carences graves de contrôle (L. 131-10) ; refus de communication des pièces : 15 000 € ou 1 000 €/jour, jugement en 8 jours à juge unique (L. 131-22, L. 142-3) ; fait échec au mandatement d'office (L. 131-11) ; dispense de peine si dommage réparé et trouble cessé (L. 131-19) ; délibéré secret et majorité des voix (L. 142-1-9) ; QPC selon l'ordonnance organique (LO. 142-2) ; Cour d'appel financière : personnalités qualifiées avec plus de 10 ans d'expérience en gestion publique (L. 311-2 3°), déclaration d'intérêts de tous les membres (L. 311-3), appel suspensif dans le délai de recours (L. 311-6).",
+  "source": "CJF L. 131-2, L. 131-6, L. 131-7, L. 131-8, L. 131-10 à L. 131-13, L. 131-19, L. 131-22, L. 142-1-9, L. 142-1-11, L. 142-3, L. 311-2, L. 311-3, L. 311-6, LO. 142-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-434",
+  "code": "cjf",
+  "articles": [
+   "L5",
+   "L8",
+   "L9",
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet, imposés par les exigences du compilateur (FLEX-CJF-01 et test « Transparence »), sans position publique connue : réponse ministérielle publiée en quatre-vingt-dix jours (art. 5 ; ancien délai d'un an, L. 243-9) ; seuil de 100 000 euros de subventions ou taxes affectées pour le contrôle des organismes privés (art. 8 ; l'ancien droit ne prévoit aucun seuil, L. 133-3) ; pétition citoyenne de 50 000 signatures vérifiées comme voie de saisine (art. 9 ; absent de l'ancien droit) ; interdiction complémentaire d'exercer des fonctions d'ordonnateur ou de gestionnaire public (art. 15 II ; seule l'amende est prévue par l'ancien L. 131-16).",
+  "source": "CJF L. 243-9, L. 133-3, L. 131-16",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-24",
   "code": "cjpm",
   "articles": [

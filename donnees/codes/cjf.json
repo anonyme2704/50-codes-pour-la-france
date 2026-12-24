@@ -19,7 +19,7 @@
    "num": 3,
    "livre": "Livre I — Missions, audits et contrôles de la Cour des comptes",
    "titre": "Certification annuelle des comptes",
-   "texte": "La Cour des comptes certifie chaque année la régularité, la sincérité et la fidélité des comptes de l'État, de la Sécurité sociale et de tout établissement public ou agence dont le budget excède 50 millions d'euros."
+   "texte": "La Cour des comptes certifie chaque année la régularité, la sincérité et la fidélité des comptes de l'État, de la Sécurité sociale ou, pour les autres administrations publiques dont elle n'assure pas elle-même la certification, en rend compte au Parlement. Le rapport de certification est remis au Parlement et au Gouvernement sitôt son arrêt et au plus tard le 30 juin de l'année suivant celle afférente aux comptes concernés."
   },
   {
    "num": 4,
@@ -37,31 +37,31 @@
    "num": 6,
    "livre": "Livre I — Missions, audits et contrôles de la Cour des comptes",
    "titre": "Publication des rapports et des comptes publics",
-   "texte": "Tous les rapports définitifs, certifications, jeux de données financières sous-jacents et suivis de recommandations sont publiés gratuitement en open data dès leur adoption."
+   "texte": "Tous les rapports définitifs, certifications, jeux de données financières sous-jacents et suivis de recommandations sont rendus publics, sous réserve des dispositions relatives au secret prévues par le code des relations entre le public et l'administration, et publiés gratuitement en open data à l'issue de la phase contradictoire ; le rapport d'observations définitives d'une collectivité territoriale ne peut être publié ni communiqué à ses destinataires ou à des tiers à compter du premier jour du troisième mois précédant le mois au cours duquel il doit être procédé à des élections pour la collectivité concernée."
   },
   {
    "num": 7,
    "livre": "Livre I — Missions, audits et contrôles de la Cour des comptes",
    "titre": "Indépendance et recrutement des magistrats financiers",
-   "texte": "Les magistrats de la Cour des comptes sont indépendants. Les membres de la Cour ayant le grade de conseiller maître, de conseiller référendaire ou d'auditeur sont inamovibles. Un décret en Conseil d'État fixe les conditions dans lesquelles commissaires aux comptes, auditeurs financiers et économistes justifiant de dix années d'expérience professionnelle sont recrutés par voie de tour extérieur, après avis d'une commission indépendante."
+   "texte": "Les magistrats de la Cour des comptes sont indépendants. Les membres de la Cour des comptes sont et demeurent inamovibles. Un décret en Conseil d'État fixe les conditions dans lesquelles commissaires aux comptes, auditeurs financiers et économistes justifiant d'au moins vingt ans d'activité professionnelle sont recrutés par voie de tour extérieur, après avis d'une commission indépendante."
   },
   {
    "num": 8,
    "livre": "Livre I — Missions, audits et contrôles de la Cour des comptes",
    "titre": "Contrôle des organismes financés sur fonds publics",
-   "texte": "La Cour des comptes peut contrôler l'emploi réel des fonds publics auprès de toute association, fondation, opérateur ou entreprise recevant plus de 100 000 euros par an de subventions ou taxes affectées. À l'égard d'une personne morale de droit privé, le contrôle porte exclusivement sur la conformité de l'emploi des fonds publics reçus à leur objet. Il s'exerce par droit de communication sur pièces et sur place, sans pouvoir de saisie ni de perquisition, dans le respect du secret des affaires."
+   "texte": "La Cour des comptes peut contrôler l'emploi réel des fonds publics auprès de tout organisme qui bénéficie du concours financier de l'État, d'une autre personne soumise à son contrôle ou de l'Union européenne, y compris les associations, fondations, opérateurs et entreprises recevant plus de 100 000 euros par an de subventions ou taxes affectées (seuil propre au projet, enregistré au registre), ainsi que des personnes morales qui exercent un contrôle sur ces organismes ou détiennent plus de la moitié des voix dans leurs organes délibérants. À l'égard d'une personne morale de droit privé, le contrôle porte exclusivement sur la conformité de l'emploi des fonds publics reçus à leur objet. Il s'exerce par droit de communication sur pièces et sur place, sans pouvoir de saisie ni de perquisition, sans qu'un secret protégé par la loi, y compris le secret des affaires, puisse lui être opposé pour l'emploi des fonds publics reçus."
   },
   {
    "num": 9,
    "livre": "Livre I — Missions, audits et contrôles de la Cour des comptes",
    "titre": "Saisine citoyenne et parlementaire",
-   "texte": "Les commissions des finances du Parlement ainsi que toute pétition citoyenne recueillant 50 000 signatures vérifiées peuvent saisir la Cour des comptes d'une demande d'audit prioritaire. La Cour des comptes statue souverainement sur l'inscription de la demande à son programme de travail et motive publiquement un éventuel refus. Un décret en Conseil d'État fixe les modalités de vérification des signatures."
+   "texte": "Les commissions parlementaires compétentes, le président de l'Assemblée nationale, le président du Sénat ainsi que toute pétition citoyenne recueillant 50 000 signatures vérifiées peuvent saisir la Cour des comptes d'une demande d'audit prioritaire. La Cour des comptes statue souverainement sur l'inscription de la demande à son programme de travail et motive publiquement un éventuel refus. Un décret en Conseil d'État fixe les modalités de vérification des signatures. Le rapport demandé est communiqué à l'autorité qui est à l'origine de la demande dans un délai qu'elle détermine après consultation du premier président de la Cour des comptes et qui ne peut excéder douze mois à compter de la saisine."
   },
   {
    "num": 10,
    "livre": "Livre I — Missions, audits et contrôles de la Cour des comptes",
    "titre": "Conflits d'intérêts et départ vers le secteur privé",
-   "texte": "Tout magistrat financier déclare ses intérêts et ne peut participer à l'audit d'un organisme au sein duquel il a exercé des fonctions au cours des cinq dernières années."
+   "texte": "Tout magistrat financier déclare ses intérêts ; le fait de ne pas adresser sa déclaration ou d'omettre d'en déclarer une partie substantielle est puni de trois ans d'emprisonnement et de 45 000 euros d'amende, et toute divulgation des déclarations est punie des peines prévues pour l'atteinte au secret professionnel. Aucun membre de la Cour des comptes ne peut se prévaloir, à l'appui d'une activité politique, de son appartenance à la Cour. Les membres de la Cour remettent une déclaration de situation patrimoniale à la Haute Autorité pour la transparence de la vie publique. Le magistrat ne peut participer à l'audit d'un organisme au sein duquel il a exercé des fonctions au cours des cinq dernières années."
   },
   {
    "num": 11,
@@ -85,13 +85,13 @@
    "num": 14,
    "livre": "Livre II — Responsabilité financière des gestionnaires publics",
    "titre": "Responsabilité des gestionnaires publics",
-   "texte": "I. Engage sa responsabilité devant la chambre du contentieux de la Cour des comptes tout membre du cabinet d'un ministre ou d'un exécutif local, tout agent public civil ou militaire, tout représentant, administrateur ou agent d'un organisme soumis au contrôle de la Cour des comptes ou d'une chambre régionale ou territoriale des comptes, ainsi que toute personne exerçant en fait ces fonctions, qui, par une infraction aux règles relatives à l'exécution des recettes et des dépenses ou à la gestion des biens publics, commet une faute grave ayant causé un préjudice financier significatif. II. Le caractère significatif du préjudice est apprécié au regard du montant et du budget de l'entité concernée. Constitue une faute grave la méconnaissance manifeste et délibérée, ou l'omission caractérisée, d'une obligation dont le justiciable avait connaissance. III. Les membres du Gouvernement ne sont pas justiciables de la chambre. Les élus locaux ne le sont que dans les cas prévus par la loi."
+   "texte": "I. Engage sa responsabilité devant la chambre du contentieux de la Cour des comptes tout membre du cabinet d'un ministre ou d'un exécutif local, tout agent public civil ou militaire, tout représentant, administrateur ou agent d'un organisme soumis au contrôle de la Cour des comptes ou d'une chambre régionale ou territoriale des comptes, ainsi que toute personne exerçant en fait ces fonctions, qui, par une infraction aux règles relatives à l'exécution des recettes et des dépenses ou à la gestion des biens publics, commet une faute grave ayant causé un préjudice financier significatif. II. Le caractère significatif du préjudice est apprécié au regard du montant et du budget de l'entité concernée. Constitue une faute grave la méconnaissance manifeste et délibérée, ou l'omission caractérisée, d'une obligation dont le justiciable avait connaissance. III. Les autorités de tutelle qui ont approuvé les faits sont passibles des mêmes sanctions. IV. Les membres du Gouvernement ne sont pas justiciables de la chambre. Les élus locaux ne le sont que dans les cas prévus par la loi."
   },
   {
    "num": 15,
    "livre": "Livre II — Responsabilité financière des gestionnaires publics",
    "titre": "Sanctions financières et publication nominative",
-   "texte": "I. L'amende ne peut excéder six mois de la rémunération annuelle brute perçue à la date de l'infraction. En cas de pluralité d'infractions, le montant total ne peut excéder le plafond le plus élevé encouru. L'amende est personnelle et ne peut être prise en charge, directement ou par contrat d'assurance, par une personne publique. II. La chambre peut prononcer, à titre complémentaire, une interdiction d'exercer des fonctions d'ordonnateur ou de gestionnaire public pour une durée maximale de cinq ans. Elle peut également ordonner la publication de la décision. III. La publication nominative n'intervient qu'après que la décision est devenue définitive. IV. Lorsque les mêmes faits ont donné lieu à une sanction pénale ou disciplinaire, le montant global des sanctions prononcées ne peut dépasser le montant le plus élevé de l'une des sanctions encourues."
+   "texte": "I. L'amende ne peut excéder six mois du traitement indiciaire brut afférent à l'indice le plus élevé de la fonction publique. En cas de pluralité d'infractions, le montant total ne peut excéder le plafond le plus élevé encouru. L'amende est personnelle et ne peut être prise en charge, directement ou par contrat d'assurance, par une personne publique. II. La chambre peut prononcer, à titre complémentaire, une interdiction d'exercer des fonctions d'ordonnateur ou de gestionnaire public. Elle peut également ordonner la publication de la décision. III. La publication n'intervient qu'après que la décision est devenue définitive ; les nom et prénoms des personnes physiques parties ou tiers sont occultés préalablement à toute mise à disposition du public, et tout élément permettant d'identifier les parties, les tiers, les magistrats et les membres du greffe est également occulté lorsque sa divulgation porterait atteinte à la sécurité ou au respect de la vie privée. IV. Lorsque les mêmes faits ont donné lieu à une sanction pénale ou disciplinaire, le montant global des sanctions prononcées ne peut dépasser le montant le plus élevé de l'une des sanctions encourues. V. Les amendes prononcées en application du présent article sont attribuées au budget de l'État."
   },
   {
    "num": 16,
@@ -109,7 +109,7 @@
    "num": 18,
    "livre": "Livre II — Responsabilité financière des gestionnaires publics",
    "titre": "Séparation des fonctions juridictionnelles",
-   "texte": "Le ministère public, exerçant ses poursuites de manière indépendante, les magistrats chargés de l'instruction et les membres de la formation de jugement sont distincts. Aucun magistrat ne peut siéger dans une affaire qu'il a instruite ou dont il a connu au titre du contrôle. Les débats sont publics et la procédure est contradictoire. Le ministère public apprécie les poursuites ; il agit d'office ou sur déféré des présidents des assemblées parlementaires, des membres du Gouvernement, des juridictions financières, des procureurs de la République, du représentant de l'État, des exécutifs locaux, des commissaires aux comptes de l'organisme et, pour l'infraction prévue à l'article 20, du créancier."
+   "texte": "Le ministère public, exerçant ses poursuites de manière indépendante, les magistrats chargés de l'instruction et les membres de la formation de jugement sont distincts. Aucun magistrat ne peut siéger dans une affaire qu'il a instruite ou dont il a connu au titre du contrôle. Les débats sont publics et la procédure est contradictoire. Le ministère public apprécie les poursuites ; il agit d'office ou sur déféré des présidents des assemblées parlementaires, des membres du Gouvernement, des juridictions financières, des procureurs de la République, du représentant de l'État, des exécutifs locaux, des commissaires aux comptes de l'organisme, du directeur régional, départemental ou local des finances publiques, des chefs de service de l'inspection générale de l'administration, de l'inspection générale des affaires sociales, de l'inspection générale des finances et des inspections ministérielles, de l'Agence française anticorruption, et, pour l'infraction prévue à l'article 20, du créancier."
   },
   {
    "num": 19,
@@ -121,19 +121,19 @@
    "num": 20,
    "livre": "Livre II — Responsabilité financière des gestionnaires publics",
    "titre": "Sanction de l'inexécution d'une décision de justice condamnant une personne publique",
-   "texte": "Le refus délibéré d'un ordonnateur d'exécuter dans le délai légal une décision de justice définitive condamnant une personne publique constitue une faute grave sanctionnée par amende personnelle."
+   "texte": "Tout justiciable est passible des sanctions lorsqu'il refuse délibérément d'exécuter dans le délai légal une décision de justice définitive condamnant une personne publique, ou lorsque ses agissements entraînent la condamnation d'une personne morale de droit public ou d'un organisme de droit privé chargé de la gestion d'un service public à une astreinte en raison de l'inexécution totale ou partielle ou de l'exécution tardive d'une décision de justice ; cette faute grave est sanctionnée par amende personnelle."
   },
   {
    "num": 21,
    "livre": "Livre II — Responsabilité financière des gestionnaires publics",
    "titre": "Octroi d'un avantage injustifié à autrui",
-   "texte": "Le fait pour un gestionnaire public de procurer sciemment à autrui un avantage financier ou matériel injustifié au détriment des finances publiques est sanctionné d'une amende personnelle pouvant atteindre six mois de rémunération. L'infraction suppose que l'auteur ait agi dans un intérêt personnel, direct ou indirect, et que l'avantage ait causé un préjudice à la personne publique. Est passible de l'amende prévue à l'article 15, dans la limite de six mois de rémunération, toute personne, élus locaux compris, qui, sans avoir la qualité de comptable public ni agir sous son contrôle, s'ingère sciemment dans le recouvrement ou le maniement de deniers publics. Les élus locaux sont passibles de la sanction prévue au premier alinéa lorsqu'ils ont engagé leur responsabilité propre par un ordre de réquisition."
+   "texte": "Le fait pour un gestionnaire public de procurer sciemment à une personne morale, à autrui ou à lui-même un avantage injustifié, pécuniaire ou en nature, est sanctionné d'une amende personnelle pouvant atteindre six mois du traitement indiciaire brut de référence. L'infraction suppose que l'auteur ait agi dans un intérêt personnel, direct ou indirect. Est passible de l'amende prévue à l'article 15, dans la limite de six mois du traitement indiciaire brut de référence, toute personne, élus locaux compris, qui, sans avoir la qualité de comptable public ni agir sous son contrôle, s'ingère dans le recouvrement de recettes affectées ou destinées à un organisme public doté d'un poste comptable, dans le cas où elle n'a pas fait l'objet pour les mêmes opérations de poursuites au titre du délit prévu par le code pénal. Les élus locaux sont passibles de la sanction prévue au premier alinéa lorsqu'ils ont engagé leur responsabilité propre par un ordre de réquisition."
   },
   {
    "num": 22,
    "livre": "Livre II — Responsabilité financière des gestionnaires publics",
    "titre": "Prescription",
-   "texte": "L'action se prescrit par cinq années révolues à compter du jour où les faits ont été commis, et par dix années en cas d'ingérence dans le maniement de deniers publics (gestion de fait). Les dispositions des articles 14 à 22 ne s'appliquent qu'aux faits commis après l'entrée en vigueur du présent code. Les faits antérieurs demeurent régis par les dispositions en vigueur à la date où ils ont été commis, sauf application immédiate de celles du présent code qui sont plus douces."
+   "texte": "La Cour des comptes ne peut être saisie par le ministère public après l'expiration d'un délai de cinq années révolues à compter du jour où les faits ont été commis, et de dix années en cas d'ingérence dans le maniement de deniers publics (gestion de fait). L'enregistrement du déféré au ministère public, le réquisitoire introductif ou supplétif, l'ordonnance d'ouverture d'instruction, l'ordonnance de règlement et la décision de renvoi interrompent la prescription. Les dispositions des articles 14 à 22 ne s'appliquent qu'aux faits commis après l'entrée en vigueur du présent code. Les faits antérieurs demeurent régis par les dispositions en vigueur à la date où ils ont été commis, sauf application immédiate de celles du présent code qui sont plus douces."
   },
   {
    "num": 23,
@@ -151,19 +151,19 @@
    "num": 25,
    "livre": "Livre III — Chambres régionales des comptes et contrôle des collectivités",
    "titre": "Organisation des chambres régionales des comptes",
-   "texte": "Les chambres régionales des comptes peuvent être regroupées en pôles interrégionaux par décret en Conseil d'État. Ce décret fixe leur siège, leur ressort et l'affectation des personnels. Les membres des chambres conservent leur statut et leurs garanties d'inamovibilité."
+   "texte": "Les chambres régionales des comptes peuvent être regroupées en pôles interrégionaux par décret en Conseil d'État. Ce décret fixe leur siège, leur ressort et l'affectation des personnels. Les membres des chambres sont inamovibles ; nul magistrat ne peut recevoir, sans son consentement, une affectation nouvelle, même en avancement, et les magistrats ne peuvent, en dehors de leurs fonctions, être requis pour d'autres services publics que le service national."
   },
   {
    "num": 26,
    "livre": "Livre III — Chambres régionales des comptes et contrôle des collectivités",
    "titre": "Libre administration et absence de contrôle d'opportunité",
-   "texte": "Les chambres régionales des comptes contrôlent exclusivement la régularité comptable, la sincérité budgétaire et le respect de la règle d'or ; il leur est interdit de se prononcer sur l'opportunité politique des choix démocratiques des assemblées locales."
+   "texte": "Les chambres régionales des comptes contrôlent les comptes et procèdent à un examen de la gestion portant sur la régularité des actes de gestion, sur l'économie des moyens mis en œuvre et sur l'évaluation des résultats atteints par rapport aux objectifs fixés ; elles peuvent également assurer ces contrôles sur demande motivée du représentant de l'État dans la région ou le département ou de l'autorité territoriale. Il leur est interdit de se prononcer sur l'opportunité politique des choix démocratiques des assemblées locales et des objectifs poursuivis."
   },
   {
    "num": 27,
    "livre": "Livre III — Chambres régionales des comptes et contrôle des collectivités",
    "titre": "Contrôle budgétaire en cas de déficit",
-   "texte": "Lorsqu'un budget local n'est pas voté en équilibre réel ou viole la règle d'or de fonctionnement, la chambre propose sous trente jours au préfet les mesures strictement nécessaires au rétablissement de l'équilibre. Les chambres sont saisies dans les conditions prévues à l'article 39 du Code général des collectivités territoriales minimal et par les dispositions relatives au contrôle budgétaire que ce code maintient en vigueur, le délai de proposition étant de trente jours."
+   "texte": "Lorsqu'un budget local n'est pas voté en équilibre réel, viole la règle d'or de fonctionnement, ou lorsque l'approbation des comptes fait apparaître un déficit égal ou supérieur à 10 % des recettes de la section de fonctionnement pour une commune de moins de 20 000 habitants et à 5 % dans les autres cas, la chambre, saisie par le représentant de l'État dans un délai de trente jours à compter de la transmission, propose à la collectivité dans un délai de trente jours à compter de sa saisine les mesures nécessaires au rétablissement de l'équilibre budgétaire et demande à l'organe délibérant une nouvelle délibération ; si celle-ci est insuffisante, le représentant de l'État règle le budget. Les chambres sont saisies dans les conditions prévues par le code général des collectivités territoriales pour le contrôle des actes budgétaires des collectivités et de leurs établissements publics."
   },
   {
    "num": 28,
@@ -181,7 +181,7 @@
    "num": 30,
    "livre": "Livre III — Chambres régionales des comptes et contrôle des collectivités",
    "titre": "Procédure contradictoire avant publication",
-   "texte": "Tout rapport d'audit fait l'objet d'une phase contradictoire unique de soixante jours maximum avant publication en open data. Les observations provisoires sont notifiées à l'organisme contrôlé ainsi qu'à toute personne nominativement mise en cause, y compris les anciens dirigeants, qui disposent du même délai pour répondre. Leurs réponses sont publiées avec le rapport."
+   "texte": "Avant les observations provisoires, un entretien a lieu entre le magistrat rapporteur, et s'il y a lieu le président de la chambre, et l'ordonnateur ainsi que l'ordonnateur ou le dirigeant qui était en fonctions au cours de l'exercice examiné. Les observations provisoires, puis le rapport d'observations définitives, sont notifiés à l'organisme contrôlé ainsi qu'à toute personne nominativement mise en cause, y compris les anciens dirigeants, qui disposent d'un délai d'un mois à chaque fois pour remettre une réponse écrite au greffe ; leurs réponses sont publiées avec le rapport. Avant l'arrêt définitif des observations, les dirigeants des services ou organismes contrôlés, les autorités de tutelle et toute autre personne explicitement mise en cause sont entendus à leur demande. Le rapport fait l'objet d'une phase contradictoire avant publication en open data."
   },
   {
    "num": 31,
@@ -199,7 +199,7 @@
    "num": 33,
    "livre": "Livre III — Chambres régionales des comptes et contrôle des collectivités",
    "titre": "Accès numérique aux écritures comptables",
-   "texte": "Les juridictions financières disposent d'un accès numérique direct en lecture aux bases comptables publiques (Chorus, comptes locaux) pour conduire leurs audits sans mobiliser les agents locaux. L'accès est réservé aux personnels nominativement habilités et s'effectue dans le respect du règlement (UE) 2016/679, de la loi n° 78-17 du 6 janvier 1978 et du référentiel général de sécurité. Il fait l'objet d'une traçabilité."
+   "texte": "Les juridictions financières sont habilitées à accéder à tous documents, données et traitements, de quelque nature que ce soit, relatifs à la gestion des collectivités, de leurs établissements publics et des autres organismes soumis à leur contrôle, ou nécessaires à l'exercice de leurs attributions, et à se les faire communiquer sur pièces et sur place, sans qu'un secret protégé par la loi puisse leur être opposé ; les agents des services financiers sont déliés du secret professionnel à leur égard et peuvent exercer directement ce droit de communication. Elles disposent en outre d'un accès numérique direct en lecture aux bases comptables publiques (Chorus, comptes locaux). L'accès est réservé aux personnels nominativement habilités et s'effectue dans le respect du règlement (UE) 2016/679, de la loi n° 78-17 du 6 janvier 1978 et du référentiel général de sécurité. Il fait l'objet d'une traçabilité."
   },
   {
    "num": 34,
@@ -217,7 +217,7 @@
    "num": 36,
    "livre": "Livre III — Chambres régionales des comptes et contrôle des collectivités",
    "titre": "Coopération avec les commissaires aux comptes privés",
-   "texte": "La Cour des comptes peut librement recourir à des cabinets d'audit indépendants pour des missions techniques spécialisées. Les intervenants sont soumis au secret professionnel et aux obligations prévues à l'article 10. Ils ne peuvent auditer un organisme auquel ils ont fourni des prestations au cours des trois dernières années."
+   "texte": "La Cour des comptes peut librement recourir à des cabinets d'audit indépendants pour des missions techniques spécialisées. Les intervenants sont soumis au secret professionnel et aux mêmes obligations de déclaration d'intérêts que les magistrats financiers. Ils ne peuvent être désignés pour une mission relative à une affaire dont ils ont eu à connaître, même indirectement, au titre de l'exercice de leurs fonctions, ni auditer un organisme auquel ils ont fourni des prestations au cours des trois dernières années."
   },
   {
    "num": 37,
@@ -241,7 +241,7 @@
    "num": 40,
    "livre": "Livre IV — Budget, transition et abrogation",
    "titre": "Confidentialité des données fiscales, RGPD et secret des affaires",
-   "texte": "Les publications open data respectent le secret fiscal individuel, la défense nationale et le secret des affaires. Les publications comportant des données à caractère personnel sont conformes au règlement (UE) 2016/679. Les mentions nominatives des décisions de sanction sont retirées à l'expiration d'un délai de cinq ans."
+   "texte": "Les publications open data respectent le secret fiscal individuel, la défense nationale et le secret des affaires. Les publications comportant des données à caractère personnel sont conformes au règlement (UE) 2016/679. Les nom et prénoms des personnes physiques mentionnées dans les arrêts, lorsqu'elles sont parties ou tiers, sont occultés préalablement à leur mise à la disposition du public ; tout élément permettant d'identifier les parties, les tiers, les magistrats et les membres du greffe est également occulté lorsque sa divulgation porterait atteinte à la sécurité ou au respect de la vie privée. Les données d'identité des magistrats et des membres du greffe ne peuvent faire l'objet d'une réutilisation ayant pour objet ou pour effet d'évaluer, d'analyser, de comparer ou de prédire leurs pratiques professionnelles, sous peine des sanctions pénales prévues."
   },
   {
    "num": 41,
@@ -289,13 +289,13 @@
    "num": 48,
    "livre": "Livre II — Responsabilité financière des gestionnaires publics",
    "titre": "Périmètre des justiciables et causes d'exonération complémentaires",
-   "texte": "Outre les personnes mentionnées à l'article 14, relèvent de la chambre du contentieux les dirigeants, représentants et agents des organismes privés financés majoritairement sur fonds publics ou soumis au contrôle des juridictions financières, ainsi que les élus locaux dans les seuls cas de gestion de fait, d'inexécution d'une décision de justice, d'ordre de réquisition ou d'octroi d'un avantage injustifié dans un intérêt personnel. Ne sont pas justiciables les personnes qui ne disposent d'aucun pouvoir de décision financière ni les administrateurs bénévoles d'associations n'exerçant pas de mandat de gestion. Est exonéré le justiciable qui justifie d'une délibération préalable de l'organe délibérant dûment informé, d'un ordre écrit préalable de son supérieur hiérarchique ou d'une autorité ministérielle, ou de circonstances constitutives de la force majeure. Lorsqu'il a suivi les instructions préalables de son supérieur, la responsabilité de celui-ci se substitue à la sienne, sauf si l'instruction était manifestement illégale et de nature à compromettre gravement un intérêt public."
+   "texte": "Outre les personnes mentionnées à l'article 14, relèvent de la chambre du contentieux les dirigeants, représentants et agents des organismes privés financés majoritairement sur fonds publics ou soumis au contrôle des juridictions financières, ainsi que les élus locaux dans les seuls cas de gestion de fait, d'inexécution d'une décision de justice, d'ordre de réquisition ou d'octroi d'un avantage injustifié dans un intérêt personnel. Ne sont pas justiciables les administrateurs ou agents non rémunérés des organismes de protection sociale soumis au contrôle de la Cour des comptes et des associations de bienfaisance assujetties à ce contrôle. Est exonéré le justiciable qui justifie d'une délibération préalable de l'organe délibérant dûment informé présentant un lien direct avec l'affaire, d'un ordre écrit préalable émanant d'une autorité dûment informée, ou de circonstances exceptionnelles ou constitutives de la force majeure. Le comptable n'est pas responsable des opérations qu'il a effectuées sur réquisition régulière de l'ordonnateur. Lorsqu'il a suivi les instructions préalables de son supérieur, la responsabilité de celui-ci se substitue à la sienne, sauf si l'instruction était manifestement illégale et de nature à compromettre gravement un intérêt public."
   },
   {
    "num": 49,
    "livre": "Livre II — Responsabilité financière des gestionnaires publics",
    "titre": "Autres infractions financières et régime des sanctions",
-   "texte": "Engage également sa responsabilité financière tout justiciable qui :\n1° engage une dépense sans respecter les règles de contrôle budgétaire ou sans avoir qualité à cet effet ;\n2° omet sciemment de produire ses comptes ou fait obstacle à l'exercice du contrôle des juridictions financières ;\n3° par faute grave dans le contrôle ou la surveillance qu'il lui appartient d'exercer, permet la commission d'une infraction financière. L'amende ne peut excéder un mois, pour les infractions formelles des 1° et 2°, et six mois, pour les autres infractions, du traitement indiciaire brut afférent à l'indice le plus élevé de la fonction publique. La juridiction tient compte de la gravité des faits, de leur éventuelle réitération et de la situation personnelle du justiciable ; elle peut prononcer une dispense de peine. Le recouvrement des amendes s'effectue comme en matière de créances de l'État."
+   "texte": "Engage également sa responsabilité financière tout justiciable qui :\n1° engage une dépense sans respecter les règles de contrôle budgétaire ou sans avoir qualité à cet effet ;\n2° ne produit pas les comptes dans les conditions fixées par décret en Conseil d'État, ou fait obstacle à l'exercice du contrôle des juridictions financières ;\n3° occupant un emploi de direction au sein d'un organisme soumis au contrôle, cause un préjudice financier significatif par des carences graves dans les contrôles qui lui incombaient ou par des omissions ou négligences répétées dans son rôle de direction. Sont également punissables : le refus de communiquer les pièces aux juridictions financières, puni d'une amende pouvant atteindre 15 000 euros ou, en cas d'injonction, 1 000 euros par jour de retard, jugé par la chambre du contentieux sans instruction préalable dans un délai de huit jours à juge unique ; et les agissements ayant pour effet de faire échec à une procédure de mandatement d'office. L'amende ne peut excéder un mois, pour les infractions formelles des 1° et 2°, et six mois, pour les autres infractions, du traitement indiciaire brut afférent à l'indice le plus élevé de la fonction publique. La juridiction tient compte de la gravité des faits, de leur éventuelle réitération et de la situation personnelle du justiciable ; elle peut prononcer une dispense de peine lorsqu'il apparaît que le dommage causé est réparé et que le trouble causé par l'infraction a cessé. Le recouvrement des amendes s'effectue comme en matière de créances de l'État."
   },
   {
    "num": 50,
@@ -307,13 +307,13 @@
    "num": 51,
    "livre": "Livre II — Responsabilité financière des gestionnaires publics",
    "titre": "Audience, jugement et voies de rétractation",
-   "texte": "À l'issue de l'instruction, le procureur général décide soit le classement, soit le renvoi devant la chambre du contentieux. Les débats sont publics, sauf huis clos ordonné pour préserver l'ordre public, l'intimité de la vie privée ou un secret protégé par la loi ; la personne poursuivie ou son conseil a la parole en dernier. La chambre statue par arrêt motivé, notifié aux parties et au ministère public. Les arrêts peuvent faire l'objet d'un recours en révision en cas de découverte d'un élément nouveau de nature à remettre en cause la décision, ainsi que d'une rectification d'erreur matérielle. Un décret en Conseil d'État précise les délais et modalités de la procédure."
+   "texte": "À l'issue de l'instruction, le procureur général décide soit le classement, soit le renvoi devant la chambre du contentieux. Les débats sont publics, sauf huis clos ordonné pour préserver l'ordre public, l'intimité de la vie privée ou un secret protégé par la loi ; la personne poursuivie ou son conseil a la parole en dernier. Le délibéré des juges est secret ; les décisions sont prises à la majorité des voix. La chambre statue par arrêt motivé, notifié aux parties et au ministère public. La transmission au Conseil d'État d'une question prioritaire de constitutionnalité obéit aux règles définies par l'ordonnance organique relative au Conseil constitutionnel. Les arrêts peuvent faire l'objet d'un recours en révision en cas de découverte d'un élément nouveau de nature à remettre en cause la décision, ainsi que d'une rectification d'erreur matérielle. Un décret en Conseil d'État précise les délais et modalités de la procédure."
   },
   {
    "num": 52,
    "livre": "Livre II — Responsabilité financière des gestionnaires publics",
    "titre": "Cour d'appel financière",
-   "texte": "La Cour d'appel financière est présidée par le premier président de la Cour des comptes et comprend, en nombre égal, quatre conseillers d'État, quatre conseillers maîtres à la Cour des comptes et deux personnalités qualifiées nommées pour cinq ans par décret. Elle siège en formation collégiale d'au moins cinq membres comprenant au moins un conseiller d'État et un conseiller maître ; aucun membre ayant connu de l'affaire en première instance ou au titre du contrôle ne peut siéger. Les fonctions du ministère public sont exercées par le procureur général près la Cour des comptes. L'appel, ouvert aux parties condamnées et au ministère public dans les deux mois de la notification, est suspensif et jugé selon les mêmes garanties de publicité, de contradiction et d'impartialité qu'en première instance ; l'arrêt peut faire l'objet d'un pourvoi en cassation devant le Conseil d'État."
+   "texte": "La Cour d'appel financière est présidée par le premier président de la Cour des comptes et comprend, en nombre égal, quatre conseillers d'État, quatre conseillers maîtres à la Cour des comptes et deux personnalités qualifiées justifiant d'une expérience supérieure à dix ans dans le domaine de la gestion publique, nommées par décret. Elle siège en formation collégiale d'au moins cinq membres comprenant au moins un conseiller d'État et un conseiller maître ; aucun membre ayant connu de l'affaire en première instance ou au titre du contrôle ne peut siéger. Les fonctions du ministère public sont exercées par le procureur général près la Cour des comptes. Dès leur nomination, les membres de la Cour d'appel financière remettent au président de la Cour d'appel financière une déclaration exhaustive, exacte et sincère de leurs intérêts. L'appel, ouvert aux parties condamnées et au ministère public dans le délai de recours, est suspensif et jugé selon les mêmes garanties de publicité, de contradiction et d'impartialité qu'en première instance ; l'arrêt peut faire l'objet d'un pourvoi en cassation devant le Conseil d'État."
   }
  ],
  "reglement": [
