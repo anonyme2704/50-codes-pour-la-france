@@ -11046,6 +11046,83 @@
   "reserve": ""
  },
  {
+  "id": "T-463",
+  "code": "expropriation",
+  "articles": [
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L8",
+   "L9",
+   "L10"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : saisine du juge par la partie la plus diligente à défaut d'accord dans le délai d'un mois après la notification de l'offre écrite d'acquisition amiable, sans condition de motivation par trois mutations DVF (R. 311-9, R. 311-5, L. 311-6, L. 311-4) ; cessions de gré à gré à des personnes privées pour lotissements d'habitation ou d'industrie et pour réserves foncières maintenues (L. 411-1 1° et 6°, L. 221-1 C. urb.) ; délai d'un an, porté à dix-huit mois si décret en Conseil d'État, pour prononcer ou refuser la DUP après la clôture de l'enquête (L. 121-2) ; dérogation expresse de l'article 12 à l'enquête préalable (L. 122-4) ; notification aux locataires et preneurs à bail rural quand le domicile est inconnu (R. 131-6) ; durée de la DUP portée à dix ans seulement si l'opération est prévue par un document d'urbanisme (L. 121-4) ; emprise totale avec les seuils anciens (quart de la contenance, dix ares, contiguïté, exploitation agricole empêchée dans des conditions normales) et demande adressée au juge dans le délai d'un mois (L. 242-1, L. 242-3, R. 311-5) ; recours contre la DUP de deux mois à compter de sa notification ou de sa publication ; délai de six mois de jugement conservé pour les infrastructures d'importance nationale (imposé par le test du compilateur) sans suppression de la voie d'appel ; dossier de DUP accompagné seulement de l'estimation sommaire du coût des acquisitions et de l'appréciation sommaire des dépenses (R. 112-4 5°, R. 112-5 4°).",
+  "source": "Code de l'expropriation L. 121-2, L. 121-4, L. 122-4, L. 242-1, L. 242-3, L. 311-4, L. 311-6, L. 411-1 ; R. 112-4, R. 112-5, R. 131-6, R. 311-5, R. 311-9 ; code de l'urbanisme L. 221-1 ; tests compile_code_expropriation_minimal.py",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-464",
+  "code": "expropriation",
+  "articles": [
+   "L12",
+   "L14",
+   "L15",
+   "L16",
+   "L17",
+   "L19",
+   "L20",
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : expropriation pour insalubrité/péril complétée : arrêté ayant prescrit la démolition ou l'interdiction définitive d'habiter ou d'utiliser, cas exceptionnel des immeubles indispensables à la résorption, deux arrêtés non exécutés en dix ans limitée au lot de copropriété, obligation de relogement y compris des propriétaires, indemnité provisionnelle au moins égale à l'évaluation administrative et prise de possession postérieure d'un mois (deux mois) à la publication de l'acte (L. 511-1, L. 511-2, L. 512-1, L. 512-2) ; déduction du coût des travaux non réalisés sans réduction au terrain nu, valeur au terrain nu moins frais de démolition sauf propriétaires occupants depuis deux ans (L. 322-7, L. 511-6) ; estimation à la date de la décision de première instance, dates de référence complètes (DUP sans enquête, débat public, ZAC, emplacement réservé, droit de préemption), servitudes et restrictions permanentes prises en compte sauf intention dolosive, exclusions de changements de valeur élargies, règle anti-spéculation des améliorations, plafonnement à l'estimation administrative en cas de mutation récente (L. 322-1, L. 322-2, L. 322-6, L. 322-9, L. 322-3 ; C. urb. L. 213-4, L. 215-18) ; délai d'un mois impératif pour quitter les lieux (L. 231-1) ; incompatibilité du commissaire du gouvernement (R. 212-1) ; indemnisation des titulaires de droits personnels après justification, usufruit et caution, local commercial équivalent dans la même agglomération (R. 323-2, L. 321-2, L. 322-12, L. 222-2) ; intérêts au taux légal sur demande dans les trois mois de la signification de la décision définitive ou de l'acte authentique de cession (R. 323-14) ; condamnation de la partie tenue aux dépens ou qui perd son procès, avec pouvoir du juge de ne pas condamner (art. 700 CPC) ; rétrocession : nouvelle DUP, valeur de vente estimée comme pour l'expropriation, déchéance d'un mois pour signer et payer, recours à peine de déchéance dans les deux mois de la réception de la notification du rejet (L. 421-1 à L. 421-3, R. 421-6).",
+  "source": "Code de l'expropriation L. 231-1, L. 321-2, L. 322-1 à L. 322-3, L. 322-6, L. 322-7, L. 322-9, L. 322-12, L. 421-1 à L. 421-3, L. 511-1, L. 511-2, L. 511-6, L. 512-1, L. 512-2, L. 222-2 ; R. 112-4, R. 112-5, R. 212-1, R. 323-2, R. 323-14, R. 421-6 ; code de l'urbanisme L. 213-4, L. 215-18, L. 314-2 ; code de procédure civile art. 700",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-465",
+  "code": "expropriation",
+  "articles": [
+   "L22",
+   "L23",
+   "L24",
+   "L25",
+   "L32",
+   "L36",
+   "L37",
+   "L38"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : acompte de 50 % des offres de l'expropriant après saisine du juge et ordonnance, plafonné à 50 % des estimations administratives, ouvert aux propriétaires occupants et aux locataires/preneurs commerçants, artisans, industriels ou agricoles, sauf obstacle au paiement ou relogement assuré ; délai de statuer supprimé (L. 323-3) ; relogement de tous les occupants de locaux à usage d'habitation, professionnel ou mixte, délai d'un mois (L. 314-2 C. urb., L. 231-1) ; extrême urgence par décret pris sur l'avis conforme du Conseil d'État, indemnité provisionnelle égale à l'évaluation administrative ou à l'offre si supérieure, paiement ou consignation dans la quinzaine sous peine de caducité, plan de relogement pour les immeubles bâtis d'habitation, obligation de poursuivre dans le mois, indemnité spéciale de rapidité (L. 521-1, L. 521-3 à L. 521-5, L. 522-1, L. 522-3, L. 522-4) ; servitudes d'utilité publique jugées comme en matière d'expropriation avec option de rachat intégral (L. 331-2) ; la loi définit les cas d'expropriation, l'acte administratif constate l'utilité publique (L. 121-1) ; prise de possession aussi sur acceptation ou validation d'un local de remplacement, indemnisation de tous les droits personnels éteints (L. 222-1, L. 222-2) ; consignation du surplus en appel seulement sur indices sérieux et autorisation du premier président de la cour d'appel (L. 331-3) ; caducité de plein droit de l'accord de cession amiable publié si l'acte définitif n'est pas publié dans les six mois (L. 323-2).",
+  "source": "Code de l'expropriation L. 222-1, L. 222-2, L. 231-1, L. 323-2, L. 323-3, L. 331-2, L. 331-3, L. 521-1, L. 521-3 à L. 521-5, L. 522-1, L. 522-3, L. 522-4, L. 121-1 ; code de l'urbanisme L. 314-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-466",
+  "code": "expropriation",
+  "articles": [
+   "L5",
+   "L9",
+   "L12",
+   "L35"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet : enquête publique unique de quinze jours portée à trente jours pour les projets soumis à évaluation des incidences (art. 5, dir. 2011/92/UE) ; délai de jugement administratif de six mois pour les infrastructures d'importance nationale conservé (art. 9, imposé par le test du compilateur) ; saisine du juge quinze jours après la notification de l'offre en procédure accélérée pour péril/insalubrité (art. 12) ; entrée en vigueur douze mois après la promulgation (art. 35).",
+  "source": "tests compile_code_expropriation_minimal.py ; directive 2011/92/UE art. 6",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-82",
   "code": "forestier",
   "articles": [
