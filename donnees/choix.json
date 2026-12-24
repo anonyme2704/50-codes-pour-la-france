@@ -2397,6 +2397,19 @@
   "reserve": ""
  },
  {
+  "id": "T-520",
+  "code": "cgct",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manche red team / blue team (décision CETATEXT000055259040, CAA Nantes) : la garantie d'un espace d'expression à l'opposition s'étend à toute diffusion d'informations générales par la collectivité, quel qu'en soit le support (bulletin, lettre électronique, site, réseaux sociaux), comme l'ancien article L. 2121-27-1 CGCT (maintenu par l'article 7).",
+  "source": "CGCT L. 2121-27-1 ; décision CETATEXT000055259040",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-35",
   "code": "cgfp",
   "articles": [
@@ -10234,6 +10247,19 @@
   "position": "",
   "regle": "Choix propres au projet, sans position publique connue : déclaration de candidature par voie numérique (avec maintien du dépôt matériel) et récépissé provisoire sous 24 heures (art. 8), publication en open data bureau par bureau dès le soir du scrutin (art. 14), publication en open data des recettes et dépenses électorales supérieures à 1 000 euros (art. 27), délai maximal de soixante jours pour le versement du remboursement forfaitaire (art. 28), délai de jugement de soixante jours en première instance hors renouvellement général pour le contentieux local (art. 42), et bilan triennal open data de la participation, du coût des scrutins et des délais du contentieux (art. 52).",
   "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-521",
+  "code": "electoral",
+  "articles": [
+   "L6"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Manche red team / blue team (décision JURITEXT000055193110, Cass. civ. 2, 5 nov. 2026, n° 26-12.968) : le pourvoi en cassation contre le jugement d'inscription ou de radiation sur une liste électorale n'est ouvert qu'aux parties à l'instance et, dans tous les cas, au représentant de l'Etat dans le département (CPC art. 609 ; Cass. civ. 2, 8 mars 1978, n° 78-60.102).",
+  "source": "Code électoral L. 20 ; CPC art. 609 ; Cass. civ. 2, 5 nov. 2026, n° 26-12.968",
   "option": "",
   "reserve": ""
  },

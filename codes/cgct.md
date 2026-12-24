@@ -63,7 +63,7 @@ La collectivité protège ses élus contre les violences, menaces et outrages su
 
 **Article 11. Communication des collectivités**
 
-Les bulletins d'information locaux se limitent à l'information factuelle sur les services publics et garantissent un espace d'expression équitable à l'opposition ; toute campagne de communication politique financée par l'impôt local est interdite.
+Toute diffusion par la collectivité d'informations générales sur ses réalisations et sa gestion, quel qu'en soit le support (bulletin d'information, lettre d'information électronique, site internet, réseaux sociaux), se limite à l'information factuelle sur les services publics et garantit un espace d'expression équitable à l'opposition ; toute campagne de communication politique financée par l'impôt local est interdite.
 
 
 ### Livre II — Compétences et intercommunalité
