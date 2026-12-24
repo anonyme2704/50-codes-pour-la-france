@@ -19092,5 +19092,18 @@
   "source": "tests compile_code_voirie_minimal.py ; code_voirie_minimal/exigences_ue.py ; lots voirie_lot1.md à voirie_lot3.md (chiffres introuvables déclarés)",
   "option": "",
   "reserve": ""
+ },
+ {
+  "id": "T-518",
+  "code": "voirie",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Jurisprudence : la répression des contraventions de grande voirie routière relève de la juridiction judiciaire, non du juge administratif (ancien article L. 116-1 du code de la voirie routière ; Tribunal des conflits, 13 avril 2015, n° 3993 ; Cass. crim. 1957 ; CE, 30 novembre 2020, n° 432095). La phrase « devant le juge administratif » est remplacée par « devant la juridiction judiciaire ».",
+  "source": "Code de la voirie routière L. 116-1 ; TC 13 avril 2015 n° 3993 ; CE 30 nov. 2020 n° 432095",
+  "option": "",
+  "reserve": ""
  }
 ]
