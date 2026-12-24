@@ -11512,6 +11512,88 @@
   "reserve": ""
  },
  {
+  "id": "T-475",
+  "code": "minier",
+  "articles": [
+   "L1",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L7",
+   "L9",
+   "L10",
+   "L11",
+   "L13",
+   "L14",
+   "L15",
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : exploitation des mines seulement par concession ou par l'Etat (L. 131-1) (art. 1) ; renvoi interne des délais corrigé (art. 3) ; exception de maintenance/sécurité du puits pour la fracturation hydraulique (L. 111-13 maintenu) (art. 4) ; cession/amodiation soumise à autorisation préalable avec condition suspensive et nullité des actes irréguliers (L. 143-3, L. 143-5, L. 143-11), garantie bancaire possible mais pas d'hypothèque du droit de concession (L. 132-8) (art. 5) ; prolongations de concession plafonnées à 25 ans avec mise en concurrence et enquête publique (L. 142-3, L. 142-4) (art. 6) ; redevance tréfoncière fixée par l'acte de concession (L. 132-15), indemnité fixée comme en matière d'expropriation par le juge de l'expropriation (L. 153-13), droit d'acquisition du sol au-delà d'un an d'occupation (L. 153-7), interdiction des puits/sondages > 100 m et galeries dans un rayon de 50 m des habitations sans consentement (L. 153-2) (art. 7) ; confidentialité des données d'exploration : 10 ans, 20 ans max pour les sismiques hydrocarbures, échantillons à terre immédiatement publics (L. 413-1, L. 412-3) (art. 9) ; PER et concession accordés après mise en concurrence (L. 122-2, L. 132-4) (art. 10) ; droit de suite : le titulaire du PER est seul à pouvoir demander la concession sans mise en concurrence pendant la validité du permis (L. 132-6) (art. 11) ; retraitement des haldes réservé au titulaire d'un titre minier, sinon régime ICPE (L. 137-1, L. 335-1) (art. 13) ; seuils de la géothermie de minime importance fixés par décret en Conseil d'Etat, assurance obligatoire des professionnels du forage (L. 112-2, L. 164-1-1) (art. 14) ; géothermie profonde : permis unique de l'article 3, présomption d'intérêt public majeur du règlement (UE) 2024/1252 (art. 15) ; exploitation des stockages souterrains seulement par concession, accès des tiers aux sites de CO2 (L. 231-1, L. 229-32 ; dir. 2009/31/CE) (art. 17).",
+  "source": "Code minier (nouveau) L. 111-13, L. 112-2, L. 122-2, L. 131-1, L. 132-4, L. 132-6, L. 132-8, L. 132-15, L. 137-1, L. 142-3, L. 142-4, L. 143-3, L. 143-5, L. 143-11, L. 153-2, L. 153-7, L. 153-13, L. 164-1-1, L. 231-1, L. 229-32, L. 335-1, L. 412-3, L. 413-1 ; code de l'environnement L. 214-3 ; règlements (UE) 2024/1252, directives 2009/31/CE, 2012/18/UE",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-476",
+  "code": "minier",
+  "articles": [
+   "L19",
+   "L20",
+   "L23",
+   "L24",
+   "L27",
+   "L28",
+   "L29",
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : plateau continental et ZEE soumis au régime des substances de mine, autres ressources non biologiques à autorisation préalable (L. 123-1, L. 125-1, L. 134-13) (art. 19) ; forages scientifiques : déclaration préalable sans acceptation tacite, valence avec la législation sur l'eau (L. 411-1, L. 411-2) (art. 20) ; destruction du matériel : critère de l'absence de mesures techniques raisonnables (L. 512-9 maintenu) (art. 23) ; garantie financière couvrant aussi surveillance, maintien en sécurité et interventions en cas d'accident, hors indemnisations aux tiers (L. 162-2, L. 516-1 C. env.) (art. 24) ; arrêt définitif : délai de 8 mois renouvelable une fois pour l'exécution des mesures de remise en état, puis 30 ans d'obligations de prévention/remédiation/surveillance avec pouvoirs de police maintenus (L. 163-9, L. 162-2) (art. 27) ; réparation des dommages : défaillance ou disparition du responsable, tous dommages y compris sanitaires et environnementaux, hors périmètre et durée du titre, l'Etat garant (L. 155-3 maintenu) (art. 28) ; servitudes d'après-mine pour dangers/risques très importants (santé, sécurité, environnement, affaissements, gaz dangereux), transfert à l'Etat après transmission des données et versement du coût des 10 premières années de surveillance (L. 174-5-1, L. 174-1, L. 174-2) (art. 29) ; amende administrative 45 000 € et astreinte 4 500 €/jour (L. 173-2, L. 171-8 II 4° C. env.) ; détention de mercure/concasseur en Guyane : récépissé exigé au-delà d'un mois, copie du récépissé pour le transport (L. 512-1 I bis maintenu, L. 621-12, L. 621-13) (art. 32).",
+  "source": "Code minier (nouveau) L. 123-1, L. 125-1, L. 134-13, L. 155-3, L. 162-2, L. 163-9, L. 173-2, L. 174-1, L. 174-2, L. 174-5-1, L. 411-1, L. 411-2, L. 512-1, L. 512-9, L. 621-12, L. 621-13 ; code de l'environnement L. 171-8, L. 214-3, L. 516-1, titre Ier du livre V",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-477",
+  "code": "minier",
+  "articles": [
+   "L34",
+   "L36",
+   "L38",
+   "L42",
+   "L46",
+   "L47",
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : open data élargi aux demandes en cours, titres et autorisations en validité, carte des périmètres, standard ouvert, actualisation trimestrielle (L. 113-4) (art. 34) ; stabilité fiscale de 10 ans sous réserve de la révision annuelle des tarifs en loi de finances (art. 36) ; tous les titres et autorisations antérieurs maintenus jusqu'à leur échéance, y compris permis d'exploitation (L. 111-11) (art. 38) ; déclarations minières valant déclaration au titre de la législation sur l'eau pour les procédures hors permis unique (L. 162-11) (art. 42) ; liste des directives « non reprises » corrigée (92/91/CEE, 2006/21/CE, 2009/31/CE sont reprises) et PPRM révisés selon les formes de leur élaboration (L. 174-5) (art. 46) ; expropriation en cas de risque grave : procédure d'extrême urgence du code de l'expropriation, présomption anti-spéculation pour les acquisitions postérieures à l'enquête publique du PPRM, information annuelle des élus au comité de suivi (L. 174-7, L. 174-8, L. 174-4) (art. 47) ; stockages souterrains : réserve du régime ICPE (titre Ier du livre V du C. env.), rapport annuel de l'exploitant communiqué aux collectivités, sanction de retrait pour inactivité persistante ou gaz naturel compromettant la sécurité d'approvisionnement (L. 261-1, L. 271-1, L. 272-1, L. 172-1, L. 273-1) (art. 48).",
+  "source": "Code minier (nouveau) L. 111-11, L. 113-4, L. 162-11, L. 172-1, L. 174-4, L. 174-5, L. 174-7, L. 174-8, L. 261-1, L. 271-1, L. 272-1, L. 273-1 ; code de l'environnement titre Ier du livre V, L. 562-1 à L. 562-7 ; code de l'expropriation (extrême urgence)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-478",
+  "code": "minier",
+  "articles": [
+   "L2",
+   "L3",
+   "L8",
+   "L15",
+   "L27",
+   "L36"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet : plafonds de délais du règlement (UE) 2024/1252 (27 mois extraction, 15 mois transformation/recyclage) et permis unique accéléré (6 mois PER, 18 mois concession) conservés bien que sans équivalent chiffré dans l'ancien code national (art. 2 et 3, imposés par le test du compilateur) ; partage d'au moins 50 % de la redevance minière avec les communes et départements (art. 8, imposé par le test) ; délai de six mois pour le constat de l'arrêt définitif des travaux (art. 27, imposé par le test), le délai de huit mois renouvelable une fois de l'article L. 163-9 étant rétabli pour l'exécution des mesures de remise en état ; stabilité fiscale affichée de dix ans (art. 36, imposée par le test) sous réserve de la révision annuelle des tarifs.",
+  "source": "tests compile_code_minier_minimal.py ; règlement (UE) 2024/1252 art. 11 ; code minier (nouveau) L. 163-9",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-mutualite-1",
   "code": "mutualite",
   "articles": [

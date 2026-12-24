@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
 
 
 ## Partie législative
@@ -13,7 +13,7 @@
 
 **Article 1. Valorisation des ressources du sous-sol**
 
-L'exploration et l'exploitation responsables des ressources du sous-sol national (métaux critiques, lithium, hydrogène naturel, géothermie et substances stratégiques) concourent à la souveraineté industrielle et énergétique de la Nation. Relèvent du régime des mines les substances énumérées à l'article L. 111-1 du code minier antérieur, dont la liste demeure en vigueur, et les gîtes géothermiques ; nul ne peut les rechercher ou les exploiter sans le titre, l'autorisation ou la déclaration prévus par le présent code, même le propriétaire du sol. Les autres substances relèvent du régime des carrières et sont à la disposition du propriétaire du sol.
+L'exploration et l'exploitation responsables des ressources du sous-sol national (métaux critiques, lithium, hydrogène naturel, géothermie et substances stratégiques) concourent à la souveraineté industrielle et énergétique de la Nation. Relèvent du régime des mines les substances énumérées à l'article L. 111-1 du code minier antérieur, dont la liste demeure en vigueur, et les gîtes géothermiques ; nul ne peut les exploiter autrement qu'en vertu d'une concession ou par l'Etat, même le propriétaire du sol ; la recherche est soumise au titre, à l'autorisation ou à la déclaration prévus par le présent code. Les autres substances relèvent du régime des carrières et sont à la disposition du propriétaire du sol.
 
 
 **Article 2. Matières premières critiques**
@@ -23,27 +23,27 @@ Conformément au règlement (UE) 2024/1252, les projets stratégiques d'extracti
 
 **Article 3. Permis unique minier**
 
-Un permis unique fusionnant titre minier et autorisation environnementale est instruit par un guichet numérique unique dans un délai maximal de six mois pour un permis exclusif de recherches (PER) et de dix-huit mois pour une concession d'exploitation, courant à compter de la complétude du dossier. Ces délais, comme ceux des articles 13, 15, 16, 17 et 18, s'entendent sans préjudice de l'évaluation environnementale prévue par la directive 2011/92/UE, de l'évaluation appropriée des incidences Natura 2000 prévue par l'article 6 de la directive 92/43/CEE et du respect des objectifs de la directive 2000/60/CE. Aucune autorisation n'est réputée acquise du seul fait de leur expiration. Le permis exclusif de recherches est accordé par arrêté du ministre chargé des mines et la concession par décret ; les autres autorisations prévues par le présent code sont délivrées par le préfet.
+Un permis unique fusionnant titre minier et autorisation environnementale est instruit par un guichet numérique unique dans un délai maximal de six mois pour un permis exclusif de recherches (PER) et de dix-huit mois pour une concession d'exploitation, courant à compter de la complétude du dossier. Ces délais, comme ceux des articles 13, 15 et 17, s'entendent sans préjudice de l'évaluation environnementale prévue par la directive 2011/92/UE, de l'évaluation appropriée des incidences Natura 2000 prévue par l'article 6 de la directive 92/43/CEE et du respect des objectifs de la directive 2000/60/CE. Aucune autorisation n'est réputée acquise du seul fait de leur expiration. Le permis exclusif de recherches est accordé par arrêté du ministre chargé des mines et la concession par décret ; les autres autorisations prévues par le présent code sont délivrées par le préfet.
 
 
 **Article 4. Exploration, hydrocarbures et charbon**
 
-Les travaux d'exploration géologique et d'inventaire du sous-sol par méthodes non invasives ou forages contrôlés sont autorisés sur critères techniques et environnementaux objectifs. Aucun nouveau permis de recherches ni aucune nouvelle concession n'est toutefois accordé pour le charbon et les hydrocarbures liquides ou gazeux, hors le gaz de mine et le droit à concession du titulaire d'un permis de recherches en cours. La recherche et l'exploitation d'hydrocarbures par fracturation hydraulique ou par toute méthode portant la pression de pore au-delà de la pression lithostatique sont interdites. Demeurent en vigueur les articles L. 111-4 à L. 111-14 du code antérieur.
+Les travaux d'exploration géologique et d'inventaire du sous-sol par méthodes non invasives ou forages contrôlés sont autorisés sur critères techniques et environnementaux objectifs. Aucun nouveau permis de recherches ni aucune nouvelle concession n'est toutefois accordé pour le charbon et les hydrocarbures liquides ou gazeux, hors le gaz de mine et le droit à concession du titulaire d'un permis de recherches en cours. La recherche et l'exploitation d'hydrocarbures par fracturation hydraulique ou par toute méthode portant la pression de pore au-delà de la pression lithostatique sont interdites, sauf pour des actions ponctuelles de maintenance opérationnelle ou de sécurité du puits. Demeurent en vigueur les articles L. 111-4 à L. 111-14 du code antérieur.
 
 
 **Article 5. Cession et amodiation des titres miniers**
 
-Tout titre minier peut être librement cédé, apporté en garantie bancaire ou amodié à un opérateur présentant les capacités techniques et financières requises, sur simple déclaration électronique avec opposition limitée à trente jours.
+Tout titre minier peut être librement cédé ou amodié à un opérateur présentant les capacités techniques et financières requises, sur simple déclaration électronique. Tout transfert ou amodiation est autorisé par l'autorité administrative, sous la condition suspensive de l'octroi de cette autorisation ; les actes passés en violation de cette règle sont nuls et de nul effet. Le titre minier peut faire l'objet d'une garantie bancaire ; le droit immobilier de concession n'est pas susceptible d'hypothèque.
 
 
 **Article 6. Durée des concessions**
 
-Les concessions minières sont accordées pour une durée initiale pouvant atteindre cinquante ans, renouvelable pour une durée n'excédant pas celle nécessaire à l'épuisement du gisement, dès lors que le gisement demeure exploitable et les obligations de sécurité respectées, sauf motif d'intérêt général dûment justifié.
+Les concessions minières sont accordées pour une durée initiale pouvant atteindre cinquante ans, renouvelable par prolongations successives, chacune d'une durée inférieure ou égale à vingt-cinq ans. La prolongation est précédée d'une mise en concurrence en cas d'absence, d'insuffisance d'exploitation ou de prise en compte des intérêts des tiers, ainsi que d'une enquête publique.
 
 
 **Article 7. Indemnisation du propriétaire de surface**
 
-Le titulaire d'un titre minier indemnise intégralement et préalablement le propriétaire de surface pour toute occupation temporaire ou servitude, et lui verse une redevance contractuelle librement négociée. À défaut d'accord amiable, l'indemnité est fixée par le juge judiciaire, saisi par la partie la plus diligente. À défaut d'accord, le préfet peut autoriser le titulaire, dans le périmètre de son titre, à occuper les terrains et à établir les servitudes strictement nécessaires aux travaux, à l'exclusion des habitations, de leurs cours et jardins et des enclos murés ; l'occupation ne commence qu'après paiement ou consignation de l'indemnité.
+Le titulaire d'un titre minier indemnise intégralement et préalablement le propriétaire de surface pour toute occupation temporaire ou servitude, et lui verse la redevance tréfoncière dont le montant est fixé par l'acte de concession. À défaut d'accord amiable, l'indemnité est fixée comme en matière d'expropriation par le juge de l'expropriation, saisi par la partie la plus diligente. À défaut d'accord, le préfet peut autoriser le titulaire, dans le périmètre de son titre, à occuper les terrains et à établir les servitudes strictement nécessaires aux travaux, à l'exclusion des habitations, de leurs cours et jardins et des enclos murés ; l'occupation ne commence qu'après paiement ou consignation de l'indemnité. Lorsque l'occupation prive le propriétaire de la jouissance du sol pendant plus d'une année, ou lorsque les terrains occupés sont rendus impropres à leur usage, le propriétaire peut exiger l'acquisition du sol en totalité ou en partie. Les puits, sondages de plus de 100 mètres et les galeries ne peuvent être ouverts dans un rayon de 50 mètres des habitations, de leurs cours et jardins sans le consentement des propriétaires.
 
 
 **Article 8. Part communale et départementale de la redevance**
@@ -53,17 +53,17 @@ Dans les conditions déterminées par la loi de finances, une part au moins éga
 
 **Article 9. Données géologiques**
 
-L'ensemble des données géologiques, géophysiques et forages détenus par les organismes publics est publié gratuitement en open data, sous réserve d'une période de confidentialité de trois ans pour les données privées d'exploration.
+L'ensemble des données géologiques, géophysiques et forages détenus par les organismes publics est publié gratuitement en open data, sous réserve d'une période de confidentialité de dix ans pour les données privées d'exploration, pouvant être portée au maximum à vingt ans pour les documents et renseignements sismiques intéressant la recherche des hydrocarbures ; les échantillons d'hydrocarbures extraits à terre tombent immédiatement dans le domaine public.
 
 
 **Article 10. Critères d'attribution des titres**
 
-L'attribution des titres miniers s'effectue sur critères objectifs, transparents et non discriminatoires de capacité technique, financière et de calendrier de mise en valeur.
+L'attribution des titres miniers s'effectue sur critères objectifs, transparents et non discriminatoires de capacité technique, financière et de calendrier de mise en valeur ; le permis exclusif de recherches et la concession sont accordés après mise en concurrence, sauf dans les cas prévus à l'article 11.
 
 
 **Article 11. Droit de suite de l'inventeur vers la concession d'exploitation**
 
-Le titulaire d'un permis exclusif de recherches ayant démontré un gisement exploitable bénéficie d'un droit prioritaire à l'obtention de la concession d'exploitation.
+Le titulaire d'un permis exclusif de recherches ayant démontré un gisement exploitable est seul à pouvoir présenter, sans mise en concurrence et pendant la durée de validité de son permis, une demande de concession d'exploitation.
 
 
 **Article 12. Déclaration simple pour les recherches géologiques de surface**
@@ -73,7 +73,7 @@ Les campagnes de prospection géologique non destructives de surface s'effectuen
 
 **Article 13. Retraitement des résidus miniers**
 
-Le retraitement d'anciens résidus et haldes miniers pour extraire des métaux critiques et dépolluer le site bénéficie d'une autorisation simplifiée en six mois.
+L'exploitation par le titulaire d'un titre minier des produits de mines contenus dans les masses constituées par des haldes et terrils de mines et par les déchets d'exploitation peut être autorisée dans des cas fixés par décret en Conseil d'Etat, notamment pour extraire des métaux critiques et dépolluer le site ; hors ces cas, elle est soumise à la réglementation des installations classées pour la protection de l'environnement.
 
 
 ### Livre II — Géothermie, hydrogène, stockages et autres activités
@@ -81,12 +81,12 @@ Le retraitement d'anciens résidus et haldes miniers pour extraire des métaux c
 
 **Article 14. Géothermie de minime importance**
 
-Les installations de géothermie de minime importance (profondeur inférieure à deux cents mètres et puissance inférieure à 500 kW) sont libres sur simple déclaration électronique réalisée par un foreur certifié.
+Les installations de géothermie de minime importance, dont les seuils de profondeur et de puissance sont fixés par décret en Conseil d'Etat (la profondeur pouvant atteindre deux cents mètres et la puissance 500 kW), sont libres sur simple déclaration électronique réalisée par un foreur certifié. Les professionnels qui interviennent dans ces travaux sont couverts par une assurance.
 
 
 **Article 15. Géothermie profonde et lithium**
 
-Les projets de géothermie profonde et de co-extraction de lithium géothermal bénéficient du permis unique instruit en neuf mois maximum et d'une présomption d'intérêt public majeur.
+Les projets de géothermie profonde et de co-extraction de lithium géothermal bénéficient du permis unique prévu à l'article 3 et, en application du règlement (UE) 2024/1252, d'une présomption d'intérêt public majeur.
 
 
 **Article 16. Hydrogène naturel**
@@ -96,7 +96,7 @@ L'hydrogène naturel relève du régime simplifié des permis uniques de l'artic
 
 **Article 17. Stockage souterrain**
 
-Les stockages souterrains de gaz, d'hydrogène et de dioxyde de carbone sont autorisés par l'autorité administrative dans un délai de douze mois à compter de la complétude du dossier, dans les conditions de la directive 2009/31/CE pour le dioxyde de carbone et, le cas échéant, de la directive 2012/18/UE. L'autorisation fixe les conditions de surveillance, de fermeture et de transfert de responsabilité à l'État.
+Les stockages souterrains mentionnés à l'article 48 ne peuvent être exploités qu'en vertu d'une concession. L'exploitation des sites de stockage géologique de dioxyde de carbone et l'accès des tiers à ces sites et au réseau de transport qui les dessert sont régis dans les conditions de la directive 2009/31/CE et, le cas échéant, de la directive 2012/18/UE. L'autorisation fixe les conditions de surveillance, de fermeture et de transfert de responsabilité à l'État.
 
 
 **Article 18. Carrières et matériaux de construction rattachés au permis unique**
@@ -106,12 +106,12 @@ L'exploitation des carrières de matériaux de construction relève d'une procé
 
 **Article 19. Plateau continental et zone économique exclusive**
 
-L'exploration des ressources minérales du plateau continental et de la zone économique exclusive s'exerce dans le respect des engagements internationaux de la France et des garanties environnementales proportionnées.
+La recherche et le transport par canalisations des substances minérales ou fossiles contenues dans le sous-sol du plateau continental et de la zone économique exclusive sont soumis au régime applicable aux substances de mine ; l'exploration de toute autre ressource naturelle non biologique y est soumise à autorisation préalable. L'exploration s'exerce dans le respect des engagements internationaux de la France et des garanties environnementales proportionnées.
 
 
 **Article 20. Forages scientifiques**
 
-Les forages scientifiques profonds conduits par des laboratoires ou industriels bénéficient d'une déclaration simplifiée en trente jours. L'autorité administrative peut s'y opposer ou fixer des prescriptions dans ce délai, pour des motifs tenant à la protection des eaux souterraines et à la sécurité.
+Les forages scientifiques profonds conduits par des laboratoires ou industriels bénéficient d'une déclaration préalable déposée auprès de l'autorité administrative compétente, qui peut s'y opposer ou fixer des prescriptions pour des motifs tenant à la protection des eaux souterraines et à la sécurité. Les demandes d'autorisations et déclarations prévues au titre de la législation sur l'eau du code de l'environnement valent déclaration au titre du présent article.
 
 
 **Article 21. Mutualisation des réseaux**
@@ -126,7 +126,7 @@ Les concessions d'hydrocarbures en cours demeurent valables jusqu'à leur terme.
 
 **Article 23. Exploitation aurifère et orpaillage illégal**
 
-L'exploitation aurifère légale sans mercure bénéficie de permis rapides ; l'orpaillage clandestin et l'usage illicite du mercure sont réprimés conformément à l'article 32. Le matériel ayant servi à l'infraction et insusceptible d'un usage licite peut être détruit sur autorisation du procureur de la République, après constat contradictoire, lorsque sa conservation ou son évacuation est matériellement impossible.
+L'exploitation aurifère légale sans mercure bénéficie de permis rapides ; l'orpaillage clandestin et l'usage illicite du mercure sont réprimés conformément à l'article 32. Le matériel ayant servi à l'infraction et insusceptible d'un usage licite peut être détruit sur autorisation du procureur de la République, après constat contradictoire, lorsqu'il n'existe pas de mesures techniques raisonnablement envisageables pour empêcher définitivement le renouvellement de l'infraction.
 
 
 ### Livre III — Environnement, sécurité, contrôle et après-mine
@@ -134,7 +134,7 @@ L'exploitation aurifère légale sans mercure bénéficie de permis rapides ; l'
 
 **Article 24. Déchets de l'industrie extractive**
 
-Conformément à la directive 2006/21/CE, tout exploitant établit un plan de gestion des déchets d'extraction visant à prévenir toute pollution des eaux et des sols et constitue une garantie financière proportionnée pour la remise en état du site, sans surcouche nationale.
+Conformément à la directive 2006/21/CE, tout exploitant établit un plan de gestion des déchets d'extraction visant à prévenir toute pollution des eaux et des sols et constitue une garantie financière proportionnée assurant la remise en état du site, la surveillance du site et le maintien en sécurité des installations, ainsi que les interventions éventuelles en cas d'accident avant ou après la fermeture du site ; elle ne couvre pas les indemnisations dues par l'exploitant aux tiers, sans surcouche nationale.
 
 
 **Article 25. Participation du public électronique et en mairie (Art. 7 Charte env.)**
@@ -149,17 +149,17 @@ La santé et la sécurité des travailleurs des industries extractives relèvent
 
 **Article 27. Garantie financière et remise en état**
 
-La remise en état du site est sécurisée par une garantie financière proportionnée (caution bancaire ou assurance). Une fois l'arrêt définitif des travaux constaté par l'administration dans un délai maximal de six mois, la police des mines cesse de s'appliquer et la garantie financière est libérée. Ce constat est sans effet sur la responsabilité de l'exploitant pour les dommages causés par son activité, y compris le préjudice écologique, ni sur l'application de la directive 2004/35/CE, dans les délais prévus par celle-ci et par le code civil.
+La remise en état du site est sécurisée par une garantie financière proportionnée (caution bancaire ou assurance). Une fois l'arrêt définitif des travaux constaté par l'administration dans un délai maximal de six mois, et les mesures de remise en état exécutées — l'autorité administrative disposant pour se prononcer sur cette exécution d'un délai de huit mois, renouvelable une fois —, la police des mines cesse de s'appliquer au titre des travaux et la garantie financière est libérée, sous réserve d'une période de trente ans pendant laquelle l'explorateur ou l'exploitant demeure tenu par les obligations de prévention, de remédiation et de surveillance, l'autorité administrative pouvant à tout moment exercer les pouvoirs de police prévus par la loi. Ce constat est sans effet sur la responsabilité de l'exploitant pour les dommages causés par son activité, y compris le préjudice écologique, ni sur l'application de la directive 2004/35/CE, dans les délais prévus par celle-ci et par le code civil.
 
 
 **Article 28. Réparation des dommages miniers**
 
-Tout dommage immobilier avéré causé par une exploitation minière est intégralement réparé par l'exploitant ou son assureur, ou par la solidarité nationale pour les mines anciennes fermées dont l'exploitant a disparu. L'État, substitué au responsable, dispose d'une action récursoire contre celui-ci. Demeurent en vigueur les articles L. 155-1 à L. 155-7 du code antérieur.
+Tout dommage immobilier avéré causé par une exploitation minière est intégralement réparé par l'exploitant ou son assureur, ou par la solidarité nationale en cas de défaillance ou de disparition du responsable, pour tous les dommages, y compris les dommages sanitaires et environnementaux, sans limitation au périmètre du titre minier ni à sa durée de validité ; en cas de défaillance ou de disparition du responsable, l'Etat est garant de la réparation. L'État, substitué au responsable, dispose d'une action récursoire contre celui-ci. Demeurent en vigueur les articles L. 155-1 à L. 155-7 du code antérieur.
 
 
 **Article 29. Prévention des risques d'après-mine**
 
-Les servitudes d'après-mine sont strictement limitées aux zones présentant un aléa géotechnique mesuré et actualisé tous les cinq ans. La surveillance et la prévention des risques après l'arrêt des mines reviennent à l'État, sans limite de durée ; les biens gravement menacés peuvent être expropriés contre indemnité, dans les conditions prévues à l'article 47.
+Des servitudes d'après-mine peuvent être instituées lorsque les travaux miniers sont susceptibles de créer des dangers ou des risques très importants pour la santé ou la sécurité des populations ou pour l'environnement, notamment en cas de risques importants d'affaissement de terrain ou d'accumulation de gaz dangereux. La surveillance et la prévention des risques après l'arrêt des mines sont transférées à l'État, sans limite de durée, après que l'exploitant a transmis à l'État les équipements, les études et toutes les données et versé une somme correspondant au coût estimé des dix premières années de la surveillance et de la prévention des risques ; les biens gravement menacés peuvent être expropriés contre indemnité, dans les conditions prévues à l'article 47.
 
 
 **Article 30. Police des mines**
@@ -174,7 +174,7 @@ Les recours contre un permis unique minier, géothermique ou de stockage sont fo
 
 **Article 32. Sanctions administratives et pénales graduées**
 
-I. Les manquements déclaratifs font l'objet d'une mise en demeure. À défaut d'exécution, l'autorité administrative peut prononcer une amende administrative d'au plus 15 000 € et une astreinte journalière d'au plus 1 500 €, après procédure contradictoire. II. Est puni de cinq ans d'emprisonnement et de 100 000 € d'amende le fait d'exploiter une mine sans titre ni autorisation, ou de détenir ou transporter en Guyane du mercure ou un concasseur sans le récépissé exigé. L'amende est de 375 000 € lorsque l'exploitation sans titre porte atteinte à l'environnement dans les conditions de l'article L. 512-2 du code antérieur ; les peines sont de dix ans et de 4 500 000 € en bande organisée. Est puni de deux ans d'emprisonnement et de 100 000 € d'amende le fait de poursuivre des travaux en violation d'une mesure de suspension ou de ne pas respecter les prescriptions de police qui protègent l'environnement et la sécurité. Est puni d'un an d'emprisonnement et de 15 000 € d'amende le fait de rechercher une substance de mine sans titre ni déclaration. Demeurent en vigueur les articles L. 512-1 à L. 512-12 du code antérieur.
+I. Les manquements déclaratifs font l'objet d'une mise en demeure. À défaut d'exécution, l'autorité administrative peut prononcer une amende administrative d'au plus 45 000 € et une astreinte journalière d'au plus 4 500 €, après procédure contradictoire. II. Est puni de cinq ans d'emprisonnement et de 100 000 € d'amende le fait d'exploiter une mine sans titre ni autorisation, ou de détenir en Guyane du mercure ou tout ou partie d'un concasseur ou d'un corps de pompe depuis plus d'un mois sans le récépissé de déclaration exigé, ou de transporter du mercure sans être en possession de la copie de ce récépissé. L'amende est de 375 000 € lorsque l'exploitation sans titre porte atteinte à l'environnement dans les conditions de l'article L. 512-2 du code antérieur ; les peines sont de dix ans et de 4 500 000 € en bande organisée. Est puni de deux ans d'emprisonnement et de 100 000 € d'amende le fait de poursuivre des travaux en violation d'une mesure de suspension ou de ne pas respecter les prescriptions de police qui protègent l'environnement et la sécurité. Est puni d'un an d'emprisonnement et de 15 000 € d'amende le fait de rechercher une substance de mine sans titre ni déclaration. Demeurent en vigueur les articles L. 512-1 à L. 512-12 du code antérieur.
 
 
 **Article 33. Consultations facultatives**
@@ -184,7 +184,7 @@ Le Conseil général de l'économie et les commissions consultatives minières r
 
 **Article 34. Publication des permis et analyses**
 
-Les permis délivrés, analyses d'eau et garanties financières sont publiés en open data.
+Les caractéristiques principales des demandes de titres miniers en cours d'instruction, les titres miniers et les autres autorisations minières en cours de validité, les analyses d'eau, les garanties financières ainsi qu'une carte présentant les périmètres des titres sont mis à la disposition du public sous forme électronique, dans un standard ouvert, et actualisés tous les trimestres.
 
 
 **Article 35. Droit à la régularisation**
@@ -197,7 +197,7 @@ Toute irrégularité formelle dont l'autorité administrative constate qu'elle e
 
 **Article 36. Redevances minières**
 
-Les redevances minières sont exclusivement fixées par la loi, plafonnées pour préserver la compétitivité internationale. Le législateur s'attache à assurer la stabilité de ce régime pendant dix ans à compter de l'octroi du titre.
+Les redevances minières sont exclusivement fixées par la loi, plafonnées pour préserver la compétitivité internationale. Le législateur s'attache à assurer la stabilité de ce régime pendant dix ans à compter de l'octroi du titre, sous réserve de la révision annuelle des tarifs par la loi de finances.
 
 
 **Article 37. Adaptation outre-mer**
@@ -207,7 +207,7 @@ Les départements et régions d'outre-mer bénéficient de l'intégralité du pr
 
 **Article 38. Continuité des titres miniers et concessions en cours**
 
-Tous les permis de recherches, concessions minières et autorisations géothermiques délivrés avant l'entrée en vigueur du présent code demeurent pleinement valables. Leurs titulaires constituent la garantie financière prévue aux articles 24 et 27 au plus tard trois ans après l'entrée en vigueur du présent code ou, si elle est antérieure, à la date du renouvellement du titre.
+Tous les titres miniers et autorisations minières — permis de recherches, permis d'exploitation, concessions minières et autorisations géothermiques — délivrés avant l'entrée en vigueur du présent code demeurent pleinement valables jusqu'à leur échéance. Leurs titulaires constituent la garantie financière prévue aux articles 24 et 27 au plus tard trois ans après l'entrée en vigueur du présent code ou, si elle est antérieure, à la date du renouvellement du titre.
 
 
 **Article 39. Limitation aux exigences du droit de l'Union**
@@ -227,7 +227,7 @@ Tous les trois ans, un bilan public mesure les délais d'instruction des permis 
 
 **Article 42. Cohérence avec le Code de l'environnement et le Code de l'énergie**
 
-Les projets miniers et géothermiques sont soumis au code de l'environnement et au code de l'énergie dans leur rédaction en vigueur, sous réserve des dérogations expresses du présent code.
+Les projets miniers et géothermiques sont soumis au code de l'environnement et au code de l'énergie dans leur rédaction en vigueur, sous réserve des dérogations expresses du présent code ; les déclarations prévues par le présent code valent déclarations au titre de la législation sur l'eau du code de l'environnement pour les procédures non couvertes par le permis unique de l'article 3.
 
 
 **Article 43. Portail numérique du sous-sol**
@@ -247,17 +247,17 @@ Le présent code entre en vigueur six mois après sa promulgation. Un décret en
 
 **Article 46. Continuité des actes existants et transposition des directives de l'Union**
 
-Les plans de prévention des risques miniers et servitudes approuvés, les autorisations et prescriptions individuelles relatives aux stockages souterrains ainsi que les droits et obligations des titulaires de titres en cours avant l'entrée en vigueur du présent code demeurent pleinement valables et sont régis, pour l'avenir, par les articles 29, 38, 47 et 48. Les dispositions assurant la transposition des directives de l'Union européenne non reprises dans le présent code, notamment les directives 92/91/CEE, 2006/21/CE et 2009/31/CE, demeurent en vigueur, sans limite de durée, jusqu'à leur reprise par la loi ou, pour celles de nature réglementaire, par décret en Conseil d'État. Le premier contrôle quinquennal prévu à l'article 29 intervient au plus tard cinq ans après l'entrée en vigueur du présent code.
+Les plans de prévention des risques miniers et servitudes approuvés, les autorisations et prescriptions individuelles relatives aux stockages souterrains ainsi que les droits et obligations des titulaires de titres en cours avant l'entrée en vigueur du présent code demeurent pleinement valables et sont régis, pour l'avenir, par les articles 29, 38, 47 et 48. Les dispositions assurant la transposition des directives de l'Union européenne non reprises dans le présent code demeurent en vigueur, sans limite de durée, jusqu'à leur reprise par la loi ou, pour celles de nature réglementaire, par décret en Conseil d'État. Les plans de prévention des risques miniers sont révisés selon les formes prévues pour leur élaboration.
 
 
 **Article 47. Prévention des risques miniers, après-mine et reconversion des sites d'hydrocarbures**
 
-L'État assure, sans limite de durée, la surveillance et la prévention des risques miniers résiduels (affaissements, effondrements, émissions de gaz de mine, pollution ou remontée des eaux) après l'arrêt définitif des travaux, avec le concours d'organismes techniques spécialisés. Lorsque l'exploitant est disparu ou défaillant, l'État se substitue à lui pour exécuter les travaux de mise en sécurité, installer les équipements de surveillance et indemniser les dommages, avec action récursoire contre le responsable ou ses ayants droit. L'État élabore et révise, dans les conditions prévues pour les plans de prévention des risques naturels du code de l'environnement, des plans de prévention des risques miniers valant servitudes d'utilité publique, délimitant les zones exposées aux aléas géotechniques mesurés et actualisés tous les cinq ans conformément à l'article 29. Lorsqu'un bien exposé à un risque minier menace gravement la sécurité des personnes et que les moyens de sauvegarde et de protection s'avèrent plus coûteux que l'expropriation, l'État peut déclarer d'utilité publique son expropriation ; l'indemnité est calculée sans tenir compte de l'existence du risque. Les collectivités territoriales sont informées des risques identifiés et les documents d'urbanisme sont mis à jour en conséquence. Cinq ans avant le terme d'une concession d'hydrocarbures, son titulaire remet à l'autorité administrative un dossier présentant le potentiel de reconversion des installations et du sous-sol, notamment vers la géothermie ou le stockage souterrain, afin d'en préparer la valorisation ou la remise en état définitive.
+L'État assure, sans limite de durée, la surveillance et la prévention des risques miniers résiduels (affaissements, effondrements, émissions de gaz de mine, pollution ou remontée des eaux) après l'arrêt définitif des travaux, avec le concours d'organismes techniques spécialisés. Lorsque l'exploitant est disparu ou défaillant, l'État se substitue à lui pour exécuter les travaux de mise en sécurité, installer les équipements de surveillance et indemniser les dommages, avec action récursoire contre le responsable ou ses ayants droit. L'État élabore et révise, dans les conditions prévues pour les plans de prévention des risques naturels du code de l'environnement, des plans de prévention des risques miniers valant servitudes d'utilité publique, délimitant les zones exposées aux aléas géotechniques mesurés et actualisés tous les cinq ans conformément à l'article 29. Lorsqu'un bien exposé à un risque minier menace gravement la sécurité des personnes et que les moyens de sauvegarde et de protection s'avèrent plus coûteux que l'expropriation, l'État peut déclarer d'utilité publique son expropriation, la procédure d'extrême urgence prévue par le code de l'expropriation étant applicable lorsque l'extrême urgence rend nécessaire l'exécution immédiate de mesures de sauvegarde ; l'indemnité est calculée sans tenir compte de l'existence du risque. Peuvent ne donner lieu à aucune indemnité ou seulement à une indemnité réduite les acquisitions d'immeubles faites pour obtenir une indemnisation supérieure au prix d'achat ; sont présumées faites à cette fin les acquisitions postérieures à l'ouverture de l'enquête publique préalable à l'approbation du plan de prévention des risques miniers rendant inconstructible la zone concernée. L'autorité administrative informe annuellement les élus locaux réunis au sein d'un comité départemental ou interdépartemental de suivi des risques miniers du déroulement et des résultats de la surveillance de ces risques ; les documents d'urbanisme sont mis à jour en conséquence. Cinq ans avant le terme d'une concession d'hydrocarbures, son titulaire remet à l'autorité administrative un dossier présentant le potentiel de reconversion des installations et du sous-sol, notamment vers la géothermie ou le stockage souterrain, afin d'en préparer la valorisation ou la remise en état définitive.
 
 
 **Article 48. Stockages souterrains : travaux, sécurité, surveillance et police**
 
-Les travaux de recherche, de création, d'essais, d'aménagement, d'exploitation et d'arrêt d'un stockage souterrain de gaz naturel, d'hydrocarbures liquides ou liquéfiés, de produits chimiques à destination industrielle, d'hydrogène ou de dioxyde de carbone sont soumis à autorisation ou déclaration auprès du préfet dans le cadre de l'article 17, assortie de prescriptions techniques garantissant l'étanchéité du réservoir, la sécurité publique, la protection des eaux souterraines et la préservation de l'environnement. Un périmètre de protection peut être institué par décret autour du stockage afin d'interdire ou de réglementer tous travaux souterrains susceptibles d'en compromettre l'intégrité ou la sécurité ; les servitudes qui en résultent ouvrent droit à indemnisation du préjudice direct, matériel et certain, fixée à défaut d'accord par le juge judiciaire. Le préfet exerce la police et la surveillance administrative des stockages souterrains pendant leur exploitation et lors de leur arrêt définitif ; il peut prescrire à tout moment les mesures de sécurité ou de surveillance nécessaires, mettre en demeure l'exploitant, suspendre les travaux ou faire exécuter d'office les mesures urgentes aux frais de l'exploitant en cas de danger grave. L'exploitant déclare l'arrêt définitif des travaux, assure la mise en sécurité et la surveillance post-fermeture prévues par l'autorisation et ne transfère la responsabilité à l'État pour le stockage géologique de dioxyde de carbone qu'une fois démontrée la stabilité permanente du site conformément à la directive 2009/31/CE.
+Les stockages souterrains, lorsqu'ils ne sont pas soumis au titre Ier du livre V du code de l'environnement, sont soumis au présent article. Les travaux de recherche, de création, d'essais, d'aménagement, d'exploitation et d'arrêt d'un stockage souterrain de gaz naturel, d'hydrocarbures liquides ou liquéfiés, de produits chimiques à destination industrielle, d'hydrogène ou de dioxyde de carbone sont soumis à autorisation ou déclaration auprès du préfet dans le cadre de l'article 17, assortie de prescriptions techniques garantissant l'étanchéité du réservoir, la sécurité publique, la protection des eaux souterraines et la préservation de l'environnement. Un périmètre de protection peut être institué par décret autour du stockage afin d'interdire ou de réglementer tous travaux souterrains susceptibles d'en compromettre l'intégrité ou la sécurité ; les servitudes qui en résultent ouvrent droit à indemnisation du préjudice direct, matériel et certain, fixée à défaut d'accord par le juge judiciaire. Le préfet exerce la police et la surveillance administrative des stockages souterrains pendant leur exploitation et lors de leur arrêt définitif ; il peut prescrire à tout moment les mesures de sécurité ou de surveillance nécessaires, mettre en demeure l'exploitant, suspendre les travaux ou faire exécuter d'office les mesures urgentes aux frais de l'exploitant en cas de danger grave. L'exploitant déclare l'arrêt définitif des travaux, assure la mise en sécurité et la surveillance post-fermeture prévues par l'autorisation et ne transfère la responsabilité à l'État pour le stockage géologique de dioxyde de carbone qu'une fois démontrée la stabilité permanente du site conformément à la directive 2009/31/CE. Les titulaires de concession de stockage souterrain adressent chaque année à l'autorité administrative un rapport relatif aux incidences de leur exploitation sur l'occupation des sols et sur les caractéristiques essentielles du milieu environnant ; ce rapport est communiqué aux collectivités territoriales concernées. La sanction de retrait prévue en cas d'inobservation des prescriptions s'applique aux permis exclusifs de stockage souterrain en cas d'inactivité persistante et, pour les stockages souterrains de gaz naturel, en cas d'exploitation de nature à compromettre sérieusement la sécurité d'approvisionnement.
 
 
 **Article 49. Guyane : schéma départemental d'orientation minière et lutte contre l'orpaillage illégal**
