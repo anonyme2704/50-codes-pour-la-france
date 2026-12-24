@@ -14324,6 +14324,86 @@
   "reserve": ""
  },
  {
+  "id": "T-503",
+  "code": "recherche",
+  "articles": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L5",
+   "L6",
+   "L8",
+   "L9",
+   "L11",
+   "L12",
+   "L13",
+   "L14",
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 1) : libertés académiques, indépendance des enseignants-chercheurs, emprise politique/économique/religieuse/idéologique, formation permanente et mobilité (L. 952-2, L. 141-6, L. 411-3) (art. 1) ; motifs de la décision et composition du comité de sélection, projets non ciblés, 1 % culture scientifique, publication en français, préciput (L. 329-4, L. 329-5, L. 329-6) (art. 2) ; contrôle financier fixé par décret en Conseil d'État (L. 321-3) (art. 3) ; dérogations au concours, concours qualifiés étrangers, commission avec étranger et 60 % même sexe, plafond par décret du cumul (L. 421-3, L. 422-3, L. 531-12) (art. 4) ; carte « talent-chercheur » de quatre ans renouvelable (L. 421-14) (art. 5) ; compétence du Gouvernement en coopération européenne (L. 111-3, L. 111-4) (art. 6) ; évaluation portant sur les personnels, pouvoir d'investigation, contradictoire et recours, rapports publics sous réserve des secrets protégés, intégrité scientifique, organisation par décret en Conseil d'État, mandat de quatre ans renouvelable une fois (L. 114-1-1, L. 114-3, L. 114-3-1, L. 114-3-3, L. 114-3-5, L. 114-3-6) (art. 8) ; établissements privés en contrat avec l'État participant au service public et évalués (L. 314-1) (art. 9) ; convention d'accès aux infrastructures pour durée limitée avec information de l'instance scientifique (L. 533-2) (art. 11) ; conservation des résultats bruts et rapport biennal (L. 211-2) (art. 12) ; autorisation préalable, quotité de temps, plafond de 32 % du capital et des droits de vote, interdiction de participer aux contrats (L. 531-8, L. 531-12) (art. 13) ; déclaration immédiate de l'invention, dépôt en cas de développement économique, mandataire unique, approbation de la tutelle en deux mois (L. 533-1, L. 533-3) (art. 14) ; prime au brevet en deux tranches, assiette charges comprises, frais des années antérieures (R. 611-14-1) (art. 15).",
+  "source": "Code de la recherche L. 111-3, L. 111-4, L. 114-1-1, L. 114-3, L. 114-3-1, L. 114-3-3, L. 114-3-5, L. 114-3-6, L. 141-6, L. 211-2, L. 314-1, L. 321-3, L. 329-4, L. 329-5, L. 329-6, L. 411-3, L. 421-3, L. 421-14, L. 422-3, L. 531-8, L. 531-12, L. 533-1, L. 533-2, L. 533-3, L. 952-2 ; code de la propriété intellectuelle R. 611-14-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-504",
+  "code": "recherche",
+  "articles": [
+   "L18",
+   "L21",
+   "L25",
+   "L27",
+   "L28",
+   "L29",
+   "L30",
+   "L31",
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 2) : copropriété réglée par convention et non par renvoi au secret défense (R. 611-12) (art. 18) ; CIFRE : convention avec l'État de trente-six mois, aide financière, conditions d'éligibilité, silence de trois mois valant rejet (R. 513-10, R. 513-11, R. 513-12, R. 513-14) (art. 21) ; droit de mise à disposition du manuscrit accepté avec délais de six mois STM et douze mois SHS (L. 533-4 I) (art. 25) ; durée maximale de l'autorisation de projet de cinq ans (R. 214-123) (art. 27) ; exclusion de la fouille lorsque l'accès résulte d'un accès privilégié d'une entreprise liée et destruction des copies (L. 122-5-3 II et III) (art. 28) ; évaluation des essais cliniques en deux parties avec décision unique (règlement (UE) 536/2014) (art. 29) ; suppression du délai de vingt jours et de l'avis d'un comité étranger non fondés (art. 30) ; réutilisation libre des données rendues publiques et délais de publication de six et douze mois (L. 533-4) (art. 31) ; OGM régis par le titre III du livre V du code de l'environnement (L. 241-3) (art. 32).",
+  "source": "Code de la recherche L. 122-5-3, L. 241-3, L. 533-4, R. 214-123, R. 513-10 à R. 513-14 ; code de la propriété intellectuelle R. 611-12 ; règlement (UE) 536/2014",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-505",
+  "code": "recherche",
+  "articles": [
+   "L36",
+   "L41",
+   "L46",
+   "L47",
+   "L48",
+   "L49"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison à l'ancien code (lot 3) : exception des fractions de l'acise affectées au CEA (L. 332-4) (art. 36) ; renvoi générique des déclarations et maintien de l'amende de 15 000 euros pour la recherche marine sans autorisation (L. 251-2) (art. 41) ; statuts des EPST par décret en Conseil d'État (art. 46 III) ; EPST dotés de l'autonomie administrative et financière, objet ni industriel ni commercial (L. 321-1), ANR : contrat pluriannuel, évaluation quinquennale avec experts étrangers, projets non ciblés, 1 % culture scientifique, motifs et composition du comité, préciput, évaluation par les pairs dans les conditions de l'article 8 (L. 329-2, L. 329-4, L. 329-5, L. 329-6) (art. 47) ; mission du CEA de protection des personnes et des biens contre les effets de l'énergie atomique (L. 332-2) (art. 48) ; autorisation pour toute activité de recherche marine y compris française, zone de protection écologique, peine de 15 000 euros, données transmises à l'IFREMER, à l'AFB, à Météo-France, au SHOM et au Cerema, sécurité de la navigation dans le domaine public (L. 251-1, L. 251-2, L. 251-3) (art. 49).",
+  "source": "Code de la recherche L. 251-1, L. 251-2, L. 251-3, L. 321-1, L. 329-2, L. 329-4, L. 329-5, L. 329-6, L. 332-2, L. 332-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-506",
+  "code": "recherche",
+  "articles": [
+   "L16",
+   "L25",
+   "L33",
+   "L44"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet (imposés par les tests du compilateur ou volontairement retenus et enregistrés ici) : participation majoritaire et direction de l'entreprise par le chercheur sans autorisation préalable (art. 16, test « participation majoritaire »), alors que l'ancien droit plafonnait à 49 % du capital, interdisait les fonctions de dirigeant et soumettait l'opération à autorisation préalable (L. 531-9, L. 531-15) ; accès ouvert immédiat des articles scientifiques financés sur fonds publics (art. 25, test « accès ouvert » + 2021/695), l'ancien droit prévoyant un embargo de six ou douze mois (L. 533-4 I) ; suppression du Conseil stratégique de la recherche et des rapports périodiques au Parlement remplacés par un tableau de bord open data (art. 33 et 34, tests « Conseil stratégique » et « rapports périodiques » conservés dans le texte) ; abrogation intégrale de l'ancien code (art. 44, test « abrog »).",
+  "source": "tests compile_code_recherche_minimal.py ; code de la recherche L. 531-9, L. 531-15, L. 533-4 ; règlement (UE) 2021/695",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-68",
   "code": "route",
   "articles": [
