@@ -5693,6 +5693,92 @@
   "reserve": ""
  },
  {
+  "id": "T-443",
+  "code": "coj",
+  "articles": [
+   "L1",
+   "L2",
+   "L3",
+   "L4",
+   "L6",
+   "L9",
+   "L10",
+   "L11",
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison aux anciens codes (lot 1) : permanence et continuité du service public (L. 111-4) ; définition du déni de justice comme refus de répondre ou négligence à juger, responsabilité de l'État limitée à la faute lourde (L. 141-1, L. 141-3), suppression de l'indemnité forfaitaire ; accès au droit et égal accès (L. 111-2) et publicité des débats en appel (anc. 433 CPC) ; visioconférence avec consentement de l'ensemble des parties, interdiction d'enregistrement, publicité des salles (L. 111-12), procédure sans audience par accord exprès (L. 212-5-1), voie électronique (anc. 748-1) ; open data : occultation étendue à l'entourage (L. 111-13), copie aux tiers par le greffe (L. 111-14), délai de 15 jours supprimé ; greffe composé de fonctionnaires de l'État (L. 123-1), nationalité française et incompatibilité de ressort de 2 ans des attachés de justice (R. 123-30, R. 123-31), secret professionnel puni comme l'article 226-13 du code pénal, pas de délégation de signature (L. 123-4) ; liste complète de la récusation avec 4e degré et récusation du ministère public (L. 111-6), renvoi pour suspicion légitime ou sûreté publique (L. 111-8), forclusion après clôture des débats (anc. 342), premier président statue en un mois après avis du procureur général (anc. 346), amende civile max 10 000 € (anc. 348), juge du premier ressort exclu au second degré et en cassation (L. 111-9) ; JAF : tutelles des mineurs (L. 213-3-1) et liste complète (L. 213-3) ; JCP : mandat de protection future, présomption d'absence, habilitation familiale (L. 213-4-2) ; pôle social confié à des TJ spécialement désignés (L. 211-16) ; réparation du dommage corporel (L. 211-4-1).",
+  "source": "COJ L. 111-2 à L. 111-14, L. 123-1, L. 123-4, L. 141-1, L. 141-3, L. 211-4-1, L. 211-16, L. 213-3, L. 213-3-1, L. 213-4-2, R. 123-30, R. 123-31 ; CPC 342, 344 à 348, 438, 748-1, 761, 1528 ; code pénal art. 226-13",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-444",
+  "code": "coj",
+  "articles": [
+   "L14",
+   "L15",
+   "L16",
+   "L19",
+   "L20",
+   "L21",
+   "L22",
+   "L23",
+   "L24",
+   "L26",
+   "L28",
+   "L32",
+   "L33",
+   "L36",
+   "L40",
+   "L43",
+   "L44",
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison aux anciens codes (lot 2) : dispense d'avocat jusqu'à 10 000 € limitée aux matières hors compétence exclusive du TJ (anc. 761 3°) ; compétence des TAE recentrée sur le livre VI du code de commerce (L. 215-1) ; conseil de prud'hommes : réserve des litiges attribués à une autre juridiction, notamment accidents du travail (L. 1411-4), litiges entre salariés (L. 1411-3), nomination conjointe garde des sceaux/ministre du travail (L. 1441-1), dernier ressort sous taux (L. 1462-1) ; au moins un tribunal pour enfants par ressort de cour d'appel et un juge des enfants par tribunal pour enfants (L. 251-2, L. 252-1) ; juge de l'exécution : réserve des compétences étrangères à l'ordre judiciaire, mesures conservatoires, réparation, renvoi collégial (L. 213-6, L. 213-7), délai de 30 jours supprimé ; cour d'appel statue souverainement sur le fond (L. 311-1) ; Cour de cassation ne connaît pas du fond (L. 411-2) ; avis sur question de droit nouvelle, difficulté sérieuse, nombreux litiges, avis non liant (L. 441-1, L. 441-3), délai de 60 jours supprimé ; procureurs spécialisés financier, antiterroriste, anti-criminalité organisée (L. 217-1) ; TJ statue en formation collégiale, juge unique interdit en matières disciplinaires ou d'état des personnes (L. 212-1) ; exceptions à l'exécution provisoire de droit (anc. 514-1), amende d'appel abusif max 10 000 € (anc. 559) ; dépens : partie tenue aux dépens ou qui perd son procès, plancher de la part contributive de l'État majorée de 50 % (anc. 700) ; exécution immédiate des ordres du président d'audience (anc. 438) ; renvoi QPC par la Cour de cassation selon les art. 23-4 à 23-7 de l'ordonnance n° 58-1067 (LO. 461-2) ; au moins un TJ par ressort de cour d'appel (L. 211-2) ; ministère public : procureur de la République au premier degré, procureur général au second degré et aux cours d'assises (L. 122-2, L. 122-3) ; LO. 461-1 et LO. 461-2 maintenues (art. 44) ; incompatibilités : le concubin n'est pas assimilé au conjoint (L. 111-10, L. 111-11) et règle L. 111-9 rétablie.",
+  "source": "COJ L. 211-2, L. 212-1, L. 213-5 à L. 213-7, L. 215-1, L. 217-1, L. 251-2, L. 252-1, L. 311-1, L. 312-1, L. 312-2, L. 411-2, L. 441-1, L. 441-3, L. 1411-3, L. 1411-4, L. 1441-1, L. 1462-1, LO. 461-2, L. 111-9 à L. 111-11 ; CPC 265, 514-1, 514-3, 559, 700, 761",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-445",
+  "code": "coj",
+  "articles": [
+   "L47",
+   "L48",
+   "L49",
+   "L50",
+   "L51",
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Comparaison aux anciens codes (lot 3) : TJ de Paris, compétence terrorisme avec réserve des affaires soustraites à l'ordre judiciaire (L. 217-6), devoir de vigilance (L. 211-21), commande publique (L. 211-14), dommages causés par un véhicule aérien, maritime ou fluvial (R. 211-4 9°) ; procureur européen et délégués près le TJ et la CA de Paris (L. 212-6-1, L. 312-8), tribunaux spécialisés du CPP (L. 213-9) ; assesseurs du pôle social : éligibilité (L. 218-4), protection du salarié assesseur et autorisation administrative de licenciement (L. 218-7) ; tribunal pour enfants : composition (L. 251-3), assesseurs de plus de 30 ans nommés 4 ans (L. 251-4), incompatibilité de présidence (L. 251-3) ; CA de Paris : recours en annulation et exequatur des sentences arbitrales internationales (L. 311-16-1), ONIAM/VIH, CNB, auxiliaires de justice, Comité des obtentions végétales (L. 311-11, L. 311-12, L. 311-14) ; cour de réexamen de 13 magistrats, délai d'un an après arrêt CEDH (L. 452-1, L. 452-3) ; droit civil commun sur accord des parties en litige de statut local (L. 216-2, L. 314-1) ; tribunaux de la navigation du Rhin et de la Moselle (L. 215-4, L. 313-1, L. 313-2).",
+  "source": "COJ L. 211-14, L. 211-21, R. 211-4, L. 212-6-1, L. 213-9, L. 215-4, L. 216-2, L. 217-6, L. 218-4, L. 218-7, L. 251-3, L. 251-4, L. 311-11, L. 311-12, L. 311-14, L. 311-16-1, L. 312-8, L. 313-1, L. 313-2, L. 314-1, L. 452-1, L. 452-3 ; règlement (UE) 2017/1939",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-446",
+  "code": "coj",
+  "articles": [
+   "L8",
+   "L14",
+   "L15",
+   "L21",
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Choix propres au projet conservés car imposés par les tests du compilateur : homologation numérique de la médiation en quinze jours (art. 8) ; délai maximal de soixante jours pour les litiges < 10 000 € (art. 14) ; chambres internationales pouvant conduire les débats en anglais (art. 15) ; arrêts d'appel en formation collégiale d'un nombre impair de trois magistrats au moins (art. 21) ; rapport d'expertise plafonné à quatre mois renouvelable une fois pour deux mois (art. 27). La cour criminelle départementale (art. 18) est maintenue : institution réelle depuis le 1er janvier 2023 (loi n° 2021-1729, CPP art. 380-16 à 380-22).",
+  "source": "tests compile_code_coj_minimal.py ; loi n° 2021-1729 du 22 décembre 2021 ; CPP art. 380-16 à 380-22",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "6-36",
   "code": "commande_publique",
   "articles": [
