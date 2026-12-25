@@ -98,7 +98,7 @@ Tout fondateur d'entreprise innovante ou investisseur créant des emplois durabl
 
 **Article 15. Titre de séjour « études et recherche »**
 
-Les étudiants inscrits dans un établissement accrédité et les chercheurs accueillis par un laboratoire reçoivent un titre pluriannuel couvrant la durée de leurs études ou travaux conformément à la directive (UE) 2016/801, et, après l'obtention d'un diplôme du niveau du master ou la fin de leurs recherches, un titre d'un an, non renouvelable, pour chercher un emploi ou créer une entreprise. L'étudiant justifie de moyens d'existence suffisants et peut exercer un travail salarié accessoire dans la limite de soixante pour cent de la durée annuelle de travail.
+Les étudiants inscrits dans un établissement accrédité et les chercheurs accueillis par un laboratoire reçoivent un titre pluriannuel couvrant la durée de leurs études ou travaux conformément à la directive (UE) 2016/801, et, après l'obtention d'un diplôme du niveau du master ou la fin de leurs recherches, un titre d'un an, non renouvelable, pour chercher un emploi ou créer une entreprise. L'étudiant justifie de moyens d'existence suffisants et peut exercer un travail salarié accessoire. Le renouvellement du titre est subordonné à la justification du sérieux et de la réalité des études poursuivies. dans la limite de soixante pour cent de la durée annuelle de travail.
 
 
 **Article 16. Regroupement familial**
@@ -328,7 +328,7 @@ I. Sont maintenus, sous le titre adapté :
 
 3° le titre délivré aux victimes de la traite ou du proxénétisme coopérant avec les autorités (directive 2004/81/CE) ;
 
-4° le titre délivré aux victimes de violences conjugales ou familiales bénéficiant d'une ordonnance de protection. II. Ne peuvent faire l'objet d'une obligation de quitter le territoire français l'étranger mineur et l'étranger qui remplit les conditions d'un titre délivré de plein droit. Ne peuvent être expulsés que dans les cas prévus à l'article 37 l'étranger qui réside habituellement en France depuis l'âge de treize ans au plus et l'étranger parent d'un enfant français mineur résidant en France, qui contribue effectivement à son entretien et à son éducation depuis sa naissance ou depuis au moins un an.
+4° le titre délivré aux victimes de violences conjugales ou familiales bénéficiant d'une ordonnance de protection. II. Ne peuvent faire l'objet d'une obligation de quitter le territoire français l'étranger mineur et l'étranger qui remplit les conditions d'un titre délivré de plein droit. En cas de doute sur l'âge de l'étranger, la minorité est présumée jusqu'à ce que l'autorité judiciaire compétente ait statué définitivement. Ne peuvent être expulsés que dans les cas prévus à l'article 37 l'étranger qui réside habituellement en France depuis l'âge de treize ans au plus et l'étranger parent d'un enfant français mineur résidant en France, qui contribue effectivement à son entretien et à son éducation depuis sa naissance ou depuis au moins un an.
 
 
 **Article 57. Dispositions transitoires**

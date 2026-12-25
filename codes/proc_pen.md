@@ -137,7 +137,7 @@ La garde à vue ne peut être décidée par un officier de police judiciaire, so
 
 **Article 20. Droit à l'information de la personne gardée à vue**
 
-Conformément à la directive 2012/13/UE, toute personne placée en garde à vue est immédiatement informée par écrit (déclaration des droits), dans une langue qu'elle comprend, de la durée de la mesure et de ses prolongations possibles, de la qualification, de la date et du lieu présumés des faits qui lui sont reprochés et des motifs de son placement. Elle est informée de son droit de garder le silence, d'être assistée d'un avocat et d'un interprète, de faire prévenir un proche, son employeur et ses autorités consulaires, d'être examinée par un médecin, de consulter les pièces prévues à l'article 81 et de présenter des observations au magistrat qui statue sur une prolongation.
+Conformément à la directive 2012/13/UE, toute personne placée en garde à vue est immédiatement informée par écrit (déclaration des droits), dans une langue qu'elle comprend, de la durée de la mesure et de ses prolongations possibles, de la qualification, de la date et du lieu présumés des faits qui lui sont reprochés et des motifs de son placement. Elle est informée de son droit de garder le silence, d'être assistée d'un avocat et d'un interprète ; la personne requise pour procéder à l'examen médical, psychologique ou psychiatrique de la personne soupçonnée l'informe préalablement de son droit de garder le silence ; à défaut, les propos recueillis lors de cet examen ne peuvent fonder à eux seuls une condamnation. de faire prévenir un proche, son employeur et ses autorités consulaires, d'être examinée par un médecin, de consulter les pièces prévues à l'article 81 et de présenter des observations au magistrat qui statue sur une prolongation.
 
 
 **Article 21. Droit à l'avocat en garde à vue**
@@ -371,7 +371,7 @@ Sous réserve de l'article 60, les crimes punis de quinze à vingt ans sont jug�
 
 **Article 60. Cour d'assises spécialement composée**
 
-Les crimes de terrorisme, de trafic de stupéfiants et de direction de gang criminel sont jugés par une cour d'assises spécialement composée de magistrats professionnels afin de prévenir toute pression ou représaille sur des jurés populaires.
+Les crimes de terrorisme, de trafic de stupéfiants et de direction de gang criminel sont jugés par une cour d'assises spécialement composée de magistrats professionnels. Lorsqu'elle déclare recevables les demandes en réparation présentées par les parties civiles, la cour d'assises spécialement composée ne statue pas sur les intérêts civils et renvoie l'affaire, pour ce seul examen, devant le tribunal judiciaire compétent. En matière de terrorisme, ce tribunal est le tribunal judiciaire de Paris. afin de prévenir toute pression ou représaille sur des jurés populaires.
 
 
 **Article 61. Motivation des décisions pénales**

@@ -1784,6 +1784,32 @@
   "reserve": ""
  },
  {
+  "id": "T-557",
+  "code": "ceseda",
+  "articles": [
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 4 (CETATEXT000055157748, CAA) : le renouvellement de la carte de séjour « étudiant » est subordonné à la justification du sérieux et de la réalité des études poursuivies (art. L. 422-1 CESEDA).",
+  "source": "CAA, CETATEXT000055157748 ; CESEDA art. L. 422-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-558",
+  "code": "ceseda",
+  "articles": [
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 4 (CETATEXT000055086604, CE) : en cas de doute sur l'âge de l'étranger, la minorité est présumée jusqu'à ce que l'autorité judiciaire compétente ait statué définitivement (art. 3 de la CIDE ; art. L. 611-3 CESEDA).",
+  "source": "CE, CETATEXT000055086604 ; CIDE art. 3 ; CESEDA art. L. 611-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -9968,6 +9994,19 @@
   "reserve": ""
  },
  {
+  "id": "T-562",
+  "code": "education",
+  "articles": [
+   "L26"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 4 (CETATEXT000055142368, CE) : la commission d'examen des candidatures en master est instituée par un arrêté du président de l'université publié et transmis au recteur, qui nomme ses membres (art. L. 712-1 du code de l'éducation).",
+  "source": "CE, CETATEXT000055142368 ; code de l'éducation art. L. 712-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-49",
   "code": "electoral",
   "articles": [
@@ -10494,6 +10533,19 @@
   "position": "",
   "regle": "Vague red/blue 2 (CETATEXT000055239300, CE) : les élections des conseillers des Français de l'étranger sont contestées devant le Conseil d'État statuant comme juge des élections (loi organique n° 76-97 du 31 janvier 1976).",
   "source": "CE, CETATEXT000055239300 ; loi organique n° 76-97",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-561",
+  "code": "electoral",
+  "articles": [
+   "L33"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 4 (CETATEXT000055148969, Cass. crim.) : est puni de deux ans d'emprisonnement et de 15 000 euros d'amende quiconque, par dons ou libéralités, promesses de libéralités, de faveurs, d'emplois publics ou privés ou autres avantages particuliers, aura obtenu ou tenté d'obtenir le suffrage d'électeurs ou les aura déterminés à s'abstenir (art. L. 106 du code électoral).",
+  "source": "Cass. crim., CETATEXT000055148969 ; code électoral art. L. 106",
   "option": "",
   "reserve": ""
  },
@@ -14153,6 +14205,19 @@
   "reserve": ""
  },
  {
+  "id": "T-555",
+  "code": "proc_civ",
+  "articles": [
+   "L37"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 4 (JURITEXT000055278900, Cass. 1re civ., 17 déc. 2026) : toute contestation relative au montant ou au recouvrement des honoraires d'avocat est portée devant le premier président de la cour d'appel, qui statue par ordonnance et surseoit à statuer sur l'identité du débiteur dans l'attente de la juridiction compétente (art. 174 du décret n° 91-1197, art. 49 et 378 CPC).",
+  "source": "Cass. 1re civ., JURITEXT000055278900 ; décret n° 91-1197 art. 174 ; CPC art. 49, 378",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-74",
   "code": "proc_pen",
   "articles": [
@@ -14708,6 +14773,32 @@
   "position": "",
   "regle": "Vague red/blue 3 (JURITEXT000054929444, Cass. ch. crim., 16 sept. 2026) : lorsqu'un animal vivant a été saisi, le juge peut ordonner sa cession à titre onéreux par ordonnance motivée ; cette ordonnance et la décision de non-restitution peuvent être déférées au premier président de la cour d'appel, qui statue d'abord sur le recours contre la décision de non-restitution (art. 99-1 et 41-4 CPP).",
   "source": "Cass. ch. crim., JURITEXT000054929444 ; CPP art. 99-1, 41-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-553",
+  "code": "proc_pen",
+  "articles": [
+   "L60"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 4 (JURITEXT000054929323, Cass. ch. crim., 9 sept. 2026) : la cour d'assises spécialement composée en matière de terrorisme renvoie l'examen des intérêts civils devant le tribunal judiciaire compétent, qui est le tribunal judiciaire de Paris (art. 706-16-1 CPP, art. L. 217-6 COJ).",
+  "source": "Cass. ch. crim., JURITEXT000054929323 ; CPP art. 706-16-1 ; COJ art. L. 217-6",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-554",
+  "code": "proc_pen",
+  "articles": [
+   "L20"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 4 (JURITEXT000055193405, Cass. ch. crim.) : la personne requise pour l'examen médical, psychologique ou psychiatrique de la personne soupçonnée l'informe préalablement de son droit de garder le silence ; à défaut, les propos recueillis ne peuvent fonder à eux seuls une condamnation (art. 164, al. 3, et 802 CPP).",
+  "source": "Cass. ch. crim., JURITEXT000055193405 ; CPP art. 164 al. 3, art. 802",
   "option": "",
   "reserve": ""
  },
@@ -18715,6 +18806,19 @@
   "reserve": "À confirmer par les auteurs du programme."
  },
  {
+  "id": "T-559",
+  "code": "travail",
+  "articles": [
+   "L115"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 4 (JURITEXT000055190636, Cass. soc.) : le transfert d'un salarié protégé effectué sans l'autorisation administrative préalable est nul, principe général y compris pour une convention tripartite ; le salarié peut demander à être maintenu dans son emploi aux mêmes conditions (art. L. 2414-1 du code du travail).",
+  "source": "Cass. soc., JURITEXT000055190636 ; C. trav. art. L. 2414-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-22",
   "code": "urba_construction",
   "articles": [
@@ -19402,6 +19506,19 @@
   "reserve": ""
  },
  {
+  "id": "T-556",
+  "code": "urba_construction",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 4 (CETATEXT000055142402, CE/CAA) : toute coupe ou abattage d'arbres situé dans un espace boisé classé par le plan parcellaire est soumis à déclaration préalable, sauf enlèvement des arbres dangereux, chablis et bois morts (art. L. 113-1 et R. 421-23, R. 421-23-2 du code de l'urbanisme).",
+  "source": "CE, CETATEXT000055142402 ; CU art. L. 113-1, R. 421-23",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-voirie-1",
   "code": "voirie",
   "articles": [
@@ -19545,6 +19662,19 @@
   "position": "",
   "regle": "Jurisprudence : la répression des contraventions de grande voirie routière relève de la juridiction judiciaire, non du juge administratif (ancien article L. 116-1 du code de la voirie routière ; Tribunal des conflits, 13 avril 2015, n° 3993 ; Cass. crim. 1957 ; CE, 30 novembre 2020, n° 432095). La phrase « devant le juge administratif » est remplacée par « devant la juridiction judiciaire ».",
   "source": "Code de la voirie routière L. 116-1 ; TC 13 avril 2015 n° 3993 ; CE 30 nov. 2020 n° 432095",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-560",
+  "code": "voirie",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 4 (CETATEXT000055119161, CE) : en l'absence de plan d'alignement, l'alignement individuel constate la limite actuelle de la voie publique au droit de la propriété riveraine ; il est purement déclaratif et dépourvu d'effet sur le droit de propriété (art. L. 112-1 du code de la voirie routière).",
+  "source": "CE, CETATEXT000055119161 ; code de la voirie routière art. L. 112-1",
   "option": "",
   "reserve": ""
  }
