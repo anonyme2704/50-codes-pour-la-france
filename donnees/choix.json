@@ -3925,6 +3925,19 @@
   "reserve": ""
  },
  {
+  "id": "T-613",
+  "code": "cgi",
+  "articles": [
+   "L10"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17 (CETATEXT000055135702) : le crédit d'impôt de modernisation du recouvrement (CIMR) complémentaire s'applique par comparaison des revenus non exceptionnels de la même activité, par catégorie de bénéfices (art. 60, II, E, 3°, 3, de la loi n° 2016-1917 du 29 décembre 2016).",
+  "source": "CETATEXT000055135702 ; loi n° 2016-1917 art. 60",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -15258,6 +15271,19 @@
   "reserve": ""
  },
  {
+  "id": "T-615",
+  "code": "proc_pen",
+  "articles": [
+   "L45"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17 (JURITEXT000055207472, Cass. crim.) : l'arrêt de maintien en détention provisoire doit comporter des motifs propres ; leur insuffisance équivaut à leur absence (art. 6 CEDH).",
+  "source": "Cass. crim., JURITEXT000055207472 ; CEDH art. 6",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -20126,6 +20152,32 @@
   "position": "",
   "regle": "Vague red/blue 13 (CETATEXT000055135808) : le juge surseoit à statuer lorsque le terrain est compris dans un périmètre d'étude (art. L. 424-1 du code de l'urbanisme).",
   "source": "CETATEXT000055135808 ; CU art. L. 424-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-614",
+  "code": "urba_construction",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17 (CETATEXT000055297082, CAA Paris) : le retrait de l'autorisation tacite après trois mois ne joue pas en cas de fraude (art. L. 13 du CRPA).",
+  "source": "CAA Paris, CETATEXT000055297082",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-616",
+  "code": "urba_construction",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17 (CETATEXT000055079054) : le panneau d'affichage du permis indique la nature du projet et la superficie ; un affichage irrégulier ne fait pas courir le délai de recours des tiers (art. R. 424-15 et A. 424-16 du CU).",
+  "source": "CETATEXT000055079054 ; CU art. R. 424-15, A. 424-16",
   "option": "",
   "reserve": ""
  },
