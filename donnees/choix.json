@@ -16967,6 +16967,19 @@
   "reserve": ""
  },
  {
+  "id": "T-611",
+  "code": "sante",
+  "articles": [
+   "L61"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 16 (JURITEXT000055190133) : demeurent en vigueur la loi n° 2000-1257 du 23 décembre 2000 relative à l'indemnisation des victimes de l'amiante (FIVA) et ses textes d'application (décret n° 2001-963), y compris la procédure de recours devant le fonds et le contrôle de conventionnalité (art. 6 § 1 CEDH).",
+  "source": "JURITEXT000055190133 ; loi n° 2000-1257 ; décret n° 2001-963",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-35",
   "code": "secu",
   "articles": [
@@ -19361,6 +19374,19 @@
   "position": "",
   "regle": "Vague red/blue 12 (JURITEXT000052384134, Cass.) : l'action en nullité d'une transaction se prescrit par cinq ans (art. 2224 du code civil), et non par le délai de deux ans des actions sur l'exécution du contrat de travail.",
   "source": "Cass., JURITEXT000052384134 ; code civil art. 2224",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-612",
+  "code": "travail",
+  "articles": [
+   "L25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 16 (JURITEXT000055192812, Cass.) : demeurent en vigueur les articles L. 6315-1 et L. 6315-2 du code du travail antérieur (entretien professionnel biennal et entretien d'appréciation), et le préjudice subi du fait du manquement à ces obligations est nécessaire, non à prouver.",
+  "source": "Cass., JURITEXT000055192812 ; C. trav. art. L. 6315-1, L. 6315-2",
   "option": "",
   "reserve": ""
  },

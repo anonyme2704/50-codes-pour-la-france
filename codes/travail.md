@@ -254,7 +254,7 @@ L'employeur ne peut ni interdire au salarié d'exercer un autre emploi en dehors
 
 **Article 25. Adaptation au poste, compte de formation et formation obligatoire**
 
-L'employeur assure l'adaptation des salariés à leur poste et veille au maintien de leur capacité à occuper un emploi. Chaque salarié dispose d'un compte personnel de formation. Lorsqu'une formation est rendue obligatoire par le droit de l'Union européenne, par la loi ou par une convention collective applicable pour l'exercice du travail convenu, elle est fournie gratuitement au salarié, compte comme temps de travail et, dans la mesure du possible, a lieu pendant les heures de travail. Les contributions à la formation professionnelle et à l'apprentissage sont fixées par l'article 40 du code de l'éducation minimal.
+L'employeur assure l'adaptation des salariés à leur poste et veille au maintien de leur capacité à occuper un emploi. Demeurent en vigueur les articles L. 6315-1 et L. 6315-2 du code du travail antérieur, relatifs à l'entretien professionnel biennal et à l'état des lieux récapitulatif. Chaque salarié dispose d'un compte personnel de formation. Lorsqu'une formation est rendue obligatoire par le droit de l'Union européenne, par la loi ou par une convention collective applicable pour l'exercice du travail convenu, elle est fournie gratuitement au salarié, compte comme temps de travail et, dans la mesure du possible, a lieu pendant les heures de travail. Les contributions à la formation professionnelle et à l'apprentissage sont fixées par l'article 40 du code de l'éducation minimal.
 
 
 **Article 26. Contrat à durée indéterminée et recours à la durée déterminée**
