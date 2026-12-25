@@ -5525,6 +5525,19 @@
   "reserve": ""
  },
  {
+  "id": "T-623",
+  "code": "cja",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 20 (CETATEXT000055258897, CAA) : une demande d'aide juridictionnelle déposée dans le délai de recours contentieux interrompt ce délai jusqu'à la notification de la décision définitive d'admission ou de rejet.",
+  "source": "CAA, CETATEXT000055258897 ; décret n° 2020-1717 art. 43",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-cjf-1",
   "code": "cjf",
   "articles": [
@@ -7622,6 +7635,19 @@
   "position": "",
   "regle": "Choix propres au projet, sans position publique connue : interdiction de la débancarisation idéologique ou fondée sur l'activité économique licite (art. 8), fin du monopole bancaire absolu sur le crédit aux entreprises au profit des fonds de dette privée, investisseurs professionnels et prêts inter-entreprises (art. 16), abrogation de l'obligation d'adhésion payante des IOBSP et CIF à une association professionnelle agréée (art. 20), abrogation du régime national de PSAN renforcé au profit du seul règlement MiCA et garantie légale de l'auto-conservation et des protocoles entièrement décentralisés (art. 29 et 30), plafond de cinq jours ouvrables pour la retenue bancaire au seul titre de la vigilance hors opposition TRACFIN ou abstention AMLR (art. 40), suppression ou fusion des fichiers bancaires redondants hors FCC et FICP (art. 46), suppression des comités consultatifs CCSF et CCLRF (art. 48), rescrit ACPR/AMF en trente jours avec immunité de sanction administrative de bonne foi (art. 49), caractère non contraignant de la doctrine ACPR/AMF (art. 53) et clause de fermeture anti-surtransposition financière (art. 58).",
   "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-622",
+  "code": "comofi",
+  "articles": [
+   "L64"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 19 (JURITEXT000055188772, Cass. com.) : le consentement du payeur doit porter sur l'opération et sur son bénéficiaire ; un simple message de changement de RIB du bénéficiaire ne vaut pas consentement au nouveau compte, l'opération étant alors réputée non autorisée et remboursée.",
+  "source": "Cass. com., JURITEXT000055188772 ; CMF art. L. 133-3 II c, L. 133-7",
   "option": "",
   "reserve": ""
  },
