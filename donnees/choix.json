@@ -20990,5 +20990,18 @@
   "source": "CETATEXT000055119153 ; code de la voirie art. L. 116-1",
   "option": "",
   "reserve": ""
+ },
+ {
+  "id": "T-661",
+  "code": "voirie",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (JURITEXT000055128384, Cass. crim.) : est punie de la meme amende le fait, sans autorisation, d etablir ou de laisser croitre des arbres ou des haies a moins de deux metres de la limite du domaine public routier (regle citee mot pour mot par la decision ; art. R*116-2 VIGUEUR dans Code de la voirie routière,.xml).",
+  "source": "Cass. crim., JURITEXT000055128384 ; code de la voirie routiere art. R. 116-2, 5°",
+  "option": "",
+  "reserve": ""
  }
 ]
