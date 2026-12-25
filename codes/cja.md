@@ -169,7 +169,7 @@ Le Conseil d'État statue comme juge de cassation pour assurer l'unité d'interp
 
 **Article 31. Frais d'avocat et autres frais non compris dans les dépens**
 
-Le juge condamne la partie tenue aux dépens ou, à défaut, la partie perdante à payer à l'autre la somme qu'il détermine au titre des frais exposés et non compris dans les dépens. Il tient compte de l'équité et de la situation économique de la partie condamnée. Il peut, même d'office, pour ces mêmes raisons, dire qu'il n'y a pas lieu à condamnation.
+Le juge condamne la partie tenue aux dépens ou, à défaut, la partie perdante à payer à l'autre la somme qu'il détermine au titre des frais exposés et non compris dans les dépens. Il tient compte de l'équité et de la situation économique de la partie condamnée. La somme allouée à l'avocat du bénéficiaire de l'aide juridictionnelle ne peut toutefois être inférieure à la part contributive de l'État majorée de 50 % ; elle est réduite lorsque l'avocat est chargé d'une série d'affaires présentant des questions semblables. Il peut, même d'office, pour ces mêmes raisons, dire qu'il n'y a pas lieu à condamnation.
 
 
 **Article 32. Réparation du délai excessif de jugement**
