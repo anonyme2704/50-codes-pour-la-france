@@ -1875,6 +1875,19 @@
   "reserve": ""
  },
  {
+  "id": "T-603",
+  "code": "ceseda",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13 (CETATEXT000055135843, CE) : l'atteinte à la vie privée et familiale justifiant un refus de titre s'apprécie au regard des liens personnels et familiaux de l'intéressé (art. 8 CEDH ; art. L. 423-23 CESEDA).",
+  "source": "CE, CETATEXT000055135843 ; CEDH art. 8",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -5430,6 +5443,19 @@
   "position": "",
   "regle": "Vague red/blue 9 (CETATEXT000055119157, CAA Toulouse) : une décision confirmative d'une décision antérieure devenue définitive ne fait pas courir un nouveau délai de recours.",
   "source": "CAA Toulouse, CETATEXT000055119157",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-601",
+  "code": "cja",
+  "articles": [
+   "L28"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13 (CETATEXT000055088237, CE) : le juge peut ordonner la capitalisation des intérêts d'une condamnation pécuniaire de l'administration.",
+  "source": "CE, CETATEXT000055088237",
   "option": "",
   "reserve": ""
  },
@@ -16837,6 +16863,32 @@
   "reserve": ""
  },
  {
+  "id": "T-599",
+  "code": "sante",
+  "articles": [
+   "L61"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13 (CETATEXT000055176950) : la qualification diplômée exigée des personnels des établissements d'accueil des jeunes enfants demeure en vigueur (art. R. 2324-42 du CSP).",
+  "source": "CETATEXT000055176950 ; CSP art. R. 2324-42",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-602",
+  "code": "sante",
+  "articles": [
+   "L34"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13 (CETATEXT000055100591, …55079029) : le directeur de l'établissement peut suspendre un praticien hospitalier (art. L. 6143-7 du CSP).",
+  "source": "CETATEXT000055100591, CETATEXT000055079029 ; CSP art. L. 6143-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-35",
   "code": "secu",
   "articles": [
@@ -19961,6 +20013,19 @@
   "reserve": ""
  },
  {
+  "id": "T-600",
+  "code": "urba_construction",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13 (CETATEXT000055135808) : le juge surseoit à statuer lorsque le terrain est compris dans un périmètre d'étude (art. L. 424-1 du code de l'urbanisme).",
+  "source": "CETATEXT000055135808 ; CU art. L. 424-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-voirie-1",
   "code": "voirie",
   "articles": [
@@ -20143,6 +20208,19 @@
   "position": "",
   "regle": "Vague red/blue 6 (CETATEXT000055142489, CE) : le gestionnaire de voirie répond de plein droit, sans faute à prouver, du préjudice anormal et spécial causé par l'exécution de travaux publics ou l'existence d'un ouvrage public (régime de responsabilité sans faute).",
   "source": "CE, CETATEXT000055142489",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-604",
+  "code": "voirie",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13 (CETATEXT000055119153) : l'entrepreneur de travaux publics répond sans faute du préjudice anormal et spécial causé par l'exécution des travaux, comme le gestionnaire (art. L. 116-1 du code de la voirie routière).",
+  "source": "CETATEXT000055119153 ; code de la voirie art. L. 116-1",
   "option": "",
   "reserve": ""
  }

@@ -154,7 +154,7 @@ Lorsque l'annulation d'une décision implique que l'administration prenne une me
 
 **Article 28. Paiement des condamnations des personnes publiques**
 
-Toute condamnation pécuniaire définitive d'une personne publique est payée dans un délai maximal de trente jours ; à l'expiration de ce délai, le taux de l'intérêt légal est majoré de cinq points, sauf exonération ou réduction décidée par le juge de l'exécution ; à défaut de paiement, le comptable assignataire ou l'autorité de tutelle procède au paiement à la demande du créancier.
+Toute condamnation pécuniaire définitive d'une personne publique est payée dans un délai maximal de trente jours. Les intérêts échus depuis au moins un an d'une condamnation pécuniaire définitive peuvent être capitalisés à chaque échéance annuelle. ; à l'expiration de ce délai, le taux de l'intérêt légal est majoré de cinq points, sauf exonération ou réduction décidée par le juge de l'exécution ; à défaut de paiement, le comptable assignataire ou l'autorité de tutelle procède au paiement à la demande du créancier.
 
 
 **Article 29. Appel**

@@ -184,7 +184,7 @@ Les hôpitaux publics recourent librement aux marchés, centrales d'achat europ�
 
 **Article 34. Suspension d'activité d'un établissement de santé**
 
-Hors danger grave et imminent pour la santé ou la sécurité des patients ou du personnel, aucune suspension d'activité d'un établissement de santé ne peut être prononcée sans mise en demeure préalable et possibilité de recours suspensif devant le juge des référés. La suspension est prononcée par l'Autorité nationale de sécurité sanitaire ou, en cas d'urgence, par le préfet de département. Si le manquement aux normes de sécurité n'est pas corrigé après mise en demeure, l'Autorité peut, après procédure contradictoire, fermer définitivement tout ou partie de l'activité.
+Hors danger grave et imminent pour la santé ou la sécurité des patients ou du personnel, aucune suspension d'activité d'un établissement de santé ne peut être prononcée sans mise en demeure préalable et possibilité de recours suspensif devant le juge des référés. La suspension est prononcée par l'Autorité nationale de sécurité sanitaire. En cas de circonstances exceptionnelles où sont mises en péril la continuité du service et la sécurité des patients, le directeur de l'établissement peut décider de suspendre les activités cliniques et thérapeutiques d'un praticien hospitalier. ou, en cas d'urgence, par le préfet de département. Si le manquement aux normes de sécurité n'est pas corrigé après mise en demeure, l'Autorité peut, après procédure contradictoire, fermer définitivement tout ou partie de l'activité.
 
 
 **Article 35. Coopération transfrontalière des hôpitaux**
@@ -337,7 +337,7 @@ Par dérogation à l'article 59, demeurent en vigueur les dispositions législat
 
 1° pour les usagers, L. 1112-1 à L. 1115-3, L. 1151-1 à L. 1162-1 et L. 6322-1 à L. 6322-3, relatifs à l'accueil à l'hôpital, aux objets déposés, aux associations de malades, à l'hébergement des données, aux actes à visée esthétique et à l'éducation thérapeutique ;
 
-2° pour la prévention, L. 1411-6 à L. 1411-6-6, L. 2133-1 à L. 2136-1, L. 2311-1 à L. 2326-4, L. 3113-1 à L. 3114-7, L. 3116-1 à L. 3116-6, L. 3121-1 à L. 3121-3, L. 5134-1 à L. 5135-1 et L. 5434-1 à L. 5434-2, relatifs aux dépistages, à la contraception, à l'accueil et à la santé du jeune enfant, aux maladies à déclarer, aux insectes vecteurs et au virus de l'immunodéficience humaine ;
+2° pour la prévention, L. 1411-6 à L. 1411-6-6, L. 2133-1 à L. 2136-1, L. 2311-1 à L. 2326-4, ainsi que les articles R. 2324-1 à R. 2324-54 relatifs aux établissements d'accueil du jeune enfant et à la qualification de leurs personnels, L. 3113-1 à L. 3114-7, L. 3116-1 à L. 3116-6, L. 3121-1 à L. 3121-3, L. 5134-1 à L. 5135-1 et L. 5434-1 à L. 5434-2, relatifs aux dépistages, à la contraception, à l'accueil et à la santé du jeune enfant, aux maladies à déclarer, aux insectes vecteurs et au virus de l'immunodéficience humaine ;
 
 3° pour l'hygiène et l'environnement, L. 1311-1 à L. 1312-4, L. 1335-1 à L. 1343-3 et L. 1422-1 à L. 1423-3, relatifs aux règles d'hygiène, aux nuisances, aux plantes et animaux nuisibles, aux produits toxiques et aux services des communes et des départements ;
 
