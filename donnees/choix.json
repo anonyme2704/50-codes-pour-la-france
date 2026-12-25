@@ -1888,6 +1888,32 @@
   "reserve": ""
  },
  {
+  "id": "T-631",
+  "code": "ceseda",
+  "articles": [
+   "L19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 21 (CETATEXT000055135896, CAA) : la demande de renouvellement doit être présentée avant l'expiration du titre ; présentée après, elle est traitée comme une demande de premier titre et ne donne pas lieu au récépissé.",
+  "source": "CAA, CETATEXT000055135896 ; CESEDA art. R. 431-5",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-632",
+  "code": "ceseda",
+  "articles": [
+   "L8"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 21 (CETATEXT000055172980, TA) : l'éloignement d'un citoyen de l'Union titulaire du droit de séjour permanent exige des raisons graves d'ordre public ou de sécurité publique ; avant toute décision d'éloignement, l'autorité tient compte de la durée du séjour, de l'âge, de l'état de santé, de la situation familiale et sociale et des liens avec le pays d'origine.",
+  "source": "TA, CETATEXT000055172980 ; directive 2004/38/CE art. 27 et 28",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -5174,6 +5200,19 @@
   "position": "",
   "regle": "Vague red/blue 15 (JURITEXT000054167571, Cass.) : pour les produits mis sur le marché avant le 9 décembre 2026, l'action en responsabilité du fait des produits défectueux se prescrit par trois ans à compter de la connaissance du dommage, de sa cause et de l'identité du producteur, et s'éteint dix ans après la mise en circulation (directive 85/374/CEE).",
   "source": "Cass., JURITEXT000054167571 ; directive 85/374/CEE",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-634",
+  "code": "civil",
+  "articles": [
+   "L75"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 21 (JURITEXT000054929346, Cass. civ.) : l'interruption de la prescription par la demande en justice s'étend à une autre action exercée par le même créancier contre le même débiteur et tendant au même but.",
+  "source": "Cass. civ., JURITEXT000054929346 ; code civil art. 2241",
   "option": "",
   "reserve": ""
  },
@@ -8991,6 +9030,19 @@
   "position": "",
   "regle": "Vague red/blue 8 (26PA03584, CE) : le passeport est délivré de droit à tout Français, en France par le préfet et à l'étranger par l'ambassadeur ou le consul ; tout refus est spécialement motivé et contestable devant le juge administratif ; nul ne peut être privé du droit de quitter le territoire français, sauf dans les cas prévus par la loi (art. 12 du PIDCP, art. 2 du Protocole n° 4 CEDH).",
   "source": "CE, 26PA03584 ; PIDCP art. 12 ; Protocole n° 4 CEDH art. 2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-633",
+  "code": "crpa",
+  "articles": [
+   "L10"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 21 (CETATEXT000055173088, CE) : les décisions des organismes de sécurité sociale ordonnant le reversement de prestations indûment perçues sont motivées et indiquent la nature de la prestation, le montant, le motif et la période de la récupération.",
+  "source": "CE, CETATEXT000055173088 ; CRPA art. L. 211-7, L. 211-8",
   "option": "",
   "reserve": ""
  },
