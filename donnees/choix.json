@@ -14673,6 +14673,19 @@
   "reserve": ""
  },
  {
+  "id": "T-620",
+  "code": "proc_civ",
+  "articles": [
+   "L44"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 18 (JURITEXT000055189686, Cass. civ.) : le premier président de la Cour de cassation ou son délégué peut, à la demande d'une partie ou d'office, réduire les délais prévus pour le dépôt des mémoires en cassation.",
+  "source": "Cass. civ., JURITEXT000055189686 ; CPC art. 1009 al. 1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-74",
   "code": "proc_pen",
   "articles": [
