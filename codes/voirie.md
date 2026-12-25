@@ -67,7 +67,7 @@ Les chemins ruraux appartiennent au domaine privé des communes. Lorsqu'un chemi
 
 **Article 11. Responsabilité pour défaut d'entretien normal de la chaussée**
 
-L'entretien de la voirie constitue une dépense obligatoire à la charge de chaque gestionnaire. Tout gestionnaire de voirie répond des dommages causés aux usagers par un défaut d'entretien normal ou une signalisation dangereuse.
+L'entretien de la voirie constitue une dépense obligatoire à la charge de chaque gestionnaire. Tout gestionnaire de voirie répond des dommages causés par un défaut d'entretien normal de la voirie ou de ses ouvrages, y compris aux riverains et propriétaires de biens endommagés, ainsi que par une signalisation dangereuse.
 
 
 **Article 12. Déneigement, viabilité hivernale et intervention d'urgence**

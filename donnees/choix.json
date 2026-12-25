@@ -1175,6 +1175,19 @@
   "reserve": ""
  },
  {
+  "id": "T-567",
+  "code": "casf",
+  "articles": [
+   "L9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 5 (CETATEXT000055086584, TA référé) : l'hébergement d'urgence doit être adapté aux besoins de la personne accueillie, de la manière la plus adaptée possible (art. L. 345-2-2 du CASF).",
+  "source": "TA référé, CETATEXT000055086584 ; CASF art. L. 345-2-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-1",
   "code": "ceseda",
   "articles": [
@@ -1806,6 +1819,19 @@
   "position": "",
   "regle": "Vague red/blue 4 (CETATEXT000055086604, CE) : en cas de doute sur l'âge de l'étranger, la minorité est présumée jusqu'à ce que l'autorité judiciaire compétente ait statué définitivement (art. 3 de la CIDE ; art. L. 611-3 CESEDA).",
   "source": "CE, CETATEXT000055086604 ; CIDE art. 3 ; CESEDA art. L. 611-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-568",
+  "code": "ceseda",
+  "articles": [
+   "L38"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 5 (CETATEXT000055297192, CAA) : en cas de notification irrégulière de la décision et des voies et délais de recours (défaut de remise de copie, mentions erronées), le délai de recours n'est pas opposable, pour garantir le droit à un recours effectif (art. 13 CEDH, art. 47 de la Charte DFUE).",
+  "source": "CAA, CETATEXT000055297192 ; CEDH art. 13 ; Charte DFUE art. 47",
   "option": "",
   "reserve": ""
  },
@@ -5235,6 +5261,19 @@
   "position": "",
   "regle": "Vague red/blue 2 (CETATEXT000055159945, CAA) : la somme allouée à l'avocat du bénéficiaire de l'aide juridictionnelle ne peut être inférieure à la part contributive de l'État majorée de 50 %, dans toutes les instances, et est réduite pour des questions semblables (art. 37 et 38 de la loi n° 91-647 du 10 juillet 1991).",
   "source": "CAA, CETATEXT000055159945 ; loi n° 91-647 art. 37 et 38",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-563",
+  "code": "cja",
+  "articles": [
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 5 (CETATEXT000055259072, CAA) : les demandes nouvelles sont irrecevables en appel ; l'appel est limité au litige soumis aux premiers juges.",
+  "source": "CAA, CETATEXT000055259072 ; principe général de procédure",
   "option": "",
   "reserve": ""
  },
@@ -14803,6 +14842,19 @@
   "reserve": ""
  },
  {
+  "id": "T-565",
+  "code": "proc_pen",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 5 (JURITEXT000054167182, Cass. ch. crim.) : l'exploitation d'un téléphone portable, assimilable à une perquisition, ne peut être effectuée durant l'enquête préliminaire sans l'assentiment exprès et écrit de son titulaire (art. 57-1 CPP).",
+  "source": "Cass. ch. crim., JURITEXT000054167182 ; CPP art. 57-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -19519,6 +19571,19 @@
   "reserve": ""
  },
  {
+  "id": "T-564",
+  "code": "urba_construction",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 5 (CETATEXT000055080654, CE) : le délai de recours des tiers court à compter d'une période continue de deux mois d'affichage d'un panneau lisible de la voie publique ou des espaces ouverts au public (art. R. 424-17 et R. 600-2 du code de l'urbanisme).",
+  "source": "CE, CETATEXT000055080654 ; CU art. R. 424-17, R. 600-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-voirie-1",
   "code": "voirie",
   "articles": [
@@ -19675,6 +19740,19 @@
   "position": "",
   "regle": "Vague red/blue 4 (CETATEXT000055119161, CE) : en l'absence de plan d'alignement, l'alignement individuel constate la limite actuelle de la voie publique au droit de la propriété riveraine ; il est purement déclaratif et dépourvu d'effet sur le droit de propriété (art. L. 112-1 du code de la voirie routière).",
   "source": "CE, CETATEXT000055119161 ; code de la voirie routière art. L. 112-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-566",
+  "code": "voirie",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 5 (CETATEXT000055259081, TA/ CAA) : la responsabilité du gestionnaire de voirie s'étend aux dommages causés aux riverains et aux tiers par un défaut d'entretien de tous ses ouvrages, notamment les ouvrages d'évacuation des eaux pluviales.",
+  "source": "TA/CAA, CETATEXT000055259081 ; code de la voirie routière art. L. 116-1",
   "option": "",
   "reserve": ""
  }

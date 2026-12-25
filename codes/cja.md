@@ -159,7 +159,7 @@ Toute condamnation pécuniaire définitive d'une personne publique est payée da
 
 **Article 29. Appel**
 
-Sauf lorsqu'ils statuent en premier et dernier ressort, les jugements au fond des tribunaux administratifs sont susceptibles d'appel dans un délai de deux mois, sauf délai différent fixé par un texte, devant la cour administrative d'appel, qui statue dans un délai cible de six mois.
+Sauf lorsqu'ils statuent en premier et dernier ressort, les jugements au fond des tribunaux administratifs sont susceptibles d'appel dans un délai de deux mois. L'appel est limité au litige soumis aux premiers juges ; les demandes nouvelles présentées pour la première fois en appel sont irrecevables., sauf délai différent fixé par un texte, devant la cour administrative d'appel, qui statue dans un délai cible de six mois.
 
 
 **Article 30. Cassation**
