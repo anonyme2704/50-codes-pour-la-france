@@ -1962,6 +1962,19 @@
   "reserve": ""
  },
  {
+  "id": "T-549",
+  "code": "cg3p",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 3 (CETATEXT000055013108, CE) : un bien du domaine public peut faire l'objet d'une promesse de vente conclue sous la condition suspensive de son déclassement ; à peine de nullité, la promesse comporte une clause de sauvegarde (continuité du service public, protection des libertés) et l'indemnisation en cas de non-réalisation est limitée aux dépenses engagées profitant à la personne publique (art. L. 3112-4 CGPPP).",
+  "source": "CE, CETATEXT000055013108 ; CGPPP art. L. 3112-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-23",
   "code": "cgct",
   "articles": [
@@ -2940,6 +2953,19 @@
   "position": "",
   "regle": "Vague red/blue 1 (décision CETATEXT000055180953, CAA Bordeaux, 2 déc. 2026) : la modulation du régime indemnitaire des agents territoriaux ne peut être fondée que sur les critères définis par décret (fonctions exercées, sujétions particulières, expertise acquise, engagement professionnel, décret n° 2014-513) ; un critère tiré du complément de traitement indiciaire est illégal (ancien art. L. 714-10 du CGFP).",
   "source": "CAA Bordeaux, 2 déc. 2026, CETATEXT000055180953 ; décret n° 2014-513 du 20 mai 2014 ; CGFP ancien art. L. 714-10",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-551",
+  "code": "cgfp",
+  "articles": [
+   "L59"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 3 (CETATEXT000055259134, CAA Marseille) : aucune sanction disciplinaire, y compris l'exclusion temporaire de fonctions, ne peut suspendre le maintien intégral du traitement en cas d'accident de service ou de congé pour invalidité imputable au service (principe de réparation intégrale).",
+  "source": "CAA Marseille, CETATEXT000055259134",
   "option": "",
   "reserve": ""
  },
@@ -8540,6 +8566,19 @@
   "reserve": ""
  },
  {
+  "id": "T-552",
+  "code": "crpa",
+  "articles": [
+   "L10"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 3 (CETATEXT000055100636, CAA) : l'exclusion du contradictoire préalable pour les mesures d'éloignement ne prive pas l'étranger du droit d'être entendu avant la décision — observations écrites et, sur demande, orales (art. 41, § 2, de la Charte des droits fondamentaux de l'UE).",
+  "source": "CAA, CETATEXT000055100636 ; Charte DFUE art. 41 § 2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-32",
   "code": "csi",
   "articles": [
@@ -13279,6 +13318,19 @@
   "reserve": ""
  },
  {
+  "id": "T-550",
+  "code": "pensions",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 3 (CETATEXT000055290562, CE) : le taux global d'invalidité résulte de l'addition des taux reconnus à chaque infirmité, chacune n'étant prise en compte que si son taux atteint ou dépasse 10 % ; le taux est apprécié de 5 en 5 et arrondi à l'échelon supérieur lorsqu'il est intermédiaire (art. L. 121-3 et L. 121-4 du code des pensions).",
+  "source": "CE, CETATEXT000055290562 ; code des pensions art. L. 121-3, L. 121-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-69",
   "code": "pi",
   "articles": [
@@ -14643,6 +14695,19 @@
   "position": "",
   "regle": "Vague red/blue 2 (JURITEXT000055166586, Cass. ch. crim., 3 nov. 2026, cassation sans renvoi) : nullité sans grief des décisions rendues par des juges qui n'ont pas assisté à toutes les audiences ou ne faisant pas la preuve par elles-mêmes de la composition régulière de la juridiction (art. 592 ancien CPP, art. 6 CEDH).",
   "source": "Cass. ch. crim., JURITEXT000055166586 ; CPP ancien art. 592",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-548",
+  "code": "proc_pen",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 3 (JURITEXT000054929444, Cass. ch. crim., 16 sept. 2026) : lorsqu'un animal vivant a été saisi, le juge peut ordonner sa cession à titre onéreux par ordonnance motivée ; cette ordonnance et la décision de non-restitution peuvent être déférées au premier président de la cour d'appel, qui statue d'abord sur le recours contre la décision de non-restitution (art. 99-1 et 41-4 CPP).",
+  "source": "Cass. ch. crim., JURITEXT000054929444 ; CPP art. 99-1, 41-4",
   "option": "",
   "reserve": ""
  },
