@@ -179,7 +179,7 @@ Tout dépassement manifestement excessif des délais raisonnables de jugement ou
 
 **Article 33. Effet non suspensif des recours**
 
-Sauf disposition contraire de la loi ou du droit de l'Union, et sauf suspension ordonnée par le juge des référés, le recours dirigé contre une décision administrative n'a pas d'effet suspensif. Les jugements sont exécutoires ; sauf disposition contraire de la loi ou sursis ordonné par le juge d'appel ou de cassation, l'appel et le pourvoi n'ont pas d'effet suspensif.
+Sauf disposition contraire de la loi ou du droit de l'Union, et sauf suspension ordonnée par le juge des référés, le recours dirigé contre une décision administrative n'a pas d'effet suspensif. Les jugements sont exécutoires ; sauf disposition contraire de la loi ou sursis ordonné par le juge d'appel ou de cassation, l'appel et le pourvoi n'ont pas d'effet suspensif. Lorsqu'il est conclu à l'annulation d'un titre exécutoire émis par une personne publique et à la décharge de la créance, le juge examine en premier les moyens contestant le bien-fondé du titre ; l'annulation du titre pour un vice de forme ou de procédure n'emporte pas à elle seule la décharge.
 
 
 **Article 34. Conflits de compétence**

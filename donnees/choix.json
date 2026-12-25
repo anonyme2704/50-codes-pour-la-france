@@ -5551,6 +5551,19 @@
   "reserve": ""
  },
  {
+  "id": "T-628",
+  "code": "cja",
+  "articles": [
+   "L33"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 21 (CETATEXT000055173114, CAA) : en cas de conclusions à l'annulation d'un titre exécutoire émis par une personne publique et à la décharge de la créance, le juge examine en premier les moyens contestant le bien-fondé du titre ; l'annulation pour vice de forme ou de procédure n'emporte pas à elle seule la décharge.",
+  "source": "CAA, CETATEXT000055173114 ; CE, contentieux des titres exécutoires",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-cjf-1",
   "code": "cjf",
   "articles": [
@@ -18041,6 +18054,19 @@
   "reserve": ""
  },
  {
+  "id": "T-630",
+  "code": "secu",
+  "articles": [
+   "L50"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 21 (JURITEXT000055189412, Cass.) : tout contrôle de l'article L. 243-7 est précédé, au moins trente jours avant la première visite, d'un avis de contrôle mentionnant la date de la première visite et faisant état de la charte du cotisant contrôlé (procédures et droits de la personne contrôlée).",
+  "source": "Cass., JURITEXT000055189412 ; CSS art. R. 243-59",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-67",
   "code": "transports",
   "articles": [
@@ -19530,6 +19556,19 @@
   "position": "",
   "regle": "Vague red/blue 16 (JURITEXT000055192812, Cass.) : demeurent en vigueur les articles L. 6315-1 et L. 6315-2 du code du travail antérieur (entretien professionnel biennal et entretien d'appréciation), et le préjudice subi du fait du manquement à ces obligations est nécessaire, non à prouver.",
   "source": "Cass., JURITEXT000055192812 ; C. trav. art. L. 6315-1, L. 6315-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-629",
+  "code": "travail",
+  "articles": [
+   "L114"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 21 (JURITEXT000055188817, Cass. soc.) : les membres représentants du personnel de la CSSCT sont désignés par le comité social et économique parmi ses membres élus, en assurant la représentation de chaque collège électoral ; à défaut de membre élu issu d'un collège, le siège à pourvoir lui est réservé par priorité.",
+  "source": "Cass. soc., JURITEXT000055188817 ; code du travail art. L. 2315-38",
   "option": "",
   "reserve": ""
  },
