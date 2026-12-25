@@ -20234,6 +20234,19 @@
   "reserve": ""
  },
  {
+  "id": "T-621",
+  "code": "urba_construction",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 20 (CETATEXT000055135840, CAA) : dès lors que le document d'urbanisme est en cours d'élaboration et qu'a eu lieu le débat sur les orientations générales de son projet d'aménagement et de développement durable, il peut être sursis à statuer sur les demandes d'autorisation qui compromettraient ou rendraient plus onéreuse l'exécution du futur plan.",
+  "source": "CAA, CETATEXT000055135840 ; CU art. L. 153-11, L. 424-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-voirie-1",
   "code": "voirie",
   "articles": [
