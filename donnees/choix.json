@@ -1927,6 +1927,19 @@
   "reserve": ""
  },
  {
+  "id": "T-670",
+  "code": "ceseda",
+  "articles": [
+   "L35"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Le pays de renvoi est fixé par une décision distincte de celle qui porte l'obligation de quitter le territoire (énoncé inline, sans renvoi numérique) ; lève la contradiction entre la phrase « Elle fixe le pays de renvoi » de L. 35 et l'article L. 721-3 maintenu par la clause de L. 35 (L. 721-1 à L. 722-12).",
+  "source": "CESEDA art. L. 721-3 (VIGUEUR) ; CAA Nancy 25NC00465 (CETATEXT000055259066)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
