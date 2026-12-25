@@ -3977,6 +3977,19 @@
   "reserve": ""
  },
  {
+  "id": "T-641",
+  "code": "cgi",
+  "articles": [
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 23 (CETATEXT000055135866, CE) : le contrôle inopiné est interdit ; toute vérification de comptabilité fait l'objet d'un avis préalable, sous peine de nullité de l'imposition (choix du projet : suppression du contrôle inopiné, cohérent avec l'avis préalable de L. 51).",
+  "source": "CE, CETATEXT000055135866 ; LPF art. L. 47 al. 4 (sanctionné) ; choix projet T-289",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -5213,6 +5226,19 @@
   "position": "",
   "regle": "Vague red/blue 21 (JURITEXT000054929346, Cass. civ.) : l'interruption de la prescription par la demande en justice s'étend à une autre action exercée par le même créancier contre le même débiteur et tendant au même but.",
   "source": "Cass. civ., JURITEXT000054929346 ; code civil art. 2241",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-639",
+  "code": "civil",
+  "articles": [
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 23 (JURITEXT000055232986, Cass. civ.) : dans l'indivision, celui qui a payé seul les dépenses nécessaires à la conservation des biens en est indemnisé sur les biens indivis avant tout partage, par prélèvement sur le produit de la vente ou par une soulte (anc. art. 815-13).",
+  "source": "Cass. civ., JURITEXT000055232986 ; code civil art. 815-13",
   "option": "",
   "reserve": ""
  },
@@ -18167,6 +18193,19 @@
   "position": "",
   "regle": "Vague red/blue 21 (JURITEXT000055189412, Cass.) : tout contrôle de l'article L. 243-7 est précédé, au moins trente jours avant la première visite, d'un avis de contrôle mentionnant la date de la première visite et faisant état de la charte du cotisant contrôlé (procédures et droits de la personne contrôlée).",
   "source": "Cass., JURITEXT000055189412 ; CSS art. R. 243-59",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-640",
+  "code": "secu",
+  "articles": [
+   "L37"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 23 (JURITEXT000055193488, Cass.) : en cas de demande de retrait du compte de l'employeur des dépenses d'une maladie professionnelle, la caisse qui a inscrit les dépenses à ce compte rapporte la preuve que la victime a été exposée au risque dans ses conditions concrètes d'emploi, par tout moyen.",
+  "source": "Cass., JURITEXT000055193488 ; code civil art. 1353 ; CSS art. D. 242-6-5, D. 242-6-7",
   "option": "",
   "reserve": ""
  },
