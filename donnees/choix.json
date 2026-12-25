@@ -1914,6 +1914,19 @@
   "reserve": ""
  },
  {
+  "id": "T-648",
+  "code": "ceseda",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (CETATEXT000055258887, CAA) : la prime d'activite et les autres revenus de remplacement lies a l'exercice d'une activite professionnelle ne sont pas des aides sociales et sont pris en compte dans les ressources du regroupement familial (precision de « hors aides sociales », conforme a L. 434-8 maintenu).",
+  "source": "CAA, CETATEXT000055258887 ; CESEDA art. L. 434-8 (maintenu par L. 16)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -3152,6 +3165,19 @@
   "reserve": ""
  },
  {
+  "id": "T-645",
+  "code": "cgfp",
+  "articles": [
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (CETATEXT000055148872, CAA Paris) : la procedure disciplinaire pour insuffisance professionnelle s'applique au fonctionnaire titulaire ; le licenciement d'un agent recrute par contrat de travail suit les regles du Code du travail minimal (leve la contradiction L. 32/R. 20).",
+  "source": "CAA Paris, CETATEXT000055148872 ; CGFP art. L. 553-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-1",
   "code": "cgi",
   "articles": [
@@ -3986,6 +4012,19 @@
   "position": "",
   "regle": "Vague red/blue 23 (CETATEXT000055135866, CE) : le contrôle inopiné est interdit ; toute vérification de comptabilité fait l'objet d'un avis préalable, sous peine de nullité de l'imposition (choix du projet : suppression du contrôle inopiné, cohérent avec l'avis préalable de L. 51).",
   "source": "CE, CETATEXT000055135866 ; LPF art. L. 47 al. 4 (sanctionné) ; choix projet T-289",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-653",
+  "code": "cgi",
+  "articles": [
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (CETATEXT000055088235, CAA Versailles) : la reclamation peut etre regularisee a tout moment par la production de l'avis de mise en recouvrement ou de l'avis d'imposition.",
+  "source": "CAA Versailles, CETATEXT000055088235 ; LPF art. R. 197-3",
   "option": "",
   "reserve": ""
  },
@@ -5243,6 +5282,19 @@
   "reserve": ""
  },
  {
+  "id": "T-646",
+  "code": "civil",
+  "articles": [
+   "L69"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (JURITEXT000055188652, Cass. com.) : la seule detention, par un concurrent, d'informations confidentielles appartenant a autrui et apportees par un ancien salarie caracterise a elle seule l'appropriation.",
+  "source": "Cass. com., JURITEXT000055188652",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -5625,6 +5677,19 @@
   "position": "",
   "regle": "Vague red/blue 21 (CETATEXT000055173114, CAA) : en cas de conclusions à l'annulation d'un titre exécutoire émis par une personne publique et à la décharge de la créance, le juge examine en premier les moyens contestant le bien-fondé du titre ; l'annulation pour vice de forme ou de procédure n'emporte pas à elle seule la décharge.",
   "source": "CAA, CETATEXT000055173114 ; CE, contentieux des titres exécutoires",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-647",
+  "code": "cja",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (CETATEXT000054993131, CE) : le juge des referes n'est pas saisi du principal ; le magistrat ayant statue en refere peut statuer ensuite au fond sans meconnaitre le principe d'impartialite, sous reserve des regles de l'article 9.",
+  "source": "CE, CETATEXT000054993131 ; CJA art. L. 511-1",
   "option": "",
   "reserve": ""
  },
@@ -7435,6 +7500,19 @@
   "position": "",
   "regle": "Vague red/blue 22 (CETATEXT000055079035, CE) : la demande d'autorisation de dispense du plafond d'honoraires de services autres que la certification (SACC) peut être présentée après la réalisation des services et faire l'objet d'une régularisation postérieure à la facturation.",
   "source": "CE, CETATEXT000055079035 ; code de commerce art. L. 823-18 III, R. 823-21-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-649",
+  "code": "commerce",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (JURITEXT000055177105, Cass. com.) : lorsque le juge a ordonne le placement sous sequestre provisoire des pieces demandees pour proteger le secret des affaires, la mesure est levee et les pieces transmises au requerant s'il n'est pas saisi d'une demande de modification ou de retraction dans un delai d'un mois a compter de la signification.",
+  "source": "Cass. com., JURITEXT000055177105 ; code de commerce art. R. 153-1",
   "option": "",
   "reserve": ""
  },
@@ -11096,6 +11174,19 @@
   "reserve": ""
  },
  {
+  "id": "T-652",
+  "code": "electoral",
+  "articles": [
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (CETATEXT000055239280, TA Amiens) : la protestation contre une election municipale ou departementale est deposee au plus tard a dix-huit heures le cinquieme jour qui suit l'election, a peine d'irrecevabilite, au greffe du tribunal administratif, a la sous-prefecture ou a la prefecture (remplace le point de depart fautif « proclamation des resultats »).",
+  "source": "TA Amiens, CETATEXT000055239280 ; code electoral art. R. 119",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-71",
   "code": "energie",
   "articles": [
@@ -11901,6 +11992,19 @@
   "reserve": ""
  },
  {
+  "id": "T-643",
+  "code": "environnement",
+  "articles": [
+   "R9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (CETATEXT000055079071, CAA) : l'autorite competente statue sur la mesure corrective dans le delai fixe par le juge (suppression du plafond de deux mois sans base, en contradiction avec l'article 9 legislatif).",
+  "source": "CAA, CETATEXT000055079071 ; code de l'environnement art. L. 181-18",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-83",
   "code": "expropriation",
   "articles": [
@@ -12070,6 +12174,19 @@
   "position": "",
   "regle": "Choix propres au projet : enquête publique unique de quinze jours portée à trente jours pour les projets soumis à évaluation des incidences (art. 5, dir. 2011/92/UE) ; délai de jugement administratif de six mois pour les infrastructures d'importance nationale conservé (art. 9, imposé par le test du compilateur) ; saisine du juge quinze jours après la notification de l'offre en procédure accélérée pour péril/insalubrité (art. 12) ; entrée en vigueur douze mois après la promulgation (art. 35).",
   "source": "tests compile_code_expropriation_minimal.py ; directive 2011/92/UE art. 6",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-642",
+  "code": "expropriation",
+  "articles": [
+   "L6"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (CETATEXT000055232601, CE) : est un journal d'annonces legales le journal ou le service de presse en ligne habilite a recevoir les annonces judiciaires et legales dans le departement ; demeurent en vigueur les dispositions fixant les conditions de cette habilitation et l'autorite qui la delivre.",
+  "source": "CE, CETATEXT000055232601 ; ancien droit D. 422-99 (code de l'environnement / code minier)",
   "option": "",
   "reserve": ""
  },
@@ -14201,6 +14318,19 @@
   "reserve": ""
  },
  {
+  "id": "T-651",
+  "code": "pi",
+  "articles": [
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (JURITEXT000055193503, Cass. com.) : les recours contre les decisions du directeur general de l'INPI sont des recours en annulation (controle de legalite sans substitution d'appreciation), sauf pour les decisions de nullite, de decheance ou d'opposition, qui sont des recours en reformation.",
+  "source": "Cass. com., JURITEXT000055193503 ; CPI art. L. 411-4 et R. 411-19",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-44",
   "code": "proc_civ_exec",
   "articles": [
@@ -14864,6 +14994,19 @@
   "position": "",
   "regle": "Vague red/blue 18 (JURITEXT000055189686, Cass. civ.) : le premier président de la Cour de cassation ou son délégué peut, à la demande d'une partie ou d'office, réduire les délais prévus pour le dépôt des mémoires en cassation.",
   "source": "Cass. civ., JURITEXT000055189686 ; CPC art. 1009 al. 1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-650",
+  "code": "proc_civ",
+  "articles": [
+   "R11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (JURITEXT000055177105, Cass. com.) : la levee du sequestre apres debat contradictoire ne s'applique pas au sequestre provisoire ordonne pour proteger le secret des affaires, regi par le code de commerce minimal (leve la contradiction avec R. 153-1 C. com.).",
+  "source": "Cass. com., JURITEXT000055177105 ; code de commerce art. R. 153-1",
   "option": "",
   "reserve": ""
  },
@@ -15540,6 +15683,19 @@
   "position": "",
   "regle": "Vague red/blue 22 (JURITEXT000054929400, Cass. crim.) : l'avis d'audience de la chambre de l'instruction est notifié à la personne privée de liberté au lieu où elle est retenue, y compris en rétention administrative (art. 6 CEDH).",
   "source": "Cass. crim., JURITEXT000054929400 ; CPP art. 116, 194",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-644",
+  "code": "proc_pen",
+  "articles": [
+   "L62"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 25 (JURITEXT000055191348, Cass. crim.) : la partie civile ne peut, en cause d'appel, former aucune demande nouvelle ; toutefois elle peut demander une augmentation des dommages-interets pour le prejudice souffert depuis la decision de premiere instance.",
+  "source": "Cass. crim., JURITEXT000055191348 ; CPP art. 515",
   "option": "",
   "reserve": ""
  },

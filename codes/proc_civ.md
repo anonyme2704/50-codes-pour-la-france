@@ -385,7 +385,7 @@ La demande de désignation d'un expert est déposée sur le portail unique ; ell
 
 **Article R. 11. Modalités de dépôt et d'exécution des mesures d'instruction in futurum**
 
-La requête aux fins de mesure d'instruction avant tout procès est déposée sur le portail unique avec les pièces établissant le motif légitime. Le greffe la transmet au juge dans les vingt-quatre heures ; le juge statue dans les quinze jours. La mesure est exécutée par commissaire de justice ou par l'agent habilité désigné dans l'ordonnance. Les pièces recueillies sont déposées au greffe numérique. Le juge peut en ordonner le séquestre provisoire ; la levée du séquestre est ordonnée après débat contradictoire. Le greffe notifie aux parties le placement sous séquestre et sa levée.
+La requête aux fins de mesure d'instruction avant tout procès est déposée sur le portail unique avec les pièces établissant le motif légitime. Le greffe la transmet au juge dans les vingt-quatre heures ; le juge statue dans les quinze jours. La mesure est exécutée par commissaire de justice ou par l'agent habilité désigné dans l'ordonnance. Les pièces recueillies sont déposées au greffe numérique. Le juge peut en ordonner le séquestre provisoire ; la levée du séquestre est ordonnée après débat contradictoire, sauf pour le séquestre provisoire ordonné pour protéger le secret des affaires, régi par le code de commerce minimal. Le greffe notifie aux parties le placement sous séquestre et sa levée.
 
 
 **Article R. 12. Modalités de production et de signature des attestations et constats**
