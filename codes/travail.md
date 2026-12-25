@@ -224,7 +224,7 @@ Dans un litige du travail, une preuve obtenue sans respect préalable de l'ensem
 
 1. Toute modification portant sur les éléments visés à l'article 20 est notifiée par écrit au salarié au plus tard le jour de sa prise d'effet.
 
-2. La baisse de la rémunération et le changement de qualification requièrent l'accord exprès du salarié, sous réserve des accords de performance collective de l'article 113. Lorsque la modification d'un élément essentiel du contrat est proposée pour un motif économique, le salarié a un mois pour la refuser, ou quinze jours en redressement ou liquidation judiciaire ; son silence vaut alors acceptation. Les aménagements de lieu de travail dans un même bassin d'emploi, d'horaires ou de tâches relèvent du pouvoir d'organisation de l'employeur.
+2. La baisse de la rémunération et le changement de qualification requièrent l'accord exprès du salarié, sous réserve des accords de performance collective de l'article 113. Lorsque la modification d'un élément essentiel du contrat est proposée pour un motif économique, le salarié a un mois pour la refuser, ou quinze jours en redressement ou liquidation judiciaire ; son silence vaut alors acceptation. Les aménagements de lieu de travail dans un même bassin d'emploi, d'horaires ou de tâches relèvent du pouvoir d'organisation de l'employeur. Hors du bassin d'emploi, le changement de lieu de travail constitue une modification du contrat soumise à l'accord exprès du salarié ; une clause de mobilité qui ne définit pas sa zone géographique est inopposable.
 
 
 **Article 22. Période d'essai**

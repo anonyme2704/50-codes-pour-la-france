@@ -651,7 +651,7 @@ Les prélèvements d'empreintes génétiques et digitales sont réalisés dans u
 
 **Article R. 18. Modalités réglementaires d'inscription des mandats au fichier national**
 
-Les mandats de recherche, d'amener et d'arrêt délivrés par les magistrats sont inscrits par voie numérique au fichier national et européen des personnes recherchées immédiatement. L'inscription mentionne l'identité, la qualification, le magistrat émetteur et la date d'expiration. Le fichier est accessible aux services de police, de gendarmerie et de douane selon leurs habilitations. Les modalités techniques d'inscription, de consultation et de radiation sont fixées par arrêté conjoint des ministres de la justice et de l'intérieur.
+Les mandats de recherche, d'amener et d'arrêt délivrés par les magistrats sont inscrits par voie numérique au fichier national et européen des personnes recherchées immédiatement. L'inscription mentionne l'identité, la qualification, le magistrat émetteur et la date d'expiration. Le fichier est accessible aux services de police, de gendarmerie et de douane selon leurs habilitations. Toute personne peut demander au ministre de l'intérieur si elle est inscrite au fichier des personnes recherchées ; il peut lui être répondu qu'elle n'y figure pas au titre des décisions judiciaires, sans que lui soient communiquées les informations intéressant la sûreté de l'État. Les modalités techniques d'inscription, de consultation et de radiation sont fixées par arrêté conjoint des ministres de la justice et de l'intérieur.
 
 
 ### Livre III — De l'instruction et du contrôle judiciaire

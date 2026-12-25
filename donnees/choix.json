@@ -1188,6 +1188,19 @@
   "reserve": ""
  },
  {
+  "id": "T-573",
+  "code": "casf",
+  "articles": [
+   "L67"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CETATEXT000055142366, CAA) : l'autorité tarifaire fonde le budget de clôture d'un établissement sur le compte administratif et les coûts de fermeture (art. R. 314-46 et R. 314-52 du CASF).",
+  "source": "CAA, CETATEXT000055142366 ; CASF art. R. 314-46, R. 314-52",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-1",
   "code": "ceseda",
   "articles": [
@@ -2501,6 +2514,19 @@
   "reserve": ""
  },
  {
+  "id": "T-576",
+  "code": "cgct",
+  "articles": [
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CETATEXT000055097752, CE) : le maire peut réglementer le stationnement par arrêté motivé lorsqu'il cause une gêne importante aux riverains (art. R. 417-10 du code de la route).",
+  "source": "CE, CETATEXT000055097752 ; code de la route art. R. 417-10",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-35",
   "code": "cgfp",
   "articles": [
@@ -3804,6 +3830,19 @@
   "position": "",
   "regle": "Vague red/blue 2 (CETATEXT000055259051, CE) : les versements reçus à l'avance en paiement du prix sont rattachés à l'exercice d'achèvement des prestations de services, y compris pour le calcul du chiffre d'affaires servant de base aux aides publiques (art. 38, 2 bis, du CGI).",
   "source": "CE, CETATEXT000055259051 ; CGI art. 38, 2 bis",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-572",
+  "code": "cgi",
+  "articles": [
+   "L14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CETATEXT000055188095, CAA) : l'abandon de créance consenti à une société dont on vient de céder les parts est non déductible sauf intérêt commercial (art. 39, 13°, du CGI).",
+  "source": "CAA, CETATEXT000055188095 ; CGI art. 39, 13°",
   "option": "",
   "reserve": ""
  },
@@ -5274,6 +5313,19 @@
   "position": "",
   "regle": "Vague red/blue 5 (CETATEXT000055259072, CAA) : les demandes nouvelles sont irrecevables en appel ; l'appel est limité au litige soumis aux premiers juges.",
   "source": "CAA, CETATEXT000055259072 ; principe général de procédure",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-579",
+  "code": "cja",
+  "articles": [
+   "L24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CETATEXT000054993127, CE) : une déclaration d'inconstitutionnalité (QPC) peut être invoquée dans toute instance en cours (art. 62, alinéa 2, de la Constitution).",
+  "source": "CE, CETATEXT000054993127 ; Constitution art. 62 al. 2",
   "option": "",
   "reserve": ""
  },
@@ -13681,6 +13733,19 @@
   "reserve": ""
  },
  {
+  "id": "T-571",
+  "code": "pi",
+  "articles": [
+   "L25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (JURITEXT000055177099, Cass. com., 25-13.878) : le contrat de licence est caduc de plein droit à la date où le brevet cesse de produire ses effets (art. L. 614-13 du code de la propriété intellectuelle).",
+  "source": "Cass. com. 25-13.878, JURITEXT000055177099 ; CPI art. L. 614-13",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-44",
   "code": "proc_civ_exec",
   "articles": [
@@ -13927,6 +13992,19 @@
   "position": "",
   "regle": "Choix propres au projet (imposés par les tests du compilateur ou volontairement retenus et enregistrés ici) : silence du préfet de deux mois valant refus de concours de la force publique (art. 4, test) ; accès numérique aux informations patrimoniales (fisc, comptes bancaires, véhicules) avec journalisation et avis CNIL (art. 10, test 655/2014) ; SBI automatique égal au montant forfaitaire du minimum vital (art. 13, test) ; saisie des crypto-actifs selon le règlement (UE) 2023/1114 (art. 20, test) ; OESC du règlement (UE) 655/2014 (art. 24, test) ; expulsion des squatteurs en quarante-huit heures avec prise en compte de la situation personnelle et familiale (art. 29, test) ; procédure JEX en trente jours sans effet suspensif (art. 35, test) ; open data des délais de concours de la force publique (art. 41, test) ; abrogation de l'ancien code (art. 44, test). Par ailleurs retenus comme réformes du projet : plateforme numérique unique, enchères immobilières numériques, portail de publicité, pénalités contre les tiers récalcitrants.",
   "source": "tests compile_code_proc_civ_exec_minimal.py ; code_proc_civ_exec_minimal/exigences_ue.py ; règlements (UE) 655/2014, 2020/1784, 2023/1114",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-578",
+  "code": "proc_civ_exec",
+  "articles": [
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (JURITEXT000055128158, Cass.) : en saisie immobilière, les demandes incidentes formées après l'audience d'orientation sont irrecevables (art. R. 311-5 du CPCE).",
+  "source": "Cass., JURITEXT000055128158 ; CPCE art. R. 311-5",
   "option": "",
   "reserve": ""
  },
@@ -14266,6 +14344,19 @@
   "position": "",
   "regle": "Vague red/blue 4 (JURITEXT000055278900, Cass. 1re civ., 17 déc. 2026) : toute contestation relative au montant ou au recouvrement des honoraires d'avocat est portée devant le premier président de la cour d'appel, qui statue par ordonnance et surseoit à statuer sur l'identité du débiteur dans l'attente de la juridiction compétente (art. 174 du décret n° 91-1197, art. 49 et 378 CPC).",
   "source": "Cass. 1re civ., JURITEXT000055278900 ; décret n° 91-1197 art. 174 ; CPC art. 49, 378",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-575",
+  "code": "proc_civ",
+  "articles": [
+   "L59"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (JURITEXT000055190108, Cass.) : la caducité de la déclaration d'appel peut être relevée d'office ou sur demande de toute partie dans les quinze jours, la demande de relevé étant recevable par voie électronique (art. 468 CPC).",
+  "source": "Cass., JURITEXT000055190108 ; CPC art. 468",
   "option": "",
   "reserve": ""
  },
@@ -14864,6 +14955,19 @@
   "position": "",
   "regle": "Vague red/blue 5 (JURITEXT000054167182, Cass. ch. crim.) : l'exploitation d'un téléphone portable, assimilable à une perquisition, ne peut être effectuée durant l'enquête préliminaire sans l'assentiment exprès et écrit de son titulaire (art. 57-1 CPP).",
   "source": "Cass. ch. crim., JURITEXT000054167182 ; CPP art. 57-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-574",
+  "code": "proc_pen",
+  "articles": [
+   "R18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CETATEXT000055297126, CE) : toute personne peut demander au ministre de l'intérieur si elle est inscrite au fichier des personnes recherchées, avec un droit d'accès partiel soumis à l'exception de sûreté de l'État (art. 230-19 CPP).",
+  "source": "CE, CETATEXT000055297126 ; CPP art. 230-19",
   "option": "",
   "reserve": ""
  },
@@ -18880,6 +18984,19 @@
   "position": "",
   "regle": "Vague red/blue 4 (JURITEXT000055190636, Cass. soc.) : le transfert d'un salarié protégé effectué sans l'autorisation administrative préalable est nul, principe général y compris pour une convention tripartite ; le salarié peut demander à être maintenu dans son emploi aux mêmes conditions (art. L. 2414-1 du code du travail).",
   "source": "Cass. soc., JURITEXT000055190636 ; C. trav. art. L. 2414-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-577",
+  "code": "travail",
+  "articles": [
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CETATEXT000055271169, Cass. soc.) : le changement de lieu de travail hors de la zone définie par une clause de mobilité constitue une modification du contrat de travail soumise à l'accord exprès du salarié (art. L. 1222-1 du code du travail).",
+  "source": "Cass. soc., CETATEXT000055271169 ; C. trav. art. L. 1222-1",
   "option": "",
   "reserve": ""
  },

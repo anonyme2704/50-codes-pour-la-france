@@ -312,7 +312,7 @@ Le présent code s'applique aux instances introduites après son entrée en vigu
 
 **Article 59. Abrogation ciblée de l'ancien Code de procédure civile**
 
-Les dispositions législatives contraires au présent code, notamment les dispositions législatives de procédure civile antérieures, sont abrogées à sa date d'entrée en vigueur, sans préjudice des règles maintenues par renvoi exprès dans le présent code. Les dispositions réglementaires du code de procédure civile demeurent applicables en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement par les décrets prévus à l'article 60.
+Les dispositions législatives contraires au présent code, notamment les dispositions législatives de procédure civile antérieures, sont abrogées à sa date d'entrée en vigueur, sans préjudice des règles maintenues par renvoi exprès dans le présent code. Les dispositions réglementaires du code de procédure civile demeurent applicables. La caducité de la déclaration d'appel peut être relevée d'office ou sur la demande de toute partie dans un délai de quinze jours ; la demande de relevé est recevable par voie électronique. en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement par les décrets prévus à l'article 60.
 
 
 **Article 60. Entrée en vigueur et décrets d'application**

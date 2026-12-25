@@ -131,7 +131,7 @@ L'instruction des affaires est contradictoire ; les exigences de la contradictio
 
 **Article 24. Question prioritaire de constitutionnalité**
 
-Toute question prioritaire de constitutionnalité sérieuse portant atteinte aux droits et libertés garantis par la Constitution est transmise sans délai conformément à la loi organique.
+Toute question prioritaire de constitutionnalité sérieuse portant atteinte aux droits et libertés garantis par la Constitution est transmise sans délai conformément à la loi organique ; la déclaration d'inconstitutionnalité prononcée par le Conseil constitutionnel peut être invoquée dans les instances introduites à la date de sa publication et non encore jugées définitivement est transmise sans délai conformément à la loi organique.
 
 
 **Article 25. Application du droit de l'Union et renvoi préjudiciel à la CJUE**

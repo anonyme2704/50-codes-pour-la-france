@@ -91,7 +91,7 @@ Les bénéfices nets réalisés en France par les sociétés de capitaux sont so
 
 **Article 14. Amortissement des investissements**
 
-Les entreprises amortissent leurs investissements sur leur durée normale d'utilisation. L'amortissement est linéaire ou, pour les biens d'équipement qui y ouvrent droit, dégressif. Demeurent en vigueur les dispositions des articles 39, 39 A, 39 AA à 39 AA quinquies, 39 B et 39 C du code général des impôts antérieur relatives aux amortissements, y compris la limitation applicable aux biens donnés en location.
+Les entreprises amortissent leurs investissements sur leur durée normale d'utilisation. L'amortissement est linéaire ou, pour les biens d'équipement qui y ouvrent droit, dégressif. Sont exclues des charges déductibles pour l'établissement de l'impôt les aides de toute nature consenties à une autre entreprise, à l'exception des aides à caractère commercial. Demeurent en vigueur les dispositions des articles 39, 39 A, 39 AA à 39 AA quinquies, 39 B et 39 C du code général des impôts antérieur relatives aux amortissements, y compris la limitation applicable aux biens donnés en location.
 
 
 **Article 15. Suppression des impôts de production**
