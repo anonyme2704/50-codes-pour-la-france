@@ -444,7 +444,7 @@ La transaction par laquelle les parties, par des concessions réciproques, termi
 
 **Article 69. Responsabilité civile pour faute prouvée**
 
-Tout fait quelconque de l'homme qui cause à autrui un dommage oblige celui par la faute duquel il est arrivé à le réparer intégralement, à condition que la victime établisse la faute, le dommage certain et le lien de causalité direct. Chacun répond aussi du dommage causé par sa négligence ou son imprudence.
+Tout fait quelconque de l'homme qui cause à autrui un dommage oblige celui par la faute duquel il est arrivé à le réparer intégralement ; constitue une faute l'appropriation, à des fins concurrentielles, d'une valeur économique individualisée d'autrui tirée de ses savoir-faire et de ses efforts humains et financiers ; les idées sont de libre parcours, à condition que la victime établisse la faute, le dommage certain et le lien de causalité direct. Chacun répond aussi du dommage causé par sa négligence ou son imprudence.
 
 
 **Article 70. Responsabilité du fait des choses et des personnes**

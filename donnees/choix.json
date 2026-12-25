@@ -1849,6 +1849,19 @@
   "reserve": ""
  },
  {
+  "id": "T-582",
+  "code": "ceseda",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 9 (CETATEXT000055195441, CAA Bordeaux 26BX00212) : la condition de ressources du titre « résident de longue durée » (SMIC hors prestations) s'apprécie à la date de la décision, sans exigence de cinq années antérieures.",
+  "source": "CAA Bordeaux, CETATEXT000055195441",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -2523,6 +2536,19 @@
   "position": "",
   "regle": "Vague red/blue 7 (CETATEXT000055097752, CE) : le maire peut réglementer le stationnement par arrêté motivé lorsqu'il cause une gêne importante aux riverains (art. R. 417-10 du code de la route).",
   "source": "CE, CETATEXT000055097752 ; code de la route art. R. 417-10",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-585",
+  "code": "cgct",
+  "articles": [
+   "L68"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 9 (CETATEXT000055119162) : la cession d'une concession funéraire entre vifs est soumise à l'autorisation du maire ; l'exhumation du concessionnaire cédant est exigée (art. R. 2213-40 du CGCT).",
+  "source": "CAA, CETATEXT000055119162 ; CGCT art. R. 2213-40",
   "option": "",
   "reserve": ""
  },
@@ -5048,6 +5074,19 @@
   "reserve": ""
  },
  {
+  "id": "T-584",
+  "code": "civil",
+  "articles": [
+   "L69"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 9 (JURITEXT000055189145, Cass.) : constitue une faute l'appropriation, à des fins concurrentielles, d'une valeur économique individualisée d'autrui (parasitisme), action possible même sans faute prouvée.",
+  "source": "Cass., JURITEXT000055189145",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -5339,6 +5378,19 @@
   "position": "",
   "regle": "Vague red/blue 7 (CETATEXT000054993127, CE) : une déclaration d'inconstitutionnalité (QPC) peut être invoquée dans toute instance en cours (art. 62, alinéa 2, de la Constitution).",
   "source": "CE, CETATEXT000054993127 ; Constitution art. 62 al. 2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-583",
+  "code": "cja",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 9 (CETATEXT000055119157, CAA Toulouse) : une décision confirmative d'une décision antérieure devenue définitive ne fait pas courir un nouveau délai de recours.",
+  "source": "CAA Toulouse, CETATEXT000055119157",
   "option": "",
   "reserve": ""
  },
