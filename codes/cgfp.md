@@ -159,7 +159,7 @@ Les congés de maternité, de paternité, parental et d'aidant des agents public
 
 **Article 29. Primes, indemnité de résidence et garantie du pouvoir d'achat**
 
-L'ensemble des primes catégorielles, indemnités de résidence et mécanismes automatiques de garantie du pouvoir d'achat (GIPA) est fusionné dans la rémunération transparente de l'article 22. Cette fusion ne diminue pas la rémunération totale des agents en poste. Le supplément familial de traitement est conservé. Demeurent en vigueur, en tant qu'ils ne sont pas contraires au présent code, les articles L. 712-8 à L. 712-11 du code général de la fonction publique antérieur.
+L'ensemble des primes catégorielles, indemnités de résidence et mécanismes automatiques de garantie du pouvoir d'achat (GIPA) est fusionné dans la rémunération transparente de l'article 22. Cette fusion ne diminue pas la rémunération totale des agents en poste. Le supplément familial de traitement est conservé. La modulation du régime indemnitaire des agents territoriaux ne peut être fondée que sur des critères définis par décret : les fonctions exercées, les sujétions particulières, l'expertise acquise et l'engagement professionnel. Demeurent en vigueur, en tant qu'ils ne sont pas contraires au présent code, les articles L. 712-8 à L. 712-11 du code général de la fonction publique antérieur.
 
 
 **Article 30. Formation professionnelle dans les conditions du droit commun**

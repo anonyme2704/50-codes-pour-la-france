@@ -173,7 +173,7 @@ Tous les contrats de conseil, études commandées et subventions supérieures à
 
 **Article 22. Données personnelles et secret des affaires**
 
-La publication respecte le règlement (UE) 2016/679 et le secret des affaires. Les mentions couvertes par un secret sont occultées. Les données à caractère personnel sont anonymisées, sauf si la loi en dispose autrement, si les intéressés ont donné leur accord ou si le document relève d'une liste fixée par décret après avis de la Commission nationale de l'informatique et des libertés. Les décisions de justice sont publiées après occultation des éléments permettant la réidentification des personnes.
+La publication respecte le règlement (UE) 2016/679 et le secret des affaires. Les mentions couvertes par un secret sont occultées. Les données à caractère personnel sont anonymisées, sauf si la loi en dispose autrement, si les intéressés ont donné leur accord ou si le document relève d'une liste fixée par décret après avis de la Commission nationale de l'informatique et des libertés. Les décisions de justice sont publiées après occultation des éléments permettant la réidentification des personnes. Toute personne peut saisir la Commission nationale de l'informatique et des libertés d'une plainte relative à un traitement de données à caractère personnel la concernant ; la décision par laquelle la commission clôture cette plainte n'est contrôlée par le juge que pour erreur manifeste d'appréciation.
 
 
 **Article 23. Gratuité de la réutilisation des données publiques**

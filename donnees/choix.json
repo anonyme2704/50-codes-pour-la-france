@@ -2918,6 +2918,19 @@
   "reserve": ""
  },
  {
+  "id": "T-529",
+  "code": "cgfp",
+  "articles": [
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 1 (décision CETATEXT000055180953, CAA Bordeaux, 2 déc. 2026) : la modulation du régime indemnitaire des agents territoriaux ne peut être fondée que sur les critères définis par décret (fonctions exercées, sujétions particulières, expertise acquise, engagement professionnel, décret n° 2014-513) ; un critère tiré du complément de traitement indiciaire est illégal (ancien art. L. 714-10 du CGFP).",
+  "source": "CAA Bordeaux, 2 déc. 2026, CETATEXT000055180953 ; décret n° 2014-513 du 20 mai 2014 ; CGFP ancien art. L. 714-10",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-1",
   "code": "cgi",
   "articles": [
@@ -4823,6 +4836,19 @@
   "position": "",
   "regle": "Manche red/blue (décision JURITEXT000053538624, Cass., cassation du 19 juin 2019) : le préjudice spécifique d'anxiété est présumé dès la connaissance d'un risque élevé de pathologie grave.",
   "source": "Cass., 19 juin 2019 ; décision JURITEXT000053538624",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-534",
+  "code": "civil",
+  "articles": [
+   "L75"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 1 (décision CETATEXT000055173091, CE, 2026) : prescription quadriennale des créances sur l'État, les collectivités territoriales et leurs établissements publics, courant du jour où le créancier a connu l'origine du dommage et l'identité du responsable, interrompue par tout recours juridictionnel relatif au même objet et par toute réclamation écrite.",
+  "source": "CE, CETATEXT000055173091 ; loi n° 68-1250 du 31 déc. 1968",
   "option": "",
   "reserve": ""
  },
@@ -8407,6 +8433,19 @@
   "regle": "Choix propres au projet, sans position publique connue : silence valant accord en trente jours au lieu de deux mois, rescrit tacite général, publication des contrats et subventions dès 5 000 euros, réutilisation des données toujours gratuite, caducité des arrêtés après cinq ans et des commissions après trois ans, dates fixes d'entrée en vigueur, publication mensuelle des délais.",
   "source": "code des relations entre le public et l'administration L. 231-1, L. 312-1-1, L. 324-1 à L. 324-6",
   "option": "Droit actuel : silence de deux mois, redevances possibles dans quelques cas, pas de caducité automatique des arrêtés.",
+  "reserve": ""
+ },
+ {
+  "id": "T-533",
+  "code": "crpa",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 1 (décision CETATEXT000055271230, CE, 2026) : toute personne peut saisir la CNIL d'une plainte relative à un traitement de données à caractère personnel la concernant ; la décision de clôture de cette plainte dispose d'un large pouvoir d'appréciation, que le juge de l'excès de pouvoir ne contrôle que pour erreur manifeste d'appréciation.",
+  "source": "CE, CETATEXT000055271230 ; art. 8 et 20 de la loi n° 78-17 du 6 janv. 1978",
+  "option": "",
   "reserve": ""
  },
  {
@@ -13932,6 +13971,19 @@
   "reserve": ""
  },
  {
+  "id": "T-531",
+  "code": "proc_civ",
+  "articles": [
+   "L37"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 1 (décision JURITEXT000055166749, Cass. 2e civ., 26 nov. 2026) : convention d'honoraires écrite obligatoire (sauf urgence, force majeure ou aide juridictionnelle totale) ; l'honoraire de résultat n'est dû qu'à l'issue irrévocable de l'instance et le bâtonnier peut réduire un honoraire manifestement excessif.",
+  "source": "Cass. 2e civ., 26 nov. 2026, JURITEXT000055166749 ; art. 10 de la loi n° 71-1130 du 31 déc. 1971",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-74",
   "code": "proc_pen",
   "articles": [
@@ -14437,6 +14489,19 @@
   "source": "code de procédure pénale 171, 802",
   "option": "Droit actuel : une atteinte aux intérêts de la partie concernée suffit.",
   "reserve": "Ne vient pas du programme. Restreint les recours de la partie civile et des tiers ; risque au regard du droit au recours effectif."
+ },
+ {
+  "id": "T-530",
+  "code": "proc_pen",
+  "articles": [
+   "L89"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 1 (décision JURITEXT000055221463, Cass. ch. crim., 9 déc. 2026, cassation par voie de retranchement) : en cas de déclaration d'irresponsabilité pénale pour cause de trouble mental pour des infractions punies de cinq ans d'emprisonnement, la décision de ne pas inscrire la personne au FIJAIS appartient au procureur de la République.",
+  "source": "Cass. ch. crim., 9 déc. 2026, JURITEXT000055221463 ; CPP ancien art. 706-53-2",
+  "option": "",
+  "reserve": ""
  },
  {
   "id": "2-74",
@@ -16971,6 +17036,19 @@
   "position": "",
   "regle": "Choix propres au projet, sans position publique connue : socle de pension ouvert à toute personne ayant relevé de l'assurance vieillesse en France, capital de conversion versé au compte individuel, liste des aides suspendables, qui exclut les soins, le handicap et les enfants.",
   "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-532",
+  "code": "secu",
+  "articles": [
+   "L50"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 1 (décision JURITEXT000055181550, Cass. 2e civ., 3 déc. 2026, rejet) : il appartient au cotisant qui sollicite une exonération ou une réduction de cotisations d'en rapporter la preuve (art. 1315 ancien, devenu 1353 du code civil).",
+  "source": "Cass. 2e civ., 3 déc. 2026, JURITEXT000055181550 ; art. 1353 du code civil",
   "option": "",
   "reserve": ""
  },
