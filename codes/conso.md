@@ -194,7 +194,7 @@ L'autorité mentionnée à l'article 66 veille au respect du règlement (UE) 201
 
 **Article 22. Champ d'application**
 
-Le présent titre s'applique aux contrats à distance et hors établissement conclus entre un professionnel et un consommateur, à l'exception des contrats exclus par l'article 3 de la directive 2011/83/UE. Le paragraphe 1 de l'article 25 s'applique toutefois aux contrats de transport de passagers. Les règles relatives aux contrats hors établissement s'appliquent aussi entre deux professionnels, lorsque celui qui est démarché emploie cinq salariés au plus et que l'objet du contrat n'entre pas dans son activité principale. Les services financiers à distance relèvent de l'article 30.
+Le présent titre s'applique aux contrats à distance et hors établissement conclus entre un professionnel et un consommateur, à l'exception des contrats exclus par l'article 3 de la directive 2011/83/UE. Le paragraphe 1 de l'article 25 s'applique toutefois aux contrats de transport de passagers. Les règles relatives aux contrats hors établissement s'appliquent aussi entre deux professionnels, lorsque celui qui est démarché emploie cinq salariés au plus et que l'objet du contrat n'entre pas dans son activité principale. Les services financiers à distance relèvent de l'article 30. Constituent des services financiers les opérations de banque et de crédit, les services d'investissement et de paiement ainsi que les opérations d'assurance, de mutuelle et de prévoyance ; la location de biens mobiliers ou immobiliers n'en fait partie que lorsqu'elle est assortie d'une option d'achat.
 
 
 **Article 23. Information précontractuelle à distance et hors établissement**

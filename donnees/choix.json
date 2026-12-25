@@ -5295,6 +5295,45 @@
   "reserve": ""
  },
  {
+  "id": "T-656",
+  "code": "civil",
+  "articles": [
+   "L71"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (JURITEXT000055177094, Cass. com.) : les produits anterieurs au 9 decembre 2026 demeurent regis par les dispositions du code civil anterieur relatives aux produits defectueux, qui demeurent en vigueur pour ces produits, y compris pour definir la qualite de producteur (rend effectif le renvoi de L. 71, l'art. 89 abrogeant l'ancien code).",
+  "source": "Cass. com., JURITEXT000055177094 ; concordance civil art. 71 (anciennes regles pour les produits anterieurs au 9/12/2026)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-657",
+  "code": "civil",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (CETATEXT000055271211, CE) : le niveau de maitrise de la langue francaise requis pour la naturalisation et les diplomes ou attestations qui le justifient sont fixes par decret en Conseil d'Etat (art. 21-24 du code civil ancien).",
+  "source": "CE, CETATEXT000055271211 ; code civil art. 21-24 ancien ; decret 93-1362",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-658",
+  "code": "civil",
+  "articles": [
+   "L72"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (JURITEXT000055177082, Cass.) : dans l'assistance benevolent, seule une faute de la victime presentant les caracteres de la force majeure exonere totalement l'assiste (cassation sans constatation de la force majeure).",
+  "source": "Cass., JURITEXT000055177082",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -5690,6 +5729,32 @@
   "position": "",
   "regle": "Vague red/blue 25 (CETATEXT000054993131, CE) : le juge des referes n'est pas saisi du principal ; le magistrat ayant statue en refere peut statuer ensuite au fond sans meconnaitre le principe d'impartialite, sous reserve des regles de l'article 9.",
   "source": "CE, CETATEXT000054993131 ; CJA art. L. 511-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-654",
+  "code": "cja",
+  "articles": [
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (CETATEXT000055117886, CAA Marseille) : un moyen de legalite externe non d'ordre public presenté pour la premiere fois en appel est irrecevable (cause juridique nouvelle).",
+  "source": "CAA Marseille, CETATEXT000055117886",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-655",
+  "code": "cja",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (CETATEXT000055232615, CAA) : lorsque le silence vaut decision de rejet, le delai de recours de deux mois court a compter de la naissance de la decision implicite (R. 421-2 CJA).",
+  "source": "CAA, CETATEXT000055232615 ; CJA art. R. 421-2 al. 1",
   "option": "",
   "reserve": ""
  },
@@ -8276,6 +8341,19 @@
   "source": "C. conso. L. 112-7 à L. 122-26, L. 412-1, L. 811-1",
   "option": "Garder le droit actuel sur ces points.",
   "reserve": "À confirmer par les auteurs du programme."
+ },
+ {
+  "id": "T-664",
+  "code": "conso",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (JURITEXT000054256233, Cass. com.) : constituent des services financiers les operations de banque et de credit, les services d'investissement et de paiement ainsi que les operations d'assurance, de mutuelle et de prevoyance ; la location de biens n'en fait partie que lorsqu'elle est assortie d'une option d'achat (L. 222-1 conso, verifie).",
+  "source": "Cass. com., JURITEXT000054256233 ; code de la consommation art. L. 222-1",
+  "option": "",
+  "reserve": ""
  },
  {
   "id": "2-78",
@@ -13686,6 +13764,19 @@
   "reserve": ""
  },
  {
+  "id": "T-660",
+  "code": "penal",
+  "articles": [
+   "L4"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (JURITEXT000055190485, Cass. crim.) : la loi frenchise s'applique aux crimes ou delits punis d'au moins cinq ans commis hors du territoire par un etranger dont l'extradition ou la remise a ete refusee (art. 113-8-2 CP ancien, texte verifie).",
+  "source": "Cass. crim., JURITEXT000055190485 ; CP art. 113-8-2 (VIGUEUR, Code pénal,.xml)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-22",
   "code": "penitentiaire",
   "articles": [
@@ -15696,6 +15787,19 @@
   "position": "",
   "regle": "Vague red/blue 25 (JURITEXT000055191348, Cass. crim.) : la partie civile ne peut, en cause d'appel, former aucune demande nouvelle ; toutefois elle peut demander une augmentation des dommages-interets pour le prejudice souffert depuis la decision de premiere instance.",
   "source": "Cass. crim., JURITEXT000055191348 ; CPP art. 515",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-659",
+  "code": "proc_pen",
+  "articles": [
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (JURITEXT000050089104, Cass. crim.) : l'avocat qui forme appel pour une partie doit avoir ete prealablement choisi par elle et la juridiction d'instruction informe de ce choix (formalisme de l'art. 115 CPP ancien, non excessif).",
+  "source": "Cass. crim., JURITEXT000050089104 ; CPP art. 115 ancien",
   "option": "",
   "reserve": ""
  },
@@ -18362,6 +18466,32 @@
   "position": "",
   "regle": "Vague red/blue 23 (JURITEXT000055193488, Cass.) : en cas de demande de retrait du compte de l'employeur des dépenses d'une maladie professionnelle, la caisse qui a inscrit les dépenses à ce compte rapporte la preuve que la victime a été exposée au risque dans ses conditions concrètes d'emploi, par tout moyen.",
   "source": "Cass., JURITEXT000055193488 ; code civil art. 1353 ; CSS art. D. 242-6-5, D. 242-6-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-662",
+  "code": "secu",
+  "articles": [
+   "L59"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (JURITEXT000053859122, Cass.) : demeurent en vigueur les dispositions reglementaires CSS anterieures relatives a l'instruction AT/MP, notamment le delai de consultation du dossier par l'employeur (R. 441-8, texte verifie VIGUEUR dans Code de la sécurité sociale,.xml).",
+  "source": "Cass., JURITEXT000053859122 ; CSS art. R. 441-8",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-663",
+  "code": "secu",
+  "articles": [
+   "L66"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 26 (CETATEXT000055159948, CAA) : la victime ou ses ayants droit doivent indiquer les caisses auxquelles elle est ou etait affiliee et les appeler en declaration de jugement commun ; la meconnaissance entache le jugement d'irrégularite (L. 376-1 al. 8 CSS, cite par la decision).",
+  "source": "CAA, CETATEXT000055159948 ; CSS art. L. 376-1 al. 8",
   "option": "",
   "reserve": ""
  },
