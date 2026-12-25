@@ -426,6 +426,19 @@
   "reserve": ""
  },
  {
+  "id": "T-592",
+  "code": "activites",
+  "articles": [
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 11 (CETATEXT000055097828) : l'interdiction de déplacement peut être prononcée contre les supporters faisant l'objet d'une mesure d'interdiction de stade (art. L. 332-16-1 et L. 332-16-2 du code du sport).",
+  "source": "CETATEXT000055097828 ; code du sport art. L. 332-16-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-71",
   "code": "assurances",
   "articles": [
@@ -5100,6 +5113,19 @@
   "reserve": ""
  },
  {
+  "id": "T-593",
+  "code": "civil",
+  "articles": [
+   "L30"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 11 (JURITEXT000055190160, Cass.) : le juge peut ordonner le déplacement judiciaire de l'assiette d'une servitude (art. 701 du code civil).",
+  "source": "Cass., JURITEXT000055190160 ; code civil art. 701",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -9232,6 +9258,19 @@
   "reserve": ""
  },
  {
+  "id": "T-594",
+  "code": "csi",
+  "articles": [
+   "L34"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 11 (CETATEXT000055148891) : le régime de l'habilitation aéroportuaire (délivrance, suspension, retrait) demeure en vigueur (art. L. 6342-1 à L. 6342-4 du code des transports).",
+  "source": "CETATEXT000055148891 ; code des transports art. L. 6342-1 à L. 6342-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-65",
   "code": "defense",
   "articles": [
@@ -10754,6 +10793,19 @@
   "position": "",
   "regle": "Vague red/blue 10 (CETATEXT000055181027) : nul n'est éligible au mandat de conseiller des Français de l'étranger s'il n'est pas inscrit sur la liste électorale consulaire à la date du scrutin (art. 16 de la loi n° 2013-659 du 25 juillet 2013).",
   "source": "CETATEXT000055181027 ; loi n° 2013-659 art. 16",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-590",
+  "code": "electoral",
+  "articles": [
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 11 (CETATEXT000055159993) : le délai de cinq jours pour contester une élection s'applique aussi aux désignations des délégués au syndicat mixte.",
+  "source": "CETATEXT000055159993 ; code électoral, ex-R. 119-120",
   "option": "",
   "reserve": ""
  },
@@ -13218,6 +13270,19 @@
   "reserve": ""
  },
  {
+  "id": "T-588",
+  "code": "penal",
+  "articles": [
+   "L66"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 11 (JURITEXT000054060991, Cass. crim., 6 mai 2026) : le fait, pour une personne investie d'un mandat électif public ayant été officiellement informée de la décision mettant fin à ses fonctions, de continuer à les exercer est puni de deux ans d'emprisonnement et de 30 000 euros d'amende (art. 432-3 du code pénal).",
+  "source": "Cass. crim., JURITEXT000054060991 ; CP art. 432-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-22",
   "code": "penitentiaire",
   "articles": [
@@ -14461,6 +14526,19 @@
   "position": "",
   "regle": "Vague red/blue 7 (JURITEXT000055190108, Cass.) : la caducité de la déclaration d'appel peut être relevée d'office ou sur demande de toute partie dans les quinze jours, la demande de relevé étant recevable par voie électronique (art. 468 CPC).",
   "source": "Cass., JURITEXT000055190108 ; CPC art. 468",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-589",
+  "code": "proc_civ",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 11 (JURITEXT000055192801, Cass.) : l'appel remet la chose jugée devant la juridiction d'appel pour qu'il soit statué à nouveau ; la cour d'appel se place à la date à laquelle le premier juge a statué (art. 561 CPC).",
+  "source": "Cass., JURITEXT000055192801 ; CPC art. 561",
   "option": "",
   "reserve": ""
  },
@@ -16729,6 +16807,19 @@
   "position": "",
   "regle": "Choix propres au projet, sans position publique connue : reconnaissance des titres européens en quinze jours, autorisation des diplômés hors Union sans quota et en soixante jours après un parcours supervisé de deux ans au plus, formation continue auprès d'organismes au choix, déclaration au lieu d'autorisation pour les activités de soins, aucun refus de maison de retraite au seul motif d'un quota de places, délais d'accueil pour une interruption de grossesse.",
   "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-591",
+  "code": "sante",
+  "articles": [
+   "L61"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 11 (CETATEXT000055259115) : pour les victimes des essais nucléaires, la causalité de la maladie est présumée dès lors que la dose reçue atteint ou dépasse 1 mSv/an (loi n° 2010-2 du 5 janvier 2010, CIVEN).",
+  "source": "CETATEXT000055259115 ; loi n° 2010-2",
   "option": "",
   "reserve": ""
  },

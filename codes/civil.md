@@ -203,7 +203,7 @@ L'usufruit confère le droit de jouir des choses dont un autre a la propriété,
 
 **Article 30. Servitudes conventionnelles et passage**
 
-I. — Les propriétaires peuvent établir librement, sur leurs fonds et au profit d'autres fonds, toutes servitudes utiles qui ne sont pas contraires à l'ordre public. Elles s'établissent par titre ; les servitudes continues et apparentes s'acquièrent aussi par trente ans de possession. Elles s'éteignent par le non-usage pendant trente ans, par la réunion des deux fonds dans la même main ou lorsqu'on ne peut plus en user.
+I. — Les propriétaires peuvent établir librement, sur leurs fonds et au profit d'autres fonds, toutes servitudes utiles qui ne sont pas contraires à l'ordre public. Elles s'établissent par titre ; les servitudes continues et apparentes s'acquièrent aussi par trente ans de possession. Elles s'éteignent par le non-usage pendant trente ans, par la réunion des deux fonds dans la même main ou lorsqu'on ne peut plus en user. Lorsque l'assiette de la servitude est devenue incommode pour le fonds servant ou que son exercice a notablement augmente la charge de ce fonds, le juge peut, a la demande du proprietaire du fonds servant, deplacer la servitude sur un autre endroit propre a en assurer l'exercice.
 
 II. — Le propriétaire d'un fonds enclavé, sans issue suffisante sur la voie publique, dispose d'un droit de passage suffisant contre indemnité proportionnée au dommage. Le passage est pris du côté le plus court et à l'endroit le moins dommageable. Si l'enclave résulte de la division d'un fonds, il ne peut être demandé que sur les terrains divisés, sauf s'il y est impossible. Il prend fin si le fonds est desservi autrement.
 
