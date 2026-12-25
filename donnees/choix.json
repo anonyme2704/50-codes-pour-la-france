@@ -3087,6 +3087,19 @@
   "reserve": ""
  },
  {
+  "id": "T-587",
+  "code": "cgfp",
+  "articles": [
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 10 (CETATEXT000055239343) : aucune sanction disciplinaire ne peut être prononcée à raison de faits ayant déjà fait l'objet d'une condamnation pénale définitive (non bis in idem, art. 4 du Protocole n° 7 à la CEDH).",
+  "source": "CETATEXT000055239343 ; Protocole n° 7 CEDH art. 4",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-1",
   "code": "cgi",
   "articles": [
@@ -10728,6 +10741,19 @@
   "position": "",
   "regle": "Vague red/blue 4 (CETATEXT000055148969, Cass. crim.) : est puni de deux ans d'emprisonnement et de 15 000 euros d'amende quiconque, par dons ou libéralités, promesses de libéralités, de faveurs, d'emplois publics ou privés ou autres avantages particuliers, aura obtenu ou tenté d'obtenir le suffrage d'électeurs ou les aura déterminés à s'abstenir (art. L. 106 du code électoral).",
   "source": "Cass. crim., CETATEXT000055148969 ; code électoral art. L. 106",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-586",
+  "code": "electoral",
+  "articles": [
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 10 (CETATEXT000055181027) : nul n'est éligible au mandat de conseiller des Français de l'étranger s'il n'est pas inscrit sur la liste électorale consulaire à la date du scrutin (art. 16 de la loi n° 2013-659 du 25 juillet 2013).",
+  "source": "CETATEXT000055181027 ; loi n° 2013-659 art. 16",
   "option": "",
   "reserve": ""
  },
