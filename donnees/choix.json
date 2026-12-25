@@ -5499,6 +5499,32 @@
   "reserve": ""
  },
  {
+  "id": "T-617",
+  "code": "cja",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 18 (CETATEXT000055119168, CAA) : un décret peut prévoir des délais de distance supplémentaires (un mois outre-mer, deux mois à l'étranger) pour les personnes demeurant hors de France métropolitaine ; le délai de base de deux mois reste uniforme.",
+  "source": "CAA, CETATEXT000055119168 ; CJA art. R. 421-7, R. 811-5",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-618",
+  "code": "cja",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 18 (CETATEXT000055135753, CAA) : en cas d'inexécution d'un jugement ou d'un arrêt, la partie intéressée peut demander à la juridiction qui l'a rendu d'en assurer l'exécution ; ce juge ne peut ni modifier le dispositif de la décision ni prescrire des condamnations qui n'y figurent pas.",
+  "source": "CAA, CETATEXT000055135753 ; CJA art. L. 911-4",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-cjf-1",
   "code": "cjf",
   "articles": [
@@ -15280,6 +15306,19 @@
   "position": "",
   "regle": "Vague red/blue 17 (JURITEXT000055207472, Cass. crim.) : l'arrêt de maintien en détention provisoire doit comporter des motifs propres ; leur insuffisance équivaut à leur absence (art. 6 CEDH).",
   "source": "Cass. crim., JURITEXT000055207472 ; CEDH art. 6",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-619",
+  "code": "proc_pen",
+  "articles": [
+   "L45"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 18 (JURITEXT000054929466, Cass. crim.) : la déclaration d'appel est faite au greffier de la juridiction qui a rendu la décision ; pour la personne détenue, une mention portée sur la décision, dénuée d'équivoque et assortie de la signature du greffier authentifiant expressément l'intention d'appel, vaut déclaration d'appel.",
+  "source": "Cass. crim., JURITEXT000054929466 ; CPP art. 502",
   "option": "",
   "reserve": ""
  },
