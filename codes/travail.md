@@ -595,7 +595,7 @@ Lorsque l'activité d'une entité économique employant des salariés de droit p
 
 **Article 60. Prescription des actions sur l'exécution du contrat et le salaire**
 
-1. Toute action portant sur l'exécution du contrat de travail se prescrit par deux ans à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer. Ce délai ne s'applique pas à la réparation d'un dommage corporel, soumise au code civil.
+1. Toute action portant sur l'exécution du contrat de travail se prescrit par deux ans. L'action en nullité d'une transaction conclue à l'occasion d'un litige relatif à l'exécution ou à la rupture du contrat de travail relève de la prescription de cinq ans du code civil. à compter du jour où le titulaire du droit a connu ou aurait dû connaître les faits lui permettant de l'exercer. Ce délai ne s'applique pas à la réparation d'un dommage corporel, soumise au code civil.
 
 2. L'action en paiement ou en répétition du salaire se prescrit par trois ans à compter du même jour. Elle peut porter sur les sommes dues au titre des trois dernières années ou, si le contrat est rompu, des trois années précédant la rupture.
 

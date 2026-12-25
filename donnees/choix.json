@@ -14543,6 +14543,19 @@
   "reserve": ""
  },
  {
+  "id": "T-596",
+  "code": "proc_civ",
+  "articles": [
+   "L44"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 12 (JURITEXT000055251633, Cass.) : le désistement du pourvoi est constaté par ordonnance du premier président sans acceptation du défendeur (art. 1026 CPC).",
+  "source": "Cass., JURITEXT000055251633 ; CPC art. 1026",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-74",
   "code": "proc_pen",
   "articles": [
@@ -17729,6 +17742,19 @@
   "reserve": ""
  },
  {
+  "id": "T-595",
+  "code": "secu",
+  "articles": [
+   "L71"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 12 (JURITEXT000055190590, Cass. soc.) : la victime d'un accident du travail ou d'une maladie professionnelle conserve la compétence du conseil de prud'hommes pour les préjudices étrangers au risque couvert (manquement à l'obligation de prévention), hors du champ de la réparation du livre IV (art. L. 451-1 CSS).",
+  "source": "Cass. soc., JURITEXT000055190590 ; CSS art. L. 451-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-67",
   "code": "transports",
   "articles": [
@@ -19196,6 +19222,19 @@
   "reserve": ""
  },
  {
+  "id": "T-598",
+  "code": "travail",
+  "articles": [
+   "L60"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 12 (JURITEXT000052384134, Cass.) : l'action en nullité d'une transaction se prescrit par cinq ans (art. 2224 du code civil), et non par le délai de deux ans des actions sur l'exécution du contrat de travail.",
+  "source": "Cass., JURITEXT000052384134 ; code civil art. 2224",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-22",
   "code": "urba_construction",
   "articles": [
@@ -19905,6 +19944,19 @@
   "position": "",
   "regle": "Vague red/blue 5 (CETATEXT000055080654, CE) : le délai de recours des tiers court à compter d'une période continue de deux mois d'affichage d'un panneau lisible de la voie publique ou des espaces ouverts au public (art. R. 424-17 et R. 600-2 du code de l'urbanisme).",
   "source": "CE, CETATEXT000055080654 ; CU art. R. 424-17, R. 600-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-597",
+  "code": "urba_construction",
+  "articles": [
+   "L50"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 12 (CETATEXT000055290469) : la procédure de péril ordinaire (art. L. 511-1 à L. 511-21 du CCH) et le privilège spécial immobilier (art. L. 541-1 à L. 541-6) demeurent en vigueur.",
+  "source": "CETATEXT000055290469 ; CCH art. L. 511-1 à L. 511-21, L. 541-1 à L. 541-6",
   "option": "",
   "reserve": ""
  },
