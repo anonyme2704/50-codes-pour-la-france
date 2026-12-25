@@ -7400,6 +7400,19 @@
   "reserve": ""
  },
  {
+  "id": "T-638",
+  "code": "commerce",
+  "articles": [
+   "L99"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 22 (CETATEXT000055079035, CE) : la demande d'autorisation de dispense du plafond d'honoraires de services autres que la certification (SACC) peut être présentée après la réalisation des services et faire l'objet d'une régularisation postérieure à la facturation.",
+  "source": "CE, CETATEXT000055079035 ; code de commerce art. L. 823-18 III, R. 823-21-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-28",
   "code": "comofi",
   "articles": [
@@ -9043,6 +9056,19 @@
   "position": "",
   "regle": "Vague red/blue 21 (CETATEXT000055173088, CE) : les décisions des organismes de sécurité sociale ordonnant le reversement de prestations indûment perçues sont motivées et indiquent la nature de la prestation, le montant, le motif et la période de la récupération.",
   "source": "CE, CETATEXT000055173088 ; CRPA art. L. 211-7, L. 211-8",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-637",
+  "code": "crpa",
+  "articles": [
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 22 (CETATEXT000055188037, CAA) : lorsqu'une décision expresse intervient après la naissance d'une décision implicite, elle se substitue à celle-ci, qui ne peut plus être utilement contestée.",
+  "source": "CAA, CETATEXT000055188037 ; CRPA (décision expresse postérieure)",
   "option": "",
   "reserve": ""
  },
@@ -11027,6 +11053,19 @@
   "position": "",
   "regle": "Vague red/blue 11 (CETATEXT000055159993) : le délai de cinq jours pour contester une élection s'applique aussi aux désignations des délégués au syndicat mixte.",
   "source": "CETATEXT000055159993 ; code électoral, ex-R. 119-120",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-635",
+  "code": "electoral",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 22 (CETATEXT000055239305, CE) : demeure en vigueur l'article R. 27 du code électoral antérieur interdisant, sur les affiches et circulaires à but électoral, l'emblème national et la juxtaposition des trois couleurs de nature à entretenir la confusion avec cet emblème.",
+  "source": "CE, CETATEXT000055239305 ; code électoral art. R. 27",
   "option": "",
   "reserve": ""
  },
@@ -15462,6 +15501,19 @@
   "position": "",
   "regle": "Vague red/blue 20 (JURITEXT000055193584, Cass. crim.) : le demandeur en cassation peut déposer, en faisant sa déclaration ou dans les dix jours suivants, au greffe de la juridiction qui a rendu la décision, un mémoire signé par lui contenant ses moyens de cassation ; déposé hors délai, il est irrecevable.",
   "source": "Cass. crim., JURITEXT000055193584 ; CPP art. 584",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-636",
+  "code": "proc_pen",
+  "articles": [
+   "L45"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 22 (JURITEXT000054929400, Cass. crim.) : l'avis d'audience de la chambre de l'instruction est notifié à la personne privée de liberté au lieu où elle est retenue, y compris en rétention administrative (art. 6 CEDH).",
+  "source": "Cass. crim., JURITEXT000054929400 ; CPP art. 116, 194",
   "option": "",
   "reserve": ""
  },
