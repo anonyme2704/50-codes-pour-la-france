@@ -386,7 +386,7 @@ Tout jugement correctionnel ou arrêt criminel est susceptible d'appel dans un d
 
 **Article 63. Pourvoi en cassation**
 
-Le pourvoi en cassation est formé dans les dix jours francs du prononcé de la décision ou, pour la partie absente qui n'avait pas été informée de sa date, de sa signification. Le délai et le pourvoi suspendent l'exécution, sauf pour les condamnations civiles. Le détenu relaxé, acquitté ou condamné à une amende ou à un emprisonnement avec sursis est libéré immédiatement. Toutefois, lorsque la cour d'appel a décerné ou maintenu un mandat de dépôt, celui-ci demeure pleinement exécutoire durant l'examen du pourvoi.
+Le pourvoi en cassation est formé dans les dix jours francs du prononcé de la décision ou, pour la partie absente qui n'avait pas été informée de sa date, de sa signification. Le demandeur peut déposer, soit en faisant sa déclaration, soit dans les dix jours suivants, au greffe de la juridiction qui a rendu la décision, un mémoire signé par lui contenant ses moyens de cassation ; ce mémoire déposé hors délai est irrecevable. Le délai et le pourvoi suspendent l'exécution, sauf pour les condamnations civiles. Le détenu relaxé, acquitté ou condamné à une amende ou à un emprisonnement avec sursis est libéré immédiatement. Toutefois, lorsque la cour d'appel a décerné ou maintenu un mandat de dépôt, celui-ci demeure pleinement exécutoire durant l'examen du pourvoi.
 
 
 **Article 64. Révision et réexamen des condamnations**

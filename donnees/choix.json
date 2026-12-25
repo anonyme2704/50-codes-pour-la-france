@@ -3938,6 +3938,19 @@
   "reserve": ""
  },
  {
+  "id": "T-624",
+  "code": "cgi",
+  "articles": [
+   "L10"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 20 (CETATEXT000055258986, TA) : lorsque le revenu 2019 est inférieur à celui de 2018 mais supérieur au plus élevé des années 2015 à 2017, la fraction du crédit d'impôt de modernisation du recouvrement remise en cause au titre de 2018 est restituée (2e al. du 4° du F du II de l'article 60 de la loi de finances pour 2017).",
+  "source": "TA, CETATEXT000055258986 ; loi n° 2016-1917, art. 60 II 4° F al. 2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -6601,6 +6614,19 @@
   "position": "",
   "regle": "Citations des articles L. 1411-5, L. 1414-2 et L. 1411-7 du code général des collectivités territoriales écrites « du code ... antérieur » (articles maintenus) au lieu de « du même code ».",
   "source": "CGCT L. 1411-5, L. 1411-7, L. 1414-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-625",
+  "code": "commande_publique",
+  "articles": [
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 20 (CETATEXT000055159950) : les créances détenues sur les personnes publiques se prescrivent par quatre ans (loi n° 68-1250 du 31 décembre 1968, art. 1er, maintenue).",
+  "source": "loi n° 68-1250 art. 1er ; CETATEXT000055159950",
   "option": "",
   "reserve": ""
  },
@@ -15362,6 +15388,19 @@
   "reserve": ""
  },
  {
+  "id": "T-627",
+  "code": "proc_pen",
+  "articles": [
+   "L63"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 20 (JURITEXT000055193584, Cass. crim.) : le demandeur en cassation peut déposer, en faisant sa déclaration ou dans les dix jours suivants, au greffe de la juridiction qui a rendu la décision, un mémoire signé par lui contenant ses moyens de cassation ; déposé hors délai, il est irrecevable.",
+  "source": "Cass. crim., JURITEXT000055193584 ; CPP art. 584",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -20269,6 +20308,19 @@
   "position": "",
   "regle": "Vague red/blue 20 (CETATEXT000055135840, CAA) : dès lors que le document d'urbanisme est en cours d'élaboration et qu'a eu lieu le débat sur les orientations générales de son projet d'aménagement et de développement durable, il peut être sursis à statuer sur les demandes d'autorisation qui compromettraient ou rendraient plus onéreuse l'exécution du futur plan.",
   "source": "CAA, CETATEXT000055135840 ; CU art. L. 153-11, L. 424-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-626",
+  "code": "urba_construction",
+  "articles": [
+   "L24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 20 (CETATEXT000055232592) : lorsque le juge pénal a ordonné la démolition, la mise en conformité ou la remise en état en fixant un délai d'exécution, le maire ou le préfet peut, à l'expiration de ce délai, faire procéder d'office aux travaux nécessaires aux frais et risques du bénéficiaire.",
+  "source": "CAA, CETATEXT000055232592 ; CU art. L. 480-7, L. 480-9",
   "option": "",
   "reserve": ""
  },
