@@ -8644,6 +8644,19 @@
   "reserve": ""
  },
  {
+  "id": "T-570",
+  "code": "crpa",
+  "articles": [
+   "L10"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 6 (CETATEXT000055181050 et s., CAA/CE) : l'autorité compétente peut déléguer sa signature à un agent placé sous son autorité, dans les conditions fixées par décret ; la délégation est publiée (art. L. 212-1 du CRPA, art. 4 de la loi n° 2000-321).",
+  "source": "CE/CAA, CETATEXT000055181050, CETATEXT000055290714, CETATEXT000055290710 ; CRPA art. L. 212-1 ; loi n° 2000-321 art. 4",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-32",
   "code": "csi",
   "articles": [
@@ -19753,6 +19766,19 @@
   "position": "",
   "regle": "Vague red/blue 5 (CETATEXT000055259081, TA/ CAA) : la responsabilité du gestionnaire de voirie s'étend aux dommages causés aux riverains et aux tiers par un défaut d'entretien de tous ses ouvrages, notamment les ouvrages d'évacuation des eaux pluviales.",
   "source": "TA/CAA, CETATEXT000055259081 ; code de la voirie routière art. L. 116-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-569",
+  "code": "voirie",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 6 (CETATEXT000055142489, CE) : le gestionnaire de voirie répond de plein droit, sans faute à prouver, du préjudice anormal et spécial causé par l'exécution de travaux publics ou l'existence d'un ouvrage public (régime de responsabilité sans faute).",
+  "source": "CE, CETATEXT000055142489",
   "option": "",
   "reserve": ""
  }
