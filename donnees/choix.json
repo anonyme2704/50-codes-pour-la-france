@@ -5139,6 +5139,19 @@
   "reserve": ""
  },
  {
+  "id": "T-610",
+  "code": "civil",
+  "articles": [
+   "L71"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 15 (JURITEXT000054167571, Cass.) : pour les produits mis sur le marché avant le 9 décembre 2026, l'action en responsabilité du fait des produits défectueux se prescrit par trois ans à compter de la connaissance du dommage, de sa cause et de l'identité du producteur, et s'éteint dix ans après la mise en circulation (directive 85/374/CEE).",
+  "source": "Cass., JURITEXT000054167571 ; directive 85/374/CEE",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -8244,6 +8257,19 @@
   "position": "",
   "regle": "Art. 24 : citation de l'article L. 2321-2-3 du code de la défense écrite avec « antérieur » (régime maintenu par l'article 56 du code de la défense minimal). Art. 51 : renvoi à l'article 66 du code monétaire et financier minimal (missions de La Poste) au lieu de l'article L. 518-25 de l'ancien code.",
   "source": "Code de la défense L. 2321-2-3 ; code monétaire et financier L. 518-25 ; code monétaire et financier minimal art. 66",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-609",
+  "code": "cpce",
+  "articles": [
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 15 (CETATEXT000054993120) : la CNIL dispose de pouvoirs de contrôle sur place (après information écrite du procureur de la République) et de sanction pour les manquements à la loi n° 78-17 (art. 8, 20 et 45 de la loi du 6 janvier 1978).",
+  "source": "CETATEXT000054993120 ; loi n° 78-17 art. 8, 20, 45",
   "option": "",
   "reserve": ""
  },
@@ -16239,6 +16265,19 @@
   "position": "",
   "regle": "Choix propres au projet, sans position publique connue : interdiction des surtranspositions agricoles nationales sauf donnée scientifique nouvelle motivée (art. 1er et 14), statut unique d'entreprise rurale et ouverture capitalistique hors GAEC/EARL (art. 5), abrogation de la séparation vente/conseil et des CEPP (art. 15), libre vente des médicaments vétérinaires sans ordonnance et liberté d'installation et de forme sociétaire vétérinaire (art. 28), concessions de pêche transférables sur registre numérique ouvert avec plafond de concentration (art. 36), dissolution de FranceAgriMer et de l'Agence Bio au profit de l'ASP et de l'État (art. 45), ouverture à la concurrence de la protection sociale complémentaire agricole hors RCO (art. 46).",
   "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-608",
+  "code": "rural",
+  "articles": [
+   "L58"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 15 (CETATEXT000055176967, CAA Toulouse) : la créance en répétition d'un indu d'aide de l'Union européenne se prescrit par quatre ans à compter de la réalisation de l'irrégularité, sans pouvoir excéder huit ans après interruption (règlement (CE, Euratom) n° 2988/95) ; l'erreur de l'autorité compétente fait obstacle à la récupération lorsque le bénéficiaire a agi de bonne foi (confiance légitime, art. 65 du règlement (UE) 2021/2116).",
+  "source": "CAA Toulouse, CETATEXT000055176967 ; règlement 2988/95 art. 3 ; règlement 2021/2116 art. 65",
   "option": "",
   "reserve": ""
  },

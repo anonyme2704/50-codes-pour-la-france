@@ -1,0 +1,1311 @@
+=== ceseda
+   1 | Contrôle de l'entrée et du séjour
+   2 | Contrôle aux frontières
+   3 | Conditions d'entrée et refus d'entrée
+   4 | Instruction des demandes de visa
+   5 | Visas et coopération des États tiers à la réadmission
+   6 | Obligations des transporteurs
+   7 | Zone d'attente
+   8 | Citoyens de l'Union européenne et libre circulation
+   9 | Aide à l'entrée et au séjour irréguliers, mariages et reconnaissances de complaisance
+   10 | Publication des statistiques migratoires
+   11 | Catégories de titres de séjour et quotas annuels
+   12 | Carte bleue européenne
+   13 | Titre de séjour « travail »
+   14 | Titre de séjour des entrepreneurs et investisseurs
+   15 | Titre de séjour « études et recherche »
+   16 | Regroupement familial
+   17 | Résident de longue durée
+   18 | Contrat d'engagement républicain et retrait du titre des condamnés
+   19 | Délai de renouvellement des titres de séjour
+   20 | Admission exceptionnelle au séjour
+   21 | Titre de séjour de l'étranger malade
+   22 | Emploi d'étrangers sans autorisation de travail
+   23 | Accès à la nationalité française
+   24 | Droit d'asile
+   25 | Procédure d'asile à la frontière et procédure accélérée
+   26 | Rejet de l'asile et obligation de quitter le territoire
+   27 | Délais de jugement des demandes d'asile
+   28 | Filtrage et détermination de l'État responsable
+   29 | Demandes de réexamen
+   30 | Accès au travail des demandeurs d'asile
+   31 | Retrait de la protection
+   32 | Fin des conditions matérielles d'accueil
+   33 | Pays d'origine sûrs
+   34 | Intégration des réfugiés
+   35 | Décisions de retour
+   36 | Placement et durée de la rétention
+   37 | Expulsion
+   38 | Recours contre les décisions de séjour et d'éloignement
+   39 | Assignation à résidence
+   40 | Exécution des interdictions du territoire français
+   41 | Séjour irrégulier et soustraction à l'éloignement
+   42 | Vérification du droit au séjour, retenue et relevé d'empreintes
+   43 | Interdiction de la rétention des mineurs
+   44 | Aide au retour volontaire
+   45 | Visioaudience et dématérialisation du contentieux
+   46 | Droits des personnes retenues
+   47 | Crédits budgétaires et subventions aux associations
+   48 | Rapports au Parlement
+   49 | Adaptations à Mayotte et en Guyane
+   50 | Continuité des titres de séjour réguliers en cours
+   51 | Limitation des ajouts réglementaires en matière de procédure
+   52 | Échanges de données entre administrations
+   53 | Évaluation triennale de la politique migratoire
+   54 | Abrogations et dispositions maintenues
+   55 | Entrée en vigueur
+   56 | Statuts protégés
+   57 | Dispositions transitoires
+   58 | Office français de l'immigration et de l'intégration et Office français de protection des 
+   59 | Cour nationale du droit d'asile
+   60 | Interdiction administrative du territoire
+   61 | Contrôles des titres et retenue pour vérification du droit au séjour
+   62 | Régime de la protection temporaire et du statut d'apatride
+   63 | Dispositions applicables dans les collectivités d'outre-mer et en Nouvelle-Calédonie
+   1 | Textes d'application antérieurs
+   2 | Dépôt et instruction des demandes de visa et de titre de séjour
+   3 | Contrôle biométrique aux points de passage autorisés
+   4 | Délais d'instruction des demandes de visa et restriction des visas de long séjour
+   5 | Obligations des transporteurs et réacheminement
+   6 | Entrée des citoyens de l'Union européenne et des membres de leur famille
+   7 | Délivrance et délais d'instruction des titres de séjour
+   8 | Liste des métiers en tension
+   9 | Regroupement familial et statut de résident de longue durée
+   10 | Retrait des titres de séjour et titre portant la mention « soins »
+   11 | Collège de médecins de l'OFII
+   12 | Renouvellement des titres et sanction des employeurs
+   13 | Procédures d'asile à la frontière et accélérée ; décision d'éloignement
+   14 | Saisine de l'OFPRA et recours devant la CNDA
+   15 | Filtrage, État membre responsable et contrôle des droits fondamentaux
+   16 | Accès au travail des demandeurs d'asile et retrait de la protection
+   17 | Conditions matérielles d'accueil et liste des pays d'origine sûrs
+   18 | Intégration des réfugiés reconnus
+   19 | Décisions de retour et placement en rétention
+   20 | Recours contre les décisions de séjour et d'éloignement
+   21 | Assignation à résidence et exécution des interdictions du territoire
+   22 | Relevé biométrique et mineurs non accompagnés en zone d'attente
+   23 | Modalités d'aide au retour volontaire, de visioconférence et de dignité en rétention
+   24 | Publication des données et référé à Mayotte et en Guyane
+   25 | Adaptations à Mayotte et en Guyane
+   26 | Échanges de données entre traitements
+   27 | Abrogation des dispositions réglementaires antérieures
+   28 | Entrée en vigueur, dispositions transitoires et table de concordance
+=== cja
+   1 | Indépendance et compétence constitutionnelle de la juridiction administrative
+   2 | Séparation des fonctions consultatives et contentieuses
+   3 | Publicité des audiences et motivation des décisions
+   4 | Gratuité de la saisine et assistance d'avocat
+   5 | Juge unique et spécialisation
+   6 | Autonomie de gestion des tribunaux administratifs
+   7 | Intervention du rapporteur public
+   8 | Recrutement des magistrats administratifs
+   9 | Déontologie, impartialité et déclaration d'intérêts
+   10 | Procédure numérique et visioconférence
+   11 | Publication des décisions de justice
+   12 | Médiation
+   13 | Délais de jugement
+   14 | Intérêt à agir
+   15 | Sanction des recours abusifs
+   16 | Cristallisation des moyens et régularisation
+   17 | Référé-liberté
+   18 | Référé-suspension
+   19 | Référés précontractuel et contractuel
+   20 | Documents administratifs : saisine de la CADA avant le juge
+   21 | Référé-provision
+   22 | Délai de recours
+   23 | Instruction contradictoire et délais
+   24 | Question prioritaire de constitutionnalité
+   25 | Application du droit de l'Union et renvoi préjudiciel à la CJUE
+   26 | Recours administratifs préalables obligatoires
+   27 | Injonction et astreinte
+   28 | Paiement des condamnations des personnes publiques
+   29 | Appel
+   30 | Cassation
+   31 | Frais d'avocat et autres frais non compris dans les dépens
+   32 | Réparation du délai excessif de jugement
+   33 | Effet non suspensif des recours
+   34 | Conflits de compétence
+   35 | Demande d'avis au Conseil d'État
+   36 | Expertises
+   37 | Recours à l'arbitrage
+   38 | Vote annuel des moyens de la justice administrative en loi de finances
+   39 | Continuité des instances en cours
+   40 | Encadrement des procédures par voie réglementaire
+   41 | Publication des délais de jugement
+   42 | Cohérence avec le CRPA et le CESEDA
+   43 | Évaluation triennale de la célérité de la justice administrative
+   44 | Abrogation de la partie législative du CJA antérieur
+   45 | Entrée en vigueur
+   46 | Réserve organique et statutaire
+   47 | Mesures d'application, concordance et outre-mer
+   48 | Serment des membres du Conseil d'État et des magistrats administratifs
+   49 | Conseillers d'État et maîtres des requêtes en service extraordinaire
+   50 | Statut, nomination et discipline des membres du Conseil d'État
+   51 | Statut, grades, incompatibilités, nomination et discipline des magistrats administratifs
+   52 | Conseil supérieur des tribunaux administratifs et cours administratives d'appel
+   1 | Textes d'application
+   2 | Modalités de publication et d'anonymisation des décisions
+   3 | Modalités techniques du portail numérique unique
+   4 | Modalités de demande des frais non compris dans les dépens
+   5 | Modalités de répartition des affaires et de spécialisation
+   6 | Modalités de calcul et de publication des indicateurs de délais
+   7 | Modalités de déclaration et de conservation du registre des intérêts
+   8 | Modalités de mention des voies et délais de recours
+   9 | Modalités de communication des mémoires et de mise en demeure
+   10 | Modalités de suivi des délais de jugement
+   11 | Barème et procédure de la réparation forfaitaire du délai excessif de jugement
+   12 | Modalités de saisine et d'instruction des référés d'urgence
+   13 | Modalités de saisine et de traitement des référés en commande publique
+   14 | Modalités de recouvrement de l'amende pour recours abusif
+   15 | Modalités de calcul de l'astreinte et de mandatement
+   16 | Modalités de transmission des pourvois et des questions prioritaires de constitutionnalité
+   17 | Modalités de saisine du Tribunal des conflits et de demande d'avis
+   18 | Modalités de désignation des experts et de fixation des honoraires
+   19 | Modalités de coordination des procédures en cours
+   20 | Abrogation des articles réglementaires antérieurs
+   21 | Entrée en vigueur et mesures d'application
+=== environnement
+   1 | Principes de la Charte de l'environnement et liberté économique
+   2 | Principe de précaution
+   3 | Principe de prévention et principe pollueur-payeur
+   4 | Limitation aux exigences du droit de l'Union
+   5 | Évaluation des incidences des projets
+   6 | Participation du public : enquête publique, débat public et consultation électronique
+   7 | Évaluation environnementale des plans et programmes
+   8 | Accès à l'information environnementale
+   9 | Contentieux environnemental
+   10 | Intérêt à agir et recours abusifs
+   11 | Publicité extérieure et enseignes
+   12 | Prévention et information sur les risques naturels
+   13 | Champ de l'autorisation environnementale unique
+   14 | Contenu et délai de l'autorisation environnementale unique
+   15 | Meilleures techniques disponibles
+   16 | Établissements exposant à des accidents majeurs
+   17 | Remise en état des sites industriels
+   18 | Substances chimiques et biocides
+   19 | Sûreté nucléaire
+   20 | Quotas d'émission et ajustement carbone aux frontières
+   21 | Organismes génétiquement modifiés et nouvelles techniques génomiques (NGT)
+   22 | Bilans d'émissions et plans de transition
+   23 | Carrières et matières premières critiques
+   24 | Autocontrôle et inspections
+   25 | Planification de la gestion de l'eau
+   26 | Stockage de l'eau et hydroélectricité
+   27 | Police de l'eau et entretien des cours d'eau
+   28 | Assainissement urbain et eaux de baignade
+   29 | Réutilisation des eaux usées traitées
+   30 | Agences de l'eau et redevances affectées
+   31 | Qualité de l'air ambiant
+   32 | Nuisances sonores
+   33 | Protection du littoral
+   34 | Milieu marin
+   35 | Restrictions d'eau en période de sécheresse
+   36 | Réseau Natura 2000
+   37 | Dérogations pour raisons impératives d'intérêt public majeur
+   38 | Espèces protégées : listes européennes et nationales
+   39 | Loup et ours : protection des troupeaux et prélèvements
+   40 | Parcs nationaux, réserves et droit de propriété
+   41 | Chasse et pêche de loisir
+   42 | Office français de la biodiversité et police de l'environnement
+   43 | Gestion des déchets
+   44 | Sous-produits et sortie du statut de déchet
+   45 | Responsabilité élargie du producteur : filières et signalétique de tri
+   46 | Transferts transfrontaliers de déchets
+   47 | Emballages et plastiques à usage unique
+   48 | Biodéchets
+   49 | Protection des animaux d'élevage
+   50 | Responsabilité environnementale (Directive 2004/35/CE)
+   51 | Exonérations et proportionnalité de la responsabilité environnementale
+   52 | Sanctions pénales des atteintes graves à l'environnement
+   53 | Taxes environnementales et dissolution de l'ADEME
+   54 | Libre administration des collectivités territoriales
+   55 | Recours et médiation
+   56 | Limitation aux exigences législatives et européennes
+   57 | Non-rétroactivité et maintien des autorisations en cours
+   58 | Liquidation ordonnée des organismes dissous
+   59 | Abrogation du code antérieur
+   60 | Entrée en vigueur et caractère de loi ordinaire
+   61 | Autorités compétentes, autorité environnementale et police administrative
+   62 | Sanctions administratives
+   63 | Coordination avec les autres codes et continuité des renvois
+   64 | Sûreté nucléaire, installations nucléaires de base, transport et responsabilité civile nuc
+   65 | Transparence nucléaire, commissions locales d'information et gestion des matières et déche
+   66 | Infrastructure d'information géographique et partage des données environnementales (INSPIR
+   67 | Pollution marine par les navires, immersions, incinérations et eaux de ballast
+   68 | Stratégie nationale pour la mer et le littoral et planification de l'espace maritime
+   69 | Surveillance du marché des moteurs d'engins mobiles non routiers et produits ou équipement
+   70 | Stockage géologique de dioxyde de carbone
+   71 | Espaces naturels protégés : Conservatoire du littoral, parcs, réserves, aires marines et s
+   72 | Espèces exotiques envahissantes et protection de l'Antarctique
+   73 | Évaluation et gestion des risques d'inondation
+   74 | Compléments sur les agences de l'eau, l'inventaire du patrimoine naturel et l'information 
+   1 | Textes d'application
+   2 | Répertoire des prescriptions techniques et droit à l'erreur
+   3 | Dépôt des dossiers par voie électronique
+   4 | Silence valant accord et délai d'instruction
+   5 | Champ de l'évaluation environnementale
+   6 | Examen au cas par cas
+   7 | Contenu de l'étude d'impact
+   8 | Enquête publique, débat public et consultation électronique
+   9 | Publicité des autorisations, intérêt à agir et régularisation contentieuse
+   10 | Information sur les risques majeurs
+   11 | Nomenclature des installations soumises à autorisation
+   12 | Régime déclaratif électronique et prescriptions générales
+   13 | Application des conclusions sur les meilleures techniques disponibles
+   14 | Dérogation technique aux niveaux MTD pour coût disproportionné
+   15 | Établissements à risque d'accident majeur
+   16 | Remise en état des friches industrielles
+   17 | Autocontrôle et inspections
+   18 | Substances chimiques, quotas carbone et carrières
+   19 | Maintien des prescriptions réglementaires de sûreté nucléaire
+   20 | Plans de gestion des districts hydrographiques
+   21 | Police de l'eau et entretien des cours d'eau
+   22 | Dérogation d'intérêt général majeur pour le stockage d'eau et l'hydroélectricité
+   23 | Assainissement urbain, eaux de baignade et réutilisation des eaux traitées
+   24 | Qualité de l'air et plans en cas de dépassement
+   25 | Cartographie du bruit, milieu marin et bande littorale des cent mètres
+   26 | Restrictions d'eau en période de sécheresse
+   27 | Gestion des sites Natura 2000
+   28 | Dérogations relatives aux espèces et sites protégés
+   29 | Listes d'espèces protégées et régulation des grands prédateurs
+   30 | Calendriers scientifiques de chasse et de pêche et protection de la propriété
+   31 | Gestion des déchets, registre unique et sortie automatique du statut de déchet
+   32 | Filières de responsabilité élargie du producteur et signalétique de tri
+   33 | Transferts de déchets, biodéchets et bien-être animal
+   34 | Compétences locales et médiation
+   35 | Procédure de responsabilité environnementale et preuve des exonérations
+   36 | Police de l'environnement : agents compétents
+   37 | Police administrative et procédure de sanction
+   38 | Transfert des missions et personnels de l'ADEME et table de concordance
+   39 | Abrogation des articles réglementaires antérieurs
+   40 | Entrée en vigueur, continuité des titres et audit quinquennal anti-inflation
+=== proc_civ
+   1 | Objet du procès civil
+   2 | Maîtrise du litige par les parties
+   3 | Impartialité et indépendance du juge
+   4 | Principe du contradictoire
+   5 | Intérêt et qualité à agir
+   6 | Abus du droit d'agir en justice
+   7 | Compétence matérielle
+   8 | Compétence territoriale et représentation
+   9 | Représentation sans avocat obligatoire
+   10 | Loyauté de la preuve et production de pièces
+   11 | Égalité des armes, publicité des débats et audition du mineur
+   12 | Procédure dématérialisée
+   13 | Visioconférence
+   14 | Saisine du juge
+   15 | Signification et notification électroniques
+   16 | Signification des actes dans l'Union européenne
+   17 | Computation des délais et forclusion
+   18 | Intervention volontaire ou forcée et jonction
+   19 | Nullités des actes de procédure
+   20 | Audience d'orientation et calendrier impératif
+   21 | Concentration des moyens et conclusions
+   22 | Délai de jugement en première instance
+   23 | Pouvoirs du juge de la mise en état
+   24 | Mesures d'instruction avant procès
+   25 | Expertises judiciaires
+   26 | Attestations, témoignages et constats certifiés
+   27 | Référé
+   28 | Procédure de proximité
+   29 | Petits litiges européens
+   30 | Ordonnance sur requête non contradictoire
+   31 | Injonction de payer
+   32 | Actions de groupe
+   33 | Délibéré, prononcé et motivation du jugement
+   34 | Autorité de la chose jugée et rectification
+   35 | Astreinte
+   36 | Exécution provisoire de plein droit
+   37 | Dépens et frais non compris dans les dépens
+   38 | Péremption d'instance après deux ans
+   39 | Droit d'appel encadré, délai d'un mois et appel-compétence
+   40 | Appels dilatoires et filtrage
+   41 | Délais en appel
+   42 | Opposition et tierce opposition
+   43 | Recours en révision en cas de fraude
+   44 | Pourvoi en cassation, filtrage, retrait du rôle et renvoi après cassation
+   45 | Question prioritaire de constitutionnalité
+   46 | Modes amiables
+   47 | Homologation des accords amiables
+   48 | Convention d'arbitrage
+   49 | Procédure arbitrale et juge d'appui
+   50 | Exequatur et recours contre les sentences arbitrales
+   51 | Reconnaissance des jugements européens
+   52 | Exequatur des jugements extra-européens
+   53 | Aide juridictionnelle
+   54 | Exécution forcée
+   55 | Responsabilité de l'État en cas de délai déraisonnable
+   56 | Publicité des décisions et délais civils
+   57 | Procédures familiales, commerciales et prud'homales
+   58 | Application aux instances nouvelles et transition des instances en cours
+   59 | Abrogation ciblée de l'ancien Code de procédure civile
+   60 | Entrée en vigueur et décrets d'application
+   1 | Textes d'application
+   2 | Portail numérique de la justice civile
+   3 | Modalités de computation et de prorogation des délais
+   4 | Modalités de dépôt et d'enregistrement de la saisine
+   5 | Modalités de tenue de l'audience d'orientation et de notification du calendrier
+   6 | Modalités de suivi statistique du délai cible et de jugement sur pièces
+   7 | Modalités pratiques de la procédure de proximité
+   8 | Modalités de traitement numérique de l'injonction de payer
+   9 | Modalités de dépôt et de notification des requêtes en référé
+   10 | Modalités de désignation, de dépôt et de rémunération des experts
+   11 | Modalités de dépôt et d'exécution des mesures d'instruction in futurum
+   12 | Modalités de production et de signature des attestations et constats
+   13 | Modalités techniques des audiences dématérialisées
+   14 | Modalités de notification électronique et de preuve de la remise
+   15 | Modalités de régularisation des actes irréguliers
+   16 | Modalités de dépôt et de format des conclusions
+   17 | Modalités d'exercice des pouvoirs du juge de la mise en état
+   18 | Modalités de dépôt des demandes d'intervention et de jonction
+   19 | Modalités de mise à disposition, de prononcé et de rectification du jugement
+   20 | Modalités de liquidation de l'astreinte et d'exécution provisoire
+   21 | Modalités de liquidation des dépens et des frais d'avocat
+   22 | Modalités de constatation de la péremption d'instance
+   23 | Modalités de dépôt et de filtrage des appels
+   24 | Modalités de dépôt des recours en opposition, tierce opposition et révision
+   25 | Modalités de dépôt du pourvoi et de la question prioritaire de constitutionnalité
+   26 | Modalités de saisine du médiateur, d'homologation et d'exequatur
+   27 | Dispositions réglementaires antérieures
+   28 | Entrée en vigueur et procédures d'appel, de cassation et téléprocédures
+=== secu
+   1 | Garantie constitutionnelle de solidarité
+   2 | Universalité et régimes spéciaux
+   3 | Assurance sociale et solidarité nationale
+   4 | Égalité de traitement entre les hommes et les femmes
+   5 | Coordination européenne de la sécurité sociale
+   6 | Carte européenne d'assurance maladie
+   7 | Condition de résidence régulière et effective
+   8 | Loi de financement de la sécurité sociale
+   9 | Gestion paritaire des caisses de sécurité sociale
+   10 | Carte d'assurance maladie, dossier médical et prescription électronique
+   11 | Publication des comptes sociaux
+   12 | Choix de l'assureur maladie
+   13 | Panier de soins essentiels, absence de sélection et péréquation
+   14 | Financement de l'assurance maladie selon les revenus
+   15 | Interlocuteur unique, participation de l'assuré et complémentaire santé
+   16 | Soins transfrontaliers dans l'Union européenne
+   17 | Installation et conventionnement des professionnels de santé
+   18 | Tarification des établissements de santé publics et privés
+   19 | Accès aux médicaments et dispositifs médicaux
+   20 | Indemnités journalières et délais de carence
+   21 | Congés de maternité, de paternité et de naissance
+   22 | Changement d'assureur maladie
+   23 | Aide médicale d'urgence
+   24 | Droits acquis et revalorisation des pensions
+   25 | Retraite par répartition complétée par la capitalisation
+   26 | Socle de pension à soixante-cinq ans et transition
+   27 | Compte individuel de retraite par capitalisation
+   28 | Agence centrale publique de retraite et placement des comptes
+   29 | Produit paneuropéen d'épargne-retraite individuelle
+   30 | Transfert, retrait anticipé et sortie de l'épargne retraite
+   31 | Montée en charge de la cotisation de capitalisation
+   32 | Cumul d'un emploi et d'une retraite
+   33 | Régimes complémentaires par répartition
+   34 | Départ anticipé pour incapacité permanente
+   35 | Épargne retraite d'entreprise
+   36 | Relevé annuel de retraite
+   37 | Accidents du travail et maladies professionnelles
+   38 | Allocations familiales
+   39 | Allocation sociale unique et allocation de solidarité aux personnes âgées
+   40 | Handicap et perte d'autonomie
+   41 | Assurance dépendance volontaire
+   42 | Versement des prestations familiales
+   43 | Aide à la garde d'enfants
+   44 | Protection des victimes d'accidents médicaux graves
+   45 | Fraude aux prestations sociales
+   46 | Libre administration locale en matière d'action sociale
+   47 | Contributions sociales : droit en vigueur maintenu
+   48 | Recouvrement des cotisations
+   49 | Droit à l'erreur et rescrit social
+   50 | Contrôle des petites entreprises et prescription
+   51 | Compétence juridictionnelle, sursis de paiement de plein droit et recours effectif
+   52 | Bulletin de paie
+   53 | Indépendants, micro-entrepreneurs et particuliers employeurs
+   54 | Heures supplémentaires, intéressement et participation
+   55 | Sanctions pénales en matière sociale
+   56 | Portée des circulaires et instructions
+   57 | Maintien des droits et pensions en cours
+   58 | Transition des organismes sociaux
+   59 | Abrogation de l'ancien code de la sécurité sociale
+   60 | Nature législative et lois de financement
+   61 | Autorité de contrôle et sanctions
+   62 | Coordination inter-codes et protection des données
+   63 | Administration, gouvernance et personnel des organismes maintenus
+   64 | Assujettissement, effectifs et assiette des cotisations sociales
+   65 | Contributions sociales, taxes affectées et exonérations maintenues
+   66 | Frais de santé, affections de longue durée et recours contre les tiers
+   67 | Indemnités journalières de maladie, de maternité, de paternité et d'accueil de l'enfant
+   68 | Assurance invalidité et capital décès
+   69 | Accidents du travail et maladies professionnelles : définitions, prévention et instruction
+   70 | Accidents du travail et maladies professionnelles : prestations, rentes, révision et rechu
+   71 | Faute de l'employeur ou d'un tiers, recours et indemnisation des victimes de pesticides
+   72 | Prestations familiales et intermédiation financière des pensions alimentaires
+   73 | Travailleurs indépendants, professions libérales et avocats : prestations en espèces et dr
+   74 | Assurance vieillesse : droits acquis, réversion, veuvage, orphelins et coordination
+   75 | Minima sociaux vieillesse et invalidité (ASPA et ASI)
+   76 | Complémentaire santé solidaire et contrats responsables
+   77 | Garanties collectives de prévoyance, portabilité et institutions de prévoyance
+   78 | Prix des produits de santé, outre-mer et protection sociale à l'étranger
+   1 | Textes d'application antérieurs
+   2 | Démarches en ligne et identifiant
+   3 | Coordination européenne et carte européenne d'assurance maladie
+   4 | Modalités de contrôle de la condition de résidence et pièces justificatives
+   5 | Modalités de souscription, de résiliation et de délivrance de l'attestation de couverture
+   6 | Contenu du panier de soins essentiels
+   7 | Information sur les honoraires et tarifs des établissements
+   8 | Modalités d'instruction de la prise en charge et de liquidation des indemnités journalière
+   9 | Modalités d'instruction de l'aide médicale d'urgence et de saisine de l'office d'indemnisa
+   10 | Modalités de tenue du compte individuel et de transfert entre gestionnaires
+   11 | Modalités d'agrément et de portabilité du produit paneuropéen d'épargne-retraite
+   12 | Modalités de transmission du relevé annuel et d'affectation des cotisations du retraité ac
+   13 | Facteurs de risques professionnels, liquidation anticipée et versement des cotisations
+   14 | Modalités de déclaration et d'instruction des accidents du travail et maladies professionn
+   15 | Modalités de versement automatique des allocations et de recouvrement des indus
+   16 | Modalités d'instruction de la demande d'allocation et d'aide à la garde
+   17 | Modalités d'agrément et d'assermentation des agents de contrôle et de traitement des donné
+   18 | Modalités de présentation du bulletin de paie et de mise à disposition du modèle électroni
+   19 | Modalités de déclaration et de recouvrement des cotisations des indépendants
+   20 | Modalités de régularisation, de rescrit et de contrôle sur place
+   21 | Modalités de recours et de sursis de paiement
+   22 | Modalités de publication des comptes et d'audit des organismes
+   23 | Modalités d'agrément, de contrôle et de sanction par l'Autorité de contrôle
+   24 | Transition des organismes sociaux, des personnels et des droits
+   25 | Modalités d'adaptation des références et d'exercice des droits des personnes
+   26 | Traitements de données et identification numérique
+   27 | Modalités d'instruction des demandes de révision et de publication du maintien des droits
+   28 | Computation des délais d'instruction et décisions implicites
+   29 | Abrogation des articles réglementaires antérieurs
+   30 | Entrée en vigueur
+=== education
+   1 | Égal accès à l'instruction, enseignement public gratuit et liberté d'enseignement
+   2 | Chèque éducation
+   3 | Carte scolaire en milieu urbain
+   4 | Éveil confié aux communes et instruction obligatoire de trois à seize ans
+   5 | Instruction dans la famille sur autorisation
+   6 | Ouverture et contrôle des établissements d'enseignement privés
+   7 | Contrat avec l'État ouvrant droit au financement
+   8 | Scolarisation inclusive et accompagnement du handicap
+   9 | Laïcité et neutralité dans l'enseignement public
+   10 | Liberté pédagogique et diversité des méthodes
+   11 | Publication des résultats des établissements
+   12 | Lutte contre le harcèlement et protection de l'enfance
+   13 | Autonomie des écoles, collèges et lycées
+   14 | Enseignants contractuels recrutés sur concours national et choisis par l'établissement
+   15 | Rémunération des enseignants
+   16 | Socle national, culture classique, excellence et filières à partir de la quatrième
+   17 | Certificat de fin de primaire, brevet et baccalauréat
+   18 | Discipline, refus d'inscription et internat disciplinaire
+   19 | Conseil d'école et d'établissement
+   20 | Rythmes scolaires et calendrier
+   21 | Manuels et ressources pédagogiques
+   22 | Continuité du service public d'accueil scolaire
+   23 | Formation des enseignants
+   24 | Charge et entretien des bâtiments scolaires
+   25 | Autonomie des universités et liberté académique
+   26 | Accès à l'enseignement supérieur
+   27 | Droits d'inscription et bourses
+   28 | Diplômes européens et mobilité étudiante
+   29 | Accueil des étudiants et chercheurs étrangers
+   30 | Reconnaissance des diplômes étrangers
+   31 | Universités et grandes écoles privées
+   32 | Qualification et recrutement des enseignants-chercheurs
+   33 | Recherche, fondations et brevets
+   34 | Patrimoine immobilier des universités
+   35 | Vie étudiante, logement et restauration
+   36 | Liberté d'expression et ordre sur les campus
+   37 | Insertion professionnelle des diplômés
+   38 | Apprentissage, alternance et stages
+   39 | Centres de formation d'apprentis et écoles d'entreprise
+   40 | Contributions à la formation professionnelle et taxe d'apprentissage
+   41 | Enseignement à distance
+   42 | Validation des acquis de l'expérience
+   43 | Lycées professionnels
+   44 | Enseignement artistique
+   45 | Orientation et information sur les professions
+   46 | Rectorats et ministère de l'éducation
+   47 | Suppression de conseils consultatifs nationaux
+   48 | Consentement à l'impôt et transparence des budgets éducatifs
+   49 | Droit au recours juridictionnel effectif
+   50 | Sanctions en matière d'instruction et d'ouverture d'établissements
+   51 | Limites aux circulaires et instructions
+   52 | Droits acquis des personnels titulaires
+   53 | Mise en place de la réforme
+   54 | Abrogation du code antérieur
+   55 | Entrée en vigueur
+   56 | Coordination inter-codes et dispositions transitoires
+   57 | Organisation des études de santé
+   58 | Discipline universitaire
+   59 | Santé scolaire, protection de l'enfance et incapacités d'enseigner
+   60 | Enseignement de la danse, enseignement français à l'étranger et régime local d'Alsace-Mose
+   1 | Textes d'application
+   2 | Demandes par voie électronique et délais
+   3 | Chèque éducation : montant, versement et contrôle
+   4 | Affectation là où la carte scolaire est supprimée
+   5 | Modalités de l'autorisation d'instruction dans la famille
+   6 | Pièces et délais de la déclaration d'ouverture d'un établissement privé
+   7 | Délais et pièces du projet personnalisé de scolarisation
+   8 | Modalités de publication du projet pédagogique et des choix didactiques
+   9 | Modalités de publication des indicateurs et de changement d'établissement
+   10 | Modalités de recrutement et de rémunération des personnels
+   11 | Modalités d'organisation des examens et de publication des résultats
+   12 | Modalités de la procédure disciplinaire et d'organisation des cours
+   13 | Modalités de déclaration de grève et d'accréditation des organismes de formation
+   14 | Modalités de convention d'utilisation des bâtiments scolaires
+   15 | Modalités d'admission dans les établissements d'enseignement supérieur
+   16 | Modalités d'attribution des bourses
+   17 | Diplômes européens, mobilité et accueil des étudiants étrangers
+   18 | Modalités d'accréditation des universités privées et de recrutement des enseignants-cherch
+   19 | Recherche, patrimoine immobilier et vie étudiante
+   20 | Production des données d'insertion professionnelle des diplômés
+   21 | Déclaration des centres de formation d'apprentis et publication des taux d'insertion
+   22 | Gratification minimale des stagiaires
+   23 | Modalités de validation des acquis et de contrôle des établissements accrédités
+   24 | Modalités de recours et de transmission des données au ministère
+   25 | Abrogation des dispositions réglementaires antérieures
+   26 | Entrée en vigueur et coordination
+   27 | Calendrier du déploiement
+=== energie
+   1 | Choix énergétiques et neutralité technologique
+   2 | Bouquet énergétique et programmation
+   3 | Prix de l'énergie et tarifs réglementés
+   4 | Suspension des certificats d'économies d'énergie
+   5 | Contrats d'achat d'électricité à long terme
+   6 | Autoconsommation et partage d'énergie
+   7 | Sûreté nucléaire
+   8 | Stocks stratégiques pétroliers
+   9 | Intégrité et transparence des marchés de gros
+   10 | Sécurité d'approvisionnement et solidarité européenne
+   11 | Choix et changement de fournisseur
+   12 | Droits contractuels, prix fixes et tarification dynamique
+   13 | Agrégation indépendante et effacement de consommation
+   14 | Stockage d'énergie et recharge des véhicules électriques
+   15 | Compteurs communicants et libre accès aux données
+   16 | Protection des clients vulnérables
+   17 | Médiation de l'énergie
+   18 | Marchés du gaz, du biométhane et de l'hydrogène
+   19 | Communautés énergétiques
+   20 | Fourniture d'énergie et fournisseur de dernier recours
+   21 | Aides à la production d'énergie
+   22 | Concessions hydroélectriques
+   23 | Accès non discriminatoire des tiers aux réseaux
+   24 | Séparation des gestionnaires de réseaux
+   25 | Raccordement aux réseaux
+   26 | Tarifs d'utilisation des réseaux fondés sur les coûts efficaces
+   27 | Autorité de régulation de l'énergie
+   28 | Lignes directes et réseaux fermés
+   29 | Ouvrages de réseau
+   30 | Continuité et qualité de l'alimentation
+   31 | Raccordement aux réseaux de chaleur et de froid
+   32 | Zones non interconnectées (outre-mer et îles)
+   33 | Autorisation des installations d'énergies renouvelables
+   34 | Garanties d'origine
+   35 | Durabilité des biocarburants et du biogaz
+   36 | Géothermie et chaleur renouvelable
+   37 | Audits énergétiques et systèmes de management
+   38 | Centres de données
+   39 | Mesures de sobriété énergétique
+   40 | Exemplarité des bâtiments publics
+   41 | Comptage individuel de chaleur
+   42 | Captage, transport et stockage géologique de CO2
+   43 | Interprétation des restrictions
+   44 | Contributions instituées par la loi
+   45 | Droit à l'erreur et mise en demeure préalable
+   46 | Sanctions proportionnées, comité des sanctions et plafonds
+   47 | Différends d'accès aux réseaux
+   48 | Publication des données sur les prix et réseaux
+   49 | Maintien des actes réglementaires antérieurs et décrets d'application
+   50 | Abrogation de l'ancien code de l'énergie et entrée en vigueur
+   51 | Objectifs européens d'énergie renouvelable et d'efficacité
+   52 | Séparation, comptabilité, confidentialité et accès aux réseaux
+   53 | Participation publique dans EDF et Engie et statut du personnel
+   54 | Obligations de service public, compensation des charges et protection des consommateurs
+   55 | Commission de régulation de l'énergie : missions, fonctionnement et enquêtes
+   56 | Mesures de sauvegarde en cas de crise et mécanisme de capacité
+   57 | Production d'électricité, agrivoltaïsme et définitions de la maîtrise de l'énergie
+   58 | Réseaux publics d'électricité : transport, distribution, servitudes et colonnes montantes
+   59 | Gaz naturel, biométhane et hydrogène : réseaux, stockage souterrain et traçabilité
+   60 | Installations hydrauliques : concessions, autorisations, servitudes et police
+   61 | Produits pétroliers, biocarburants et réseaux de chaleur et de froid
+   62 | Dispositions propres à l'outre-mer et aux collectivités ultramarines
+   63 | Contrôles administratifs, police de l'énergie et recherche des infractions
+   1 | Encadrement des textes d'application
+   2 | Dépôt et instruction des demandes en ligne
+   3 | Modalités techniques du changement de fournisseur
+   4 | Intervention publique temporaire sur les prix
+   5 | Agrégateurs indépendants et publication des informations
+   6 | Modalités de raccordement des installations d'autoconsommation
+   7 | Modalités d'information contractuelle et de mise à disposition des données de consommation
+   8 | Modalités procédurales de protection des clients et de saisine de la médiation
+   9 | Modalités de déclaration des fournisseurs et de désignation du fournisseur de dernier reco
+   10 | Modalités de publication des capacités d'accueil et de délivrance des propositions de racc
+   11 | Modalités de publication des coûts et délais de raccordement
+   12 | Modalités d'instruction unique et de traitement des demandes d'indemnisation
+   13 | Modalités de saisine du comité de règlement des différends et de procédure contradictoire
+   14 | Modalités de publication des capacités et délais dans les zones non interconnectées
+   15 | Point de contact unique et garanties d'origine
+   16 | Déclaration de la géothermie et de la chaleur fatale
+   17 | Modalités de publicité et d'instruction des procédures de sélection hydroélectrique
+   18 | Modalités de dépôt et d'instruction des demandes d'autorisation nucléaire
+   19 | Modalités de déclaration des stocks pétroliers et de transmission des données de marché
+   20 | Modalités de déclaration des audits énergétiques et des données des centres de données
+   21 | Modalités de déclaration des consommations et de justification de l'installation des compt
+   22 | Modalités d'accès ouvert aux réseaux de transport et sites de stockage géologique de CO2
+   23 | Publication des données énergétiques
+   24 | Abrogation des dispositions réglementaires antérieures
+   25 | Entrée en vigueur
+=== crpa
+   1 | Service du public
+   2 | Silence valant acceptation
+   3 | Pièces déjà détenues par l'administration
+   4 | Droit à l'erreur et petites créances
+   5 | Rescrit administratif
+   6 | Démarches en ligne et accueil des usagers
+   7 | Accusé de réception automatique, attestation de décision tacite et droits des tiers
+   8 | Demande adressée à une administration incompétente
+   9 | Langage clair
+   10 | Motivation obligatoire, mentions substantielles et contradictoire préalable
+   11 | Attestation sur l'honneur et preuve de la nationalité par le titre d'identité
+   12 | Non-rétroactivité des actes administratifs
+   13 | Retrait des décisions créatrices de droits
+   14 | Réparation des erreurs de l'administration
+   15 | Ouverture et réutilisation des données publiques
+   16 | Accès aux documents administratifs
+   17 | Publication des codes sources et algorithmes
+   18 | Saisine préalable obligatoire de la Commission d'accès aux documents administratifs
+   19 | Circulaires non publiées
+   20 | Opposabilité de la doctrine publiée
+   21 | Publication des contrats, subventions et études
+   22 | Données personnelles et secret des affaires
+   23 | Gratuité de la réutilisation des données publiques
+   24 | Interfaces d'accès aux données de forte valeur
+   25 | Publication du droit en vigueur
+   26 | Compensation des nouvelles obligations réglementaires
+   27 | Caducité des arrêtés et circulaires
+   28 | Évaluation préalable des textes réglementaires
+   29 | Durée des commissions consultatives
+   30 | Consultation publique sur les décrets
+   31 | Dates d'entrée en vigueur
+   32 | Recours préalable et médiateur
+   33 | Transaction et médiation des personnes publiques
+   34 | Paiement des condamnations, intérêts moratoires et suspension des saisies
+   35 | Abrogation des règlements et contestation des normes
+   36 | Formalités sans fondement textuel
+   37 | Champ d'application et préfet
+   38 | Libre administration des collectivités territoriales
+   39 | Continuité des procédures en cours
+   40 | Transposition du droit de l'Union
+   41 | Publication des délais de l'administration
+   42 | Évaluation indépendante et réduction de la charge administrative
+   43 | Primauté des garanties les plus favorables
+   44 | Abrogation et codification
+   45 | Entrée en vigueur
+   46 | Échanges avec l'administration : identification, saisine électronique, pièces et fraude
+   47 | Garanties du contradictoire, droit à régularisation, consultations et enquêtes publiques
+   48 | Forme, publication, entrée en vigueur et garanties des décisions implicites
+   49 | Sortie de vigueur, abrogation, retrait et mesures transitoires
+   50 | Régime d'accès aux documents administratifs et réutilisation des informations publiques
+   51 | Personne responsable de l'accès aux documents, CADA et Commission supérieure de codificati
+   52 | Recours administratifs, médiation, transaction, Défenseur des droits et arbitrage
+   53 | Application outre-mer
+   1 | Encadrement et extinction des textes d'application
+   2 | Modalités de notification des pièces manquantes et de naissance de la décision tacite
+   3 | Modalités de transmission interne en cas d'erreur de guichet
+   4 | Modalités de régularisation et de réponse au rescrit
+   5 | Modalités d'accès en ligne, d'accueil et de recueil de l'attestation sur l'honneur
+   6 | Modalités de la procédure contradictoire et de la motivation des décisions
+   7 | Publication des données et interfaces d'accès
+   8 | Modalités de communication des documents administratifs
+   9 | Modalités de publication des codes sources, des traitements algorithmiques et des contrats
+   10 | Publication sur le portail officiel
+   11 | Modalités de calcul et de publication des indicateurs de performance
+   12 | Modalités d'évaluation, d'étude d'impact et de consultation numérique
+   13 | Modalités d'évaluation de l'utilité des commissions consultatives
+   14 | Modalités de traitement des demandes d'abrogation et de traçabilité
+   15 | Modalités de médiation et de transaction
+   16 | Modalités de paiement des condamnations et de majoration des intérêts
+   17 | Modalités d'application aux collectivités territoriales et compensation des charges
+   18 | Modalités d'articulation avec les codes sectoriels
+   19 | Abrogation des dispositions réglementaires antérieures et caducité
+   20 | Entrée en vigueur et évaluation triennale
+=== urba_construction
+   1 | Droit de construire
+   2 | Plan parcellaire numérique
+   3 | Logements sociaux
+   4 | Artificialisation des sols
+   5 | Évaluation environnementale des plans
+   6 | Protection des sites Natura 2000
+   7 | Prévention des risques majeurs
+   8 | Cartes de bruit et exposition au bruit
+   9 | Densification, surélévation et division en zone urbaine
+   10 | Transformation de bureaux et locaux en logements
+   11 | Droits de préemption des communes
+   12 | Avis de l'architecte des Bâtiments de France
+   13 | Règles applicables au littoral et à la montagne
+   14 | Taxe d'aménagement et participations d'urbanisme
+   15 | Dossier unique de demande d'autorisation
+   16 | Délais d'instruction et permis tacite
+   17 | Travaux dispensés d'autorisation
+   18 | Évaluation des incidences sur l'environnement
+   19 | Participation du public et enquête publique
+   20 | Autorisation des installations d'énergies renouvelables
+   21 | Intérêt à agir contre une autorisation d'urbanisme
+   22 | Délais de recours et de jugement
+   23 | Recours abusifs et transactions
+   24 | Régularisation en cours d'instance
+   25 | Déclaration d'achèvement et de conformité
+   26 | Recours à l'architecte
+   27 | Exigences essentielles de solidité, sécurité et salubrité
+   28 | Produits de construction
+   29 | Eurocodes et procédés innovants
+   30 | Performance énergétique des bâtiments neufs
+   31 | Rénovation énergétique du parc de logements
+   32 | Certificat de performance énergétique
+   33 | Énergie solaire et mobilité électrique
+   34 | Ascenseurs
+   35 | Accessibilité des bâtiments
+   36 | Sécurité incendie
+   37 | Garantie décennale et assurance
+   38 | Vente sur plan, maison individuelle et délai de rétractation
+   39 | Diagnostic technique
+   40 | Bail d'habitation
+   41 | Fixation, révision et encadrement des loyers
+   42 | Décence et sécurité du logement
+   43 | Durée, congé et dépôt de garantie
+   44 | Expulsion
+   45 | Location de courte durée et changement d'usage
+   46 | Copropriété
+   47 | Logement social : maintien dans les lieux, ventes et troubles
+   48 | Formes d'accession et d'habitat
+   49 | Agents immobiliers : carte professionnelle et honoraires
+   50 | Immeubles menaçant ruine ou insalubres
+   51 | Protection des données immobilières
+   52 | Interprétation des restrictions au droit de propriété
+   53 | Règles techniques locales plus contraignantes
+   54 | Droit à l'erreur et régularisation amiable
+   55 | Sanctions
+   56 | Prescription des irrégularités formelles
+   57 | Médiation et arbitrage
+   58 | Publication des délais et des logements autorisés
+   59 | Dispositions de transposition maintenues
+   60 | Abrogation des anciens codes et entrée en vigueur
+   61 | Plan national et passeport de rénovation
+   62 | Agents de constat et sanctions des attestations inexactes
+   63 | Établissements publics fonciers, établissements publics d'aménagement et Paris La Défense
+   64 | Systèmes techniques des bâtiments, suivi énergétique et contrôles (EPBD)
+   65 | ANAH, ANCOLS et CSTB
+   66 | Organismes de logement social : statut, missions et gouvernance
+   67 | Organismes de logement social : financement, plafonds de ressources, attributions et contr
+   1 | Encadrement et sort des textes d'application
+   2 | Répertoire numérique et opposabilité des circulaires
+   3 | Publication des données sur les permis et logements
+   4 | Plan parcellaire numérique
+   5 | Règles esthétiques et de stationnement
+   6 | Densification, surélévation de plein droit et règles littoral et montagne
+   7 | Évaluation environnementale des plans et sites Natura 2000
+   8 | Prévention des risques majeurs et cartes de bruit
+   9 | Liquidation de la taxe d'aménagement
+   10 | Déclaration d'intention d'aliéner et préemption
+   11 | Dépôt en ligne, pièces du dossier et architecte
+   12 | Complétude du dossier sous quinze jours et demande unique motivée
+   13 | Délais d'instruction et permis tacite
+   14 | Dispenses d'autorisation et transformation de bureaux
+   15 | Avis de l'architecte des Bâtiments de France
+   16 | Évaluation environnementale, participation et énergies renouvelables
+   17 | Déclaration d'achèvement et conformité
+   18 | Coordination interne des réseaux et justification de saturation avérée
+   19 | Produits de construction et marquage CE
+   20 | Solidité, Eurocodes et procédés innovants
+   21 | Sécurité incendie, sismique et salubrité
+   22 | Accessibilité des bâtiments
+   23 | Performance énergétique des bâtiments neufs
+   24 | Plan de rénovation, passeport et solaire
+   25 | Certificat de performance énergétique et dossier de diagnostic
+   26 | Ascenseurs et contrôle technique
+   27 | Assurance des constructeurs et dommages-ouvrage
+   28 | Vente en l'état futur d'achèvement et accession
+   29 | Bail d'habitation : textes d'application
+   30 | Procédure d'expulsion
+   31 | Enregistrement des meublés de tourisme et protection des données
+   32 | Assemblée générale de copropriété et syndic
+   33 | Agents immobiliers, logement social et police du péril
+   34 | Intérêt à agir et délai de recours
+   35 | Cristallisation des moyens et contentieux clos en deux ans
+   36 | Recours abusifs, médiation et prescription biennale
+   37 | Droit à l'erreur, mise en demeure amiable et astreinte contradictoire
+   38 | Constatation des infractions et visite domiciliaire sur ordonnance du JLD
+   39 | Abrogation des dispositions réglementaires antérieures et sort des arrêtés
+   40 | Entrée en vigueur et régime transitoire des plans et autorisations
+=== cgfp
+   1 | Emplois réservés aux fonctionnaires
+   2 | Égale admissibilité aux emplois publics
+   3 | Versants, corps et cadres d'emplois
+   4 | Égalité de traitement et non-discrimination
+   5 | Accès des ressortissants européens aux emplois publics
+   6 | Recrutement en contrat à durée indéterminée
+   7 | Information écrite sur le contrat
+   8 | Emplois supérieurs sur objectifs et directeur des ressources humaines de l'État
+   9 | Suppression de l'Institut national du service public
+   10 | Option des fonctionnaires pour le contrat
+   11 | Obligations de neutralité, laïcité et probité
+   12 | Prévention des conflits d'intérêts et secret professionnel
+   13 | Cumul d'activités
+   14 | Protection des lanceurs d'alerte
+   15 | Droit de grève et service minimum
+   16 | Droits et moyens des syndicats
+   17 | Protection fonctionnelle des agents publics
+   18 | Liberté d'opinion et devoir de réserve
+   19 | Responsabilité financière des gestionnaires publics
+   20 | Contrôle des départs vers le secteur privé
+   21 | Durée du travail
+   22 | Rémunération fixe et part variable
+   23 | Jour de carence en cas de maladie
+   24 | Heures supplémentaires
+   25 | Évaluation annuelle
+   26 | Télétravail
+   27 | Santé et sécurité au travail
+   28 | Congés familiaux
+   29 | Primes, indemnité de résidence et garantie du pouvoir d'achat
+   30 | Formation professionnelle dans les conditions du droit commun
+   31 | Retraite des agents publics
+   32 | Licenciement des contractuels et des fonctionnaires
+   33 | Rupture conventionnelle et départ volontaire
+   34 | Libre administration des collectivités territoriales (Art. 72 Const.)
+   35 | Centre national de la fonction publique territoriale et centres de gestion
+   36 | Instance unique d'information et de consultation
+   37 | Mobilité et détachement
+   38 | Fonctionnaire dont l'emploi est supprimé
+   39 | Recours à l'intérim et aux prestataires
+   40 | Publication des effectifs et de la masse salariale
+   41 | Emplois familiaux de cabinet
+   42 | Procédure et sanctions disciplinaires
+   43 | Droit au recours juridictionnel effectif
+   44 | Plafond des autorisations d'emplois
+   45 | Crédits libérés par les suppressions de services
+   46 | Création de corps et de régimes particuliers
+   47 | Non-rétroactivité et respect des droits acquis des fonctionnaires en poste
+   48 | Continuité du CNFPT et des centres de gestion
+   49 | Abrogation du code antérieur
+   50 | Entrée en vigueur et renvois inter-codes
+   51 | Régime transitoire des fonctionnaires titulaires
+   52 | Droit syndical, moyens syndicaux et négociation collective
+   53 | Organisation et missions du CNFPT et des centres de gestion
+   54 | Réorganisations de services, restructurations et mobilité accompagnée
+   55 | Positions statutaires et mobilité des fonctionnaires titulaires
+   56 | Discipline des fonctionnaires titulaires : sanctions et suspension
+   57 | Perte et suppression d'emploi des fonctionnaires titulaires
+   58 | Congés, autorisations d'absence, congés civiques et outre-mer
+   59 | Congés pour raison de santé, accidents de service et maladies professionnelles
+   60 | Inaptitude physique et reclassement des fonctionnaires titulaires
+   1 | Textes d'application
+   2 | Modalités de publication et de traitement dématérialisé des candidatures
+   3 | Modalités d'évaluation, de motivation et de conservation des candidatures
+   4 | Liste des emplois exclus et reconnaissance des diplômes
+   5 | Conclusion et renouvellement du contrat et période d'essai
+   6 | Classification des emplois et équivalences avec les corps et grades
+   7 | Modalités de publication, d'évaluation et de révocation des emplois de direction
+   8 | Modalités de traitement de la demande de transformation statutaire
+   9 | Modalités de déclaration des conflits d'intérêts et de saisine du référent déontologue
+   10 | Modalités d'information préalable et d'opposition de l'employeur à une activité accessoire
+   11 | Modalités de fonctionnement du canal de signalement interne
+   12 | Modalités de déclaration de grève, de retenue et de continuité des soins
+   13 | Droits et moyens des représentants du personnel
+   14 | Frais de défense et devoir de réserve
+   15 | Saisine de la Haute Autorité pour la transparence de la vie publique
+   16 | Décompte du temps de travail et rémunération des heures supplémentaires
+   17 | Modalités d'entretien annuel d'évaluation et de publication des critères de part variable
+   18 | Modalités d'organisation de la santé, de la sécurité et du télétravail
+   19 | Modalités de contrôle médical et de décompte des droits à retraite
+   20 | Modalités de procédure de licenciement, de rupture conventionnelle et de mobilité
+   21 | Modalités de procédure disciplinaire et de notification des décisions
+   22 | Recours à l'intérim et aux prestataires et financement des centres de gestion
+   23 | Cotisations aux centres de gestion et au centre national
+   24 | Modalités de fonctionnement de l'instance unique et de publication des données ouvertes
+   25 | Abrogation des articles réglementaires antérieurs
+   26 | Entrée en vigueur et régime transitoire des fonctionnaires titulaires
+=== travail
+   1 | Principe de liberté contractuelle et de subsidiarité
+   2 | Définition du contrat de travail, travailleurs indépendants et plateformes
+   3 | Hiérarchie des normes et caractère supplétif
+   4 | Liberté d'entreprendre et pouvoir d'organisation
+   5 | Exécution de bonne foi et libertés individuelles
+   6 | Travail forcé et âge minimal d'admission
+   7 | Interdiction générale des discriminations
+   8 | Aménagements raisonnables et obligation d'emploi des travailleurs handicapés
+   9 | Égalité de rémunération entre femmes et hommes
+   10 | Transparence des rémunérations
+   11 | Interdiction du harcèlement moral, sexuel et discriminatoire
+   12 | Protection des lanceurs d'alerte
+   13 | Charge de la preuve en matière de discrimination
+   14 | Liberté syndicale, représentativité et financement
+   15 | Droit de grève et liberté du travail
+   16 | Protection des données personnelles au travail
+   17 | Loyauté et recevabilité de la preuve
+   18 | Décompte des effectifs et calcul des délais
+   19 | Liberté de recrutement et de forme du contrat
+   20 | Information écrite sur les conditions essentielles (plancher UE)
+   21 | Modification des conditions de travail
+   22 | Période d'essai
+   23 | Emploi parallèle et cumul d'activités
+   24 | Horaires imprévisibles, contrats à la demande et demande d'emploi plus prévisible
+   25 | Adaptation au poste, compte de formation et formation obligatoire
+   26 | Contrat à durée indéterminée et recours à la durée déterminée
+   27 | Durée, renouvellement et succession des contrats à durée déterminée
+   28 | Travail à temps partiel
+   29 | Travail intérimaire
+   30 | Télétravail et formules souples de travail
+   31 | Clauses de confidentialité et de non-concurrence
+   32 | Détachement transnational de travailleurs
+   33 | Pouvoir disciplinaire
+   34 | Maladie et accident
+   35 | Maternité et protection de la grossesse
+   36 | Congés de naissance, de paternité, parental, d'aidant et pour événements familiaux
+   37 | Durée légale de référence et heures supplémentaires
+   38 | Durées maximales quotidienne et hebdomadaire
+   39 | Dépassement exceptionnel de la durée maximale
+   40 | Cadres dirigeants et salariés autonomes
+   41 | Repos quotidien de 11 heures et temps de pause (plancher UE)
+   42 | Repos hebdomadaire et repos dominical
+   43 | Travail de nuit
+   44 | Suivi du temps de travail
+   45 | Congé annuel payé de cinq semaines
+   46 | Congés payés pendant la maladie et report de quinze mois
+   47 | Prise des congés, 1er mai et jours fériés
+   48 | Temps de travail des jeunes de moins de 18 ans (plancher UE)
+   49 | Régime des astreintes
+   50 | Dérogations sectorielles et continues (art. 17 directive 2003/88/CE)
+   51 | Salaire minimum de croissance
+   52 | Paiement du salaire et justificatif simplifié
+   53 | Participation, intéressement et actionnariat salarié
+   54 | Retenues, compensation et saisies sur salaire
+   55 | Assurance garantie des salaires (AGS)
+   56 | Maintien des contrats de travail en cas de transfert d'entreprise
+   57 | Accords collectifs et réorganisation lors d'un transfert
+   58 | Transferts en cas de procédure d'insolvabilité
+   59 | Information préalable lors d'un transfert
+   60 | Prescription des actions sur l'exécution du contrat et le salaire
+   61 | Rupture du contrat à durée indéterminée et procédure de licenciement
+   62 | Préavis
+   63 | Rupture conventionnelle homologuée
+   64 | Indemnité de licenciement
+   65 | Cause réelle et sérieuse du licenciement
+   66 | Nullité du licenciement
+   67 | Réparation des litiges de rupture (intégrale en cas de nullité, barème sinon)
+   68 | Rupture anticipée du contrat à durée déterminée
+   69 | Départ volontaire et mise à la retraite
+   70 | Documents de fin de contrat
+   71 | Seuils du licenciement collectif
+   72 | Information, consultation et plan de sauvegarde de l'emploi
+   73 | Notification, délai de trente jours et validation ou homologation
+   74 | Étendue du contrôle administratif
+   75 | Inaptitude constatée par le médecin du travail
+   76 | Prescription des actions sur la rupture du contrat
+   77 | Obligation générale de prévention proportionnée (obligation de moyens)
+   78 | Évaluation des risques
+   79 | Organisation de la prévention, information, formation, équipements et consultation
+   80 | Obligations de sécurité des travailleurs
+   81 | Danger grave et imminent (droit de retrait)
+   82 | Application des normes européennes de santé et sécurité
+   83 | Suivi de santé au travail
+   84 | Travaux dangereux interdits aux jeunes et femmes enceintes
+   85 | Comité social et économique dès onze salariés
+   86 | Attributions, consultations et budgets du comité à partir de cinquante salariés
+   87 | Élection du comité social et économique
+   88 | Confidentialité et protection des représentants
+   89 | Heures de délégation
+   90 | Comité d'entreprise européen et implication des travailleurs dans les sociétés européennes
+   91 | Dialogue social dans les entreprises de moins de onze salariés
+   92 | Négociation et validité de l'accord d'entreprise
+   93 | Conventions de branche et extension
+   94 | Négociations obligatoires
+   95 | Entrée en vigueur, dépôt et dénonciation des accords
+   96 | Inspection du travail : conseil, contrôle et droit à l'erreur
+   97 | Médiation et arbitrage conventionnels
+   98 | Conseil de prud'hommes et procédure
+   99 | Sanctions des manquements
+   100 | Interprétation
+   101 | Articulation avec le droit commun et la jurisprudence
+   102 | Conséquences civiles des manquements
+   103 | Abrogation de l'ancien code, transferts et entrée en vigueur
+   104 | Amendes administratives et civiles
+   105 | Infractions pénales
+   106 | Références au salaire minimum et à la durée légale
+   107 | Prescription des discriminations, protection de la maternité, adoption et congés familiaux
+   108 | Accident du travail, maladie professionnelle et reclassement pour inaptitude
+   109 | Licenciement personnel, contestation prud'homale, retraite et rupture conventionnelle
+   110 | Motif économique, reclassement, accompagnement et revitalisation
+   111 | Contrats à durée déterminée, travail temporaire, groupements d'employeurs et portage salar
+   112 | Syndicats professionnels, représentativité et exercice du droit syndical
+   113 | Négociation collective, accords de performance et extension des conventions de branche
+   114 | Fonctionnement du comité social et économique, comité européen et grève dans les services 
+   115 | Statut et protection des représentants du personnel et salariés protégés
+   116 | Temps partiel, repos dominical, jours fériés et droit local d'Alsace-Moselle
+   117 | Salaire minimum de croissance, rémunération mensuelle minimale et adaptations outre-mer
+   118 | Frais de transport, titres-restaurant et participation aux résultats
+   119 | Prévention des risques professionnels, compte professionnel de prévention et mise sur le m
+   120 | Activité partielle, insertion par l'activité économique et emploi des travailleurs handica
+   121 | Formation professionnelle, certification, compte personnel de formation et financement
+   122 | Journalistes professionnels, artistes, mannequins et emploi des enfants dans le spectacle
+   123 | Juridiction prud'homale, obstacle au contrôle et lutte contre le travail illégal
+   1 | Textes d'application
+   2 | Démarches en ligne et informations déjà détenues
+   3 | Décompte automatisé des effectifs et calcul des délais
+   4 | Canal de signalement interne et usage de l'intelligence artificielle au travail
+   5 | Embauche de ressortissants de pays tiers et registre du personnel
+   6 | Informations écrites sur les conditions essentielles de travail
+   7 | Calcul de la période d'essai et délai de prévenance
+   8 | Horaires imprévisibles, CDD, temps partiel et travail intérimaire
+   9 | Relevé de paie simplifié limité aux sept mentions de l'article 52
+   10 | Plafond de l'assurance garantie des salaires (AGS) et quotité saisissable
+   11 | Calcul de l'indemnité de licenciement et préavis
+   12 | Rupture conventionnelle, précision des motifs et inaptitude médicale
+   13 | Documents de fin de contrat dématérialisés
+   14 | Décompte simplifié du temps de travail journalier
+   15 | Repos quotidien, repos hebdomadaire et plafond de 48 heures
+   16 | Autorisation exceptionnelle de dépasser la durée maximale
+   17 | Travail de nuit à risques particuliers et temps de travail des jeunes
+   18 | Congés payés en cas d'arrêt maladie
+   19 | Modalités simplifiées des congés familiaux et formules souples de travail
+   20 | Évaluation des risques sous cinquante salariés
+   21 | Valeurs limites d'exposition (VLEP) et choix nationaux
+   22 | Agents cancérigènes, mutagènes, reprotoxiques (CMR) et amiante
+   23 | Bruit, vibrations, rayonnements et vérification des équipements de travail
+   24 | Lieux de travail, équipements de protection individuelle et chantiers mobiles
+   25 | Suivi de santé au travail
+   26 | Travaux interdits aux jeunes travailleurs et aux femmes enceintes
+   27 | Danger grave et imminent et liste simplifiée des accidents du travail
+   28 | Élection du comité social et économique
+   29 | Consultation du comité social et économique et heures de délégation
+   30 | Comité d'entreprise européen et information préalable au transfert d'entreprise
+   31 | Dépôt numérique des accords d'entreprise et référendum direct
+   32 | Notification et contrôle des licenciements collectifs par le préfet
+   33 | Déclaration des écarts de rémunération
+   34 | Évaluation conjointe des rémunérations en cas d'écart injustifié
+   35 | Plateformes numériques : déclaration et révision humaine des décisions
+   36 | Détachement transnational : déclaration préalable unique et personne de contact
+   37 | Saisine du conseil de prud'hommes et barème
+   38 | Médiation, arbitrage conventionnel et homologation rapide
+   39 | Contrôle de l'inspection du travail et droit à l'erreur
+   40 | Procédure contradictoire et plafond des amendes administratives
+   41 | Références au salaire minimum et à la durée légale
+   42 | Maintien des transpositions de l'Union non reprises
+   43 | Transfert des dispositions réglementaires hors droit du travail
+   44 | Abrogation des articles réglementaires antérieurs et sort des circulaires
+   45 | Entrée en vigueur et rapport annuel
+=== sante
+   1 | Protection de la santé et liberté du patient
+   2 | Consentement aux soins
+   3 | Secret médical, dossier médical partagé et prescription électronique
+   4 | Menaces sanitaires graves : mesures d'urgence, quarantaine et isolement
+   5 | Vaccinations
+   6 | Sang, organes, tissus et cellules
+   7 | Interruption volontaire de grossesse
+   8 | Assistance médicale à la procréation et fin de vie
+   9 | Responsabilité médicale
+   10 | Bilans de santé, alcool, tabac et mineurs
+   11 | Eau potable et raccordement à l'assainissement
+   12 | Publication des indicateurs de qualité des soins
+   13 | Formation des soignants et accès aux études de santé
+   14 | Reconnaissance des diplômes de santé européens
+   15 | Praticiens diplômés hors de l'Union européenne
+   16 | Installation et conventionnement des professionnels de santé
+   17 | Accès direct aux professionnels de santé
+   18 | Télémédecine, aide au diagnostic et examens
+   19 | Ordres des professions de santé
+   20 | Actes médicaux réservés
+   21 | Cabinets de groupe et centres de santé
+   22 | Formation continue des soignants
+   23 | Assurance de responsabilité civile professionnelle
+   24 | Activités de bien-être non médicales
+   25 | Suppression des agences régionales de santé
+   26 | Autorisations d'activités de soins et d'équipements lourds
+   27 | Autonomie des hôpitaux publics
+   28 | Aide médicale urgente et permanence des soins
+   29 | Accréditation des établissements de santé
+   30 | Soins psychiatriques sans consentement : contrôle du juge
+   31 | Ouverture des établissements pour personnes âgées dépendantes
+   32 | Hospitalisation et soins infirmiers à domicile
+   33 | Achats et sous-traitance des hôpitaux
+   34 | Suspension d'activité d'un établissement de santé
+   35 | Coopération transfrontalière des hôpitaux
+   36 | Autorisation de mise sur le marché des médicaments
+   37 | Pharmacovigilance et accès précoce
+   38 | Officines : ouverture sous licence selon la population
+   39 | Vente des médicaments
+   40 | Prix des médicaments
+   41 | Laboratoires de biologie médicale
+   42 | Dispositifs médicaux et diagnostic in vitro
+   43 | Essais cliniques
+   44 | Produits cosmétiques
+   45 | Stupéfiants
+   46 | Avantages offerts aux professionnels de santé : interdiction, dérogations et transparence
+   47 | Radioprotection
+   48 | Optique et appareils auditifs : délivrance par des professionnels qualifiés
+   49 | Autorité nationale de sécurité sanitaire
+   50 | Loi pluriannuelle de santé, convergence des tarifs et financement de l'Autorité
+   51 | Droit au recours juridictionnel effectif et référé sanitaire
+   52 | Infractions pénales en matière sanitaire
+   53 | Communautés soignantes et santé de proximité
+   54 | Propriété des officines réservée aux pharmaciens
+   55 | Suppression de comités et de plans sanitaires
+   56 | Limitation des restrictions réglementaires
+   57 | Non-rétroactivité et continuité des autorisations en cours
+   58 | Transition vers la nouvelle organisation
+   59 | Abrogation du code antérieur
+   60 | Entrée en vigueur et caractère de loi ordinaire
+   61 | Socle législatif maintenu et ordonnance de recodification
+   62 | Discipline professionnelle et autorité compétente
+   63 | Autorités de l'État compétentes en matière sanitaire
+   64 | Recherches impliquant la personne humaine : protection des participants et assurance
+   65 | Génétique, neurosciences et Comité consultatif national d'éthique
+   66 | Accès à l'assurance et au crédit avec un risque aggravé de santé (AERAS et droit à l'oubli
+   67 | Don et utilisation du corps humain et Établissement français du sang
+   68 | Diagnostic prénatal, procréation médicalement assistée et recherche sur l'embryon
+   69 | Interruption volontaire ou médicale de grossesse et soins palliatifs
+   70 | Soins psychiatriques sans consentement, établissements habilités et injonction de soins
+   71 | Anses et radioprotection
+   72 | Lutte contre le saturnisme et encadrement du protoxyde d'azote
+   73 | Libre prestation de services ordinale et sanctions pénales des dispositifs médicaux
+   74 | Application outre-mer des règles de bioéthique, de recherche et d'interruption de grossess
+   1 | Textes d'application
+   2 | Modalités de dépôt électronique et computation des délais
+   3 | Modalités d'information, de recueil du consentement et d'accès au dossier
+   4 | Surveillance épidémiologique et coordination européenne
+   5 | Modalités d'information vaccinale, de registre et de publication
+   6 | Substances d'origine humaine (SoHO)
+   7 | Organisation de la prise en charge des demandes d'IVG
+   8 | Modalités documentaires de la sédation profonde et continue
+   9 | Modalités de contrôle sanitaire des eaux et d'étiquetage
+   10 | Modalités de publication des indicateurs de qualité des soins
+   11 | Accès aux études de santé
+   12 | Modalités de dépôt et d'instruction des dossiers de reconnaissance
+   13 | Organisation des épreuves et modalités de délivrance de l'autorisation
+   14 | Liberté d'installation et de cumul des praticiens
+   15 | Produits et actes prescrits ou administrés par certaines professions
+   16 | Télémédecine et aide au diagnostic
+   17 | Inscription au tableau de l'Ordre et cotisation
+   18 | Modalités de déclaration électronique des centres de santé
+   19 | Modalités de transmission de l'attestation d'assurance
+   20 | Dissolution des agences et transfert des missions
+   21 | Autorisations de soins et d'équipements lourds
+   22 | Tableau de la permanence des soins et de publication des rapports d'accréditation
+   23 | Modalités d'information du patient et de transmission au juge
+   24 | Établissements pour personnes âgées, soins à domicile et coopération
+   25 | Modalités de mise en demeure, de notification et de recours
+   26 | Modalités de demande et d'instruction de l'accès précoce
+   27 | Laboratoires de biologie médicale et vente à distance
+   28 | Essais cliniques, cosmétiques, stupéfiants, radioprotection et opticiens
+   29 | Abrogation des articles réglementaires antérieurs et entrée en vigueur
+=== cgi
+   1 | Légalité fiscale, consentement à l'impôt et clarté de la loi
+   2 | Non-rétroactivité fiscale et imposition confiscatoire
+   3 | Barème de l'impôt sur le revenu et quotient familial
+   4 | Détermination du revenu net et frais professionnels
+   5 | Imposition des revenus du capital
+   6 | Plus-values immobilières
+   7 | Impôt sur la fortune immobilière et contribution sur les hauts revenus
+   8 | Droits de succession et de donation
+   9 | Réductions et crédits d'impôt maintenus
+   10 | Prélèvement à la source et déclaration préremplie
+   11 | Domicile fiscal et prévention des doubles impositions
+   12 | Imposition des plus-values latentes lors d'un transfert hors de France
+   13 | Taux de l'impôt sur les sociétés
+   14 | Amortissement des investissements
+   15 | Suppression des impôts de production
+   16 | Report des déficits
+   17 | Régime mère-filiale
+   18 | Intégration fiscale et fusions
+   19 | Limitation de la déduction des intérêts
+   20 | Clause anti-abus et dispositifs hybrides
+   21 | Impôt minimal mondial
+   22 | Intérêts et redevances entre sociétés associées
+   23 | Prix de transfert
+   24 | Option pour l'imposition des associés
+   25 | Champ d'application de la taxe sur la valeur ajoutée
+   26 | Taux de la TVA
+   27 | Franchise en base de TVA des petites entreprises
+   28 | Droit à déduction et remboursement de TVA
+   29 | Exonérations de TVA
+   30 | Territorialité de la TVA et déclaration européenne
+   31 | Autoliquidation de la TVA
+   32 | TVA sur la marge pour les biens d'occasion
+   33 | Facturation électronique
+   34 | Paiement de la TVA sur les encaissements
+   35 | TVA sur les créances impayées
+   36 | Groupe TVA
+   37 | Autonomie financière locale
+   38 | Impôts locaux sur les logements et ordures ménagères
+   39 | Part locale de l'impôt sur les sociétés, entreprises nouvelles et suppression de la CFE
+   40 | Suppression des droits de mutation immobiliers et compensation par la TVA
+   41 | Accises sur l'énergie, l'alcool et le tabac
+   42 | Petites taxes supprimées et taxes maintenues
+   43 | Droits de douane
+   44 | Réductions d'impôt pour les dons et le mécénat
+   45 | Publication de la dépense fiscale
+   46 | Taxes affectées
+   47 | Présomption de bonne foi et droit à l'erreur
+   48 | Rescrit fiscal
+   49 | Opposabilité de la doctrine administrative
+   50 | Prescription fiscale
+   51 | Contrôle fiscal
+   52 | Sursis de paiement et saisies
+   53 | Protection de la vie privée des contribuables
+   54 | Coopération administrative fiscale européenne
+   55 | Sanctions fiscales
+   56 | Unification du juge de l'impôt et délai de jugement
+   57 | Médiation fiscale et transaction ouverte
+   58 | Non-rétroactivité et sécurité des régimes pluriannuels en cours
+   59 | Abrogation du code général des impôts et du livre des procédures fiscales
+   60 | Entrée en vigueur
+   61 | Déduction partielle, régularisations et régimes spéciaux de TVA
+   62 | Sanctions des obligations déclaratives et comptes détenus à l'étranger
+   63 | Continuité, procédures en cours et table de concordance
+   64 | Revenus fonciers : régimes micro-foncier et réel et imputation des déficits
+   65 | Micro-entreprises, amortissements, charges du revenu global et prélèvement à la source
+   66 | Revenus de capitaux mobiliers, épargne réglementée et plus-values des particuliers
+   67 | Parts de quotient familial, non-résidents, réductions et crédits d'impôt des ménages
+   68 | Retenues et prélèvements à la source sur les revenus des non-résidents
+   69 | Régimes spéciaux d'impôt sur les sociétés, crédits d'impôt des entreprises, hybrides et Pi
+   70 | Déclaration, paiement, représentant fiscal et facturation électronique de la TVA
+   71 | Fiscalité et taux particuliers dans les collectivités d'outre-mer
+   72 | Assiette, abattements, déclaration et paiement des droits de succession et de donation
+   73 | Exonérations de taxe foncière, résidences secondaires, logements vacants et ordures ménagè
+   74 | Prélèvements sociaux sur le patrimoine, taxe sur les conventions d'assurance, boissons et 
+   75 | Pouvoir de contrôle, visites domiciliaires et déclaration des avoirs détenus à l'étranger
+   76 | Paiement, recouvrement, privilèges du Trésor, oppositions et restitutions
+   77 | Règlement des différends fiscaux et assistance au recouvrement dans l'Union européenne
+   1 | Textes d'application et doctrine fiscale
+   2 | Portail fiscal numérique
+   3 | Computation des délais fiscaux et publication des données
+   4 | Contestation d'une imposition confiscatoire
+   5 | Déclaration préremplie, prélèvement à la source et acompte
+   6 | Revenus du capital et plus-values immobilières
+   7 | Successions, assurance-vie, transmission d'entreprises et dons
+   8 | Liasse fiscale des petites et moyennes entreprises
+   9 | Amortissements et report des déficits
+   10 | Conventions fiscales, dividendes, intérêts et redevances
+   11 | Intégration fiscale et fusions
+   12 | Limitation des intérêts et lutte contre l'évasion fiscale
+   13 | Déclaration relative à l'impôt minimal mondial
+   14 | Documentation des prix de transfert et accord préalable
+   15 | Déclaration de TVA et franchise en base
+   16 | Remboursement du crédit de TVA et intérêts moratoires
+   17 | Facturation électronique
+   18 | Exonérations harmonisées, prorata de déduction et régimes particuliers de TVA
+   19 | Déclaration européenne de TVA et autoliquidation
+   20 | Comptabilité de caisse et TVA sur créances impayées
+   21 | TVA sur la marge des biens d'occasion et constitution d'un groupe TVA
+   22 | Fiscalité locale, mutations immobilières et accises
+   23 | Rescrit fiscal
+   24 | Droit à l'erreur et déclaration rectificative spontanée en ligne
+   25 | Vérification de comptabilité des petites entreprises
+   26 | Remise des fichiers comptables et décompte de la prescription
+   27 | Visites domiciliaires et saisies informatiques sur ordonnance du JLD
+   28 | Sursis de paiement et saisies administratives à tiers détenteur
+   29 | Réclamation et remboursement après dégrèvement
+   30 | Remboursement des frais exposés, médiation fiscale indépendante et transaction
+   31 | Proportionnalité des sanctions, comptes étrangers et surendettement
+   32 | Coopération administrative fiscale européenne
+   33 | Continuité des rescrits, procédures en cours et table de concordance
+   34 | Abrogation des annexes et de la partie réglementaire
+   35 | Entrée en vigueur et revue triennale
