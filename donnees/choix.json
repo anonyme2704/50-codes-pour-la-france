@@ -4029,6 +4029,19 @@
   "reserve": ""
  },
  {
+  "id": "T-665",
+  "code": "cgi",
+  "articles": [
+   "L55"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Présomption de revenu imposable en cas de libre disposition de biens ou de sommes d'argent provenant d'une activité illicite (valeur vénale / montant, présomption combattable par tout moyen), énoncée inline sans renvoi numérique ; comble le renvoi de la majoration de 80 % (ancien art. 1758, maintenu via L. 55) vers un article non maintenu.",
+  "source": "CGI art. 1649 quater-0 B bis (VIGUEUR, XML) et ancien art. 1758 ; CAA Lyon 26LY00262 (CETATEXT000055239226)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -9251,6 +9264,19 @@
   "position": "",
   "regle": "Vague red/blue 22 (CETATEXT000055188037, CAA) : lorsqu'une décision expresse intervient après la naissance d'une décision implicite, elle se substitue à celle-ci, qui ne peut plus être utilement contestée.",
   "source": "CAA, CETATEXT000055188037 ; CRPA (décision expresse postérieure)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-669",
+  "code": "crpa",
+  "articles": [
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Communication des motifs de toute décision implicite de rejet sur demande présentée dans le délai du recours contentieux (rattachement exprès : corrige le « ; toutefois » orphelin de L. 48 III qui détachait la garantie).",
+  "source": "CRPA art. L. 232-4 (VIGUEUR, XML) ; CAA Paris 26PA03760 (CETATEXT000055142388)",
   "option": "",
   "reserve": ""
  },
@@ -15804,6 +15830,19 @@
   "reserve": ""
  },
  {
+  "id": "T-666",
+  "code": "proc_pen",
+  "articles": [
+   "L81"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Délai de délivrance du permis de communiquer de l'avocat d'une personne détenue : au plus tard le premier jour ouvrable suivant la réception de la demande par le greffe ; une demande reçue en dehors des jours ouvrables ou après 17 heures est réputée reçue le jour ouvrable suivant. Énoncé inline (version modifiée : le « fait nécessairement grief » du moyen n'est pas repris, la Cour ayant rejeté le pourvoi).",
+  "source": "CPP art. D. 32-1-2 et D. 591 (VIGUEUR, XML) ; Cass. crim. JURITEXT000055193587",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -16824,6 +16863,32 @@
   "position": "",
   "regle": "Vague red/blue 15 (CETATEXT000055176967, CAA Toulouse) : la créance en répétition d'un indu d'aide de l'Union européenne se prescrit par quatre ans à compter de la réalisation de l'irrégularité, sans pouvoir excéder huit ans après interruption (règlement (CE, Euratom) n° 2988/95) ; l'erreur de l'autorité compétente fait obstacle à la récupération lorsque le bénéficiaire a agi de bonne foi (confiance légitime, art. 65 du règlement (UE) 2021/2116).",
   "source": "CAA Toulouse, CETATEXT000055176967 ; règlement 2988/95 art. 3 ; règlement 2021/2116 art. 65",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-667",
+  "code": "rural",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Police des chemins ruraux : le maire peut, temporairement ou définitivement, interdire l'usage de tout ou partie du réseau aux catégories de véhicules et matériels incompatibles avec la constitution des chemins (résistance, largeur de la chaussée, ouvrages d'art). Énoncé inline (ancien D. 161-10 non maintenu).",
+  "source": "code rural art. D. 161-10 (rural_ancien.txt [D. 161-10]) ; CAA Douai 25DA00166 (CETATEXT000055271269)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-668",
+  "code": "rural",
+  "articles": [
+   "L8"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Procédure d'aménagement foncier : affichage quinze jours au moins et notification des décisions de la commission communale ou intercommunale ; réclamations devant la commission départementale dans un délai d'un mois à dater de la notification ou, à défaut, de l'affichage. Énoncé inline (ancien R. 121-6, clause de L. 8 ne visant que des articles L.).",
+  "source": "code rural art. R. 121-6 (rural_ancien.txt [R. 121-6]) ; CAA Nancy 23NC02633 (CETATEXT000055142443)",
   "option": "",
   "reserve": ""
  },
