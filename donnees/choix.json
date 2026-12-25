@@ -5460,6 +5460,19 @@
   "reserve": ""
  },
  {
+  "id": "T-607",
+  "code": "cja",
+  "articles": [
+   "L30"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13/14 (CETATEXT000055176947, CE) : lorsqu'il casse, le Conseil d'État peut régler l'affaire au fond si l'intérêt d'une bonne administration de la justice l'exige (art. L. 821-2 du CJA).",
+  "source": "CE, CETATEXT000055176947 ; CJA art. L. 821-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-cjf-1",
   "code": "cjf",
   "articles": [
@@ -14204,6 +14217,19 @@
   "reserve": ""
  },
  {
+  "id": "T-605",
+  "code": "proc_civ_exec",
+  "articles": [
+   "L44"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 14 (JURITEXT000055190120, Cass.) : l'adjudication transfère de plein droit la propriété du bien saisi à l'adjudicataire et le saisi en est déchu (art. L. 322-10 du CPCE).",
+  "source": "Cass., JURITEXT000055190120 ; CPCE art. L. 322-10",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-56",
   "code": "proc_civ",
   "articles": [
@@ -15189,6 +15215,19 @@
   "position": "",
   "regle": "Vague red/blue 7 (CETATEXT000055297126, CE) : toute personne peut demander au ministre de l'intérieur si elle est inscrite au fichier des personnes recherchées, avec un droit d'accès partiel soumis à l'exception de sûreté de l'État (art. 230-19 CPP).",
   "source": "CE, CETATEXT000055297126 ; CPP art. 230-19",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-606",
+  "code": "proc_pen",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13/14 (JURITEXT000055192637, Cass. crim., QPC n° 2026-1235) : la détention provisoire du parent exerçant l'autorité parentale, même conjointement, sur un mineur de seize ans résidant chez lui, exige la recherche préalable de mesures de protection de l'enfant ; l'exclusion selon le chef poursuivi est censurée (art. 6 DDHC, intérêt supérieur de l'enfant).",
+  "source": "Cass. crim., JURITEXT000055192637 ; QPC 2026-1235 ; CPP art. 145-5",
   "option": "",
   "reserve": ""
  },

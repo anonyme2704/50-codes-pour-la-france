@@ -261,7 +261,7 @@ Les mesures d'exécution forcée et saisies engagées antérieurement à l'entr�
 
 **Article 44. Abrogation de l'ancien Code des procédures civiles d'exécution**
 
-L'ancien Code des procédures civiles d'exécution est abrogé à la date d'entrée en vigueur du présent code.
+L'ancien Code des procédures civiles d'exécution est abrogé à la date d'entrée en vigueur du présent code. Demeurent en vigueur l'article L. 322-10 du code des procédures civiles d'exécution antérieur.
 
 
 **Article 45. Entrée en vigueur et décrets d'application**

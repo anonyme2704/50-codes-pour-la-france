@@ -164,7 +164,7 @@ Sauf lorsqu'ils statuent en premier et dernier ressort, les jugements au fond de
 
 **Article 30. Cassation**
 
-Le Conseil d'État statue comme juge de cassation pour assurer l'unité d'interprétation du droit administratif. Le pourvoi en cassation est formé dans un délai de deux mois, sauf délai plus court prévu pour les référés, et doit être présenté par un avocat au Conseil d'État et à la Cour de cassation, à peine d'irrecevabilité, sauf dispense expresse prévue par la loi. Une demande d'aide juridictionnelle déposée dans le délai de recours interrompt ce délai jusqu'à la notification de la décision définitive d'admission ou de rejet. Tout pourvoi fait l'objet d'une procédure préalable d'admission : le Conseil d'État écarte par décision motivée rapide les pourvois irrecevables ou dépourvus de moyen sérieux.
+Le Conseil d'État statue comme juge de cassation pour assurer l'unité d'interprétation du droit administratif. Lorsqu'il casse, il peut régler l'affaire au fond si l'intérêt d'une bonne administration de la justice l'exige. Le pourvoi en cassation est formé dans un délai de deux mois, sauf délai plus court prévu pour les référés, et doit être présenté par un avocat au Conseil d'État et à la Cour de cassation, à peine d'irrecevabilité, sauf dispense expresse prévue par la loi. Une demande d'aide juridictionnelle déposée dans le délai de recours interrompt ce délai jusqu'à la notification de la décision définitive d'admission ou de rejet. Tout pourvoi fait l'objet d'une procédure préalable d'admission : le Conseil d'État écarte par décision motivée rapide les pourvois irrecevables ou dépourvus de moyen sérieux.
 
 
 **Article 31. Frais d'avocat et autres frais non compris dans les dépens**
