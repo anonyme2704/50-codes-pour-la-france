@@ -3048,6 +3048,19 @@
   "reserve": ""
  },
  {
+  "id": "T-580",
+  "code": "cgfp",
+  "articles": [
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 8 (CETATEXT000055180981/…955, CAA Bordeaux, doublons IFSE/CTI) : les critères de modulation du régime indemnitaire sont fixés par la loi elle-même (fonctions, sujétions, expertise, engagement professionnel) — le décret 2014-513 étant abrogé par l'article R. 25 ; la perception d'un complément de traitement indiciaire ne constitue pas un critère de modulation.",
+  "source": "CAA Bordeaux, CETATEXT000055180953/…981/…955 ; registre T-529 ; décret n° 2014-513",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-1",
   "code": "cgi",
   "articles": [
@@ -8705,6 +8718,19 @@
   "position": "",
   "regle": "Vague red/blue 6 (CETATEXT000055181050 et s., CAA/CE) : l'autorité compétente peut déléguer sa signature à un agent placé sous son autorité, dans les conditions fixées par décret ; la délégation est publiée (art. L. 212-1 du CRPA, art. 4 de la loi n° 2000-321).",
   "source": "CE/CAA, CETATEXT000055181050, CETATEXT000055290714, CETATEXT000055290710 ; CRPA art. L. 212-1 ; loi n° 2000-321 art. 4",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-581",
+  "code": "crpa",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 8 (26PA03584, CE) : le passeport est délivré de droit à tout Français, en France par le préfet et à l'étranger par l'ambassadeur ou le consul ; tout refus est spécialement motivé et contestable devant le juge administratif ; nul ne peut être privé du droit de quitter le territoire français, sauf dans les cas prévus par la loi (art. 12 du PIDCP, art. 2 du Protocole n° 4 CEDH).",
+  "source": "CE, 26PA03584 ; PIDCP art. 12 ; Protocole n° 4 CEDH art. 2",
   "option": "",
   "reserve": ""
  },
