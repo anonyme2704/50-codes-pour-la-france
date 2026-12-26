@@ -4328,6 +4328,19 @@
   "reserve": "La definition vaut pour le terme employe aux art. 50 et 51 (maintien de L. 12 LPF) du code cgi minimal."
  },
  {
+  "id": "T-759",
+  "code": "cgi",
+  "articles": [
+   "L20"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Differé documenté vague 45 / batch202 (CAA, CETATEXT000055290467) : art. 155 A CGI — sommes perçues par une personne établie hors de France en contrepartie de services rendus par des personnes domiciliées en France imposables au nom de ces dernières (verbatim cgi_ancien.txt [155A] ; la cour a fondé les impositions sur ce texte). Abrogé par l'art. 59, absent de tous les 50 codes, absent de la concordance, non énuméré dans T-286 (articles anti-évasion conservés) → oubli non choisi, solution inverse (décharge). Rétabli par clause de maintien dans l'art. 20 (forme usuelle, précédent T-757).",
+  "source": "CGI art. 155 A (cgi_ancien.txt) ; CETATEXT000055290467",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -6197,6 +6210,19 @@
   "position": "",
   "regle": "Vague red/blue 17, lot 185 (CAA, 2 dec. 2026 — liquidation de l'astreinte refusee car execution complete dans les delais) : la liquidation de l'astreinte n'a lieu qu'en cas d'inexecution totale ou partielle ou d'execution tardive (ancien L. 911-7, verbatim verifie dans cja_ancien.txt : « En cas d'inexecution totale ou partielle ou d'execution tardive, la juridiction procede a la liquidation de l'astreinte qu'elle avait prononcee. », texte cite par la cour ; ni l'art. 27 loi ni le R. 15 reglement n'enoncaient le declencheur — l'art. 27 ne reglait que la modulation/suppression lors de la liquidation). r185 fondee ; b185 COUVERT a tort (affirmait une reprise inline du declencheur, absente du texte publie lu integralement). Correction porte sur l'art. 27 (loi) pour rester dans le mecanisme corriger.py (R. 15 est reglementaire).",
   "source": "CJA art. L. 911-7 (cja_ancien.txt, VIGUEUR) ; CETATEXT000055188070",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-760",
+  "code": "cja",
+  "articles": [
+   "L19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Differé documenté vague 45 / batch202 (CAA, CETATEXT000055232691, gravité haute) : référé contractuel. L'art. 19 publié errait sur les délais (les 11/16 j sont les standstills de l'ancien L. 551-15, pas des délais de recours) et supprimait les sanctions L. 551-18/L. 551-20 (abrogées par l'art. 44, non maintenues par art. 46/47) ; le délai réel R. 551-7 (31 j / 6 mois, verbatim cja_ancien.txt) n'étant maintenu que « en tant qu'elle n'est pas contraire », la demande était déclarée tardive et la pénalité imprononçable (solution inverse : recevable à 31 j, pénalité 10 000 € sur L. 551-20). Correctif : délai R. 551-7 restaté inline (verbatim) + clause de maintien des sanctions L. 551-18/L. 551-20 dans l'art. 19. Aucun choix au registre.",
+  "source": "CJA art. R. 551-7, L. 551-18, L. 551-20 (cja_ancien.txt) ; CETATEXT000055232691",
   "option": "",
   "reserve": ""
  },
@@ -21118,6 +21144,32 @@
   "source": "C. travail art. L. 7121-2 (Code du travail,.xml, VIGUEUR) ; Cass. 2e civ. 3 sept. 2026 (JURITEXT000054838534)",
   "option": "",
   "reserve": "Le gloss jurisprudentiel « jeu de scene impliquant une interpretation personnelle » n'est pas repris inline (jurisprudence, non texte)."
+ },
+ {
+  "id": "T-758",
+  "code": "travail",
+  "articles": [
+   "L115"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Differé documenté vague 44 / batch200 (CAA, CETATEXT000055297066, gravité haute) : retrait du refus implicite d'autorisation de licenciement d'une salariée protégée. Règle décisive R. 2421-4 al. 3 C. trav. (« Le silence gardé pendant plus de deux mois vaut décision de rejet. », verbatim vérifié dans Code du travail,.xml VIGUEUR) abrogée (L. 103 §1/R. 44, pas une transposition UE) ; l'art. 115 §3 fixe le délai de deux mois mais pas l'effet du silence, le crpa art. 2 I faisant du silence une acceptation par défaut (solution inverse). Règle rétablie inline dans l'art. 115, rimée au verbatim, sans renvoi numérique. Côté CRPA couvert (art. 10/13).",
+  "source": "Code du travail art. R. 2421-4 al. 3 (Code du travail,.xml, VIGUEUR) ; CETATEXT000055297066",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-761",
+  "code": "travail",
+  "articles": [
+   "L114"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Differé documenté vague 45 / batch202 (Cass. soc., JURITEXT000054929204) : consultation du CSE irrégulière (titulaire momentanément absent non remplacé par un suppléant) → licenciement sans cause réelle et sérieuse. Règle de l'ancien L. 2314-37 (verbatim vérifié dans Code du travail,.xml VIGUEUR) législative abrogée par L. 103 §1, §4 ne maintenant que R. 713-14 et L. 2141-5-1, absente de l'art. 114/R. 28/R. 29, concordance art. 114 FUSIONNE L. 2311-1..L2317-2 sans la reproduire, aucun choix au registre. Règle rétablie inline dans l'art. 114 §1, rimée au verbatim (al. 1-2), sans renvoi numérique.",
+  "source": "Code du travail art. L. 2314-37 (Code du travail,.xml, VIGUEUR) ; JURITEXT000054929204",
+  "option": "",
+  "reserve": ""
  },
  {
   "id": "5-22",
