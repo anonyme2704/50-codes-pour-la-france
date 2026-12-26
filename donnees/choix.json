@@ -1953,6 +1953,32 @@
   "reserve": ""
  },
  {
+  "id": "T-684",
+  "code": "ceseda",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CAA Toulouse 25TL02509) : le jeune majeur confie a l'ASE ou a un tiers digne de confiance ENTRE seize et dix-huit ans, justifiant d'une formation depuis au moins six mois (enonce inline) ; leve l'inversion d'age du 4° de l'article 11 (« au plus tard a seize ans ») avec l'article L. 435-3 maintenu par la clause de l'article 20.",
+  "source": "CESEDA art. L. 435-3 (maintenu par la clause de l'art. 20) ; CAA Toulouse 25TL02509 (CETATEXT000055290712)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-685",
+  "code": "ceseda",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CAA Bordeaux 26BX00301) : le 5° de l'article 11 est reserve a l'etranger qui n'entre dans aucune categorie ouvrant droit a un autre titre de sejour ou au regroupement familial (enonce inline) ; retablit la limite de champ de l'article L. 423-23 maintenu par la clause de l'article 11, condition qui a decide du litige.",
+  "source": "CESEDA art. L. 423-23 (maintenu par la clause de l'art. 11) ; CAA Bordeaux 26BX00301 (CETATEXT000055097763)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -4094,6 +4120,19 @@
   "reserve": ""
  },
  {
+  "id": "T-690",
+  "code": "cgi",
+  "articles": [
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Differe vague 6 resolu (CAA Toulouse 24TL03017) : le contribuable ayant donne son accord a la proposition de rectification ou s'etant abstenu de repondre dans le delai legal doit demontrer le caractere exagere de l'imposition pour obtenir decharge ou reduction (enonce inline) ; l'article R. 194-1 du LPF (VIGUEUR) n'est pas couvert par la clause de maintien de L. 51 limitee aux articles L. 10 a L. 80.",
+  "source": "LPF art. R. 194-1 (VIGUEUR, decret 2004-282 du 25 mars 2004) ; CAA Toulouse 24TL03017 (CETATEXT000055259202)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -5833,6 +5872,32 @@
   "position": "",
   "regle": "Tierce opposition : toute personne peut former tierce opposition à une décision juridictionnelle qui préjudicie à ses droits dès lors que ni elle ni ceux qu'elle représente n'ont été présents ou régulièrement appelés dans l'instance ; délai de deux mois à compter de la notification ou signification (énoncé inline, reprenant les anciens R. 832-1 et R. 832-2 CJA).",
   "source": "CJA art. R. 832-1 et R. 832-2 (cja_ancien.txt) ; CE 522117 (CETATEXT000055239318) — tierce opposition jugée recevable et ordonnance déclarée non avenue par le juge des référés",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-687",
+  "code": "cja",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CAA Lyon 25LY01504) : lorsque le jugement ou l'arret n'a pas defini les mesures d'execution, la juridiction saisie proceed a cette definition, peut fixer un delai d'execution et prononcer une astreinte (enonce inline) ; retablit les alineas omis de l'article L. 911-4 (concordance art. 27 = L. 911-1 a L. 911-8) ; complete T-618 qui ne couvrait que l'al. 1.",
+  "source": "CJA art. L. 911-4 al. 2-3 ; CAA Lyon 25LY01504 (CETATEXT000055172953)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-688",
+  "code": "cja",
+  "articles": [
+   "L19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CE 519014) : lorsque le contrat est signe, il n'y a plus lieu de statuer sur le refere precontractuel (enonce inline, d'apres le dispositif de non-lieu releve d'office).",
+  "source": "CE, n° 519014 (CETATEXT000055239313) ; CJA art. L. 551-1 a L. 551-23 (concordance art. 19)",
   "option": "",
   "reserve": ""
  },
@@ -11369,6 +11434,19 @@
   "reserve": ""
  },
  {
+  "id": "T-689",
+  "code": "electoral",
+  "articles": [
+   "L33"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (CE 517056) : retablit inline l'infraction de fausses nouvelles, bruits calomnieux ou manoeuvres frauduleuses ayant surpris ou detourne des suffrages ou determine une abstention, punie d'un an d'emprisonnement et de 15 000 euros d'amende (ancien L. 97, dans la plage L. 86 a L. 117-2 fusionnee dans l'article 33 ; n'y figurait pas, T-384 ne vise que l'alignement des peines des infractions retainues).",
+  "source": "Code electoral art. L. 97 ; CE, n° 517056 (CETATEXT000055239304)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-71",
   "code": "energie",
   "articles": [
@@ -15973,6 +16051,19 @@
   "reserve": ""
  },
  {
+  "id": "T-686",
+  "code": "proc_pen",
+  "articles": [
+   "L53"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 7 (Cass. crim. 21-81161) : la parole en dernier ne s'applique pas lorsque l'action publique n'est plus en cause, notamment lorsque la juridiction ne statue que sur les interets civils (enonce inline, d'apres le dispositif : moyen eclipse).",
+  "source": "CPP art. 513 al. 4 ; Cass. crim. 23 fevrier 2022, n° 21-81161 (JURITEXT000045267407)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -16144,6 +16235,19 @@
   "position": "",
   "regle": "Choix propres au projet (imposés par les tests du compilateur ou volontairement retenus et enregistrés ici) : participation majoritaire et direction de l'entreprise par le chercheur sans autorisation préalable (art. 16, test « participation majoritaire »), alors que l'ancien droit plafonnait à 49 % du capital, interdisait les fonctions de dirigeant et soumettait l'opération à autorisation préalable (L. 531-9, L. 531-15) ; accès ouvert immédiat des articles scientifiques financés sur fonds publics (art. 25, test « accès ouvert » + 2021/695), l'ancien droit prévoyant un embargo de six ou douze mois (L. 533-4 I) ; suppression du Conseil stratégique de la recherche et des rapports périodiques au Parlement remplacés par un tableau de bord open data (art. 33 et 34, tests « Conseil stratégique » et « rapports périodiques » conservés dans le texte) ; abrogation intégrale de l'ancien code (art. 44, test « abrog »).",
   "source": "tests compile_code_recherche_minimal.py ; code de la recherche L. 531-9, L. 531-15, L. 533-4 ; règlement (UE) 2021/695",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-691",
+  "code": "recherche",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Differe vague 6 resolu (CAA Paris 25PA04134) : conditions d'agrement des comites d'ethique (competence pluridisciplinaire des membres, charte nationale d'ethique de l'experimentation animale, principes relatifs a l'evaluation ethique, garanties d'independance et d'impartialite, moyens de fonctionnement permettant l'evaluation dans les delais impartis) et mise en demeure avec delai maximal de six mois avant suspension ou retrait de l'agrement (enonce inline) ; retablit le II et le III de l'article R. 214-117 du code rural (concordance art. 27), omis du texte publie.",
+  "source": "Code rural art. R. 214-117 II et III ; CAA Paris 25PA04134 (CETATEXT000055297089)",
   "option": "",
   "reserve": ""
  },
