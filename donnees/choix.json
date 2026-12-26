@@ -4276,6 +4276,19 @@
   "reserve": "Volet L. 47 A (droit d'option) invoque dans la meme decision, non traite — a relire."
  },
  {
+  "id": "T-737",
+  "code": "cgi",
+  "articles": [
+   "L50"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 18, lot 189 (CAA Bordeaux 24BX01988, 26 nov. 2026) : la prorogation du delai de reprise en cas de plainte pour fraude fiscale ne joue que si la plainte a abouti a une enquete judiciaire pour fraude fiscale dans les cas prevus aux 1° a 5° du II de l'article L. 228 du LPF (condition de l'ancien L. 188 B LPF, citee par la cour : « d'une enquete judiciaire pour fraude fiscale, mais pas pour fraude fiscale complexe au sens des 1° a 5° du II de l'article L. 228 » ; le litige tournait sur l'absence de fraude fiscale complexe). r189 fondee ; b189 COUVERT decrivait la seule regle inline sans addressing la condition. L'art. 50 publie lu integralement : la prorogation est enoncee pour toute plainte, sans la condition — regle plus large que le droit actuel, sans choix au registre (la ligne R-cgi-9 cite L. 188 B comme source pour la seule regle des dix ans). Reserve : le texte integral de l'art. 188 B LPF est absent des fichiers travail/ (seule une reference en annexe IV) — verification par la citation de la cour (precedent T-716).",
+  "source": "LPF art. L. 188 B (cite par CAA Bordeaux 24BX01988, CETATEXT000055159954 ; texte integral absent des fichiers travail/)",
+  "option": "",
+  "reserve": "Texte integral de L. 188 B absent de travail/ — verification par citation de la decision."
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -12642,6 +12655,19 @@
   "reserve": ""
  },
  {
+  "id": "T-740",
+  "code": "environnement",
+  "articles": [
+   "L9"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 18, lot 188 (CE 503809, 16 dec. 2026, tardivete relevee d'office) : le delai de recours des tiers court a compter de la derniere des deux formalites que sont l'affichage EN MAIRIE et la publication sur le site internet de la prefecture (ancien R. 181-50, cite VERBATIM par le CE : « a) L'affichage en mairie dans les conditions prevues au 2° de l'article R. 181-44 ; b) La publication de la decision sur le site internet de la prefecture » ; verifie aussi dans environnement_ancien.txt). r188 fondee ; b188 COUVERT a tort (affirmait que l'art. 9fixait le meme point de depart). L'art. 9 publie lu : il substituait « l'affichage sur le terrain d'assiette » a « l'affichage en mairie », formalite inexistante dans la publicite de l'autorisation environnementale en droit actuel, sans choix au registre. Correction par substitution retablissant l'affichage en mairie, rimee au verbatim du R. 181-50.",
+  "source": "Code de l'environnement art. R. 181-50 (environnement_ancien.txt ; cite verbatim par CE 503809, CETATEXT000055290632)",
+  "option": "",
+  "reserve": "Substitution substantielle (pas un simple ajout) — verifiee par dry-run corriger.py (unicite de l'ancre dans l'article et la source)."
+ },
+ {
   "id": "5-83",
   "code": "expropriation",
   "articles": [
@@ -16506,6 +16532,45 @@
   "reserve": "Question prejudicielle pendante devant la CJUE sur l'art. 10 dir. 2016/680 — reviser apres l'arret."
  },
  {
+  "id": "T-735",
+  "code": "proc_pen",
+  "articles": [
+   "L89"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 18, lot 189 (CAA Nancy 24NC02669, 9 nov. 2026) : seuls les personnels specialement habilites des services de la police et de la gendarmerie nationales designes a cet effet, ainsi que les personnels specialement habilites de l'Etat investis par la loi d'attributions de police judiciaire (notamment agents des douanes, agents des services fiscaux, inspecteurs de l'environnement), peuvent acceder aux informations du TAJ (ancien art. 230-10 CPP, verbatim verifie dans code_procedure_penale.xml, etat VIGUEUR ; le moyen de la decision portait sur la consultation par un agent non competent). r189 fondee ; b189 COUVERT ne portait que sur la regle de la mention (deja inline : les donnees mentionnees ne peuvent etre consultees dans les enquetes administratives, ce qui couvre la substance du R. 40-29). L'art. 89 publie lu integralement (post-T-731) : aucune regle d'habilitation. Reserve : le perimetre exact du R. 40-29 (enquetes administratives visees) n'a pas ete repris integralement — la regle de la mention inline le couvre en substance.",
+  "source": "CPP art. 230-10 (code_procedure_penale.xml, VIGUEUR) ; CAA Nancy 24NC02669 (CETATEXT000055079060)",
+  "option": "",
+  "reserve": "Volet R. 40-29 (perimetre des enquetes administratives) couvert en substance par la regle de la mention inline — a revisiter si une affair le conteste."
+ },
+ {
+  "id": "T-736",
+  "code": "proc_pen",
+  "articles": [
+   "L62"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 42, lacune lue par les lecteurs (Cass. crim. 6 oct. 2026, 24-… , casse partielle) : l'appel est juge a l'audience sur le rapport oral d'un conseiller (ancien art. 513 CPP, verbatim verifie dans code_procedure_penale.xml, etat VIGUEUR, loi 2025-622 : « L'appel est juge a l'audience sur le rapport oral d'un conseiller ; le prevenu est interrogé. » ; la Cour a casse pour inobservation de cette formalite substantielle accomplie a peine de nullite avant tout debat). Lecteur l42a LACUNE haute ; l'art. 62 publie lu integralement (aucune mention du rapport oral) ; aucun choix au registre. Regle enoncee inline, rimee au verbatim.",
+  "source": "CPP art. 513 (code_procedure_penale.xml, VIGUEUR) ; Cass. crim. 6 oct. 2026 (JURITEXT000055190492)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-739",
+  "code": "proc_pen",
+  "articles": [
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 42, lacune lue par les lecteurs (Cass. crim. 10 nov. 2026) : la copie de la requete en nullite est adressee au juge d'instruction, a peine d'irrecevabilite (ancien art. 173 al. 3 CPP, verbatim verifie dans code_procedure_penale.xml, etat VIGUEUR : « dont elle adresse, a peine d'irrecevabilite, copie au juge d'instruction » ; la chambre de l'instruction avait declare la demande irrecevable sur ce fondement selon le moyen). Lecteur l42a LACUNE ; l'art. 48 publie lu (ne retient que le depot au greffe) ; la concordance art. 48 (anciens 173-1, 174..175, 385 SIMPLIFIE) ne couvre pas l'art. 173 lui-meme ; aucun choix au registre. Reserve : la Cour de cassation a declare le pourvoi irrecevable — le dispositif ne repose pas clairement sur l'art. 173 al. 3, holding a confirmer sur une affair ou le point est decisif.",
+  "source": "CPP art. 173 al. 3 (code_procedure_penale.xml, VIGUEUR) ; Cass. crim. 10 nov. 2026 (JURITEXT000055193409)",
+  "option": "",
+  "reserve": "Dispositif de l'affaire (pourvoi irrecevable) ne reposant pas clairement sur l'art. 173 al. 3 — a confirmer."
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -19259,6 +19324,19 @@
   "position": "",
   "regle": "Plafonds annuels : trente-cinq participations forfaitaires et soixante-dix euros de franchise maximum supportés par le bénéficiaire des soins par année civile ; ces plafonds ne limitent pas le recouvrement de ces sommes (énoncé inline, valeurs des décrets en vigueur).",
   "source": "CSS art. D. 160-6 et D. 160-10 (VIGUEUR, décret 2026-858) ; Cass. 23-14911 (JURITEXT000053765319) §6",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-738",
+  "code": "secu",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 18, lot 190 (Cass. 2e civ. 23-22.813, 4 juin 2026, indu HAD) : les textes pris pour l'application de l'art. L. 133-4 demeurent en vigueur — notamment l'arrete du 19 avril 2018 fixant le taux de minoration des indus (la Cour applique les deux : moyen et reponse citant « l'article 1er de l'arrete du 19 avril 2018 fixant le taux de minoration » ; L. 133-4 verifie VIGUEUR dans Code de la sécurité sociale,.xml). r190 fondee en partie ; b190 COUVERT ne portait que sur le principe de minoration. L'art. 17 publie lu integralement : il maintient L. 133-4 SANS « textes d'application », et la liste de l'art. 59 (qui maintient « avec leurs textes d'application ») ne comprend pas L. 133-4 — l'arrete fixant le taux etait donc abrogé (renvoi vers rien sur le montant). Correction par clause de maintien des textes d'application, forme usuelle (cf. art. 59 « avec leurs textes d'application »).",
+  "source": "CSS art. L. 133-4 (Code de la sécurité sociale,.xml, VIGUEUR) et arrete du 19 avril 2018 (cite par Cass. 2e civ. 23-22.813, JURITEXT000054256175)",
   "option": "",
   "reserve": ""
  },

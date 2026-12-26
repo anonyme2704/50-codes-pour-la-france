@@ -53,7 +53,7 @@ Toute personne a le droit d'accéder gratuitement aux informations relatives à 
 
 **Article 9. Contentieux environnemental**
 
-Le délai de recours est de deux mois à compter, pour les tiers, de la dernière des deux formalités de publication de l'autorisation sur le site internet de la préfecture et d'affichage sur le terrain d'assiette et, pour le demandeur, de la notification de la décision. Lorsqu'il constate un vice susceptible de régularisation, le juge sursoit à statuer pour permettre la régularisation sans annuler l'ensemble du projet. Si le vice n'est pas régularisé dans le délai qu'il fixe, il prononce l'annulation. Le juge peut également prononcer une annulation partielle limitée à la phase ou à la partie viciée. Le juge statue dans un délai cible de dix mois sur les projets industriels, énergétiques et d'infrastructures.
+Le délai de recours est de deux mois à compter, pour les tiers, de la dernière des deux formalités de publication de l'autorisation sur le site internet de la préfecture et d'affichage en mairie et, pour le demandeur, de la notification de la décision. Lorsqu'il constate un vice susceptible de régularisation, le juge sursoit à statuer pour permettre la régularisation sans annuler l'ensemble du projet. Si le vice n'est pas régularisé dans le délai qu'il fixe, il prononce l'annulation. Le juge peut également prononcer une annulation partielle limitée à la phase ou à la partie viciée. Le juge statue dans un délai cible de dix mois sur les projets industriels, énergétiques et d'infrastructures.
 
 
 **Article 10. Intérêt à agir et recours abusifs**
