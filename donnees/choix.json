@@ -1992,6 +1992,19 @@
   "reserve": ""
  },
  {
+  "id": "T-707",
+  "code": "ceseda",
+  "articles": [
+   "L19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 14 (CAA Douai 25DA01703, 12 nov. 2026) : lorsque le dossier de la demande est incomplet, le silence garde par l'administration vaut refus implicite d'enregistrement (et non decision implicite de rejet) et le refus d'enregistrer une demande dont le dossier est incomplet ne constitue pas une decision faisant grief (considerings 4 et 5 de la cour, fondes sur l'ancien R. 431-10 : deliverance du recepisse et intervention de la decision subordonnees a la production des documents). r171 fondee + b171 PARTIEL (rien ne disait le non-grief) ; concordance art. 19 (L. 431-3, L. 433-3 SIMPLIFIE) et registre muets sur l'enregistrement.",
+  "source": "CAA Douai 25DA01703 (CETATEXT000055086594) considerings 4-5 ; ancien R. 431-10 (ceseda_ancien.txt)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -5477,6 +5490,19 @@
   "reserve": ""
  },
  {
+  "id": "T-704",
+  "code": "civil",
+  "articles": [
+   "L74"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 14 (Cass. 3e civ. 24-17185, 24 sept. 2026, CASSE ET ANNULE) : droit de retrait de l'associé de société civile et survie de sa qualité d'associé jusqu'au remboursement de la valeur de ses droits sociaux, règle supplétive dérogeable par clause statutaire (art. 1869 C. civ. cite verbatim par la cour au considerando 10 et 13 ; bloc Code civil,:1832..1873-18 ABROGE a la concordance, 1869 absent des anciens de l'art. 74). b171 MANQUE confirme ; registre civil muet (T-242 ne vise que gerance et fin des societes civiles). Ancre unique verifiee par dry-run.",
+  "source": "Code civil art. 1869 (cite verbatim dans Cass. 3e civ. 24-17185, JURITEXT000055189421) ; concordance Code civil, art. 74 et bloc 1832..1873-18",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -7043,6 +7069,19 @@
   "position": "",
   "regle": "Vague red/blue 20 (CETATEXT000055159950) : les créances détenues sur les personnes publiques se prescrivent par quatre ans (loi n° 68-1250 du 31 décembre 1968, art. 1er, maintenue).",
   "source": "loi n° 68-1250 art. 1er ; CETATEXT000055159950",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-705",
+  "code": "commande_publique",
+  "articles": [
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 14 (CAA Bordeaux 24BX01638/24BX01627, 26 nov. 2026) : lorsqu'un marche renvoie a un CCAG, le décompte général et définitif est etabli dans les conditions fixées par ce cahier et le titulaire adresse un memoire de reclamation a la personne responsable du marche ; il ne peut porter devant le juge que les chefs et motifs enumeres dans ce memoire et, a defaut de saisine dans le delai fixe par le cahier, il est considere comme ayant accepte la decision et toute reclamation est irrecevable (stipulations CCAG 50.22, 50-31, 50-32 citees verbatim par la cour au considering 8 ; ancien R. 2192-16 abroge par l'art. 54 sans reprise, arretes CCAG abrogables apres 12 mois, regl. 1 4°). r174 fondee + b174 confirme le trou (seul trou : la procedure du memoire en reclamation) ; T-625 ne couvre que la prescription. Delai laisse au cahier (contractuel), pas de renvoi numerique.",
+  "source": "CCAG art. 50.22, 50-31, 50-32 (cites verbatim dans CAA Bordeaux 24BX01638, CETATEXT000055159951) ; ancien R. 2192-16 (commande_publique_ancien.txt)",
   "option": "",
   "reserve": ""
  },
@@ -9485,6 +9524,19 @@
   "position": "",
   "regle": "Communication des motifs de toute décision implicite de rejet sur demande présentée dans le délai du recours contentieux (rattachement exprès : corrige le « ; toutefois » orphelin de L. 48 III qui détachait la garantie).",
   "source": "CRPA art. L. 232-4 (VIGUEUR, XML) ; CAA Paris 26PA03760 (CETATEXT000055142388)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-709",
+  "code": "crpa",
+  "articles": [
+   "L10"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 14 : reparation d'une coquille de punctuation dans l'art. 10 II (« la delegation est publiee., a peine d'illegalite » -> « publiee, a peine d'illegalite »), signalee par r173 a propos de CAA Bordeaux 26BX01092 (CETATEXT000055142408) ; coquille presente dans le texte publié et la source atelier, ancre unique verifiee par dry-run. Aucune reforme : punctuation seule.",
+  "source": "CAA Bordeaux 26BX01092 (CETATEXT000055142408) ; texte publié crpa art. 10 II",
   "option": "",
   "reserve": ""
  },
@@ -16207,6 +16259,19 @@
   "reserve": ""
  },
  {
+  "id": "T-706",
+  "code": "proc_pen",
+  "articles": [
+   "L39"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 14 (Cass. crim. 26-81293, 13 oct. 2026) : en matiere criminelle, les interrogatoires des personnes mises en examen realises dans le cabinet du juge d'instruction (y compris premiere comparution et confrontations) font l'objet d'un enregistrement audiovisuel ; en cas d'impossibilite technique, mention au proces-verbal precisant sa nature (art. 116-1 CPP, etat VIGUEUR verifie dans code_procedure_penale.xml, abroge par l'art. 79 sans reprise ; la cour a applique ce texte pour ecarter le moyen, considerings 11 a 14). b173 CHOIX ne portait que sur la nullite de l'art. 50 (T-203), autre regle preservee ; concordance et registre muets sur 116-1.",
+  "source": "Code de procedure penale art. 116-1 (code_procedure_penale.xml, VIGUEUR) ; Cass. crim. 26-81293 (JURITEXT000055191343)",
+  "option": "",
+  "reserve": "Ne modifie pas le regime de nullite de l'art. 50 (choix T-203 preserve)."
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -21296,6 +21361,19 @@
   "position": "",
   "regle": "Vague red/blue 10 (CAA Bordeaux 24BX02809) : dans les secteurs deja urbanises autres que les agglomerations, bourgs et villages, des constructions et installations peuvent etre autorisees en dehors de la bande littorale de cent metres et des espaces proches du rivage, a des fins exclusives d amelioreation de l offre de logement ou d hebergement et d implantation de services publics, sans etendre le perimetre bati existant ni modifier significantly ses caracteristiques (enonce inline de l art. L. 121-8 al. 2, sans mecanisme SCoT/PLU ni renvoi numerique) ; regle absente de l art. 13 publie, registre muet, aucune clause de maintien ne vise L. 121-8.",
   "source": "Code de l urbanisme art. L. 121-8 al. 2 ; CAA Bordeaux 24BX02809 (CETATEXT000055142403)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-708",
+  "code": "urba_construction",
+  "articles": [
+   "L24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 14 (CAA Lyon 24LY02728, 3 dec. 2026) : lorsque le refus d'une autorisation d'urbanisme trouve son fondement dans un document d'urbanisme dont l'annulation ou l'illegalite est prononcee, cette annulation ou cette illegalite entraine l'annulation du refus, sauf substitution de base legale ou de motifs par le juge (ancien L. 600-12-1 al. 2, etat VIGUEUR verifie dans Code de l'urbanisme,.xml ; regle enoncee par la cour au considering 3). r171 fondee + b171 PARTIEL ; art. 24 publié ne reprend que l'effet de l'ancien L. 600-12 (remise en vigueur du document anterieur) ; concordance art. 22 ne vise que L. 600-12-2 ; T-301 cite la plage L. 600-1-2 a L. 600-12-2 generiquement sans enumerer cette regle.",
+  "source": "Code de l'urbanisme art. L. 600-12-1 (Code de l'urbanisme,.xml, VIGUEUR) ; CAA Lyon 24LY02728 (CETATEXT000055232589) considering 3",
   "option": "",
   "reserve": ""
  },
