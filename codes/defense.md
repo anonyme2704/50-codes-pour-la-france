@@ -188,7 +188,7 @@ Les militaires jouissent des droits civiques dans le respect du devoir de réser
 
 **Article 34. Droits disciplinaires et recours du militaire**
 
-Tout militaire faisant l'objet d'une sanction disciplinaire bénéficie des droits de la défense, de l'accès à son dossier et d'un recours juridictionnel effectif ; toute sanction du deuxième groupe est précédée d'un conseil de discipline et toute sanction du troisième groupe d'un conseil d'enquête. En cas de faute grave, le militaire peut être immédiatement suspendu avec maintien de la solde, le règlement définitif intervenant dans un délai de quatre mois.
+Tout militaire faisant l'objet d'une sanction disciplinaire bénéficie des droits de la défense, de l'accès à son dossier et d'un recours juridictionnel effectif ; toute sanction du deuxième groupe est précédée d'un conseil de discipline et toute sanction du troisième groupe d'un conseil d'enquête. En cas de faute grave, le militaire peut être immédiatement suspendu avec maintien de la solde, le règlement définitif intervenant dans un délai de quatre mois. Si, à l'expiration de ce délai, aucune décision n'a été prise, le militaire est rétabli dans ses fonctions, sauf s'il fait l'objet de poursuites pénales.
 
 
 **Article 35. Recensement, journée défense et engagement volontaire**

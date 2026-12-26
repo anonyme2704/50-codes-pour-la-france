@@ -2005,6 +2005,19 @@
   "reserve": ""
  },
  {
+  "id": "T-711",
+  "code": "ceseda",
+  "articles": [
+   "L8"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 15, lot 176 (CAA Lyon 25LY00539, 28 oct. 2026) : lorsqu'il est exige, le caractere suffisant des ressources est apprécié en tenant compte de la situation personnelle de l'interesse et le montant exigé ne peut en aucun cas excéder le montant forfaitaire du revenu de solidarite active (ancien R. 233-1, cite verbatim par la cour au cons. 4 ; L. 233-1 et L. 233-2 maintenus par la clause de l'art. 8 mais le critere precis reglementaire n'est maintenu nulle part et l'art. 54 ne previt aucun decret d'application sur ce point). r176 fondee + b176 PARTIEL d'accord sur la condition manquante ; le rejet de la requete tournait aussi sur la realite de la vie commune (L. 233-2 maintenu, cons. 5). Regle d'origine reglementaire enoncee inline, renvoi numerique vers l'art. L. 262-2 CASF volontairement omis.",
+  "source": "CESEDA art. R. 233-1 (ceseda_ancien.txt ; cite verbatim dans CAA Lyon 25LY00539, CETATEXT000055135728)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -10140,6 +10153,19 @@
   "reserve": ""
  },
  {
+  "id": "T-712",
+  "code": "defense",
+  "articles": [
+   "L34"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 15, lot 176 (CE 514864, 11 dec. 2026) : si, a l'expiration du delai de quatre mois, aucune decision n'a été prise, le militaire est rétabli dans ses fonctions, sauf s'il fait l'objet de poursuites penales (ancien L. 4137-5, lu dans defense_ancien.txt et cite verbatim par le CE au cons. 4 ; le CE a annule la decision prolongeant la suspension au-dela de quatre mois, art. 3 du dispositif). r176 fondee ; b176 COUVERT sur la borne de quatre mois mais sa propre reserve signalait l'exception non reprise ; l'art. 34 publié n'énonce aucune conséquence à l'expiration ; concordance art. 34 (L. 4137-2..5 SIMPLIFIE) et registre T-456 (« suspension 4 mois avec solde ») n'assument pas la disparition de la garantie de retablissement.",
+  "source": "Code de la defense art. L. 4137-5 (defense_ancien.txt) ; CE 514864 (CETATEXT000055259182)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-75",
   "code": "douanes",
   "articles": [
@@ -15505,6 +15531,19 @@
   "reserve": ""
  },
  {
+  "id": "T-714",
+  "code": "proc_civ",
+  "articles": [
+   "L44"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 15, lot 176 (Cass. 25-22315, ordonnance du 5 nov. 2026, radiation ordonnee) : la radiation du role est ordonnee a la demande du defenseur apres avoir recueilli l'avis du procureur general et les observations des parties (ancien art. 1009-1 CPC, lu dans proc_civ_ancien.txt ; l'ordonnance mentionne l'avis de l'avocate generale recuilli lors des debats). r176 fondee sur l'omission ; b176 COUVERT ne portait que sur la regle de fond (T-672, condamnation accessoire) ; l'art. 44 publié omettait la garantie procedurale de l'avis du procureur general ; concordance art. 44 (1009-1..1009-3 FUSIONNE) la declare reprise. Rétablit inline la formule verbatim de l'ancien art. 1009-1.",
+  "source": "CPC art. 1009-1 (proc_civ_ancien.txt) ; Cass. 25-22315 (JURITEXT000055193350)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-74",
   "code": "proc_pen",
   "articles": [
@@ -20544,6 +20583,32 @@
   "position": "",
   "regle": "Vague red/blue 21 (JURITEXT000055188817, Cass. soc.) : les membres représentants du personnel de la CSSCT sont désignés par le comité social et économique parmi ses membres élus, en assurant la représentation de chaque collège électoral ; à défaut de membre élu issu d'un collège, le siège à pourvoir lui est réservé par priorité.",
   "source": "Cass. soc., JURITEXT000055188817 ; code du travail art. L. 2315-38",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-710",
+  "code": "travail",
+  "articles": [
+   "L95"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 15, lot 175 (Cass. soc. 23-23926, 9 sept. 2026, CASSE sans renvoi, statue au fond) : les conventions et accords de branche suivent le meme regime de denonciation que les accords d'entreprise (duree determinee ou indeterminee, denonciation par les parties signataires, preavis de trois mois en l'absence de stipulation expresse, survie jusqu'a l'accord de remplacement ou un an) et chaque convention ou accord est denonce separement : la denonciation d'une convention de branche n'emporte pas celle des accords de branche autonomes qui lui sont attaches (ancien L. 2261-9 et L. 2261-10, etat VIGUEUR verifies dans Code du travail,.xml ; la cour a dit que l'accord de branche autonome du 23 dec. 1999 n'etait pas compris dans les « annexes et avenants » denonces et est demeurre en vigueur jusqu'a sa substitution, cons. 17-19). r175 fondee + b175 PARTIEL d'accord ; L. 95 ne visait que l'accord d'entreprise alors que la concordance art. 95 declare L. 2261-9..13 SIMPLIFIE ; registre T-230/R-travail-17 muets sur le sort des accords attaches. Reserve : contradiction interne de la concordance (ligne art. 95 SIMPLIFIE vs bloc L. 2251-1..L2261-14 ABROGE ligne 144) signalee, non corrigee ce tour.",
+  "source": "Code du travail art. L. 2261-9, L. 2261-10 (Code du travail,.xml, VIGUEUR) ; Cass. soc. 23-23926 (JURITEXT000054929244)",
+  "option": "",
+  "reserve": "Concordance travail : ligne art. 95 (L. 2261-9..13 SIMPLIFIE) contredit le bloc L. 2251-1..L2261-14 ABROGE — a harmoniser ulterieurement."
+ },
+ {
+  "id": "T-713",
+  "code": "travail",
+  "articles": [
+   "L122"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 15, lot 176 (CAA Paris 25PA03647, 25 nov. 2026) : lorsqu'un journaliste professionnel ayant possede cette qualite pendant deux ans au moins se trouve, sans faute de sa part, momentanément privé de travail, la commission peut lui délivrer une carte provisoire d'identité de journaliste professionnel dont la duree est expressement limitee (ancien R. 7111-9 al. 1, etat VIGUEUR verifie dans Code du travail,.xml, cite verbatim par la cour au cons. 4 ; la demande subsidiaire de carte provisoire structurait le litige). r176 fondee + b176 PARTIEL d'accord ; L. 122 ne reprend ni la carte provisoire ni les conditions de delivrance ; concordance art. 122 (FUSIONNE L. 7111-1..L7123-32) et registre (T-232, R-travail-7) muets sur la carte provisoire. Regle d'origine reglementaire enoncee inline dans la loi, sans renvoi numerique.",
+  "source": "Code du travail art. R. 7111-9 (Code du travail,.xml, VIGUEUR) ; CAA Paris 25PA03647 (CETATEXT000055148899)",
   "option": "",
   "reserve": ""
  },
