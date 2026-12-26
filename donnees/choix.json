@@ -16740,6 +16740,19 @@
   "reserve": ""
  },
  {
+  "id": "T-762",
+  "code": "proc_pen",
+  "articles": [
+   "L45"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Lacune vague 46 / batch206 (CAA/Cass., JURITEXT000055278893, gravité haute) : dépôt des mémoires devant la chambre de l'instruction. Art. 198 al. 1 CPP (verbatim vérifié dans code_procedure_penale.xml VIGUEUR : mémoires admis jusqu'au jour de l'audience en détention provisoire et jusqu'à trois jours avant l'audience dans les autres matières) abrogé par l'art. 79 ; la concordance abat le bloc 191..230 en renvoyant « délais à l'article 45 » alors que l'art. 45 publié ne fixe aucun délai de dépôt des mémoires (texte intégral lu) ; aucun choix au registre. Règle rétablie inline dans l'art. 45, rimée au verbatim (al. 1), sans renvoi numérique.",
+  "source": "CPP art. 198 al. 1 (code_procedure_penale.xml, VIGUEUR) ; JURITEXT000055278893",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
