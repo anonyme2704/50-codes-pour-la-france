@@ -4289,6 +4289,19 @@
   "reserve": "Texte integral de L. 188 B absent de travail/ — verification par citation de la decision."
  },
  {
+  "id": "T-743",
+  "code": "cgi",
+  "articles": [
+   "L50"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 19, lot 193 (CE 507400, 14 dec. 2026) : l'activite occulte est repute exercee lorsque le contribuable n'a pas depose dans le delai legal les declarations qu'il etait tenu de souscrire et soit n'a pas fait connaitre son activite a un centre de formalites des entreprises ou au greffe, soit s'est livre a une activite illicite. Holding lu : le CE cite VERBATIM l'art. L. 12 LPF (prorogation de l'ESFP a deux ans « en cas de decouverte, en cours de controle, d'une activite occulte ») et casse au motif que la perception de revenus fonciers comme proprietaire n'est pas soumis a l'obligation de declaration aupres d'un centre de formalites des entreprises ou du greffe et n'est pas illicite. r193 fondee ; b193 COUVERT ne portait que sur la prorogation. L'art. 51 publie maintient la plage L. 10 a L. 80 LPF (dont L. 12) et l'art. 50 enonce inline le delai de reprise de dix ans « en cas d'activite occulte » (ligne R-cgi-9, source L. 169), mais la DEFINITION (art. L. 169 LPF, hors plage maintenue, verifiee VIGUEUR dans Livre des procédures fiscales,.xml : « L'activite occulte est repute exercee lorsque le contribuable... n'a pas depose dans le delai legal les declarations qu'il etait tenu de souscrire et soit n'a pas fait connaitre son activite a l'organisme mentionne au deuxieme alinea de l'article L. 123-33 du code de commerce, soit s'est livre a une activite illicite ») etait absente du projet — le terme etait employer sans definition sur la condition decisive. Regle enoncee inline dans l'art. 50, rimee au verbatim de L. 169 ; la formulation « centre de formalites des entreprises ou du greffe » reprend les mots du CE (par. 4), le renvoi a L. 123-33 C. commerce (non maintenu par le projet) etant neutralise.",
+  "source": "LPF art. L. 169 et L. 12 (Livre des procédures fiscales,.xml, VIGUEUR) ; CE 507400 (CETATEXT000055259170)",
+  "option": "",
+  "reserve": "La definition vaut pour le terme employe aux art. 50 et 51 (maintien de L. 12 LPF) du code cgi minimal."
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -13711,6 +13724,32 @@
   "reserve": ""
  },
  {
+  "id": "T-741",
+  "code": "patrimoine",
+  "articles": [
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 19, lot 192 (CAA Toulouse 24TL03040, 22 oct. 2026) : les reclamations concernant la redevance d'archeologie preventive sont recevables jusqu'au 31 decembre de la deuxieme annee qui suit celle de l'emission du premier titre de perception ou du titre unique, et sont presentees, instruites et jugees selon les regles applicables en matiere d'impots directs locaux. Holding lu integralement : la cour cite VERBATIM l'art. L. 331-31 C. urb. dans sa version en vigueur a la date du fait generateur (« En matiere d'assiette, les reclamations concernant la taxe d'amenagement sont recevables jusqu'au 31 decembre de la deuxieme annee qui suit celle de l'emission du premier titre de perception ou du titre unique. (...) Les reclamations concernant la taxe d'amenagement sont presentees, instruites et jugees selon regles applicables en matiere d'impots directs locaux ») et l'art. R. 190-1 LPF. r192 fondee ; b192 COUVERT a tort (invoquait le R. 29 cgi, qui ne regit pas la RAP dans le projet). L'art. 15 publie maintient L. 524-1 a L. 524-16 dont L. 524-15 (verbatim verifie dans patrimoine_ancien.txt : renvoi pur aux art. L. 331-30 a L. 331-32 C. urb.) ; ces articles urbanisme sont abroges en droit actuel (NON TROUVES dans Code de l'urbanisme,.xml VIGUEUR) et maintenus NULLE PART (aucun code publie ne contient 331-30/31/32 ; aucun choix au registre). Renvoi vers rien sur la condition decisive (delai de reclamation). Regle enoncee inline, rimee a la citation verbatim de la cour (precedent T-716), adaptee a la RAP comme le fait le renvoi de L. 524-15.",
+  "source": "C. patrimoine art. L. 524-15 (patrimoine_ancien.txt) ; C. urbanisme art. L. 331-31 version 2020 (cite verbatim par CAA Toulouse 24TL03040, CETATEXT000055119160)",
+  "option": "",
+  "reserve": "Regle rimee a la version 2020 de L. 331-31 citee par la cour (fait generateur 2020) ; les articles L. 331-30 a L. 331-32 C. urb. etant abroges en droit actuel, la regle inline fige le regime 2020."
+ },
+ {
+  "id": "T-744",
+  "code": "patrimoine",
+  "articles": [
+   "L2"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 19, lot 193 (CAA Nantes 24NT00472, 2 nov. 2026) : la delivrance du permis de demolir est subordonnee, lorsque les travaux de demolition concernent un immeuble protege au titre des abords d'un monument historique, a l'avis conforme de l'architecte des Batiments de France ou, lorsque celui-ci a ete saisi, du prefet de region. Holding lu : la cour pose cette regle au par. 10 (motivation) et l'irrecevabilite du recours sans contestation prealable devant le prefet au par. 11. r193 fondee ; b193 COUVERT a tort (invoquait l'art. 3 et le maintien de L. 621-30 a L. 621-32, qui ne contiennent pas la regle de l'avis conforme pour demolition — verifie dans Code du patrimoine,.xml VIGUEUR : L. 621-31 = perimetre delimite, L. 621-32 = autorisation prealable des travaux modifiant l'aspect exterieur ; la regle ABF du droit actuel est portee par L. 632-1/L. 632-2, non maintenus par l'art. 3). L'art. 2 publie limite l'avis conforme a la facade principale, la toiture visible et l'element classe, et dit « dans les autres cas, l'avis est simple » — la competence liee du maire pour une demolition en abords disparaissait, sans choix au registre. Regle enoncee inline, rimee a la motivation verbatim de la cour (par. 10).",
+  "source": "CAA Nantes 24NT00472 (CETATEXT000055077836), par. 10-11 ; C. patrimoine art. L. 621-31/L. 621-32 et L. 632-2 (Code du patrimoine,.xml, VIGUEUR)",
+  "option": "",
+  "reserve": "Le volet procedural (irrecevabilite du recours sans saisine prealable du prefet de region, par. 11) n'a pas ete repris inline — l'art. 2 pose deja un mecanisme de contestation devant le prefet ; a revisiter si une affair le conteste."
+ },
+ {
   "id": "4-9",
   "code": "penal",
   "articles": [
@@ -19341,6 +19380,32 @@
   "reserve": ""
  },
  {
+  "id": "T-746",
+  "code": "secu",
+  "articles": [
+   "L64"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 43, lacune lue par les lecteurs (Cass. 2e civ. 3 sept. 2026, voix off) : les taux des cotisations d'assurances sociales, d'accidents du travail et de maladies professionnelles et d'allocations familiales dues au titre de l'emploi des artistes du spectacle sont fixes a raison de 70 % des taux du regime general des salaries. Holding lu : la Cour cite VERBATIM l'art. 1er de l'arrete du 24 janvier 1975 modifie (« fixes a raison de 70 % des taux du regime general des salaries », par. 8) avec L. 311-3, 15°, CSS. L'art. 64 publie maintient « l'article L. 311-3 du code anterieur » (dont le 15° artistes du spectacle et mannequins, verifie VIGUEUR dans Code de la sécurité sociale,.xml) mais pas le taux reduit de l'arrete (texte reglementaire absent de travail/ — verification par la citation de la cour, precedent T-716) ; aucun choix au registre. Regle enoncee inline, rimee a la citation verbatim de la cour.",
+  "source": "Arrete du 24 janvier 1975, art. 1er (cite verbatim par Cass. 2e civ. 3 sept. 2026, JURITEXT000054838534) ; CSS art. L. 311-3, 15° (Code de la sécurité sociale,.xml, VIGUEUR)",
+  "option": "",
+  "reserve": "Texte de l'arrete absent des fichiers travail/ — rime a la citation de la decision (precedent T-716)."
+ },
+ {
+  "id": "T-747",
+  "code": "secu",
+  "articles": [
+   "L43"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 19, lot 193 (CAA Toulouse 24TL01902, 26 nov. 2026, indu de « prestation de service unique » 2018 recupere auprès d'une association gestionnaire de creche) : demeurent en vigueur les articles L. 223-1 et L. 263-1 du code antérieur, relatifs a l'action sanitaire et sociale des caisses d'allocations familiales, avec leurs textes d'application. Holding lu integralement : la PSU est une subvention de fonctionnement versee dans le cadre d'une convention d'objectifs et de financement ; le « cadre juridique applicable » pose par la cour est l'action sanitaire et sociale des CAF (art. L. 223-1, 2°, et L. 263-1 CSS cites VERBATIM par. 2, avec R. 262-8 et l'arrete du 3 octobre 2001) — la decision ne cite NULLE PART les art. L. 531-5 a L. 531-9. r193 fondee dans son resultat (mais visait les mauvais articles) ; b193 COUVERT a tort (invoquait le maintien de L. 531-5 a L. 531-9 par l'art. 43). L'art. 43 publie ne maintient ni L. 223-1 ni L. 263-1 (aucune occurrence de 223-1/263-1/action sanitaire dans le code secu publie) et aucun choix au registre ne documente cette absence — le pouvoir d'action sociale des CAF (octroi et recuperation d'indu de subventions conventionnees type PSU) etait sans base. Correction par clause de maintien, forme usuelle du projet.",
+  "source": "CSS art. L. 223-1, 2° et L. 263-1 (cites verbatim par CAA Toulouse 24TL01902, CETATEXT000055173105, par. 2)",
+  "option": "",
+  "reserve": "La recuperation de l'indu repose aussi sur la convention d'objectifs et de financement (contrat) ; la clause maintain le cadre statutaire de l'action sociale des CAF."
+ },
+ {
   "id": "5-67",
   "code": "transports",
   "articles": [
@@ -20925,6 +20990,19 @@
   "reserve": ""
  },
  {
+  "id": "T-745",
+  "code": "travail",
+  "articles": [
+   "L122"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 43, lacune lue par les lecteurs (Cass. 2e civ. 3 sept. 2026, taux reduit « artistes du spectacle voix off », cassation partielle) : sont consideres comme artistes du spectacle, notamment, l'artiste lyrique, dramatique, choregraphique, de varietes, le musicien, le chansonnier, l'artiste de complement, le chef d'orchestre, l'arrangeur-orchestrateur, le metteur en scene, le realisateur et le choregraphe pour l'execution materielle de leur conception artistique, l'artiste de cirque, le marionnettiste et les personnes dont l'activite est reconnue comme un metier d'artiste-interprete par les conventions collectives du spectacle vivant etendues. Holding lu : la Cour vise L. 7121-2 C. trav. (enumération non limitative), L. 311-3, 15°, CSS et l'arrete du 24 janvier 1975, et derive de l'enumeration la qualification d'artiste du spectacle (jeu de scene, interpretation personnelle). Lecteurs l43 LACUNE ; l'art. 122 publie (2°) ne pose que la presomption de contrat de travail pour le concours d'un artiste du spectacle ou d'un mannequin, SANS la definition — la concordance travail ne range pas L. 7121-2 ; aucun choix au registre. Regle enoncee inline, rimee au verbatim de L. 7121-2 VIGUEUR (Code du travail,.xml, 1°-13°).",
+  "source": "C. travail art. L. 7121-2 (Code du travail,.xml, VIGUEUR) ; Cass. 2e civ. 3 sept. 2026 (JURITEXT000054838534)",
+  "option": "",
+  "reserve": "Le gloss jurisprudentiel « jeu de scene impliquant une interpretation personnelle » n'est pas repris inline (jurisprudence, non texte)."
+ },
+ {
   "id": "5-22",
   "code": "urba_construction",
   "articles": [
@@ -21777,6 +21855,19 @@
   "position": "",
   "regle": "Vague 41, lacune lue par les lecteurs (CAA Lyon 3 dec. 2026, 26LY01395 — centrale photovoltaique en secteur de carte communale) : dans les secteurs où les constructions ne sont pas admises, les constructions et installations necessaires a des equipements collectifs ou a l'exploitation agricole ou forestiere ne peuvent etre autorisees que lorsqu'elles ne sont pas incompatibles avec l'exercice d'une activite agricole, pastorale ou forestiere sur le terrain et qu'elles ne portent pas atteinte a la sauvegarde des espaces naturels ou des paysages (art. L. 161-4 C. urb., verbatim integral verifie dans Code de l'urbanisme,.xml, etat VIGUEUR, loi 2023-175 ; le moyen de la decision invoquait exactement cette compatibilite). Lecteurs l41a LACUNE haute « sans choix enregistre » ; les art. 2/4/R. 4 publies ne reprennent pas les exceptions de constructibilite ni la condition de non-incompatibilite. Regle enoncee inline, sans renvoi numerique.",
   "source": "Code de l'urbanisme art. L. 161-4 (Code de l'urbanisme,.xml, VIGUEUR) ; CAA Lyon 26LY01395 (CETATEXT000055232622)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-742",
+  "code": "urba_construction",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 19, lot 193 (CAA Paris 26PA01977, 17 dec. 2026) : le sursis a statuer doit etre motive et ne peut exceder deux ans. Holding lu : la cour cite VERBATIM l'art. L. 424-1 C. urb. (« Le sursis a statuer doit etre motive et ne peut excéder deux ans. », par. 9) ; verbatim verifie aussi dans Code de l'urbanisme,.xml, etat VIGUEUR (loi 2021-1104). Le litige portait sur un sursis de deux ans pendant l'elaboration d'un PLUi. r193 fondee ; b193 COUVERT ne portait que sur les conditions de fond. L'art. 16 publie (5°) pose « Il peut etre sursis a statuer par decision motivee » et les conditions (document en cours d'elaboration, debat sur les orientations generales du PADD, projet de nature a compromettre) SANS le plafond de duree — un sursis illimite serait possible sous le projet, sans choix au registre (concordance art. 16 : bloc L. 424-1..L. 424-9 SIMPLIFIE). Regle enoncee inline, rimee au verbatim.",
+  "source": "C. urbanisme art. L. 424-1 (Code de l'urbanisme,.xml, VIGUEUR ; cite verbatim par CAA Paris 26PA01977, CETATEXT000055290585)",
   "option": "",
   "reserve": ""
  },
