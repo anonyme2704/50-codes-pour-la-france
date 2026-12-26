@@ -1,2 +1,4 @@
 __pycache__/
 *.pyc
+donnees/codes/codes.pkl
+donnees/codes/dump_*.txt
