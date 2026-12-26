@@ -4055,6 +4055,19 @@
   "reserve": ""
  },
  {
+  "id": "T-678",
+  "code": "cgi",
+  "articles": [
+   "L64"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Revenus fonciers (régime réel) : exclusion des travaux de construction, reconstruction ou agrandissement des dépenses déductibles ; pour les locaux professionnels et commerciaux, seules les dépenses d'amélioration amiante/handicap sont déductibles (énoncé inline, reprenant l'ancien art. 31 CGI).",
+  "source": "CGI art. 31 ancien (cgi_ancien.txt [31]) ; CAA Lyon 26LY00264 (CETATEXT000055135848) §8-10",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -15882,6 +15895,32 @@
   "reserve": ""
  },
  {
+  "id": "T-675",
+  "code": "proc_pen",
+  "articles": [
+   "L58"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "CRPC sans homologation : ni le ministère public ni les parties ne peuvent faire état devant la juridiction des déclarations faites ou documents remis au cours de la procédure, et les mentions qui y font référence sont retirées du dossier (énoncé inline).",
+  "source": "CPP art. 495-14 (VIGUEUR) ; Cass. crim. 25-81866 (JURITEXT000055190035) §10-15",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-676",
+  "code": "proc_pen",
+  "articles": [
+   "L89"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "TAJ : le procureur de la République peut ordonner que les données fassent l'objet d'une mention ; les données mentionnées ne peuvent être consultées dans le cadre des enquêtes administratives (énoncé inline ; complète T-200 « accès aux fichiers »).",
+  "source": "CPP art. 230-8 (VIGUEUR) ; CAA Toulouse 24TL02731 (CETATEXT000055239337)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -18609,6 +18648,19 @@
   "position": "",
   "regle": "L'indemnisation des dommages résultant d'un accident du travail ou d'une maladie professionnelle, y compris en cas de faute inexcusable de l'employeur, relève de la compétence exclusive, d'ordre public, du pôle social du tribunal judiciaire (énoncé inline, sans renvoi numérique).",
   "source": "CSS art. L. 451-1 et L. 142-1 ; Cass. soc. 25-12777 (JURITEXT000055127865), réponse de la Cour §8 et §11",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-677",
+  "code": "secu",
+  "articles": [
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Plafonds annuels : trente-cinq participations forfaitaires et soixante-dix euros de franchise maximum supportés par le bénéficiaire des soins par année civile ; ces plafonds ne limitent pas le recouvrement de ces sommes (énoncé inline, valeurs des décrets en vigueur).",
+  "source": "CSS art. D. 160-6 et D. 160-10 (VIGUEUR, décret 2026-858) ; Cass. 23-14911 (JURITEXT000053765319) §6",
   "option": "",
   "reserve": ""
  },
