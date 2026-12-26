@@ -82,7 +82,7 @@ Les immeubles ayant fait l'objet d'un arrêté de mise en sécurité ou de trait
 
 **Article 13. Compétence du juge judiciaire**
 
-Le transfert de propriété et la fixation de l'indemnité d'expropriation relèvent de la compétence exclusive du juge judiciaire de l'expropriation, indépendant de l'administration. En cas d'annulation par une décision définitive du juge administratif de la déclaration d'utilité publique ou de l'arrêté de cessibilité, tout exproprié peut faire constater par le juge de l'expropriation que l'ordonnance portant transfert de propriété est dépourvue de base légale et demander son annulation, la restitution du bien ou, lorsque celle-ci est impossible, la réparation intégrale de son préjudice.
+Le transfert de propriété et la fixation de l'indemnité d'expropriation relèvent de la compétence exclusive du juge judiciaire de l'expropriation, indépendant de l'administration. Lorsqu'il statue sur les indemnités de dépossession, son office est limité à leur fixation : il ne peut condamner l'exproprié à payer une indemnité d'occupation, qui doit être demandée dans une instance tendant à l'expulsion des occupants ou à la résolution d'une difficulté d'exécution. En cas d'annulation par une décision définitive du juge administratif de la déclaration d'utilité publique ou de l'arrêté de cessibilité, tout exproprié peut faire constater par le juge de l'expropriation que l'ordonnance portant transfert de propriété est dépourvue de base légale et demander son annulation, la restitution du bien ou, lorsque celle-ci est impossible, la réparation intégrale de son préjudice.
 
 
 **Article 14. Calcul de l'indemnité**

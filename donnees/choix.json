@@ -12308,6 +12308,19 @@
   "reserve": ""
  },
  {
+  "id": "T-674",
+  "code": "expropriation",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Office du juge de l'expropriation statuant sur les indemnités de dépossession limité à leur fixation : il ne peut condamner l'exproprié à payer une indemnité d'occupation, qui relève d'une instance tendant à l'expulsion des occupants ou à la résolution d'une difficulté d'exécution (énoncé inline).",
+  "source": "Code de l'expropriation art. L. 311-5, L. 231-1, R. 231-1, R. 311-23 ; Cass. 24-18350 (JURITEXT000055190903) §11",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-82",
   "code": "forestier",
   "articles": [
@@ -15137,6 +15150,19 @@
   "position": "",
   "regle": "Vague red/blue 25 (JURITEXT000055177105, Cass. com.) : la levee du sequestre apres debat contradictoire ne s'applique pas au sequestre provisoire ordonne pour proteger le secret des affaires, regi par le code de commerce minimal (leve la contradiction avec R. 153-1 C. com.).",
   "source": "Cass. com., JURITEXT000055177105 ; code de commerce art. R. 153-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-672",
+  "code": "proc_civ",
+  "articles": [
+   "L44"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "La radiation du rôle ne peut être ordonnée pour la seule inexécution d'une condamnation accessoire, notamment aux frais irrépétibles, sauf circonstances exceptionnelles (atteinte disproportionnée au droit d'accès au juge de cassation) ; énoncé inline.",
+  "source": "Cass. civ. 25-19549 (JURITEXT000055167267), ordonnance du 19 novembre 2026 ; CPC art. 1009-1",
   "option": "",
   "reserve": ""
  },
@@ -18574,6 +18600,19 @@
   "reserve": ""
  },
  {
+  "id": "T-671",
+  "code": "secu",
+  "articles": [
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "L'indemnisation des dommages résultant d'un accident du travail ou d'une maladie professionnelle, y compris en cas de faute inexcusable de l'employeur, relève de la compétence exclusive, d'ordre public, du pôle social du tribunal judiciaire (énoncé inline, sans renvoi numérique).",
+  "source": "CSS art. L. 451-1 et L. 142-1 ; Cass. soc. 25-12777 (JURITEXT000055127865), réponse de la Cour §8 et §11",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-67",
   "code": "transports",
   "articles": [
@@ -18899,6 +18938,19 @@
   "position": "",
   "regle": "Choix propres au projet, sans position publique connue : abrogation des zones à faibles émissions (ZFE-m) obligatoires et des interdictions automatiques Crit'Air (art. 2), abrogation des plans de mobilité obligatoires (art. 3), suppression de l'obligation d'afficher un bilan GES sur chaque billet ou facture de transport (art. 11), transfert de plein droit du matériel roulant financé par l'autorité organisatrice à la valeur nette comptable de la part non financée (art. 19), droit commun du travail sans régime statutaire réglementaire dérogatoire pour les futurs recrutements ferroviaires (art. 21), abrogation des quotas départementaux d'ambulances et VSL tout en maintenant l'agrément sanitaire ARS (art. 36), clause de fermeture anti-inflation réglementaire (art. 56) et dissolution des commissions consultatives et observatoires redondants (art. 58).",
   "source": "",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-673",
+  "code": "transports",
+  "articles": [
+   "L39"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Redevances aéroportuaires : fixation selon les règles de fixation des prix des services rendus du code de commerce ; en délégation de service public, tarifs fixés sur proposition du concessionnaire après approbation de l'autorité concédante, et tarifs de l'exploitant conformes à ceux approuvés par le concédant (énoncé inline).",
+  "source": "C. transports art. L. 6325-1 et R. 6325-1 ; CAA Douai 26DA00397 (CETATEXT000055297187) §8-9",
   "option": "",
   "reserve": ""
  },
