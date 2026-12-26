@@ -720,6 +720,19 @@
   "reserve": ""
  },
  {
+  "id": "T-696",
+  "code": "assurances",
+  "articles": [
+   "L7"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 8 (CE 507777, 7 déc. 2026) : constitue une réclamation toute demande en réparation amiable ou contentieuse formée par la victime ou ses ayants droit, adressée à l assuré ou à son assureur ; le contrat garantit les sinistres dont la première réclamation est formée pendant sa période de validité, ce qui détermine la priorité entre contrats successifs (énoncé inline, lève le renvoi vers rien de l art. 7) ; L. 251-2 VIGUEUR.",
+  "source": "Code des assurances art. L. 251-2 (VIGUEUR) ; CE, n° 507777 (CETATEXT000055207121)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-29",
   "code": "casf",
   "articles": [
@@ -3230,6 +3243,19 @@
   "reserve": ""
  },
  {
+  "id": "T-695",
+  "code": "cgfp",
+  "articles": [
+   "L59"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 8 (CAA Nantes 25NT01596, 24 nov. 2026) : le congé de longue durée est ouvert en cas de tuberculose, maladie mentale, affection cancéreuse, poliomyélite ou déficit immunitaire grave et acquis (énoncé inline de la liste de l art. L. 822-12) ; la clause de maintien de l art. 59 (L. 821-1, L. 823-1 à L. 824-2, L. 826-1 à L. 829-2) ne couvre pas L. 822-12.",
+  "source": "CGFP art. L. 822-12 ; CAA Nantes 25NT01596 (CETATEXT000055142418)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-1",
   "code": "cgi",
   "articles": [
@@ -4129,6 +4155,19 @@
   "position": "",
   "regle": "Differe vague 6 resolu (CAA Toulouse 24TL03017) : le contribuable ayant donne son accord a la proposition de rectification ou s'etant abstenu de repondre dans le delai legal doit demontrer le caractere exagere de l'imposition pour obtenir decharge ou reduction (enonce inline) ; l'article R. 194-1 du LPF (VIGUEUR) n'est pas couvert par la clause de maintien de L. 51 limitee aux articles L. 10 a L. 80.",
   "source": "LPF art. R. 194-1 (VIGUEUR, decret 2004-282 du 25 mars 2004) ; CAA Toulouse 24TL03017 (CETATEXT000055259202)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-693",
+  "code": "cgi",
+  "articles": [
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 8 (CAA Nancy 24NC01852, 18 déc. 2026) : l avis de mise en recouvrement est notifié par envoi postal au domicile, à la résidence ou au siège, ou à la dernière adresse faite connaître, avec possibilité de demander sans frais une nouvelle ampliation (énoncé inline) ; R. 256-6 LPF VIGUEUR (décret 2024-1058), non couvert par la clause de maintien de l art. 52 limitée aux art. L. 252 à L. 286 D.",
+  "source": "LPF art. R. 256-6 (VIGUEUR) ; CAA Nancy 24NC01852 (CETATEXT000055297149)",
   "option": "",
   "reserve": ""
  },
@@ -9984,6 +10023,19 @@
   "reserve": ""
  },
  {
+  "id": "T-694",
+  "code": "defense",
+  "articles": [
+   "L66"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Différé vague 7 résolu (CAA Versailles 24VE00537, 24 nov. 2026) : le militaire admis à une formation spécialisée s engage à servir pour la durée fixée par arrêté et n est tenu au remboursement des frais de formation que s il a préalablement reçu l information écrite sur cette durée et les conditions du remboursement et s il ne satisfait pas à son engagement (énoncé inline) ; R. 4139-50 et R. 4139-51 VIGUEUR, régime absent du code publié.",
+  "source": "Code de la défense art. R. 4139-50 et R. 4139-51 (VIGUEUR) ; CAA Versailles 24VE00537 (CETATEXT000055157690)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-75",
   "code": "douanes",
   "articles": [
@@ -11443,6 +11495,19 @@
   "position": "",
   "regle": "Vague red/blue 7 (CE 517056) : retablit inline l'infraction de fausses nouvelles, bruits calomnieux ou manoeuvres frauduleuses ayant surpris ou detourne des suffrages ou determine une abstention, punie d'un an d'emprisonnement et de 15 000 euros d'amende (ancien L. 97, dans la plage L. 86 a L. 117-2 fusionnee dans l'article 33 ; n'y figurait pas, T-384 ne vise que l'alignement des peines des infractions retainues).",
   "source": "Code electoral art. L. 97 ; CE, n° 517056 (CETATEXT000055239304)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-692",
+  "code": "electoral",
+  "articles": [
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 8 (CE 517254, 25 nov. 2026) : par dérogation aux règles de communication du CJA, les mémoires en défense et ultérieurs ne sont pas communiqués aux auteurs des réclamations contre les opérations électorales (énoncé inline dans l art. 42) ; R. 119 et R. 120 du code électoral VIGUEUR, dérogation non documentée au registre (T-385 ne vise pas ce point).",
+  "source": "CE, n° 517254 (CETATEXT000055148970) ; code électoral art. R. 119 et R. 120 (VIGUEUR)",
   "option": "",
   "reserve": ""
  },
