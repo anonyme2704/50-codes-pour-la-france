@@ -502,7 +502,7 @@ Sont punis de trois ans d'emprisonnement et 45 000 euros d'amende :
 
 3° la modification des lieux d'un crime ou d'un délit et la destruction, la soustraction, le recel ou l'altération de documents ou d'objets, pour faire obstacle à la manifestation de la vérité ;
 
-4° le fait de fournir à l'auteur ou au complice d'un crime ou d'un acte de terrorisme puni d'au moins dix ans d'emprisonnement un logement, des moyens d'existence ou tout autre moyen d'échapper aux recherches. Ces peines sont portées à cinq ans et 75 000 euros dans le cas du 3° si l'auteur est appelé par ses fonctions à concourir à la manifestation de la vérité, et dans le cas du 4° si l'aide est habituelle. Le 4° ne s'applique ni au conjoint, concubin ou partenaire, ni aux parents en ligne directe, aux frères et sœurs et à leurs conjoints.
+4° le fait de fournir à l'auteur ou au complice d'un crime ou d'un acte de terrorisme puni d'au moins dix ans d'emprisonnement un logement, des moyens d'existence ou tout autre moyen d'échapper aux recherches. Ces peines sont portées à cinq ans et 75 000 euros dans le cas du 3° si l'auteur est appelé par ses fonctions à concourir à la manifestation de la vérité, et dans le cas du 4° si l'aide est habituelle. Le 4° ne s'applique ni au conjoint, concubin ou partenaire, ni aux parents en ligne directe, aux frères et sœurs et à leurs conjoints. Est également puni de deux ans d'emprisonnement et de 30 000 euros d'amende tout détournement d'objet placé sous scellés ou sous main de justice.
 
 
 **Article 68. Faux témoignage et dénonciation calomnieuse**

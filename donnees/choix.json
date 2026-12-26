@@ -2057,6 +2057,19 @@
   "reserve": ""
  },
  {
+  "id": "T-729",
+  "code": "ceseda",
+  "articles": [
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17, lot 185 (CAA Toulouse 10 nov. 2026, 24TL02155) : pour le titre « soins », la condition d'entree reguliere n'est pas opposable (ancien L. 425-9, verbatim verifie dans ceseda_ancien.txt : « La condition prevue a l'article L. 412-1 n'est pas opposable. », phrase citee par la cour dans son considerant ; la requerante, entree en 2018, avait invoque L. 425-9). r185 fondee ; b185 CHOIX invoquait la ligne 4-3 — or 4-3 concerne l'admission exceptionnelle (L. 435-1, art. 20) et sa reserve vise l'asile, les statuts protectes et la vie familiale ; le titre soins (art. 21) ne figure pas dans la liste de reserves de l'art. 20 inline et l'art. 21 publie omettait la non-opposabilite ; la ligne de registre 4-14 ne documente que les criteres de gravite. Regle enoncee inline sans renvoi numerique (L. 412-1 omis).",
+  "source": "CESEDA art. L. 425-9 (ceseda_ancien.txt, VIGUEUR) ; CAA Toulouse 24TL02155 (CETATEXT000055086603)",
+  "option": "",
+  "reserve": "Tension avec le choix 4-3 documentee : 4-3 vise L. 435-1 (admission exceptionnelle), pas le titre soins de l'art. 21."
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -4250,6 +4263,19 @@
   "reserve": ""
  },
  {
+  "id": "T-728",
+  "code": "cgi",
+  "articles": [
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17, lot 185 (CAA Toulouse 10 dec. 2026, 24TL03005) : l'examen au fond des documents comptables ne peut commencer qu'a l'issue d'un delai raisonnable permettant au contribuable de se faire assister par un conseil (art. L. 47 LPF, verbatim verifie dans cgi_ancien.txt ; le moyen de la decision portait exactement sur l'absence de delai raisonnable entre la reception de l'avis de verification et le debut des operations). r185 fondee ; b185 COUVERT a tort (affirmait que l'art. 51 maintient la plage L. 10 a L. 80 LPF dont L. 47 — faux : lecture integrale de l'art. 51 publie, qui ne maintient que L. 10 et L. 52 et reference L. 12, L. 51, L. 57 A, L. 68 sans clause de maintien pour L. 47). Reserve : le volet L. 47 A (droit d'option pour le controle informatise), egalement invoque dans la meme decision, n'a pas ete traite ce tour.",
+  "source": "LPF art. L. 47 (cgi_ancien.txt, VIGUEUR) ; CAA Toulouse 24TL03005 (CETATEXT000055239347)",
+  "option": "",
+  "reserve": "Volet L. 47 A (droit d'option) invoque dans la meme decision, non traite — a relire."
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -5594,6 +5620,19 @@
   "reserve": ""
  },
  {
+  "id": "T-725",
+  "code": "civil",
+  "articles": [
+   "L31"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17, lot 183 (Cass. 1re civ. 21 oct. 2026, 25-10.590, casse partielle) : l'indivisaire qui use ou jouit privativement de la chose indivise est, sauf convention contraire, redevable d'une indemnite (art. 815-9 al. 2 code civil, cite VERBATIM par la Cour : « L'indivisaire qui use ou jouit privativement de la chose indivise est, sauf convention contraire, redevable d'une indemnite. » ; pas de civil_ancien.txt ni Code civil,.xml, verification par la citation verbatim de la decision ; l'art. 31 publie ne contient pas « privativement », verifie par script par r183). r183 fondee + b183 MANQUE d'accord ; aucune ligne de registre (815-9 absent du registre). Regle enoncee inline, sans renvoi numerique.",
+  "source": "Code civil art. 815-9 (cite verbatim dans Cass. 1re civ. 25-10.590, JURITEXT000055192092)",
+  "option": "",
+  "reserve": "Ancien droit civil verifie par citation verbatim de la decision (pas de fichier ancien civil)."
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -6080,6 +6119,19 @@
   "position": "",
   "regle": "Vague red/blue 13 (CAA Marseille 26MA00688, 14 dec. 2026) : la demande d aide juridictionnelle n interrompt le delai de recours que si elle est relative a CE recours (la cour a rejete la requete comme tardive, la demande AJ ne concernant pas le recours engage) ; complete T-623 en ajoutant inline « relative a ce recours » dans la phrase de L. 22. r169 fondee + b169 PARTIEL d accord.",
   "source": "CAA Marseille 26MA00688 (CETATEXT000055259132) ; complete T-623",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-730",
+  "code": "cja",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17, lot 185 (CAA, 2 dec. 2026 — liquidation de l'astreinte refusee car execution complete dans les delais) : la liquidation de l'astreinte n'a lieu qu'en cas d'inexecution totale ou partielle ou d'execution tardive (ancien L. 911-7, verbatim verifie dans cja_ancien.txt : « En cas d'inexecution totale ou partielle ou d'execution tardive, la juridiction procede a la liquidation de l'astreinte qu'elle avait prononcee. », texte cite par la cour ; ni l'art. 27 loi ni le R. 15 reglement n'enoncaient le declencheur — l'art. 27 ne reglait que la modulation/suppression lors de la liquidation). r185 fondee ; b185 COUVERT a tort (affirmait une reprise inline du declencheur, absente du texte publie lu integralement). Correction porte sur l'art. 27 (loi) pour rester dans le mecanisme corriger.py (R. 15 est reglementaire).",
+  "source": "CJA art. L. 911-7 (cja_ancien.txt, VIGUEUR) ; CETATEXT000055188070",
   "option": "",
   "reserve": ""
  },
@@ -11746,6 +11798,19 @@
   "reserve": ""
  },
  {
+  "id": "T-733",
+  "code": "electoral",
+  "articles": [
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 41, lacune lue par les lecteurs (CE 13 nov. 2026, 517539 — procurations consulaires) : pour une procuration etablie devant une autorite consulaire, le formulaire signe par le mandant comporte notamment son numero national d'electeur et son numero de telephone (ancien R. 75, verbatim verifie dans electoral_ancien.txt), et le chef de poste consulaire peut deleguer sa signature a un ou plusieurs agents ayant la qualite de fonctionnaire, le nom du ou des agents ayant recu delegation devant etre publie par voie d'affichage, a l'interieur des locaux du poste consulaire, en un lieu accessible au public (ancien R. 72-1-1 II, cite VERBATIM par le CE dans son considerant 4). Lecteurs l41b LACUNE haute ; l'art. 15 publie couvre la procuration devant consulat mais pas les mentions ni la delegation-affichage ; l'art. 54 abroge sans maintenir les articles procuration, le R. 23 reglementaire n'epargne que les textes lies aux articles maintenus ou 56 a 64 (dont aucun ne couvre les procurations — titres verifies) ; aucun choix au registre. Regle enoncee inline, rimee aux citations verbatim du CE.",
+  "source": "Code electoral art. R. 75 et R. 72-1-1 (electoral_ancien.txt, VIGUEUR ; R. 72-1-1 cite verbatim par CE 517539, CETATEXT000055097822)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-71",
   "code": "energie",
   "articles": [
@@ -14284,6 +14349,19 @@
   "reserve": ""
  },
  {
+  "id": "T-724",
+  "code": "penal",
+  "articles": [
+   "L67"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17, lot 183 (Cass. crim. 8 dec. 2026, 25-87.376, REJETTE le pourvoi) : est puni de deux ans d'emprisonnement et de 30 000 euros d'amende tout detournement d'objet place sous scelles ou sous main de justice (ancien art. 434-22, verbatim verifie dans Code pénal,.xml : « Est puni des memes peines tout detournement d'objet place sous scelles ou sous main de justice », memes peines = 2 ans/30 000 EUR du bris de scelles ; la cour d'appel avait condamne sur ce fondement une detention de compte dont le solde etait place sous main de justice a la suite d'une saisie penale speciale, condamnation confirmee par le rejet). r183 fondee + b183 MANQUE d'accord ; penal.json ne contient ni « scelles » ni « main de justice » (verifie par script) ; l'art. 79 abroge l'ancien code penal par clause generale SANS liste limitative de maintenus ; la saisie penale demeure maintenue (proc_pen L. 13) alors que sa violation n'est plus sanctionnee — incoherence interne type T-717. Reserve : la concordance classe le bloc 434-16..434-26 ABROGE (« non reprises ») sans ligne de registre ; arbitrage tranche en faveur du retablissement inline de la sanction.",
+  "source": "Code penal art. 434-22 (Code pénal,.xml, VIGUEUR) ; Cass. crim. 25-87.376 (JURITEXT000055207482)",
+  "option": "",
+  "reserve": "Concordance penal : bloc 434-16..434-26 ABROGE « non reprises » — tension documentee, tranchée en faveur de la sanction inline."
+ },
+ {
   "id": "4-22",
   "code": "penitentiaire",
   "articles": [
@@ -16413,6 +16491,19 @@
   "source": "Code de procedure penale art. 116-1 (code_procedure_penale.xml, VIGUEUR) ; Cass. crim. 26-81293 (JURITEXT000055191343)",
   "option": "",
   "reserve": "Ne modifie pas le regime de nullite de l'art. 50 (choix T-203 preserve)."
+ },
+ {
+  "id": "T-731",
+  "code": "proc_pen",
+  "articles": [
+   "L89"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Differé du lot 177 tranche (PRIORITE HAUTE parent) — vague 17 (Cass. crim. 22 sept. 2026, 26-80.218, casse partielle + question prejudicielle renvoyee a la CJUE) : la collecte de donnees biometriques aux fins d'identifier une personne physique n'est mise en oeuvre que lorsqu'elle est absolument necessaire a la realisation des objectifs concrets poursuis et que ceux-ci ne peuvent pas etre atteints par des mesures constituant une ingerence de moindre gravite pour les droits et libertes de la personne (art. 10 directive (UE) 2016/680, exigence de « necessite absolue » citee VERBATIM dans la decision, tant dans la question prejudicielle que dans le moyen). r177 fondee + b177 PARTIEL convergeaient sur le trou ; proc_pen L. 89 (TAJ) et R. 17 ne contiennent aucune exigence de necessite absolue pour la biometrie ; csi L. 14 ne vise que les principes generaux de la directive. Reserve : la CJUE est saisie d'une question prejudicielle sur l'interpretation de l'art. 10 — la correction retablit le standard textuel cite par la decision, a reviser apres l'arret CJUE.",
+  "source": "Directive (UE) 2016/680 art. 10 (cite verbatim dans Cass. crim. 26-80.218, JURITEXT000055189058)",
+  "option": "",
+  "reserve": "Question prejudicielle pendante devant la CJUE sur l'art. 10 dir. 2016/680 — reviser apres l'arret."
  },
  {
   "id": "2-74",
@@ -19527,6 +19618,19 @@
   "reserve": ""
  },
  {
+  "id": "T-726",
+  "code": "transports",
+  "articles": [
+   "L38"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17, lot 183 (Cass. soc. 2 juil. 2026, 26-40.006, QPC — non-lieu a renvoi) : l'article L. 6525-1 du code des transports exclut le personnel navigant de l'aviation civile des regles du code du travail relatives au travail de nuit (verbatim verifie dans transports_ancien.txt : « Les articles L. 3121-16, L. 3122-1 a L. 3122-24, L. 3131-1 a L. 3131-3 du code du travail ne s'appliquent pas au personnel navigant de l'aviation civile » ; la QPC sur la constitutionnalite de cette exclusion a ete ekartee). r183 fondee + b183 MANQUE d'accord ; l'art. 38 ne maintient que L. 6121-1 a L. 6123-3, le bloc L. 6511-1..L. 6527-10 est ABROGE, aucune ligne de registre (6525 absent du registre). Retablissement par clause de maintien (forme usuelle du projet, cf. art. 20 ceseda, art. 15 urbana).",
+  "source": "Code des transports art. L. 6525-1 (transports_ancien.txt, VIGUEUR) ; Cass. soc. 26-40.006 (JURITEXT000054392420)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-1",
   "code": "travail",
   "articles": [
@@ -20730,6 +20834,19 @@
   "reserve": ""
  },
  {
+  "id": "T-727",
+  "code": "travail",
+  "articles": [
+   "L103"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17, lot 183 (Cass. soc. 25 nov. 2026, 25-19.479) : en l'absence d'accord collectif determinant des garanties au moins aussi favorables, les representants du personnel et representants syndicaux dont les heures de delegation sur l'annee depassent 30 % de la duree de travail beneficient d'une evolution de remuneration, au sens de l'article L. 3221-3, au moins egale aux augmentations generales et a la moyenne des augmentations individuelles (art. L. 2141-5-1, existence et texte verifies dans Code du travail,.xml VIGUEUR ; le moyen de la decision cite le mecanisme et la Cour l'a examine). r183 fondee + b183 MANQUE d'accord ; l'art. 14 (liberte syndicale) ne la reprend pas, l'art. 103 §4 ne maintient que R. 713-14, la concordance art. 14 SIMPLIFIE L. 2141-1..L2141-5 (plage ne couvrant pas L. 2141-5-1), aucune ligne de registre. Retablissement par clause de maintien avec glose inline rimee au verbatim.",
+  "source": "Code du travail art. L. 2141-5-1 (Code du travail,.xml, VIGUEUR) ; Cass. soc. 25-19.479 (JURITEXT000055166663)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-22",
   "code": "urba_construction",
   "articles": [
@@ -21556,6 +21673,32 @@
   "position": "",
   "regle": "Vague red/blue 14 (CAA Lyon 24LY02728, 3 dec. 2026) : lorsque le refus d'une autorisation d'urbanisme trouve son fondement dans un document d'urbanisme dont l'annulation ou l'illegalite est prononcee, cette annulation ou cette illegalite entraine l'annulation du refus, sauf substitution de base legale ou de motifs par le juge (ancien L. 600-12-1 al. 2, etat VIGUEUR verifie dans Code de l'urbanisme,.xml ; regle enoncee par la cour au considering 3). r171 fondee + b171 PARTIEL ; art. 24 publié ne reprend que l'effet de l'ancien L. 600-12 (remise en vigueur du document anterieur) ; concordance art. 22 ne vise que L. 600-12-2 ; T-301 cite la plage L. 600-1-2 a L. 600-12-2 generiquement sans enumerer cette regle.",
   "source": "Code de l'urbanisme art. L. 600-12-1 (Code de l'urbanisme,.xml, VIGUEUR) ; CAA Lyon 24LY02728 (CETATEXT000055232589) considering 3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-732",
+  "code": "urba_construction",
+  "articles": [
+   "L15"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 17, lot 183 (CAA, 24 nov. 2026 — permis d'aménager littoral, Morbihan) : les proprietes privees riveraines du domaine public maritime sont grevées sur une bande de trois metres d'une servitude destinee a assurer exclusivement le passage des pietons, modifiable par decision motivee (anciens L. 121-31 et L. 121-32, cites VERBATIM par la cour dans son considerant : « Les proprietes privees riveraines du domaine public maritime sont greves sur une bande de trois metres de largeur d'une servitude destinee a assurer exclusivement le passage des pietons. »). r183 fondee + b183 MANQUE ; l'art. 13 ne maintient que le principe du libre acces au rivage, l'art. 60 abroge le reste, R. 39 abroge tout l'ancien reglementaire, aucune ligne de registre (121-31 absent). Retablissement par clause de maintien au sein de la clause de l'art. 15. Reserve : le volet « qualite du demandeur de permis » (ancien R. 423-1) signale par r183 n'a pas ete verifie (texte non extrait) — non traite ce tour.",
+  "source": "Code de l'urbanisme art. L. 121-31 et L. 121-32 (cites verbatim dans CETATEXT000055142416)",
+  "option": "",
+  "reserve": "Volet R. 423-1 (qualite du demandeur) non verifie — a relire."
+ },
+ {
+  "id": "T-734",
+  "code": "urba_construction",
+  "articles": [
+   "L4"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 41, lacune lue par les lecteurs (CAA Lyon 3 dec. 2026, 26LY01395 — centrale photovoltaique en secteur de carte communale) : dans les secteurs où les constructions ne sont pas admises, les constructions et installations necessaires a des equipements collectifs ou a l'exploitation agricole ou forestiere ne peuvent etre autorisees que lorsqu'elles ne sont pas incompatibles avec l'exercice d'une activite agricole, pastorale ou forestiere sur le terrain et qu'elles ne portent pas atteinte a la sauvegarde des espaces naturels ou des paysages (art. L. 161-4 C. urb., verbatim integral verifie dans Code de l'urbanisme,.xml, etat VIGUEUR, loi 2023-175 ; le moyen de la decision invoquait exactement cette compatibilite). Lecteurs l41a LACUNE haute « sans choix enregistre » ; les art. 2/4/R. 4 publies ne reprennent pas les exceptions de constructibilite ni la condition de non-incompatibilite. Regle enoncee inline, sans renvoi numerique.",
+  "source": "Code de l'urbanisme art. L. 161-4 (Code de l'urbanisme,.xml, VIGUEUR) ; CAA Lyon 26LY01395 (CETATEXT000055232622)",
   "option": "",
   "reserve": ""
  },
