@@ -5941,6 +5941,19 @@
   "reserve": ""
  },
  {
+  "id": "T-700",
+  "code": "cja",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 11 (CE 520715, ordonnance du 13 nov. 2026) : lorsque la condition d urgence n est pas remplie ou que la demande appareit manifestement irrecevable ou mal fondee, le juge des referes peut la rejeter par ordonnance motivee sans instruction ni audience (enonce inline de l art. L. 522-3, verifie dans cja_ancien.txt et applique par l ordonnance). T-428 ne documente pas cette regle.",
+  "source": "CJA art. L. 522-3 ; CE, n° 520715 (CETATEXT000055088338)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-cjf-1",
   "code": "cjf",
   "articles": [
@@ -10036,6 +10049,19 @@
   "reserve": ""
  },
  {
+  "id": "T-698",
+  "code": "defense",
+  "articles": [
+   "L65"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 11 (CAA Versailles 24VE03306) : tout recours contentieux d un militaire contre un acte relatif a sa situation personnelle est precede du recours administratif prealable devant la commission des recours des militaires, a peine d irrecevabilite ; ce recours n est pas requis contre les actes concernant le recrutement, l exercice du pouvoir disciplinaire ou les pensions (enonce inline de R. 4125-1 I et III, verifies dans defense_ancien.txt ; exception recrutement appliquee par la cour).",
+  "source": "Code de la defense art. R. 4125-1 I et III ; CAA Versailles 24VE03306 (CETATEXT000055079040)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-75",
   "code": "douanes",
   "articles": [
@@ -11508,6 +11534,19 @@
   "position": "",
   "regle": "Vague red/blue 8 (CE 517254, 25 nov. 2026) : par dérogation aux règles de communication du CJA, les mémoires en défense et ultérieurs ne sont pas communiqués aux auteurs des réclamations contre les opérations électorales (énoncé inline dans l art. 42) ; R. 119 et R. 120 du code électoral VIGUEUR, dérogation non documentée au registre (T-385 ne vise pas ce point).",
   "source": "CE, n° 517254 (CETATEXT000055148970) ; code électoral art. R. 119 et R. 120 (VIGUEUR)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-699",
+  "code": "electoral",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 11 (CE 517743) : le bureau designate parmi les electeurs presents des scrutateurs sachant lire et ecrire ; si plusieurs candidats ou listes sont en presence, il leur est permis de designer respectivement les scrutateurs (enonce inline de l art. L. 65, verifie dans electoral_ancien.txt ; L. 65 appliquee par la cour). Registre T-383 ne couvre pas L. 17.",
+  "source": "Code electoral art. L. 65 ; CE, n° 517743 (CETATEXT000055088333)",
   "option": "",
   "reserve": ""
  },
