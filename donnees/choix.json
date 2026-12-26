@@ -2018,6 +2018,45 @@
   "reserve": ""
  },
  {
+  "id": "T-719",
+  "code": "ceseda",
+  "articles": [
+   "L8"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 16, lot 181 (CETATEXT000055088357, CAA, OQTF annulee) : ne peuvent faire l'objet d'une decision portant obligation de quitter le territoire francais les citoyens de l'Union europeenne ainsi que les membres de leur famille qui beneficient du droit au sejour permanent (ancien L. 251-2, lu verbatim dans ceseda_ancien.txt, etat VIGUEUR ; la cour a annule l'OQTF d'un resident permanent UE). r181 fondee ; b181 COUVERT invoquait le seul seuil « raisons graves d'ordre public » alors que l'interdiction d'OQTF est une regle distincte, contredite par l'inline de l'art. 8. Renvois numeriques vers L. 251-1 et L. 234-1 volontairement omis.",
+  "source": "CESEDA art. L. 251-2 (ceseda_ancien.txt) ; CETATEXT000055088357",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-720",
+  "code": "ceseda",
+  "articles": [
+   "L35"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 16, lot 182 (CAA Toulouse 26TL00139, CETATEXT000055290719, refus de sejour annule) : dans toute decision qui affecte de maniere directe et certaine la situation d'un enfant, l'interet superieur de l'enfant est une consideration primordiale (art. 3 CIDE, cite verbatim par la cour : « l'interet superieur de l'enfant doit etre une consideration primordiale », applicable non seulement aux decisions qui reglent la situation personnelle des mineurs mais aussi a celles qui ont pour effet d'affecter, de maniere directe et certaine, leur situation ; la cour a annule le refus de sejour pour defaut d'attention primordiale). r182 fondee ; b182 COUVERT lisait « tenir compte » (art. 35) comme suffisant alors que la cour exige le standard superieur « consideration primordiale », absent du projet. Regle enoncee inline, sans reference de traite.",
+  "source": "CIDE art. 3 (cite verbatim dans CAA Toulouse 26TL00139, CETATEXT000055290719)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-722",
+  "code": "ceseda",
+  "articles": [
+   "L19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Coquille heritee de la correction v24 (artefact de ponctuation) : retablit la phrase anterieure « l'ensemble des droits attaches au titre, notamment au sejour et au travail. La demande de renouvellement presentee apres l'expiration du titre est traitee comme une demande de premier titre et ne donne pas lieu a ce recepisse. » au lieu de la formulation fusionnee erronee. Reparation ponctuelle signalee par les lecteurs de la vague 16 (lots 179-182), verifiee sur le texte atelier et le fichier v24.",
+  "source": "Texte atelier code_ceseda_minimal, art. 19 ; fichier travail v24",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -4198,6 +4237,19 @@
   "reserve": ""
  },
  {
+  "id": "T-718",
+  "code": "cgi",
+  "articles": [
+   "L70"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 16, lot 181 (CETATEXT000055239332) : la justification de la conformite des logiciels de caisse aux exigences d'inalterabilite, de securisation, de conservation et d'archivage des donnees se fait par la production d'une attestation ou d'un certificat (ancien art. 1770 duodecies CGI et art. 286 3° bis, lus dans cgi_ancien.txt, etat VIGUEUR ; le litige portait sur l'absence d'attestation/certificat pour un logiciel de caisse). r181 fondee ; b181 MANQUE d'accord ; l'art. 70 publie enumerait les exigences mais pas le mode de justification (attestation ou certificat). Renvoi numerique vers l'art. 286 volontairement omis.",
+  "source": "CGI art. 1770 duodecies et 286 3° bis (cgi_ancien.txt) ; CETATEXT000055239332",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -5512,6 +5564,32 @@
   "position": "",
   "regle": "Vague red/blue 14 (Cass. 3e civ. 24-17185, 24 sept. 2026, CASSE ET ANNULE) : droit de retrait de l'associé de société civile et survie de sa qualité d'associé jusqu'au remboursement de la valeur de ses droits sociaux, règle supplétive dérogeable par clause statutaire (art. 1869 C. civ. cite verbatim par la cour au considerando 10 et 13 ; bloc Code civil,:1832..1873-18 ABROGE a la concordance, 1869 absent des anciens de l'art. 74). b171 MANQUE confirme ; registre civil muet (T-242 ne vise que gerance et fin des societes civiles). Ancre unique verifiee par dry-run.",
   "source": "Code civil art. 1869 (cite verbatim dans Cass. 3e civ. 24-17185, JURITEXT000055189421) ; concordance Code civil, art. 74 et bloc 1832..1873-18",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-716",
+  "code": "civil",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 16, lot 179 (Cass. 1re civ. 24-21320, 21 jan. 2026, casse partielle) : des dommages et interets peuvent etre accordes a un epoux en reparation des consequences d'une particuliere gravite qu'il subit du fait de la dissolution du mariage (defendeur a un divorce pour alteration definitive du lien conjugal n'ayant lui-meme forme aucune demande, ou divorce prononce aux torts exclusifs de son conjoint) ; cette demande, accessoire a l'action en divorce, peut etre presentee pour la premiere fois en appel tant que la decision prononçant le divorce n'a pas acquis force de chose jugée (art. 266 code civil, cite verbatim par la cour aux cons. 4-5, y compris la recevite en appel ; pas de civil_ancien.txt, verification par la citation verbatim de la decision). r179 fondee ; b179 MANQUE d'accord ; l'art. 13 publie ne reprend ni le mecanisme de dommages et interets ni la recevite en appel.",
+  "source": "Code civil art. 266 (cite verbatim dans Cass. 1re civ. 24-21320, JURITEXT000055128009)",
+  "option": "",
+  "reserve": "Ancien droit civil verifie par citation verbatim de la decision (pas de civil_ancien.txt dans travail/)."
+ },
+ {
+  "id": "T-721",
+  "code": "civil",
+  "articles": [
+   "L74"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 16, lot 182 (Cass. com. 25-13014, 28 jan. 2026, rejet) : la dissolution et la liquidation d'une societe n'emportent pas, par elles-memes, l'extinction de ses dettes ; l'engagement de la caution demeure pour la garantie des obligations nees avant la dissolution (art. 1844-7 4° et 2288 code civil cites par la cour au cons. 9 ; la cour a dit que la liquidation amiable de la SCI debitrice ne eteignait pas la dette garantie et que la caution demeurait tenue). r182 fondee ; b182 COUVERT ne portait que sur la survival de la personnalite morale pour les besoins de la liquidation ; l'art. 74 publie (modifie T-704) n'enonçait pas la non-extinction des dettes ni le maintien de l'engagement de la caution. Regle enoncee inline, sans renvoi numerique.",
+  "source": "Code civil art. 1844-7 4° et 2288 (cites dans Cass. com. 25-13014, JURITEXT000055190565)",
   "option": "",
   "reserve": ""
  },
@@ -7095,6 +7173,19 @@
   "position": "",
   "regle": "Vague red/blue 14 (CAA Bordeaux 24BX01638/24BX01627, 26 nov. 2026) : lorsqu'un marche renvoie a un CCAG, le décompte général et définitif est etabli dans les conditions fixées par ce cahier et le titulaire adresse un memoire de reclamation a la personne responsable du marche ; il ne peut porter devant le juge que les chefs et motifs enumeres dans ce memoire et, a defaut de saisine dans le delai fixe par le cahier, il est considere comme ayant accepte la decision et toute reclamation est irrecevable (stipulations CCAG 50.22, 50-31, 50-32 citees verbatim par la cour au considering 8 ; ancien R. 2192-16 abroge par l'art. 54 sans reprise, arretes CCAG abrogables apres 12 mois, regl. 1 4°). r174 fondee + b174 confirme le trou (seul trou : la procedure du memoire en reclamation) ; T-625 ne couvre que la prescription. Delai laisse au cahier (contractuel), pas de renvoi numerique.",
   "source": "CCAG art. 50.22, 50-31, 50-32 (cites verbatim dans CAA Bordeaux 24BX01638, CETATEXT000055159951) ; ancien R. 2192-16 (commande_publique_ancien.txt)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-723",
+  "code": "commande_publique",
+  "articles": [
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Coquilles heritees de la correction v22 (artefacts de ponctuation) dans l'art. 29 : (1) « avec les textes pris pour leur application Les creances » retabli en « ... application. Les creances » ; (2) « qui demeure en vigueur..Les cahiers » retabli en « ... en vigueur. Les cahiers ». Reparations ponctuelles signalees par les lecteurs de la vague 16, verifiees sur le texte atelier (l'ancre 2 chevauchait deux litteraux de la source : ancre raccourcie a « demeure en vigueur.. »).",
+  "source": "Texte atelier code_commande_publique_minimal, art. 29 ; fichier travail v22",
   "option": "",
   "reserve": ""
  },
@@ -12469,6 +12560,19 @@
   "position": "",
   "regle": "Vague red/blue 25 (CETATEXT000055079071, CAA) : l'autorite competente statue sur la mesure corrective dans le delai fixe par le juge (suppression du plafond de deux mois sans base, en contradiction avec l'article 9 legislatif).",
   "source": "CAA, CETATEXT000055079071 ; code de l'environnement art. L. 181-18",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-717",
+  "code": "environnement",
+  "articles": [
+   "L71"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 16, lot 181 (CETATEXT000055297118) : les sites classes ne peuvent etre detruits ni modifies dans leur etat ou leur aspect sans autorisation speciale ; le fait de detruire un site classe ou d'en modifier l'etat ou l'aspect sans cette autorisation est puni de deux ans d'emprisonnement et de 375 000 euros d'amende (ancien L. 341-10 al. 1 et L. 341-19 III, lus dans environnement_ancien.txt, etat VIGUEUR ; la cour a constate des travaux sans autorisation sur un site classe). r181 fondee ; b181 MANQUE d'accord ; l'art. 71 publie posait le regime d'autorisation mais ni l'interdiction de detruire/modifier ni la sanction penale. Regle enoncee inline, sans renvoi numerique.",
+  "source": "Code de l'environnement art. L. 341-10 et L. 341-19 (environnement_ancien.txt) ; CETATEXT000055297118",
   "option": "",
   "reserve": ""
  },
@@ -19406,6 +19510,19 @@
   "position": "",
   "regle": "Redevances aéroportuaires : fixation selon les règles de fixation des prix des services rendus du code de commerce ; en délégation de service public, tarifs fixés sur proposition du concessionnaire après approbation de l'autorité concédante, et tarifs de l'exploitant conformes à ceux approuvés par le concédant (énoncé inline).",
   "source": "C. transports art. L. 6325-1 et R. 6325-1 ; CAA Douai 26DA00397 (CETATEXT000055297187) §8-9",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-715",
+  "code": "transports",
+  "articles": [
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 16, lot 179 (Cass. crim. 24-85190, 14 jan. 2026, rejet) : est consideree comme gens de mer toute personne salariee ou non salariee exerçant a bord d'un navire une activite professionnelle a quelque titre que ce soit ; est considere comme marin tout gens de mer exerçant une activite directement liee a l'exploitation du navire, notamment a sa marche, sa conduite ou son entretien (ancien L. 5511-1 et R. 5511-1, lus dans transports_ancien.txt, etat VIGUEUR ; la cour a qualifie le requireur de « marin » au sens de ces textes pour ecarter la prescription, cons. 4-6). r179 fondee ; b179 COUVERT ne portait que sur la prescription (T-387) ; l'art. 21 publie ne definissait ni gens de mer ni marin alors que la qualification commande le regime applicable. Definitions enoncees inline, sans renvoi numerique.",
+  "source": "Code des transports art. L. 5511-1 et R. 5511-1 (transports_ancien.txt) ; Cass. crim. 24-85190 (JURITEXT000055191413)",
   "option": "",
   "reserve": ""
  },
