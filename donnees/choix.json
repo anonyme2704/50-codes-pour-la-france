@@ -21209,6 +21209,19 @@
   "reserve": ""
  },
  {
+  "id": "T-697",
+  "code": "urba_construction",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 10 (CAA Bordeaux 24BX02809) : dans les secteurs deja urbanises autres que les agglomerations, bourgs et villages, des constructions et installations peuvent etre autorisees en dehors de la bande littorale de cent metres et des espaces proches du rivage, a des fins exclusives d amelioreation de l offre de logement ou d hebergement et d implantation de services publics, sans etendre le perimetre bati existant ni modifier significantly ses caracteristiques (enonce inline de l art. L. 121-8 al. 2, sans mecanisme SCoT/PLU ni renvoi numerique) ; regle absente de l art. 13 publie, registre muet, aucune clause de maintien ne vise L. 121-8.",
+  "source": "Code de l urbanisme art. L. 121-8 al. 2 ; CAA Bordeaux 24BX02809 (CETATEXT000055142403)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-voirie-1",
   "code": "voirie",
   "articles": [
