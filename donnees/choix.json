@@ -5685,6 +5685,19 @@
   "reserve": "Ancien droit civil verifie par citation verbatim de la decision (pas de fichier ancien civil)."
  },
  {
+  "id": "T-756",
+  "code": "civil",
+  "articles": [
+   "L59"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 21, differé leve (JURITEXT000055189428) : la condition suspensive est reputee accomplie si celui qui y avait interet en a empeche l accomplissement — citation VERBATIM de la cour, Reponse de la Cour par. 9 (art. 1304-3 al. 1er C. civ.) ; civil_ancien.txt absent, precedent T-716. Enonce inline dans l art. 59. Reserve : l application restrictive (pas reputee accomplie quand c est l autre partie qui a provoquee la defaillance) est jurisprudentielle.",
+  "source": "Cass., JURITEXT000055189428, par. 9 (art. 1304-3 C. civ.)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -16686,6 +16699,19 @@
   "source": "CPP art. 173 al. 3 (code_procedure_penale.xml, VIGUEUR) ; Cass. crim. 10 nov. 2026 (JURITEXT000055193409)",
   "option": "",
   "reserve": "Dispositif de l'affaire (pourvoi irrecevable) ne reposant pas clairement sur l'art. 173 al. 3 — a confirmer."
+ },
+ {
+  "id": "T-757",
+  "code": "proc_pen",
+  "articles": [
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 21, lot 200 (JURITEXT000055143285) : maintien de l art. 183 CPP (notification des ordonnances de reglement, de renvoi et de mise en accusation) — verbatim verifie dans code_procedure_penale.xml VIGUEUR ; absent du publie, notification irreguliere indémontrable. Clause de maintien, forme usuelle.",
+  "source": "CPP art. 183 (code_procedure_penale.xml, VIGUEUR) ; JURITEXT000055143285",
+  "option": "",
+  "reserve": ""
  },
  {
   "id": "2-74",
