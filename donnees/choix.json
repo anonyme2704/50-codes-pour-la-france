@@ -5954,6 +5954,19 @@
   "reserve": ""
  },
  {
+  "id": "T-701",
+  "code": "cja",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13 (CAA Marseille 26MA00688, 14 dec. 2026) : la demande d aide juridictionnelle n interrompt le delai de recours que si elle est relative a CE recours (la cour a rejete la requete comme tardive, la demande AJ ne concernant pas le recours engage) ; complete T-623 en ajoutant inline « relative a ce recours » dans la phrase de L. 22. r169 fondee + b169 PARTIEL d accord.",
+  "source": "CAA Marseille 26MA00688 (CETATEXT000055259132) ; complete T-623",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "R-cjf-1",
   "code": "cjf",
   "articles": [
@@ -7773,6 +7786,19 @@
   "position": "",
   "regle": "Vague red/blue 25 (JURITEXT000055177105, Cass. com.) : lorsque le juge a ordonne le placement sous sequestre provisoire des pieces demandees pour proteger le secret des affaires, la mesure est levee et les pieces transmises au requerant s'il n'est pas saisi d'une demande de modification ou de retraction dans un delai d'un mois a compter de la signification.",
   "source": "Cass. com., JURITEXT000055177105 ; code de commerce art. R. 153-1",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-702",
+  "code": "commerce",
+  "articles": [
+   "L124"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13 (Cass. com. 23-18793, CASSE) : a la demande du liquidateur, lorsque la prestation du debiteur ne porte pas sur le paiement d une somme d argent, la resiliation est prononcee par le juge-commissaire si elle est necessaire aux operations de liquidation et ne porte pas une atteinte excessive aux interets du cocontractant (enonce inline de L. 641-11-1 IV, verifie dans commerce_ancien.txt ; la cour a casse pour ne pas avoir verifie ce point). b167 MANQUE confirme, registre commerce muet.",
+  "source": "Code de commerce art. L. 641-11-1 IV ; Cass. com. 23-18793 (JURITEXT000054929152)",
   "option": "",
   "reserve": ""
  },
@@ -14717,6 +14743,19 @@
   "position": "",
   "regle": "Vague red/blue 25 (JURITEXT000055193503, Cass. com.) : les recours contre les decisions du directeur general de l'INPI sont des recours en annulation (controle de legalite sans substitution d'appreciation), sauf pour les decisions de nullite, de decheance ou d'opposition, qui sont des recours en reformation.",
   "source": "Cass. com., JURITEXT000055193503 ; CPI art. L. 411-4 et R. 411-19",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-703",
+  "code": "pi",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 13 (Cass. 24-14680, REJETTE) : le droit au titre de propriete industrielle appartient a l inventeur ou a son ayant cause (enonce inline de L. 611-6 al. 1, verifie dans pi_ancien.txt et cite par la cour au considering 11) ; regle absente du code pi publie hors inventions de salaries. b167 MANQUE confirme ; lignes de registre pi lues (2-72, R-pi-4, T-496 a T-498, T-571) : aucune ne documente cette omission comme choix.",
+  "source": "Code de la propriete intellectuelle art. L. 611-6 ; Cass. 24-14680 (JURITEXT000054339856)",
   "option": "",
   "reserve": ""
  },
