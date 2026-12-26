@@ -21185,6 +21185,19 @@
   "reserve": ""
  },
  {
+  "id": "T-763",
+  "code": "travail",
+  "articles": [
+   "L123"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Lacune vague 46 / batch206 confirmée (JURITEXT000055193486, b206 MANQUE d'accord) : audition par les agents de contrôle de l'inspection du travail. Ancien L. 8271-6-1 al. 1 (verbatim Code du travail,.xml VIGUEUR : entendre « en quelque lieu que ce soit et avec son consentement » tout employeur ou personne rémunérée) législatif abrogé par L. 103 §1 (pas de transposition UE ; §4 ne maintient que R. 713-14 et L. 2141-5-1), absent de tout le travail publié, concordance abat le bloc L. 8261-1..L8291-3, aucun choix au registre. Règle rétablie inline dans l'art. 123 §2, rimée au verbatim (al. 1, sans le renvoi à L. 8271-1-2), sans renvoi numérique.",
+  "source": "Code du travail art. L. 8271-6-1 al. 1 (Code du travail,.xml, VIGUEUR) ; JURITEXT000055193486",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-22",
   "code": "urba_construction",
   "articles": [
