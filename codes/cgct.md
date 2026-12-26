@@ -294,7 +294,7 @@ Les marchés publics, délégations de service public, concessions locales, empr
 
 **Article 52. Modalités ordonnées de retrait d'un EPCI**
 
-Lorsqu'une commune se retire d'un EPCI en application de l'article 14, la répartition des biens, emprunts et personnels affectés aux compétences reprises est arrêtée par accord amiable ou, à défaut, par le représentant de l'État dans les six mois de sa saisine.
+Lorsqu'une commune se retire d'un EPCI en application de l'article 14, la répartition des biens, emprunts et personnels affectés aux compétences reprises est arrêtée par accord amiable ou, à défaut, par le représentant de l'État dans les six mois de sa saisine. Demeure en vigueur, en tant qu'il n'est pas contraire au présent code, l'article L. 5211-25-1 du code général des collectivités territoriales antérieur, relatif à la répartition des biens et du solde de l'encours de la dette en cas de retrait ou de rétrocession d'une compétence transférée.
 
 
 **Article 53. Respect des lois organiques**

@@ -2761,6 +2761,19 @@
   "reserve": ""
  },
  {
+  "id": "T-754",
+  "code": "cgct",
+  "articles": [
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 20, lot 197 (CETATEXT000055088269, retrocession de competences d'un EPCI a ses communes) : maintien de l'art. L. 5211-25-1 CGCT antérieur (verbatim verifie dans cgct_ancien.txt : « En cas de retrait de la competence transferee a un EPCI : 1° Les biens meubles et immeubles... sont restitues aux communes anterieurement competentes... Le solde de l'encours de la dette transferee... est egalement restitue ») — le principe d'equite de ce texte a ete applique par la cour ; l'art. 52 publie ne couvre que le retrait d'une commune et l'art. 14 maintain L. 5211-19 qui renvoie a un article abroge. Clause de maintien, forme usuelle.",
+  "source": "CGCT art. L. 5211-25-1 (cgct_ancien.txt) ; CETATEXT000055088269",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-35",
   "code": "cgfp",
   "articles": [
@@ -3332,6 +3345,19 @@
   "source": "CGFP art. L. 822-12 ; CAA Nantes 25NT01596 (CETATEXT000055142418)",
   "option": "",
   "reserve": ""
+ },
+ {
+  "id": "T-748",
+  "code": "cgfp",
+  "articles": [
+   "L29"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 20, lots 197-198 + lacunes vague 44 (8 affairs IFSE/CTI : CETATEXT000055181003, …173012, …188084, …173024, …180978, …180949, …172999, …180928) : l'exclusion du CTI comme critere de modulation vaut pour la determination des GROUPES de fonctions ; le MONTANT de l'indemnite attache a chaque groupe et emploi est librement fixe par l'organe deliberant dans la limite du regime des agents de l'Etat. Holding lu (CETATEXT000055180949 par. 13/16) : la CAA Bordeaux valide la prise en compte du CTI pour le montant (« le montant meme de l'IFSE attache a un groupe d'emploi et a un emploi n'est pas conditionne par les criteres professionnels fixes par le decret du 20 mai 2014 », « sans incidence sur la legalite de cette deliberation », requetes rejetees) — six rapports d'agents convergents (r197, r198, b197, b198, l44a, l44b). T-529/T-580 (type correction) reposaient sur une lecture inversee des arrets de cette serie : revision documentee, qui reconcilie les deux lignes de jurisprudence (critere CTI illegal pour les groupes — CETATEXT000055180993/…173055 ; montant libre — serie 2023). Regle enoncee inline, rimee aux mots de la cour.",
+  "source": "CAA Bordeaux, CETATEXT000055180949 (et serie) ; decret n° 2014-513",
+  "option": "",
+  "reserve": "Revision de T-529/T-580 (lecture inversee) — les verdicts REJET des affairs du lot 192 (…180993, …173055, …180919) demeurent valables sous la regle revisee."
  },
  {
   "id": "1-1",
@@ -9723,6 +9749,19 @@
   "reserve": ""
  },
  {
+  "id": "T-755",
+  "code": "crpa",
+  "articles": [
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 20, lacune vague 44 (CETATEXT000055135806, decision implicite de rejet non motivee) : a defaut de communication des motifs dans le mois, la decision est entachee d'illegalite — holding lu : la cour applique L. 211-2 CRPA (« la decision de refus... est entachee d'un defaut de motivation et doit etre annulee », le prefet n'ayant jamais repondu a la demande de communication des motifs). L'art. 48 III publie pose l'obligation de communication dans le mois et la prorogation du delai de recours mais pas la sanction. Regle enoncee inline, rimee au holding.",
+  "source": "CRPA art. L. 211-2 applique par CETATEXT000055135806 ; art. 48 III publie lu integralement",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-32",
   "code": "csi",
   "articles": [
@@ -12681,6 +12720,32 @@
   "reserve": "Substitution substantielle (pas un simple ajout) — verifiee par dry-run corriger.py (unicite de l'ancre dans l'article et la source)."
  },
  {
+  "id": "T-752",
+  "code": "environnement",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 20, lot 196 (CETATEXT000055232679, CE) : extension de la clause de maintien de l'art. 13 de « L. 181-3 a L. 181-32 » a « L. 181-1 a L. 181-32 » — le mecanisme « tient lieu » de l'autorisation environnementale (L. 181-2, verbatim verifie dans environnement_ancien.txt et cite par le CE dans sa motivation par. 3) etait hors de la plage maintenue. Clause de maintien, forme usuelle, qualifier « non contraires » preserve.",
+  "source": "C. environnement art. L. 181-1/L. 181-2 (environnement_ancien.txt) ; CE, CETATEXT000055232679",
+  "option": "",
+  "reserve": "Le CE a aussi fonde son annulation sur la derogation especes protegees (L. 411-2) — les deux motifs sont desormais couverts."
+ },
+ {
+  "id": "T-753",
+  "code": "environnement",
+  "articles": [
+   "L57"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 20, lacune vague 44 (CETATEXT000055297070, dossier d'enregistrement d'une unite de methanisation) : l'art. 57 renvoie les demandes deposees et procedures engagees a « la loi anterieure » alors que le regime d'enregistrement est abroge par le reglement art. 11 (« le regime intermediaire d'enregistrement franco-francais [est] abroge ») — renvoi vers rien sur les pieces du dossier (R. 512-46-4, capacities techniques et financieres, applique par la cour). Maintien de l'ancien regime d'enregistrement pour les procedures en cours, conforme a l'intention de l'art. 57 lui-meme. Clause rimee aux mots de l'art. 57.",
+  "source": "CETATEXT000055297070 (R. 512-46-4 cite verbatim) ; art. 57 et reglement art. 11 du code environnement minimal publies",
+  "option": "",
+  "reserve": "L'abrogation du regime d'enregistrement pour les demandes NOUVELLES demeure voulue (reglement11) — seul le sort des procedures en cours est corrige."
+ },
+ {
   "id": "5-83",
   "code": "expropriation",
   "articles": [
@@ -14798,6 +14863,19 @@
   "source": "CE, CETATEXT000055290562 ; code des pensions art. L. 121-3, L. 121-4",
   "option": "",
   "reserve": ""
+ },
+ {
+  "id": "T-750",
+  "code": "pensions",
+  "articles": [
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 20, lacune vague 44 (CETATEXT000055239350, accidents de service des fonctionnaires civils) : les accidents de service et maladies professionnelles ouvrent droit, selon les cas, a une rente viagere d'invalidite en cas de mise a la retraite ou a une allocation temporaire d'invalidite en cas de maintien en activite, qui determinant forfaitairement la reparation au titre des consequences patrimoniales de l'atteinte a l'integrite physique — holding lu (la cour applique les art. L. 38 a L. 46 CPCR et leur articulation avec l'indemnisation sans faute). L'art. 44 abroge le CPCR et l'art. 47 ne dit pas quel regime s'applique aux droits acquis (reserve de la vague 19 desormais decitive). Regle enoncee inline, rimee aux mots du holding (precedent T-716 : le texte des art. L. 38 a L. 46 CPCR n'est pas identifiable dans pensions_ancien.txt, dont les marqueurs L. 38-L. 46 correspondent a la reversion).",
+  "source": "CAA/Cour, CETATEXT000055239350 (citation des art. L. 38 a L. 46 CPCR)",
+  "option": "",
+  "reserve": "Regle rimee au holding (texte CPCR non verifiable dans travail/) ; l'articulation precise avec l'indemnisation complementaire sans faute reste a preciser sur une affaire dedicated."
  },
  {
   "id": "2-69",
@@ -19406,6 +19484,19 @@
   "reserve": "La recuperation de l'indu repose aussi sur la convention d'objectifs et de financement (contrat) ; la clause maintain le cadre statutaire de l'action sociale des CAF."
  },
  {
+  "id": "T-749",
+  "code": "secu",
+  "articles": [
+   "L70"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 20, lot 198 (Cass. 2e civ. 15 oct. 2026, JURITEXT000055128301, faute inexcusable) : la rente et l'indemnite en capital ne reparent PAS le deficit fonctionnel permanent — holding lu : « l'indemnite en capital versee a la victime d'un accident du travail ou d'une maladie professionnelle ne repare pas le deficit fonctionnel permanent » (L. 434-1, L. 434-2, L. 452-2, L. 452-3 CSS, ce dernier tel qu'interprete par la QPC 2010-8 ; Ass. plén. 20 janv. 2023). L'art. 70 publiait l'issue inverse (« part fonctionnelle reparant le deficit fonctionnel permanent ») sans choix documente d'inversion (T-262 = ligne de domaine droit_actuel, pas un choix). Substitution rimee au verbatim de la cour.",
+  "source": "Cass. 2e civ. 15 oct. 2026 (JURITEXT000055128301) ; CSS L. 452-3",
+  "option": "",
+  "reserve": "Art. 71 (reparation integrale des prejudices « non couverts par le present code ») lu partiellement — avec T-749 le DFP est « non couvert » donc reparable ; lecture integrale de l'art. 71 a confirmer."
+ },
+ {
   "id": "5-67",
   "code": "transports",
   "articles": [
@@ -21868,6 +21959,19 @@
   "position": "",
   "regle": "Vague red/blue 19, lot 193 (CAA Paris 26PA01977, 17 dec. 2026) : le sursis a statuer doit etre motive et ne peut exceder deux ans. Holding lu : la cour cite VERBATIM l'art. L. 424-1 C. urb. (« Le sursis a statuer doit etre motive et ne peut excéder deux ans. », par. 9) ; verbatim verifie aussi dans Code de l'urbanisme,.xml, etat VIGUEUR (loi 2021-1104). Le litige portait sur un sursis de deux ans pendant l'elaboration d'un PLUi. r193 fondee ; b193 COUVERT ne portait que sur les conditions de fond. L'art. 16 publie (5°) pose « Il peut etre sursis a statuer par decision motivee » et les conditions (document en cours d'elaboration, debat sur les orientations generales du PADD, projet de nature a compromettre) SANS le plafond de duree — un sursis illimite serait possible sous le projet, sans choix au registre (concordance art. 16 : bloc L. 424-1..L. 424-9 SIMPLIFIE). Regle enoncee inline, rimee au verbatim.",
   "source": "C. urbanisme art. L. 424-1 (Code de l'urbanisme,.xml, VIGUEUR ; cite verbatim par CAA Paris 26PA01977, CETATEXT000055290585)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-751",
+  "code": "urba_construction",
+  "articles": [
+   "L4"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 20, lacune vague 44 (CETATEXT000055086550, refus d'abrogation d'un classement en zone agricole) : peuvent etre classes en zone agricole les secteurs de la commune, equipes ou non, a proteger en raison du potentiel agronomique, biologique ou economique des terres agricoles (R. 151-22 C. urb., verbatim verifie dans Code de l'urbanisme,.xml VIGUEUR ; applique par la cour pour justifier le classement). Absent du publie (reglement40 ne maintain pas le reglementaire anterieur). Maintien par clause rimee au verbatim, forme usuelle.",
+  "source": "C. urbanisme art. R. 151-22 (Code de l'urbanisme,.xml, VIGUEUR) ; CETATEXT000055086550",
   "option": "",
   "reserve": ""
  },
