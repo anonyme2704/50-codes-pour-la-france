@@ -16753,6 +16753,19 @@
   "reserve": ""
  },
  {
+  "id": "T-764",
+  "code": "proc_pen",
+  "articles": [
+   "L45"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Complément de T-762 (JURITEXT000055278893, vague 46 / batch206, r206 fonde d'accord) : le motif réel de la cassation était le mode de computation du délai de dépôt des mémoires — la cour a jugé que les trois jours de l'art. 198 CPP se décomptent en JOURS CALENDAIRES et non ouvrables (holding lu dans la décision). Ajout de « calendaires » inline dans l'art. 45, rimé au holding de la cour (précédent T-716), sans renvoi numérique.",
+  "source": "CPP art. 198 (code_procedure_penale.xml, VIGUEUR) ; holding de la décision JURITEXT000055278893",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
