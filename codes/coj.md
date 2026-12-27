@@ -486,9 +486,7 @@ Sont abrogées les dispositions réglementaires antérieures du code de l'organi
 
 2° des dispositions réglementaires prises pour l'application des règles législatives relatives à la composition et à la compétence d'attribution des juridictions pénales, spécialisées et d'exception que l'article 44 de la partie législative maintient en vigueur, qui demeurent applicables aussi longtemps que ces règles ;
 
-3° des dispositions réglementaires relatives aux juridictions commerciales et à leurs greffes, transférées par l'article 150 du Code de commerce minimal ;
-
-4° des dispositions réglementaires prises pour l'application des articles L. 111-10, L. 111-11, L. 215-5 à L. 216-2, L. 314-1 et L. 511-1 à L. 563-1 du code antérieur, que l'article 44 de la partie législative maintient. Les instances en cours sont régies par l'article 38 de la partie législative. L'abrogation est sans effet sur les décisions individuelles prises sur le fondement des dispositions abrogées.
+3° des dispositions réglementaires relatives aux juridictions commerciales et à leurs greffes, transférées par l'article 150 du Code de commerce minimal. Les instances en cours sont régies par l'article 38 de la partie législative. L'abrogation est sans effet sur les décisions individuelles prises sur le fondement des dispositions abrogées.
 
 
 **Article R. 20. Entrée en vigueur**
