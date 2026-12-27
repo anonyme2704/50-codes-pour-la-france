@@ -433,7 +433,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 11 (CETATEXT000055097828) : l'interdiction de déplacement peut être prononcée contre les supporters faisant l'objet d'une mesure d'interdiction de stade (art. L. 332-16-1 et L. 332-16-2 du code du sport).",
+  "regle": "Le ministre de l'intérieur peut interdire le déplacement, et le préfet restreindre la liberté d'aller et de venir, des personnes se prévalant de la qualité de supporter ou se comportant comme tel dont la présence est susceptible d'occasionner des troubles graves pour l'ordre public ; la mesure est motivée, limitée dans le temps et proportionnée.",
   "source": "CETATEXT000055097828 ; code du sport art. L. 332-16-1",
   "option": "",
   "reserve": ""
@@ -446,7 +446,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague 50, lot 224 (CETATEXT000055297079, interdiction de stade) : le pouvoir du préfet d'imposer l'obligation de répondre aux convocations (3e al. anc. L. 332-16, verbatim + proportionnalité, cons. 10-11) a disparu ; R. 332-4 à R. 332-6 abrogés ; contraire à l'arrêt et au registre R-activites-8. r224 FONDEE, b224 PARTIEL (reconnaît le trou). Arbitrage arb224_s6 : CORRECTION amendée — rétablit inline le pouvoir de convocations à l'art. 32 (loi), ancre unique.",
+  "regle": "Le préfet peut imposer, par le même arrêté, à la personne interdite de stade de répondre aux convocations au moment des manifestations visées ; l'obligation est proportionnée au comportement de la personne et suppose qu'elle entende manifestement se soustraire à l'interdiction.",
   "source": "C. sécurité intérieure antérieur art. L. 332-16 al. 3 (activites_ancien.txt) ; CETATEXT000055297079, cons. 10-11 ; registre R-activites-8",
   "option": "",
   "reserve": ""
@@ -740,7 +740,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 8 (CE 507777, 7 déc. 2026) : constitue une réclamation toute demande en réparation amiable ou contentieuse formée par la victime ou ses ayants droit, adressée à l assuré ou à son assureur ; le contrat garantit les sinistres dont la première réclamation est formée pendant sa période de validité, ce qui détermine la priorité entre contrats successifs (énoncé inline, lève le renvoi vers rien de l art. 7) ; L. 251-2 VIGUEUR.",
+  "regle": "En assurance de responsabilité médicale, la saisine du juge des référés aux fins d'expertise mettant en cause l'assuré ou son assureur constitue une réclamation ; le contrat en vigueur au moment de la première réclamation est appelé en priorité.",
   "source": "Code des assurances art. L. 251-2 (VIGUEUR) ; CE, n° 507777 (CETATEXT000055207121)",
   "option": "",
   "reserve": ""
@@ -1208,7 +1208,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Manche red/blue (décision JURITEXT000055221411, Cass. civ. 1, 9 déc. 2026, n° T 25-20.218) : en cas de doute sur la minorité d'une personne se déclarant mineure non accompagnée, la minorité est présumée (art. 8 CEDH ; art. 3 CIDE).",
+  "regle": "Pendant l'évaluation, la personne se déclarant mineure non accompagnée est présumée mineure en cas de doute ; cette présomption simple n'a pas d'autre incidence sur la preuve devant le juge des enfants, qui apprécie la vraisemblance de l'âge au vu de l'ensemble des éléments.",
   "source": "CEDH art. 8 ; CIDE art. 3 ; décision JURITEXT000055221411",
   "option": "",
   "reserve": ""
@@ -1234,7 +1234,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 7 (CETATEXT000055142366, CAA) : l'autorité tarifaire fonde le budget de clôture d'un établissement sur le compte administratif et les coûts de fermeture (art. R. 314-46 et R. 314-52 du CASF).",
+  "regle": "L'autorité de tarification fixe le tarif de clôture au vu du compte administratif du dernier exercice et détermine les charges de fermeture à prendre en compte ; elle peut les refuser lorsque la fermeture résulte d'erreurs ou d'irrégularités graves de gestion.",
   "source": "CAA, CETATEXT000055142366 ; CASF art. R. 314-46, R. 314-52",
   "option": "",
   "reserve": ""
@@ -1843,7 +1843,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 2 (CETATEXT000055188143, CE/CAA) : lorsqu'une décision notifiée par lettre recommandée revient à l'administration, la notification est réputée accomplie à la date de première présentation à l'adresse de l'intéressé.",
+  "regle": "Le pli recommandé retourné à l'administration vaut notification à la date de sa présentation, si l'enveloppe, une attestation postale ou d'autres éléments prouvent le dépôt d'un avis d'instance.",
   "source": "CE/CAA, CETATEXT000055188143",
   "option": "",
   "reserve": ""
@@ -1869,7 +1869,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 4 (CETATEXT000055086604, CE) : en cas de doute sur l'âge de l'étranger, la minorité est présumée jusqu'à ce que l'autorité judiciaire compétente ait statué définitivement (art. 3 de la CIDE ; art. L. 611-3 CESEDA).",
+  "regle": "L'étranger mineur ne peut faire l'objet d'une obligation de quitter le territoire ; l'âge s'apprécie au vu de l'ensemble du dossier, sans qu'une évaluation de minorité ou un examen médical soit un préalable obligatoire lorsque la majorité est établie.",
   "source": "CE, CETATEXT000055086604 ; CIDE art. 3 ; CESEDA art. L. 611-3",
   "option": "",
   "reserve": ""
@@ -1882,7 +1882,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 5 (CETATEXT000055297192, CAA) : en cas de notification irrégulière de la décision et des voies et délais de recours (défaut de remise de copie, mentions erronées), le délai de recours n'est pas opposable, pour garantir le droit à un recours effectif (art. 13 CEDH, art. 47 de la Charte DFUE).",
+  "regle": "Les délais de recours ne sont opposables que s'ils sont mentionnés, avec les voies de recours, dans la notification ; si celle-ci indique par erreur un délai plus long, ce délai est seul opposable.",
   "source": "CAA, CETATEXT000055297192 ; CEDH art. 13 ; Charte DFUE art. 47",
   "option": "",
   "reserve": ""
@@ -1921,7 +1921,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 21 (CETATEXT000055135896, CAA) : la demande de renouvellement doit être présentée avant l'expiration du titre ; présentée après, elle est traitée comme une demande de premier titre et ne donne pas lieu au récépissé.",
+  "regle": "La demande de renouvellement présentée après l'expiration du titre est traitée comme une demande de premier titre ; le récépissé délivré autorise la présence en France sans prolonger les droits attachés au titre expiré.",
   "source": "CAA, CETATEXT000055135896 ; CESEDA art. R. 431-5",
   "option": "",
   "reserve": ""
@@ -1986,7 +1986,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 7 (CAA Toulouse 25TL02509) : le jeune majeur confie a l'ASE ou a un tiers digne de confiance ENTRE seize et dix-huit ans, justifiant d'une formation depuis au moins six mois (enonce inline) ; leve l'inversion d'age du 4° de l'article 11 (« au plus tard a seize ans ») avec l'article L. 435-3 maintenu par la clause de l'article 20.",
+  "regle": "Le jeune confié au plus tard le jour de ses seize ans a droit au titre Vie familiale ; celui confié entre seize et dix-huit ans, en formation qualifiante depuis au moins six mois, peut seulement recevoir à titre exceptionnel, dans l'année de ses dix-huit ans, un titre de travail.",
   "source": "CESEDA art. L. 435-3 (maintenu par la clause de l'art. 20) ; CAA Toulouse 25TL02509 (CETATEXT000055290712)",
   "option": "",
   "reserve": ""
@@ -1999,7 +1999,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 7 (CAA Bordeaux 26BX00301) : le 5° de l'article 11 est reserve a l'etranger qui n'entre dans aucune categorie ouvrant droit a un autre titre de sejour ou au regroupement familial (enonce inline) ; retablit la limite de champ de l'article L. 423-23 maintenu par la clause de l'article 11, condition qui a decide du litige.",
+  "regle": "Le 5° de l'article 11 est réservé à l'étranger qui n'entre ni dans les catégories familiales des 1° à 4° ni dans celles qui ouvrent droit au regroupement familial.",
   "source": "CESEDA art. L. 423-23 (maintenu par la clause de l'art. 11) ; CAA Bordeaux 26BX00301 (CETATEXT000055097763)",
   "option": "",
   "reserve": ""
@@ -2012,7 +2012,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 14 (CAA Douai 25DA01703, 12 nov. 2026) : lorsque le dossier de la demande est incomplet, le silence garde par l'administration vaut refus implicite d'enregistrement (et non decision implicite de rejet) et le refus d'enregistrer une demande dont le dossier est incomplet ne constitue pas une decision faisant grief (considerings 4 et 5 de la cour, fondes sur l'ancien R. 431-10 : deliverance du recepisse et intervention de la decision subordonnees a la production des documents). r171 fondee + b171 PARTIEL (rien ne disait le non-grief) ; concordance art. 19 (L. 431-3, L. 433-3 SIMPLIFIE) et registre muets sur l'enregistrement.",
+  "regle": "Le refus d'enregistrer une demande ne fait pas grief lorsqu'il manque effectivement un justificatif d'état civil ou de nationalité, ou une autre pièce requise dont l'absence rend l'instruction impossible ; le silence vaut alors refus implicite d'enregistrement.",
   "source": "CAA Douai 25DA01703 (CETATEXT000055086594) considerings 4-5 ; ancien R. 431-10 (ceseda_ancien.txt)",
   "option": "",
   "reserve": ""
@@ -2038,7 +2038,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 16, lot 181 (CETATEXT000055088357, CAA, OQTF annulee) : ne peuvent faire l'objet d'une decision portant obligation de quitter le territoire francais les citoyens de l'Union europeenne ainsi que les membres de leur famille qui beneficient du droit au sejour permanent (ancien L. 251-2, lu verbatim dans ceseda_ancien.txt, etat VIGUEUR ; la cour a annule l'OQTF d'un resident permanent UE). r181 fondee ; b181 COUVERT invoquait le seul seuil « raisons graves d'ordre public » alors que l'interdiction d'OQTF est une regle distincte, contredite par l'inline de l'art. 8. Renvois numeriques vers L. 251-1 et L. 234-1 volontairement omis.",
+  "regle": "Les citoyens de l'Union européenne et les membres de leur famille qui bénéficient du droit au séjour permanent ne peuvent faire l'objet d'une obligation de quitter le territoire français (ancien L. 251-2 ; l'arrêt cité ne tranche que la recevabilité).",
   "source": "CESEDA art. L. 251-2 (ceseda_ancien.txt) ; CETATEXT000055088357",
   "option": "",
   "reserve": ""
@@ -2077,7 +2077,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 17, lot 185 (CAA Toulouse 10 nov. 2026, 24TL02155) : pour le titre « soins », la condition d'entree reguliere n'est pas opposable (ancien L. 425-9, verbatim verifie dans ceseda_ancien.txt : « La condition prevue a l'article L. 412-1 n'est pas opposable. », phrase citee par la cour dans son considerant ; la requerante, entree en 2018, avait invoque L. 425-9). r185 fondee ; b185 CHOIX invoquait la ligne 4-3 — or 4-3 concerne l'admission exceptionnelle (L. 435-1, art. 20) et sa reserve vise l'asile, les statuts protectes et la vie familiale ; le titre soins (art. 21) ne figure pas dans la liste de reserves de l'art. 20 inline et l'art. 21 publie omettait la non-opposabilite ; la ligne de registre 4-14 ne documente que les criteres de gravite. Regle enoncee inline sans renvoi numerique (L. 412-1 omis).",
+  "regle": "Pour le titre « soins », la production d'un visa de long séjour n'est pas exigée (anciens L. 425-9 et L. 412-1).",
   "source": "CESEDA art. L. 425-9 (ceseda_ancien.txt, VIGUEUR) ; CAA Toulouse 24TL02155 (CETATEXT000055086603)",
   "option": "",
   "reserve": "Tension avec le choix 4-3 documentee : 4-3 vise L. 435-1 (admission exceptionnelle), pas le titre soins de l'art. 21."
@@ -2155,7 +2155,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 49, lot 220 (CETATEXT000055271197, CAA Bordeaux 26BX01822, gravité haute) : cons. 11 — le préfet pouvait refuser le délai de départ volontaire pour le seul 1° de l'art. L. 612-3 (entrée irrégulière sans demande de titre de séjour, risque de fuite regardé comme établi). Contradiction interne confirmée : la liste inline de l'art. 35 ne reprend que les cas 4°, 5°, 7°, 8° de L. 612-3 ; les cas 1°, 2°, 3°, 6° en sont omis ; or R. 19 (texte effectif vérifié) rend la liste EXCLUSIVE (« seuls critères énumérés à l'article 35 ») et la clause de maintien écarte les textes contraires : le motif décisif serait neutralisé, inversant la solution. T-367 ramène au droit actuel. r220 FONDEE, b220 PARTIEL (constate le même trou). Arbitrage arb220_s6 : CORRECTION amendée — ajout inline à l'art. 35 (loi) des cas 1°, 2°, 3° et 6°, rimé strictement au verbatim de ceseda_ancien.txt [L. 612-3] (chapeau « sauf circonstance particulière ») et du cons. 8 ; ancre unique (76 car.) ; lève la contradiction pour l'ensemble des cas 1° à 8°.",
+  "regle": "Le risque de fuite peut être regardé comme établi, sauf circonstance particulière, dans les cas des 1°, 2°, 3° et 6° de l'ancien article L. 612-3, avec leurs délais : trois mois après l'entrée pour l'étranger dispensé de visa, plus d'un mois après l'expiration du titre de séjour.",
   "source": "CESEDA antérieur art. L. 612-3 (ceseda_ancien.txt) ; CETATEXT000055271197, cons. 8 et 11 ; ceseda.json R. 19 (texte effectif)",
   "option": "",
   "reserve": ""
@@ -2168,7 +2168,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague 50, lot 225 (CETATEXT000055195487, CAA Toulouse 3 déc. 2026, jeune majeur ASE) : contradiction réelle art. 11 4° (plein droit, critère unique) / art. 20 (maintient L. 435-1 à 435-3 « non contraires » — or le régime discrétionnaire à trois critères de L. 435-3 EST contraire au 4° publié, rendant la clause inopérante) ; le registre tranche pour le rouge (T-684 a déjà aligné le 4° sur L. 435-3 ; T-729 précédent). r225 FONDEE, b225 CHOIX. Arbitrage arb225_s6 : CORRECTION amendée — alignement du 4° sur L. 435-3 (trois critères + non-opposabilité inline) à l'art. 11 (loi), point final supprimé, ancre unique.",
+  "regle": "Le jeune confié au plus tard le jour de ses seize ans a droit au titre Vie familiale ; celui confié entre seize et dix-huit ans, en formation qualifiante depuis au moins six mois, peut seulement recevoir à titre exceptionnel, dans l'année de ses dix-huit ans, un titre de travail.",
   "source": "CESEDA antérieur art. L. 435-3 (ceseda_ancien.txt) ; CETATEXT000055195487, cons. 2-4 ; registre T-684/T-729",
   "option": "",
   "reserve": ""
@@ -2181,7 +2181,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Arbitrage arb235_s6 (CETATEXT000055142407) : retrait titre : articulation 18 II / L. 432-4 maintenu art. 18. Contradiction interne confirmée (ACCORD_SUR_LE_TROU). Holding lu : la cour cite l'art. L. 432-4 (retrait possible pour simple « menace pour l'ordre public », sans condamnation) et L. 432-5, et écarte le moyen : « le requérant a donc été mis à même de présenter ses observations » — le requérant était en détention provisoire, non condamné définitivement ; le retrait est donc maintenu. Or l'art. 18 II du CESEDA minimal ne codifie le retrait que pour l'étranger « condamné définitivement pour un crime ou pour un délit puni d'au moins cinq ans d'emprisonnement », tandis que l'art. 11 maintient les art. L. 411-1 à L. 433-7 (dont L. 432-4) « en tant qu'ils ne sont pas contraires » et que la concordance dit l'art. 18 SIMPLIFIE L. 432-4 : sous lecture limitative de l'art. 18 II, le retrait serait an",
+  "regle": "Un titre de séjour peut être retiré, par décision motivée et après observations, à l'étranger dont la présence constitue une menace pour l'ordre public, même sans condamnation définitive ; pour le résident de longue durée, la menace doit être grave (ancien art. L. 432-4).",
   "source": "Voir motivation arb235_s6 ; CETATEXT000055142407",
   "option": "",
   "reserve": ""
@@ -2411,7 +2411,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 3 (CETATEXT000055013108, CE) : un bien du domaine public peut faire l'objet d'une promesse de vente conclue sous la condition suspensive de son déclassement ; à peine de nullité, la promesse comporte une clause de sauvegarde (continuité du service public, protection des libertés) et l'indemnisation en cas de non-réalisation est limitée aux dépenses engagées profitant à la personne publique (art. L. 3112-4 CGPPP).",
+  "regle": "Un bien du domaine public peut faire l'objet d'une promesse de vente si sa désaffectation est déjà décidée et si les nécessités du service justifient qu'elle prenne effet dans un délai fixé par la promesse ; un motif de continuité du service public ou de protection des libertés, survenu après la promesse, libère la personne publique, avec une indemnisation limitée aux dépenses qui lui profitent (art. L. 3112-4).",
   "source": "CE, CETATEXT000055013108 ; CGPPP art. L. 3112-4",
   "option": "",
   "reserve": ""
@@ -2898,7 +2898,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 7 (CETATEXT000055097752, CE) : le maire peut réglementer le stationnement par arrêté motivé lorsqu'il cause une gêne importante aux riverains (art. R. 417-10 du code de la route).",
+  "regle": "Le maire peut, par arrêté motivé, réglementer le stationnement et réserver des emplacements, notamment pour la recharge des véhicules électriques ; il concilie les droits de l'ensemble des usagers de la voie publique et les contraintes de circulation et de stationnement (art. L. 2213-2 du CGCT).",
   "source": "CE, CETATEXT000055097752 ; code de la route art. R. 417-10",
   "option": "",
   "reserve": ""
@@ -2911,7 +2911,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 9 (CETATEXT000055119162) : la cession d'une concession funéraire entre vifs est soumise à l'autorisation du maire ; l'exhumation du concessionnaire cédant est exigée (art. R. 2213-40 du CGCT).",
+  "regle": "La donation d'une concession funéraire suppose l'acceptation par le maire du nouveau titulaire ; l'exhumation est demandée par le plus proche parent et autorisée par le maire, qui ne peut la refuser lorsqu'elle résulte d'un jugement définitif sur le lieu de sépulture (art. R. 2213-40 du CGCT).",
   "source": "CAA, CETATEXT000055119162 ; CGCT art. R. 2213-40",
   "option": "",
   "reserve": ""
@@ -3432,7 +3432,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 1 (décision CETATEXT000055180953, CAA Bordeaux, 2 déc. 2026) : la modulation du régime indemnitaire des agents territoriaux ne peut être fondée que sur les critères définis par décret (fonctions exercées, sujétions particulières, expertise acquise, engagement professionnel, décret n° 2014-513) ; un critère tiré du complément de traitement indiciaire est illégal (ancien art. L. 714-10 du CGFP).",
+  "regle": "Les critères professionnels du décret du 20 mai 2014 servent à former les groupes de fonctions, non à fixer le montant de l'indemnité ; l'organe délibérant fixe librement ce montant sous le plafond de l'État et peut le baisser pour tenir compte du complément de traitement indiciaire (CAA Bordeaux, 2 déc. 2026).",
   "source": "CAA Bordeaux, 2 déc. 2026, CETATEXT000055180953 ; décret n° 2014-513 du 20 mai 2014 ; CGFP ancien art. L. 714-10",
   "option": "",
   "reserve": ""
@@ -3445,7 +3445,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 3 (CETATEXT000055259134, CAA Marseille) : aucune sanction disciplinaire, y compris l'exclusion temporaire de fonctions, ne peut suspendre le maintien intégral du traitement en cas d'accident de service ou de congé pour invalidité imputable au service (principe de réparation intégrale).",
+  "regle": "Le congé pour invalidité temporaire imputable au service n'empêche ni la sanction disciplinaire ni son entrée en vigueur ; l'agent exclu temporairement est privé de rémunération pendant l'exclusion, sans droit au maintien de son traitement au titre de ce congé.",
   "source": "CAA Marseille, CETATEXT000055259134",
   "option": "",
   "reserve": ""
@@ -3458,7 +3458,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 8 (CETATEXT000055180981/…955, CAA Bordeaux, doublons IFSE/CTI) : les critères de modulation du régime indemnitaire sont fixés par la loi elle-même (fonctions, sujétions, expertise, engagement professionnel) — le décret 2014-513 étant abrogé par l'article R. 25 ; la perception d'un complément de traitement indiciaire ne constitue pas un critère de modulation.",
+  "regle": "Les critères professionnels du décret du 20 mai 2014 servent à former les groupes de fonctions, non à fixer le montant de l'indemnité ; l'organe délibérant fixe librement ce montant sous le plafond de l'État et peut le baisser pour tenir compte du complément de traitement indiciaire (CAA Bordeaux, 2 déc. 2026).",
   "source": "CAA Bordeaux, CETATEXT000055180953/…981/…955 ; registre T-529 ; décret n° 2014-513",
   "option": "",
   "reserve": ""
@@ -3497,7 +3497,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 8 (CAA Nantes 25NT01596, 24 nov. 2026) : le congé de longue durée est ouvert en cas de tuberculose, maladie mentale, affection cancéreuse, poliomyélite ou déficit immunitaire grave et acquis (énoncé inline de la liste de l art. L. 822-12) ; la clause de maintien de l art. 59 (L. 821-1, L. 823-1 à L. 824-2, L. 826-1 à L. 829-2) ne couvre pas L. 822-12.",
+  "regle": "Le congé de longue durée est ouvert pour cinq affections (ancien art. L. 822-12), mais seulement après épuisement de la période de congé de longue maladie rémunérée à plein traitement, sauf si le fonctionnaire ne peut prétendre à celle-ci (ancien art. L. 822-14).",
   "source": "CGFP art. L. 822-12 ; CAA Nantes 25NT01596 (CETATEXT000055142418)",
   "option": "",
   "reserve": ""
@@ -3510,7 +3510,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague 20, lots 197-198 + lacunes vague 44 (8 affairs IFSE/CTI : CETATEXT000055181003, …173012, …188084, …173024, …180978, …180949, …172999, …180928) : l'exclusion du CTI comme critere de modulation vaut pour la determination des GROUPES de fonctions ; le MONTANT de l'indemnite attache a chaque groupe et emploi est librement fixe par l'organe deliberant dans la limite du regime des agents de l'Etat. Holding lu (CETATEXT000055180949 par. 13/16) : la CAA Bordeaux valide la prise en compte du CTI pour le montant (« le montant meme de l'IFSE attache a un groupe d'emploi et a un emploi n'est pas conditionne par les criteres professionnels fixes par le decret du 20 mai 2014 », « sans incidence sur la legalite de cette deliberation », requetes rejetees) — six rapports d'agents convergents (r197, r198, b197, b198, l44a, l44b). T-529/T-580 (type correction) reposaient sur une lecture inversee des arrets de cette serie : revision documentee, qui reconcilie les deux lignes de jurisprudence (critere CTI illegal pour les groupes — CETATEXT000055180993/…173055 ; montant libre — serie 2023). Regle enoncee inline, rimee aux mots de la cour.",
+  "regle": "Les critères professionnels du décret du 20 mai 2014 servent à former les groupes de fonctions, non à fixer le montant de l'indemnité ; l'organe délibérant fixe librement ce montant sous le plafond de l'État et peut le baisser pour tenir compte du complément de traitement indiciaire (CAA Bordeaux, 2 déc. 2026).",
   "source": "CAA Bordeaux, CETATEXT000055180949 (et serie) ; decret n° 2014-513",
   "option": "",
   "reserve": "Revision de T-529/T-580 (lecture inversee) — les verdicts REJET des affairs du lot 192 (…180993, …173055, …180919) demeurent valables sous la regle revisee."
@@ -3523,7 +3523,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 22, lot 203 (CETATEXT000055258886, CAA Versailles) : la retenue opérée sur le traitement d'un agent public pour absence de service fait ne peut excéder la quotité saisissable de cette rémunération ; l'excédent est restitué. Holding lu (point 12) : la cour endosse l'annulation de l'arrêté « en tant seulement que la retenue décidée sur son traitement du mois d'avril 2021 excédait la quotité saisissable de ce traitement » (retenue de 19 jours pour absence de service fait). Règle absente des 50 codes : « saisissable » absent de cgfp.json et cgfp_ancien.txt (script), plages maintenues de l'art. 22 sans rapport, renvoi travail R. 10 §3 limité aux « retenues sur salaire », aucun choix au registre (T-374/T-377 muets). Source de la règle : C. trav. L. 3252-1 (applicable « à toute personne salariée ou travaillant, à quelque titre ou en quelque lieu que ce soit, pour un ou plusieurs employeurs ») et L. 3252-2, verbatim vérifiés dans Code du travail,.xml VIGUEUR. Règle énoncée inline, rimée aux termes du holding, sans renvoi numérique. Attaque du rapport zombie batch203_rouge.json vérifiée sur sources (arb203_s23) puis revérifiée par la session.",
+  "regle": "En l'absence de service fait, l'administration suspend la rémunération, fait reverser l'indu ou le retient sur les rémunérations ultérieures ; seule cette retenue sur une rémunération ultérieure est limitée à la quotité saisissable.",
   "source": "CAA Versailles, CETATEXT000055258886 (point 12) ; C. trav. art. L. 3252-1 et L. 3252-2 (Code du travail,.xml, VIGUEUR)",
   "option": "",
   "reserve": ""
@@ -4322,7 +4322,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 2 (CETATEXT000055259051, CE) : les versements reçus à l'avance en paiement du prix sont rattachés à l'exercice d'achèvement des prestations de services, y compris pour le calcul du chiffre d'affaires servant de base aux aides publiques (art. 38, 2 bis, du CGI).",
+  "regle": "Les versements reçus à l'avance sont rattachés à l'exercice d'achèvement des prestations pour le seul calcul du bénéfice net imposable ; ils sont enregistrés à leur encaissement, date que l'administration peut retenir pour le chiffre d'affaires mensuel servant de base à une aide publique (CAA Nantes, 11 déc. 2026, et non Conseil d'État).",
   "source": "CE, CETATEXT000055259051 ; CGI art. 38, 2 bis",
   "option": "",
   "reserve": ""
@@ -4335,7 +4335,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 7 (CETATEXT000055188095, CAA) : l'abandon de créance consenti à une société dont on vient de céder les parts est non déductible sauf intérêt commercial (art. 39, 13°, du CGI).",
+  "regle": "L'aide consentie à une autre entreprise, notamment l'abandon de créance au profit d'une société dont on vient de céder les parts, n'est pas déductible sauf caractère commercial ; exception pour les aides consenties en conciliation constatée ou homologuée ou en procédure collective, déductibles dans les limites du 13 de l'article 39 du CGI.",
   "source": "CAA, CETATEXT000055188095 ; CGI art. 39, 13°",
   "option": "",
   "reserve": ""
@@ -4348,7 +4348,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 17 (CETATEXT000055135702) : le crédit d'impôt de modernisation du recouvrement (CIMR) complémentaire s'applique par comparaison des revenus non exceptionnels de la même activité, par catégorie de bénéfices (art. 60, II, E, 3°, 3, de la loi n° 2016-1917 du 29 décembre 2016).",
+  "regle": "CIMR complémentaire des indépendants : comparaison des bénéfices par catégorie d'imposition ; de plein droit si le bénéfice de 2019 atteint celui de 2018 (1°) ou dépasse le plus élevé de 2015 à 2017 (2°) ; sinon, sur réclamation, si la hausse de 2018 résulte uniquement d'un surcroît d'activité (3°) (art. 60, II, E, 3, de la loi n° 2016-1917).",
   "source": "CETATEXT000055135702 ; loi n° 2016-1917 art. 60",
   "option": "",
   "reserve": ""
@@ -4361,7 +4361,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 20 (CETATEXT000055258986, TA) : lorsque le revenu 2019 est inférieur à celui de 2018 mais supérieur au plus élevé des années 2015 à 2017, la fraction du crédit d'impôt de modernisation du recouvrement remise en cause au titre de 2018 est restituée (2e al. du 4° du F du II de l'article 60 de la loi de finances pour 2017).",
+  "regle": "CAA, CETATEXT000055258986 : la restitution partielle du CIMR du dirigeant, quand sa rémunération de 2019 est inférieure à celle de 2018 mais supérieure à la plus élevée de 2015 à 2017, suppose que la rémunération de 2019 provienne de la même société (art. 60, II, F, 4, de la loi n° 2016-1917).",
   "source": "TA, CETATEXT000055258986 ; loi n° 2016-1917, art. 60 II 4° F al. 2",
   "option": "",
   "reserve": ""
@@ -4374,7 +4374,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 23 (CETATEXT000055135866, CE) : le contrôle inopiné est interdit ; toute vérification de comptabilité fait l'objet d'un avis préalable, sous peine de nullité de l'imposition (choix du projet : suppression du contrôle inopiné, cohérent avec l'avis préalable de L. 51).",
+  "regle": "CAA, CETATEXT000055135866 : le contrôle inopiné, limité aux constatations matérielles, reste possible, l'avis de vérification étant remis au début des opérations (LPF, art. L. 47) ; la visite d'un agent hors service, comme simple client, n'est pas un contrôle inopiné.",
   "source": "CE, CETATEXT000055135866 ; LPF art. L. 47 al. 4 (sanctionné) ; choix projet T-289",
   "option": "",
   "reserve": ""
@@ -4452,7 +4452,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 8 (CAA Nancy 24NC01852, 18 déc. 2026) : l avis de mise en recouvrement est notifié par envoi postal au domicile, à la résidence ou au siège, ou à la dernière adresse faite connaître, avec possibilité de demander sans frais une nouvelle ampliation (énoncé inline) ; R. 256-6 LPF VIGUEUR (décret 2024-1058), non couvert par la clause de maintien de l art. 52 limitée aux art. L. 252 à L. 286 D.",
+  "regle": "L'avis de mise en recouvrement est notifié par envoi postal (domicile, résidence, siège ou dernière adresse connue, avec nouvelle ampliation sans frais), par acte de commissaire de justice ou par le compte fiscal en ligne (LPF, art. R. 256-6) ; l'erreur d'adresse est sans incidence si le pli est parvenu au redevable (CAA Nancy, 24NC01852).",
   "source": "LPF art. R. 256-6 (VIGUEUR) ; CAA Nancy 24NC01852 (CETATEXT000055297149)",
   "option": "",
   "reserve": ""
@@ -4478,7 +4478,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 17, lot 185 (CAA Toulouse 10 dec. 2026, 24TL03005) : l'examen au fond des documents comptables ne peut commencer qu'a l'issue d'un delai raisonnable permettant au contribuable de se faire assister par un conseil (art. L. 47 LPF, verbatim verifie dans cgi_ancien.txt ; le moyen de la decision portait exactement sur l'absence de delai raisonnable entre la reception de l'avis de verification et le debut des operations). r185 fondee ; b185 COUVERT a tort (affirmait que l'art. 51 maintient la plage L. 10 a L. 80 LPF dont L. 47 — faux : lecture integrale de l'art. 51 publie, qui ne maintient que L. 10 et L. 52 et reference L. 12, L. 51, L. 57 A, L. 68 sans clause de maintien pour L. 47). Reserve : le volet L. 47 A (droit d'option pour le controle informatise), egalement invoque dans la meme decision, n'a pas ete traite ce tour.",
+  "regle": "La première intervention sur place ne peut avoir lieu qu'après un délai raisonnable, d'au moins deux jours ouvrés, suivant l'information du contribuable par l'avis de vérification (LPF, art. L. 47 ; CAA Toulouse, 24TL03005) ; en cas de contrôle inopiné, ce délai raisonnable précède l'examen au fond.",
   "source": "LPF art. L. 47 (cgi_ancien.txt, VIGUEUR) ; CAA Toulouse 24TL03005 (CETATEXT000055239347)",
   "option": "",
   "reserve": "Volet L. 47 A (droit d'option) invoque dans la meme decision, non traite — a relire."
@@ -4491,7 +4491,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 18, lot 189 (CAA Bordeaux 24BX01988, 26 nov. 2026) : la prorogation du delai de reprise en cas de plainte pour fraude fiscale ne joue que si la plainte a abouti a une enquete judiciaire pour fraude fiscale dans les cas prevus aux 1° a 5° du II de l'article L. 228 du LPF (condition de l'ancien L. 188 B LPF, citee par la cour : « d'une enquete judiciaire pour fraude fiscale, mais pas pour fraude fiscale complexe au sens des 1° a 5° du II de l'article L. 228 » ; le litige tournait sur l'absence de fraude fiscale complexe). r189 fondee ; b189 COUVERT decrivait la seule regle inline sans addressing la condition. L'art. 50 publie lu integralement : la prorogation est enoncee pour toute plainte, sans la condition — regle plus large que le droit actuel, sans choix au registre (la ligne R-cgi-9 cite L. 188 B comme source pour la seule regle des dix ans). Reserve : le texte integral de l'art. 188 B LPF est absent des fichiers travail/ (seule une reference en annexe IV) — verification par la citation de la cour (precedent T-716).",
+  "regle": "Le délai spécial de reprise suppose une plainte, déposée dans le délai de reprise, ayant abouti à l'ouverture d'une enquête judiciaire pour fraude fiscale dans les cas des 1° à 5° du II de l'article L. 228 du LPF (art. L. 188 B) ; la cour l'a jugé applicable et a rejeté la requête.",
   "source": "LPF art. L. 188 B (cite par CAA Bordeaux 24BX01988, CETATEXT000055159954 ; texte integral absent des fichiers travail/)",
   "option": "",
   "reserve": "Texte integral de L. 188 B absent de travail/ — verification par citation de la decision."
@@ -4840,7 +4840,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Manche red/blue (décision CETATEXT000055157739, CE, 17 oct. 2023, n° 475983, TICFE) : les accises recouvrées par la DGFiP par voie d'avis de mise en recouvrement relèvent de la juridiction administrative (a contrario de l'article 357 bis du code des douanes antérieur).",
+  "regle": "CAA, 25 novembre 2026, CETATEXT000055157739 : la contestation de la TICFE relève de la juridiction judiciaire, même si l'avis de mise en recouvrement a été émis par la DGFiP ; aucune lecture a contrario de l'article 357 bis du code des douanes n'est possible.",
   "source": "Code des douanes art. 357 bis ; LPF L. 199 ; décision CETATEXT000055157739",
   "option": "",
   "reserve": ""
@@ -5783,7 +5783,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Manche red/blue (décision JURITEXT000053538624, Cass., cassation du 19 juin 2019) : le préjudice spécifique d'anxiété est présumé dès la connaissance d'un risque élevé de pathologie grave.",
+  "regle": "Cass. 1re civ., 18 février 2026, n° 21-23.415 : le préjudice d'anxiété est caractérisé par la seule connaissance, par la victime, du risque élevé de développer une pathologie grave auquel elle est exposée.",
   "source": "Cass., 19 juin 2019 ; décision JURITEXT000053538624",
   "option": "",
   "reserve": ""
@@ -5796,7 +5796,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 1 (décision CETATEXT000055173091, CE, 2026) : prescription quadriennale des créances sur l'État, les collectivités territoriales et leurs établissements publics, courant du jour où le créancier a connu l'origine du dommage et l'identité du responsable, interrompue par tout recours juridictionnel relatif au même objet et par toute réclamation écrite.",
+  "regle": "Prescription quadriennale des créances sur les personnes publiques à partir du premier jour de l'année suivant celle de l'acquisition des droits (loi n° 68-1250) ; elle est interrompue par tout recours relatif au fait générateur, à l'existence, au montant ou au paiement de la créance, quel qu'en soit l'auteur (CE, 30 novembre 2026, CETATEXT000055173091).",
   "source": "CE, CETATEXT000055173091 ; loi n° 68-1250 du 31 déc. 1968",
   "option": "",
   "reserve": ""
@@ -5809,7 +5809,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 2 (JURITEXT000055166646, Cass. 2e civ.) : est nul le contrat par lequel une personne non habilitée exerce à titre habituel et rémunéré une activité de consultation ou d'assistance juridique (art. 54 de la loi n° 71-1130 du 31 décembre 1971).",
+  "regle": "Cass. com., 25 novembre 2026, n° 24-15.973 : est nul le contrat par lequel une personne non habilitée exerce, à titre habituel et rémunéré, une activité d'assistance comportant des prestations de conseil en matière juridique (loi n° 71-1130, art. 54).",
   "source": "Cass. 2e civ., JURITEXT000055166646 ; loi n° 71-1130 art. 54",
   "option": "",
   "reserve": ""
@@ -5835,7 +5835,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 9 (JURITEXT000055189145, Cass.) : constitue une faute l'appropriation, à des fins concurrentielles, d'une valeur économique individualisée d'autrui (parasitisme), action possible même sans faute prouvée.",
+  "regle": "Le parasitisme est une faute : il consiste à se placer dans le sillage d'un autre opérateur pour tirer indûment profit de ses efforts, de son savoir-faire, de sa notoriété ou de ses investissements ; la victime doit identifier une valeur économique individualisée, et la seule reprise d'un concept n'y suffit pas (Cass. com., 23 septembre 2026, n° 25-14.331).",
   "source": "Cass., JURITEXT000055189145",
   "option": "",
   "reserve": ""
@@ -5848,7 +5848,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 11 (JURITEXT000055190160, Cass.) : le juge peut ordonner le déplacement judiciaire de l'assiette d'une servitude (art. 701 du code civil).",
+  "regle": "Le propriétaire du fonds servant à qui l'emplacement d'origine de la servitude cause une gêne sérieuse, même née de sa volonté de modifier l'exploitation de son fonds, peut offrir un endroit aussi commode, que le propriétaire du fonds dominant ne peut refuser (Cass. 3e civ., 1er octobre 2026, n° 25-13.283 ; anc. art. 701).",
   "source": "Cass., JURITEXT000055190160 ; code civil art. 701",
   "option": "",
   "reserve": ""
@@ -5861,7 +5861,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 15 (JURITEXT000054167571, Cass.) : pour les produits mis sur le marché avant le 9 décembre 2026, l'action en responsabilité du fait des produits défectueux se prescrit par trois ans à compter de la connaissance du dommage, de sa cause et de l'identité du producteur, et s'éteint dix ans après la mise en circulation (directive 85/374/CEE).",
+  "regle": "Les délais de trois ans et de dix ans propres aux produits défectueux ne valent que pour l'action fondée sur ce régime ; l'action de droit commun en réparation du préjudice d'anxiété né de l'exposition à un produit toxique ou nocif, consécutif à un dommage corporel, se prescrit par dix ans à compter de la consolidation (Cass. ch. mixte, 29 mai 2026, n° 24-17.384).",
   "source": "Cass., JURITEXT000054167571 ; directive 85/374/CEE",
   "option": "",
   "reserve": ""
@@ -5874,7 +5874,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 21 (JURITEXT000054929346, Cass. civ.) : l'interruption de la prescription par la demande en justice s'étend à une autre action exercée par le même créancier contre le même débiteur et tendant au même but.",
+  "regle": "L'interruption de la prescription ne s'étend pas en principe d'une action à une autre, sauf lorsque les deux actions, bien qu'ayant une cause distincte, tendent à un seul et même but, de sorte que la seconde est virtuellement comprise dans la première (Cass. 2e civ., 10 septembre 2026, n° 23-20.368).",
   "source": "Cass. civ., JURITEXT000054929346 ; code civil art. 2241",
   "option": "",
   "reserve": ""
@@ -5900,7 +5900,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 25 (JURITEXT000055188652, Cass. com.) : la seule detention, par un concurrent, d'informations confidentielles appartenant a autrui et apportees par un ancien salarie caracterise a elle seule l'appropriation.",
+  "regle": "La seule détention, sur l'ordinateur professionnel du salarié, d'informations confidentielles appartenant à son ancien employeur caractérise leur appropriation par le nouvel employeur et constitue un acte de concurrence déloyale, même sans clause de non-concurrence (Cass. com., 2 septembre 2026, n° 25-12.718).",
   "source": "Cass. com., JURITEXT000055188652",
   "option": "",
   "reserve": ""
@@ -5965,7 +5965,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 16, lot 179 (Cass. 1re civ. 24-21320, 21 jan. 2026, casse partielle) : des dommages et interets peuvent etre accordes a un epoux en reparation des consequences d'une particuliere gravite qu'il subit du fait de la dissolution du mariage (defendeur a un divorce pour alteration definitive du lien conjugal n'ayant lui-meme forme aucune demande, ou divorce prononce aux torts exclusifs de son conjoint) ; cette demande, accessoire a l'action en divorce, peut etre presentee pour la premiere fois en appel tant que la decision prononçant le divorce n'a pas acquis force de chose jugée (art. 266 code civil, cite verbatim par la cour aux cons. 4-5, y compris la recevite en appel ; pas de civil_ancien.txt, verification par la citation verbatim de la decision). r179 fondee ; b179 MANQUE d'accord ; l'art. 13 publie ne reprend ni le mecanisme de dommages et interets ni la recevite en appel.",
+  "regle": "Des dommages et intérêts peuvent réparer les conséquences d'une particulière gravité de la dissolution du mariage ; accessoire au divorce, la demande peut être présentée pour la première fois en appel tant que la décision prononçant le divorce n'a pas acquis force de chose jugée (Cass. 1re civ., 18 novembre 2026, n° 21-18.767 ; anc. art. 266).",
   "source": "Code civil art. 266 (cite verbatim dans Cass. 1re civ. 24-21320, JURITEXT000055128009)",
   "option": "",
   "reserve": "Ancien droit civil verifie par citation verbatim de la decision (pas de civil_ancien.txt dans travail/)."
@@ -5978,7 +5978,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 16, lot 182 (Cass. com. 25-13014, 28 jan. 2026, rejet) : la dissolution et la liquidation d'une societe n'emportent pas, par elles-memes, l'extinction de ses dettes ; l'engagement de la caution demeure pour la garantie des obligations nees avant la dissolution (art. 1844-7 4° et 2288 code civil cites par la cour au cons. 9 ; la cour a dit que la liquidation amiable de la SCI debitrice ne eteignait pas la dette garantie et que la caution demeurait tenue). r182 fondee ; b182 COUVERT ne portait que sur la survival de la personnalite morale pour les besoins de la liquidation ; l'art. 74 publie (modifie T-704) n'enonçait pas la non-extinction des dettes ni le maintien de l'engagement de la caution. Regle enoncee inline, sans renvoi numerique.",
+  "regle": "En cas de dissolution d'une société, l'engagement de la caution demeure pour la garantie des obligations nées avant la dissolution ; la liquidation et la radiation n'éteignent pas par elles-mêmes la dette garantie (Cass. com., 7 octobre 2026, n° 25-13.014, cassation partielle).",
   "source": "Code civil art. 1844-7 4° et 2288 (cites dans Cass. com. 25-13014, JURITEXT000055190565)",
   "option": "",
   "reserve": ""
@@ -6069,7 +6069,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Arbitrage arb226_s6 (JURITEXT000055128013) : effet interruptif du PV de difficulties (art. 2241) ajoute a l'art. 75. Trou reconnu des deux côtés (bleu MANQUE d’accord). Holding vérifié verbatim (¶10) — civil_ancien.txt étant absent, la citation de la cour fait foi (T-716) : le procès-verbal de difficultés dressé par le notaire désigné par le jugement de divorce interrompt la prescription des créances entre ex-époux mentionnées dans cet acte. Or l’art. 2241 est mappé à l’art. 75 (concordance : anciens 2240..2244, SIMPLIFIE) sans être maintenu (l’art. 75 ne maintient que 2250 et 2251 ; l’art. 89 abroge l’ancien code sans clause générale) et la liste d’interruption de l’art. 75 ne le mentionne pas (recherche « difficultés » : aucun résultat dans tout le code). Seule la ligne T-634 enregistre une autre extension jurisprudentielle de l’art. 2241, reprise inline ; aucune ligne n’enregistre l’abandon de l’effet",
+  "regle": "Le procès-verbal de difficultés du notaire désigné par le jugement de divorce interrompt la prescription de toutes les créances que les anciens époux peuvent invoquer à l'occasion de la liquidation, y compris au titre du compte d'administration, dès lors qu'il fait état de réclamations les concernant (Cass. 1re civ., 18 novembre 2026, n° 24-21.855).",
   "source": "Voir motivation arb226_s6 ; JURITEXT000055128013",
   "option": "",
   "reserve": ""
@@ -6095,7 +6095,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Arbitrage arb231_s6 (JURITEXT000055192793) : decheance caution : interets de retard seulement art. 80. Les deux côtés s'accordent sur le trou (ACCORD_SUR_LE_TROU). Holding vérifié (cons. 8-10) : le non-respect de l'obligation d'information annuelle de la caution personne physique entraîne la déchéance du créancier des seuls pénalités ou intérêts de retard échus depuis la précédente information jusqu'à la communication de la nouvelle, à l'exclusion des intérêts stipulés à titre de contrepartie des fonds prêtés (cassation). L'art. 80 II du code civil publié sanctionne par « sous peine de perdre les intérêts et pénalités » — libellé plus large que le holding, qui se lit comme une déchéance de tous les intérêts, y compris conventionnels → solution différente sous le projet. Registre R-civil-27 : le maintien de l'information annuelle est documenté (L. 80/R. 21, droit_actuel) mais la portée de la déc",
+  "regle": "Pour l'information annuelle de la caution due sous l'empire des textes du code de la consommation antérieurs au 1er janvier 2022, la déchéance ne porte que sur les pénalités et intérêts de retard, à l'exclusion des intérêts rémunérant le prêt (Cass. com., 4 novembre 2026, n° 25-18.279).",
   "source": "Voir motivation arb231_s6 ; JURITEXT000055192793",
   "option": "",
   "reserve": ""
@@ -6377,7 +6377,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 2 (CETATEXT000055159945, CAA) : la somme allouée à l'avocat du bénéficiaire de l'aide juridictionnelle ne peut être inférieure à la part contributive de l'État majorée de 50 %, dans toutes les instances, et est réduite pour des questions semblables (art. 37 et 38 de la loi n° 91-647 du 10 juillet 1991).",
+  "regle": "La somme allouée à l'avocat du bénéficiaire de l'aide juridictionnelle ne peut être inférieure à la part contributive de l'État majorée de 50 % ; c'est cette part contributive, et non la somme allouée, qui est réduite pour une série d'affaires présentant des questions semblables (loi n° 91-647, art. 37 et 38).",
   "source": "CAA, CETATEXT000055159945 ; loi n° 91-647 art. 37 et 38",
   "option": "",
   "reserve": ""
@@ -6403,7 +6403,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 7 (CETATEXT000054993127, CE) : une déclaration d'inconstitutionnalité (QPC) peut être invoquée dans toute instance en cours (art. 62, alinéa 2, de la Constitution).",
+  "regle": "Sauf si le Conseil constitutionnel reporte l'abrogation ou en règle autrement les effets, la disposition déclarée contraire à la Constitution ne peut être appliquée dans les instances en cours à la date de publication de sa décision (Constitution, art. 62 ; la décision CETATEXT000054993127, qui prononce un non-lieu, ne tranche pas ce point).",
   "source": "CE, CETATEXT000054993127 ; Constitution art. 62 al. 2",
   "option": "",
   "reserve": ""
@@ -6429,7 +6429,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 13 (CETATEXT000055088237, CE) : le juge peut ordonner la capitalisation des intérêts d'une condamnation pécuniaire de l'administration.",
+  "regle": "Le juge qui condamne une personne publique au paiement d'une somme d'argent peut ordonner la capitalisation des intérêts dus pour une année entière ; si la décision ne l'a pas prévue, elle ne peut être obtenue au stade de l'exécution.",
   "source": "CE, CETATEXT000055088237",
   "option": "",
   "reserve": ""
@@ -6481,7 +6481,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 20 (CETATEXT000055258897, CAA) : une demande d'aide juridictionnelle déposée dans le délai de recours contentieux interrompt ce délai jusqu'à la notification de la décision définitive d'admission ou de rejet.",
+  "regle": "La demande d'aide juridictionnelle relative au recours, déposée dans le délai, interrompt celui-ci ; un nouveau délai de même durée court de la notification de la décision définitive ou, en cas d'admission, de la désignation de l'auxiliaire de justice si elle est plus tardive.",
   "source": "CAA, CETATEXT000055258897 ; décret n° 2020-1717 art. 43",
   "option": "",
   "reserve": ""
@@ -6520,7 +6520,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 26 (CETATEXT000055117886, CAA Marseille) : un moyen de legalite externe non d'ordre public presenté pour la premiere fois en appel est irrecevable (cause juridique nouvelle).",
+  "regle": "Lorsqu'aucun moyen de légalité externe n'a été invoqué en première instance avant l'expiration du délai de recours, un tel moyen présenté pour la première fois en appel est irrecevable, sauf s'il est d'ordre public.",
   "source": "CAA Marseille, CETATEXT000055117886",
   "option": "",
   "reserve": ""
@@ -6624,7 +6624,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Differé documenté vague 45 / batch202 (CAA, CETATEXT000055232691, gravité haute) : référé contractuel. L'art. 19 publié errait sur les délais (les 11/16 j sont les standstills de l'ancien L. 551-15, pas des délais de recours) et supprimait les sanctions L. 551-18/L. 551-20 (abrogées par l'art. 44, non maintenues par art. 46/47) ; le délai réel R. 551-7 (31 j / 6 mois, verbatim cja_ancien.txt) n'étant maintenu que « en tant qu'elle n'est pas contraire », la demande était déclarée tardive et la pénalité imprononçable (solution inverse : recevable à 31 j, pénalité 10 000 € sur L. 551-20). Correctif : délai R. 551-7 restaté inline (verbatim) + clause de maintien des sanctions L. 551-18/L. 551-20 dans l'art. 19. Aucun choix au registre.",
+  "regle": "Le référé contractuel est formé dans les trente et un jours de l'avis d'attribution ou, pour les marchés fondés sur un accord-cadre ou un système d'acquisition dynamique, de la notification de la conclusion du contrat, si elle mentionne le nom du titulaire et les motifs du choix ; à défaut, dans les six mois. Les sanctions des articles L. 551-18 et L. 551-20 sont maintenues.",
   "source": "CJA art. R. 551-7, L. 551-18, L. 551-20 (cja_ancien.txt) ; CETATEXT000055232691",
   "option": "",
   "reserve": ""
@@ -7756,7 +7756,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 14 (CAA Bordeaux 24BX01638/24BX01627, 26 nov. 2026) : lorsqu'un marche renvoie a un CCAG, le décompte général et définitif est etabli dans les conditions fixées par ce cahier et le titulaire adresse un memoire de reclamation a la personne responsable du marche ; il ne peut porter devant le juge que les chefs et motifs enumeres dans ce memoire et, a defaut de saisine dans le delai fixe par le cahier, il est considere comme ayant accepte la decision et toute reclamation est irrecevable (stipulations CCAG 50.22, 50-31, 50-32 citees verbatim par la cour au considering 8 ; ancien R. 2192-16 abroge par l'art. 54 sans reprise, arretes CCAG abrogables apres 12 mois, regl. 1 4°). r174 fondee + b174 confirme le trou (seul trou : la procedure du memoire en reclamation) ; T-625 ne couvre que la prescription. Delai laisse au cahier (contractuel), pas de renvoi numerique.",
+  "regle": "Lorsqu'un marché renvoie à un cahier des clauses administratives générales, le décompte général, le mémoire de réclamation, la limitation des chefs de réclamation et la forclusion sont régis par les stipulations de la version du cahier applicable au marché.",
   "source": "CCAG art. 50.22, 50-31, 50-32 (cites verbatim dans CAA Bordeaux 24BX01638, CETATEXT000055159951) ; ancien R. 2192-16 (commande_publique_ancien.txt)",
   "option": "",
   "reserve": ""
@@ -8525,7 +8525,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 13 (Cass. com. 23-18793, CASSE) : a la demande du liquidateur, lorsque la prestation du debiteur ne porte pas sur le paiement d une somme d argent, la resiliation est prononcee par le juge-commissaire si elle est necessaire aux operations de liquidation et ne porte pas une atteinte excessive aux interets du cocontractant (enonce inline de L. 641-11-1 IV, verifie dans commerce_ancien.txt ; la cour a casse pour ne pas avoir verifie ce point). b167 MANQUE confirme, registre commerce muet.",
+  "regle": "À la demande du liquidateur, lorsque la prestation du débiteur ne porte pas sur le paiement d'une somme d'argent, le juge-commissaire prononce la résiliation si elle est nécessaire à la liquidation et ne porte pas une atteinte excessive aux intérêts du cocontractant (ancien L. 641-11-1, IV). L'arrêt n° 23-18.793 porte sur un autre point : sans poursuite d'activité, la résiliation d'un contrat à exécution successive prend effet, sauf décision contraire du juge-commissaire, à la date de la cessation d'activité.",
   "source": "Code de commerce art. L. 641-11-1 IV ; Cass. com. 23-18793 (JURITEXT000054929152)",
   "option": "",
   "reserve": ""
@@ -8882,7 +8882,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 19 (JURITEXT000055188772, Cass. com.) : le consentement du payeur doit porter sur l'opération et sur son bénéficiaire ; un simple message de changement de RIB du bénéficiaire ne vaut pas consentement au nouveau compte, l'opération étant alors réputée non autorisée et remboursée.",
+  "regle": "Le consentement du payeur porte sur l'opération et sur son bénéficiaire, et le prestataire en supporte la preuve. Le transfert par le payeur d'un message de changement de RIB peut valoir ordre de payer sur le nouveau compte, selon l'appréciation souveraine des juges du fond ; l'ordre exécuté conformément à l'identifiant unique fourni est réputé dûment exécuté (Cass. com., 9 septembre 2026, n° 25-15.225 ; CMF art. L. 133-6, L. 133-7 et L. 133-21).",
   "source": "Cass. com., JURITEXT000055188772 ; CMF art. L. 133-3 II c, L. 133-7",
   "option": "",
   "reserve": ""
@@ -10173,7 +10173,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 1 (décision CETATEXT000055271230, CE, 2026) : toute personne peut saisir la CNIL d'une plainte relative à un traitement de données à caractère personnel la concernant ; la décision de clôture de cette plainte dispose d'un large pouvoir d'appréciation, que le juge de l'excès de pouvoir ne contrôle que pour erreur manifeste d'appréciation.",
+  "regle": "Toute personne peut saisir la CNIL d'une plainte relative à ses données ; la CNIL apprécie largement les suites à donner. Le juge se limite à l'erreur manifeste d'appréciation lorsque la décision ne se fonde pas sur la méconnaissance, par un responsable de traitement, des droits garantis par la loi à la personne concernée (CE, 6 novembre 2026, CETATEXT000055271230).",
   "source": "CE, CETATEXT000055271230 ; art. 8 et 20 de la loi n° 78-17 du 6 janv. 1978",
   "option": "",
   "reserve": ""
@@ -10902,7 +10902,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 11 (CAA Versailles 24VE03306) : tout recours contentieux d un militaire contre un acte relatif a sa situation personnelle est precede du recours administratif prealable devant la commission des recours des militaires, a peine d irrecevabilite ; ce recours n est pas requis contre les actes concernant le recrutement, l exercice du pouvoir disciplinaire ou les pensions (enonce inline de R. 4125-1 I et III, verifies dans defense_ancien.txt ; exception recrutement appliquee par la cour).",
+  "regle": "Tout recours contentieux d'un militaire contre un acte relatif à sa situation personnelle, en annulation ou en indemnité, est précédé du recours devant la commission des recours des militaires, à peine d'irrecevabilité, sauf recrutement, discipline, pensions, actes pris en application de l'article L. 4139-15-1 et procédure des articles 112 à 124 du décret n° 2012-1246. L'exception de recrutement ne joue pas pour une personne déjà militaire, même réserviste (ancien art. R. 4125-1 ; CAA Versailles, 24VE03306).",
   "source": "Code de la defense art. R. 4125-1 I et III ; CAA Versailles 24VE03306 (CETATEXT000055079040)",
   "option": "",
   "reserve": ""
@@ -10915,7 +10915,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 15, lot 176 (CE 514864, 11 dec. 2026) : si, a l'expiration du delai de quatre mois, aucune decision n'a été prise, le militaire est rétabli dans ses fonctions, sauf s'il fait l'objet de poursuites penales (ancien L. 4137-5, lu dans defense_ancien.txt et cite verbatim par le CE au cons. 4 ; le CE a annule la decision prolongeant la suspension au-dela de quatre mois, art. 3 du dispositif). r176 fondee ; b176 COUVERT sur la borne de quatre mois mais sa propre reserve signalait l'exception non reprise ; l'art. 34 publié n'énonce aucune conséquence à l'expiration ; concordance art. 34 (L. 4137-2..5 SIMPLIFIE) et registre T-456 (« suspension 4 mois avec solde ») n'assument pas la disparition de la garantie de retablissement.",
+  "regle": "À l'expiration du délai de quatre mois sans décision, le militaire suspendu est rétabli dans ses fonctions ; s'il est poursuivi pénalement, il l'est à condition que les mesures judiciaires ou l'intérêt du service n'y fassent pas obstacle, et peut sinon être affecté provisoirement dans un autre emploi (ancien art. L. 4137-5 ; CE, 11 décembre 2026, n° 514864).",
   "source": "Code de la defense art. L. 4137-5 (defense_ancien.txt) ; CE 514864 (CETATEXT000055259182)",
   "option": "",
   "reserve": ""
@@ -11061,7 +11061,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 48, lot 214 (JURITEXT000055128052, Cass. crim. 18/11/2026, n° P 25-85.580, détention de marchandises de fraude) : la cour fonde la cassation sur l'ancien art. 392 devenu L. 522-3 C. douanes (cons. 9, 20) — le détenteur est réputé responsable de la fraude et ne peut combattre cette présomption qu'en rapportant la preuve des diligences effectuées pour s'assurer de la nature de la marchandise transportée afin d'établir sa bonne foi. Absent du code publié (0 occurrence « réputé »/« présomption »/« 522-3 ») ; la concordance annonce un remplacement par les art. 28-30 et 46 qui ne la reprend pas ; l'art. 47 n'est que transitoire ; registre muet (T-461 énumère les sources de l'art. 46 sans L. 522-3). r214 FONDEE, b214 COUVERT via l'art. 47 (transitoire uniquement). Arbitrage arb214_s5 : CORRECTION amendée pour coller au verbatim (phrase 1 = anc. L. 522-3 al. 1, douanes_ancien.txt ; phrase 2 = cons. 9/20 de la décision). Règle inline, sans renvoi numérique.",
+  "regle": "Le détenteur de marchandises de fraude est réputé responsable de la fraude, sauf preuve des diligences effectuées pour s'assurer de la nature de la marchandise. La présomption ne s'applique pas aux transporteurs publics, à leurs préposés ou agents qui désignent exactement et régulièrement leurs commettants (ancien art. L. 522-3 ; Cass. crim., 18 novembre 2026, n° 25-85.580).",
   "source": "C. douanes antérieur art. L. 522-3 (douanes_ancien.txt) ; JURITEXT000055128052, cons. 9 et 20",
   "option": "",
   "reserve": ""
@@ -11770,7 +11770,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 4 (CETATEXT000055142368, CE) : la commission d'examen des candidatures en master est instituée par un arrêté du président de l'université publié et transmis au recteur, qui nomme ses membres (art. L. 712-1 du code de l'éducation).",
+  "regle": "La commission d'examen des candidatures en master est instituée, et ses membres nommés, par arrêté du président de l'université publié et transmis au recteur (motif du tribunal administratif de Paris rappelé par la CAA de Paris, CETATEXT000055142368).",
   "source": "CE, CETATEXT000055142368 ; code de l'éducation art. L. 712-1",
   "option": "",
   "reserve": ""
@@ -12300,7 +12300,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Manche red/blue (décision CETATEXT000055195466, CE) : inéligibilité, dans le ressort de l'établissement public local concerné, des directeurs généraux et directeurs des services des établissements publics locaux, notamment des offices publics de l'habitat (ancien code électoral L. 231 8°).",
+  "regle": "Les directeurs et chefs de service des régions, départements, collectivités assimilées, EPCI à fiscalité propre et de leurs établissements publics sont inéligibles comme conseillers municipaux dans le ressort de leurs fonctions, exercées depuis moins de six mois ; pour un office public de l'habitat, ce ressort est celui des seules collectivités et établissements de rattachement (ancien art. L. 231, 8° ; CE, 4 décembre 2026, CETATEXT000055195466).",
   "source": "Code électoral L. 231 8° ; décision CETATEXT000055195466",
   "option": "",
   "reserve": ""
@@ -12313,7 +12313,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 2 (CETATEXT000055239300, CE) : les élections des conseillers des Français de l'étranger sont contestées devant le Conseil d'État statuant comme juge des élections (loi organique n° 76-97 du 31 janvier 1976).",
+  "regle": "Les élections des conseillers des Français de l'étranger sont contestées devant le Conseil d'État, juge de l'élection ; la loi organique n° 76-97 du 31 janvier 1976 régit les listes électorales consulaires, non le recours (CE, 10 décembre 2026, CETATEXT000055239300).",
   "source": "CE, CETATEXT000055239300 ; loi organique n° 76-97",
   "option": "",
   "reserve": ""
@@ -12339,7 +12339,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 10 (CETATEXT000055181027) : nul n'est éligible au mandat de conseiller des Français de l'étranger s'il n'est pas inscrit sur la liste électorale consulaire à la date du scrutin (art. 16 de la loi n° 2013-659 du 25 juillet 2013).",
+  "regle": "Nul n'est éligible au mandat de conseiller des Français de l'étranger s'il n'est pas inscrit, à la date du scrutin, sur l'une des listes électorales consulaires de la circonscription électorale dans laquelle il se présente (art. 16 de la loi n° 2013-659 du 22 juillet 2013).",
   "source": "CETATEXT000055181027 ; loi n° 2013-659 art. 16",
   "option": "",
   "reserve": ""
@@ -12378,7 +12378,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 25 (CETATEXT000055239280, TA Amiens) : la protestation contre une election municipale ou departementale est deposee au plus tard a dix-huit heures le cinquieme jour qui suit l'election, a peine d'irrecevabilite, au greffe du tribunal administratif, a la sous-prefecture ou a la prefecture (remplace le point de depart fautif « proclamation des resultats »).",
+  "regle": "La réclamation contre une élection municipale ou départementale est consignée au procès-verbal ou, à défaut, déposée à peine d'irrecevabilité au plus tard à dix-huit heures le cinquième jour qui suit l'élection, au greffe du tribunal administratif, à la sous-préfecture ou à la préfecture (ancien R. 119 ; CE, CETATEXT000055239280).",
   "source": "TA Amiens, CETATEXT000055239280 ; code electoral art. R. 119",
   "option": "",
   "reserve": ""
@@ -12404,7 +12404,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 8 (CE 517254, 25 nov. 2026) : par dérogation aux règles de communication du CJA, les mémoires en défense et ultérieurs ne sont pas communiqués aux auteurs des réclamations contre les opérations électorales (énoncé inline dans l art. 42) ; R. 119 et R. 120 du code électoral VIGUEUR, dérogation non documentée au registre (T-385 ne vise pas ce point).",
+  "regle": "Par dérogation aux règles de communication du CJA, le tribunal administratif n'est pas tenu de communiquer aux auteurs des réclamations électorales les mémoires en défense ni les mémoires ultérieurs ; les parties peuvent en prendre connaissance au greffe (CE, CETATEXT000055148970).",
   "source": "CE, n° 517254 (CETATEXT000055148970) ; code électoral art. R. 119 et R. 120 (VIGUEUR)",
   "option": "",
   "reserve": ""
@@ -12430,7 +12430,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague 41, lacune lue par les lecteurs (CE 13 nov. 2026, 517539 — procurations consulaires) : pour une procuration etablie devant une autorite consulaire, le formulaire signe par le mandant comporte notamment son numero national d'electeur et son numero de telephone (ancien R. 75, verbatim verifie dans electoral_ancien.txt), et le chef de poste consulaire peut deleguer sa signature a un ou plusieurs agents ayant la qualite de fonctionnaire, le nom du ou des agents ayant recu delegation devant etre publie par voie d'affichage, a l'interieur des locaux du poste consulaire, en un lieu accessible au public (ancien R. 72-1-1 II, cite VERBATIM par le CE dans son considerant 4). Lecteurs l41b LACUNE haute ; l'art. 15 publie couvre la procuration devant consulat mais pas les mentions ni la delegation-affichage ; l'art. 54 abroge sans maintenir les articles procuration, le R. 23 reglementaire n'epargne que les textes lies aux articles maintenus ou 56 a 64 (dont aucun ne couvre les procurations — titres verifies) ; aucun choix au registre. Regle enoncee inline, rimee aux citations verbatim du CE.",
+  "regle": "Le formulaire de procuration comporte notamment le numéro national d'électeur et le numéro de téléphone du mandant, mais le défaut de ces seules mentions ne rend pas, par lui-même, la procuration irrégulière ; le chef de poste consulaire peut déléguer sa signature à des agents fonctionnaires relevant de son autorité, dont le nom est affiché dans les locaux du poste en un lieu accessible au public (anciens R. 75 et R. 72-1-1 ; CE, CETATEXT000055097822).",
   "source": "Code electoral art. R. 75 et R. 72-1-1 (electoral_ancien.txt, VIGUEUR ; R. 72-1-1 cite verbatim par CE 517539, CETATEXT000055097822)",
   "option": "",
   "reserve": ""
@@ -13300,7 +13300,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 16, lot 181 (CETATEXT000055297118) : les sites classes ne peuvent etre detruits ni modifies dans leur etat ou leur aspect sans autorisation speciale ; le fait de detruire un site classe ou d'en modifier l'etat ou l'aspect sans cette autorisation est puni de deux ans d'emprisonnement et de 375 000 euros d'amende (ancien L. 341-10 al. 1 et L. 341-19 III, lus dans environnement_ancien.txt, etat VIGUEUR ; la cour a constate des travaux sans autorisation sur un site classe). r181 fondee ; b181 MANQUE d'accord ; l'art. 71 publie posait le regime d'autorisation mais ni l'interdiction de detruire/modifier ni la sanction penale. Regle enoncee inline, sans renvoi numerique.",
+  "regle": "Les monuments naturels et les sites classés ne peuvent être détruits ni modifiés dans leur état ou leur aspect sans autorisation spéciale ; le faire sans cette autorisation est puni de deux ans d'emprisonnement et de 375 000 euros d'amende, montant pouvant être porté au double de l'avantage tiré de l'infraction (anciens L. 341-10 et L. 341-19 III).",
   "source": "Code de l'environnement art. L. 341-10 et L. 341-19 (environnement_ancien.txt) ; CETATEXT000055297118",
   "option": "",
   "reserve": ""
@@ -13313,7 +13313,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 18, lot 188 (CE 503809, 16 dec. 2026, tardivete relevee d'office) : le delai de recours des tiers court a compter de la derniere des deux formalites que sont l'affichage EN MAIRIE et la publication sur le site internet de la prefecture (ancien R. 181-50, cite VERBATIM par le CE : « a) L'affichage en mairie dans les conditions prevues au 2° de l'article R. 181-44 ; b) La publication de la decision sur le site internet de la prefecture » ; verifie aussi dans environnement_ancien.txt). r188 fondee ; b188 COUVERT a tort (affirmait que l'art. 9fixait le meme point de depart). L'art. 9 publie lu : il substituait « l'affichage sur le terrain d'assiette » a « l'affichage en mairie », formalite inexistante dans la publicite de l'autorisation environnementale en droit actuel, sans choix au registre. Correction par substitution retablissant l'affichage en mairie, rimee au verbatim du R. 181-50.",
+  "regle": "Le délai de recours des tiers contre l'autorisation environnementale court à compter de la dernière des deux formalités que sont l'affichage en mairie et la publication sur le site internet de la préfecture ; si l'affichage est la dernière, il court du premier jour d'affichage (ancien R. 181-50). Règle à porter aux articles L. 9 et R. 9.",
   "source": "Code de l'environnement art. R. 181-50 (environnement_ancien.txt ; cite verbatim par CE 503809, CETATEXT000055290632)",
   "option": "",
   "reserve": "Substitution substantielle (pas un simple ajout) — verifiee par dry-run corriger.py (unicite de l'ancre dans l'article et la source)."
@@ -13365,7 +13365,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 48, lot 216 (CETATEXT000055088346, CAA, parc éolien de Berlats — PARTIEL du bleu fondé) : la règle de distance de l'anc. L. 515-44 (cons. 35-36 : délivrance de l'autorisation d'exploiter subordonnée au respect d'une distance d'éloignement entre les installations et les constructions à usage d'habitation ; minimum 500 mètres), citée et appliquée par la cour, n'est couverte par AUCUNE clause de maintien (art. 13, 17, 59 vérifiées une à une), ni inline, ni concordance, ni registre. r216 non fondée sur ce point, b216 PARTIEL l'alléguait. Arbitrage arb216_s5 : CORRECTION — restauration inline à l'art. 13, rimée strictement au verbatim de environnement_ancien.txt [L. 515-44]. Règle inline, sans renvoi numérique.",
+  "regle": "L'autorisation d'exploiter des éoliennes terrestres dont le mât dépasse 50 mètres est subordonnée à une distance d'éloignement, appréciée au regard de l'étude d'impact et d'au moins 500 mètres, avec les habitations, les immeubles habités et les zones destinées à l'habitation dans les documents d'urbanisme en vigueur au 13 juillet 2010 et l'étant encore (ancien L. 515-44).",
   "source": "C. env. antérieur art. L. 515-44 (environnement_ancien.txt) ; CETATEXT000055088346, cons. 35-36",
   "option": "",
   "reserve": ""
@@ -13590,7 +13590,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Arbitrage arb231_s6 (CETATEXT000055259106) : REGLEMENT: modalites notification (JAL+LRAR) R. 4. Attaque fondée. Holding vérifié (cons. 10) : notification par seul affichage en mairie portant la mention « propriétaire décédé – Recherches infructueuses » tenue pour régulière, le cabinet ayant accompli toutes les démarches pour identifier les héritiers. L'ancien R. 131-6 (verbatim expropriation_ancien.txt) ne requérait, en cas de domicile inconnu, que la double copie au maire avec affichage ; l'art. 6 publié ajoute des modalités cumulatives (publication dans un journal d'annonces légales + LRAR aux locataires et preneurs à bail rural) et dispose que « le défaut de notification rend la procédure inopposable ». Sous le projet, le mode validé par la cour (seul affichage) ne satisfait pas ces modalités cumulatives si le cas entre dans « introuvable », et le cas du propriétaire décédé aux hé",
+  "regle": "Lorsque le propriétaire est décédé et que l'expropriant a effectué sans succès toutes les démarches permettant d'identifier ses héritiers, la notification qui lui est destinée est valablement faite par affichage en mairie mentionnant le décès et les recherches infructueuses, sans préjudice de la notification aux locataires et preneurs à bail rural (ancien R. 131-6 ; CETATEXT000055259106, cons. 10).",
   "source": "Voir motivation arb231_s6 ; CETATEXT000055259106",
   "option": "",
   "reserve": ""
@@ -14447,7 +14447,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 19, lot 192 (CAA Toulouse 24TL03040, 22 oct. 2026) : les reclamations concernant la redevance d'archeologie preventive sont recevables jusqu'au 31 decembre de la deuxieme annee qui suit celle de l'emission du premier titre de perception ou du titre unique, et sont presentees, instruites et jugees selon les regles applicables en matiere d'impots directs locaux. Holding lu integralement : la cour cite VERBATIM l'art. L. 331-31 C. urb. dans sa version en vigueur a la date du fait generateur (« En matiere d'assiette, les reclamations concernant la taxe d'amenagement sont recevables jusqu'au 31 decembre de la deuxieme annee qui suit celle de l'emission du premier titre de perception ou du titre unique. (...) Les reclamations concernant la taxe d'amenagement sont presentees, instruites et jugees selon regles applicables en matiere d'impots directs locaux ») et l'art. R. 190-1 LPF. r192 fondee ; b192 COUVERT a tort (invoquait le R. 29 cgi, qui ne regit pas la RAP dans le projet). L'art. 15 publie maintient L. 524-1 a L. 524-16 dont L. 524-15 (verbatim verifie dans patrimoine_ancien.txt : renvoi pur aux art. L. 331-30 a L. 331-32 C. urb.) ; ces articles urbanisme sont abroges en droit actuel (NON TROUVES dans Code de l'urbanisme,.xml VIGUEUR) et maintenus NULLE PART (aucun code publie ne contient 331-30/31/32 ; aucun choix au registre). Renvoi vers rien sur la condition decisive (delai de reclamation). Regle enoncee inline, rimee a la citation verbatim de la cour (precedent T-716), adaptee a la RAP comme le fait le renvoi de L. 524-15.",
+  "regle": "En matière d'assiette, les réclamations concernant la redevance d'archéologie préventive sont recevables jusqu'au 31 décembre de la deuxième année qui suit celle de l'émission du premier titre de perception ou du titre unique ; les réclamations sont présentées, instruites et jugées selon les règles applicables en matière d'impôts directs locaux.",
   "source": "C. patrimoine art. L. 524-15 (patrimoine_ancien.txt) ; C. urbanisme art. L. 331-31 version 2020 (cite verbatim par CAA Toulouse 24TL03040, CETATEXT000055119160)",
   "option": "",
   "reserve": "Regle rimee a la version 2020 de L. 331-31 citee par la cour (fait generateur 2020) ; les articles L. 331-30 a L. 331-32 C. urb. etant abroges en droit actuel, la regle inline fige le regime 2020."
@@ -15124,7 +15124,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 26 (JURITEXT000055190485, Cass. crim.) : la loi frenchise s'applique aux crimes ou delits punis d'au moins cinq ans commis hors du territoire par un etranger dont l'extradition ou la remise a ete refusee (art. 113-8-2 CP ancien, texte verifie).",
+  "regle": "La loi française s'applique aux crimes et aux délits punis d'au moins cinq ans d'emprisonnement commis hors du territoire par un étranger dont l'extradition ou la remise a été refusée pour l'un des quatre motifs limitatifs de l'ancien article 113-8-2 du code pénal ; le refus fondé sur le but politique de la demande n'en fait pas partie (Cass. crim., JURITEXT000055190485).",
   "source": "Cass. crim., JURITEXT000055190485 ; CP art. 113-8-2 (VIGUEUR, Code pénal,.xml)",
   "option": "",
   "reserve": ""
@@ -15523,7 +15523,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 3 (CETATEXT000055290562, CE) : le taux global d'invalidité résulte de l'addition des taux reconnus à chaque infirmité, chacune n'étant prise en compte que si son taux atteint ou dépasse 10 % ; le taux est apprécié de 5 en 5 et arrondi à l'échelon supérieur lorsqu'il est intermédiaire (art. L. 121-3 et L. 121-4 du code des pensions).",
+  "regle": "Une infirmité résultant de blessures n'est prise en compte que si son propre taux atteint 10 % (CETATEXT000055290562, point 5) ; les infirmités multiples se cumulent selon la validité restante, avec majoration de rang (ancien art. L. 125-8), et le taux, apprécié de 5 en 5, est porté à l'échelon supérieur (ancien art. L. 125-3).",
   "source": "CE, CETATEXT000055290562 ; code des pensions art. L. 121-3, L. 121-4",
   "option": "",
   "reserve": ""
@@ -15536,7 +15536,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague 20, lacune vague 44 (CETATEXT000055239350, accidents de service des fonctionnaires civils) : les accidents de service et maladies professionnelles ouvrent droit, selon les cas, a une rente viagere d'invalidite en cas de mise a la retraite ou a une allocation temporaire d'invalidite en cas de maintien en activite, qui determinant forfaitairement la reparation au titre des consequences patrimoniales de l'atteinte a l'integrite physique — holding lu (la cour applique les art. L. 38 a L. 46 CPCR et leur articulation avec l'indemnisation sans faute). L'art. 44 abroge le CPCR et l'art. 47 ne dit pas quel regime s'applique aux droits acquis (reserve de la vague 19 desormais decitive). Regle enoncee inline, rimee aux mots du holding (precedent T-716 : le texte des art. L. 38 a L. 46 CPCR n'est pas identifiable dans pensions_ancien.txt, dont les marqueurs L. 38-L. 46 correspondent a la reversion).",
+  "regle": "La rente viagère d'invalidité et l'allocation temporaire d'invalidité réparent forfaitairement les seules conséquences patrimoniales de l'atteinte à l'intégrité physique ; l'agent peut obtenir en plus, même sans faute, la réparation de ses autres préjudices et, en cas de faute, la réparation intégrale (CETATEXT000055239350, points 4 et 5).",
   "source": "CAA/Cour, CETATEXT000055239350 (citation des art. L. 38 a L. 46 CPCR)",
   "option": "",
   "reserve": "Regle rimee au holding (texte CPCR non verifiable dans travail/) ; l'articulation precise avec l'indemnisation complementaire sans faute reste a preciser sur une affaire dedicated."
@@ -15549,7 +15549,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 49, lot 221 (CETATEXT000055259091, CAA Marseille 25MA01270, 3 nov. 2026) : point 6 — la carte du combattant est attribuée au combattant lui-même et sur sa demande ; aucune disposition ne prévoit son attribution à titre posthume à l'ayant droit (fondement : L. 311-1 et R. 311-22 version applicable au litige). Condition disparue : art. 22 pensions (« délivrées automatiquement… sur justification des services »), art. 44 abroge L. 311-1, reg. 20 abroge R. 311-22 sans maintien applicable aux demandes nouvelles (réserve R-pensions-2 limitée à la liquidation des droits acquis) ; registre muet sur le mode de délivrance. Volet CADA couvert (art. 18 CRPA). r221 FONDEE (second volet), b221 PARTIEL. Arbitrage arb221_s6 : CORRECTION validée telle que proposée — art. 22 (loi), ancre unique (94 car.), nouveau rimé au holding (point 6), à R. 347-4 et R. 311-17-1 (pensions_ancien.txt) ; réserve « hors attribution de plein droit prévue par la loi » préservant le Mort pour la France (cohérent R-pensions-2) ; retrait de « automatiquement » documenté (aucune ligne du registre ne protège ce caractère pour la retraite du combattant).",
+  "regle": "La carte du combattant est attribuée au combattant lui-même et sur sa demande, sans attribution posthume à l'ayant droit (CETATEXT000055259091, point 6), sauf attribution de plein droit, avec remise aux ayants cause, lorsque l'acte de décès porte la mention « Mort pour la France » (ancien art. R. 311-17-1).",
   "source": "CPMIV art. L. 311-1 et R. 311-22 version applicable au litige (CETATEXT000055259091, points 5-6) ; R. 347-4 et R. 311-17-1 (pensions_ancien.txt)",
   "option": "",
   "reserve": "Le retrait de « automatiquement » vaut pour le prédicat commun (carte et retraite du combattant) ; aucune ligne du registre ne protège un caractère automatique de la retraite du combattant. La version actuelle de R. 311-22 (postérieure au litige) permet aux ayants cause de demander la carte — point à re-tester si une décision le met en cause."
@@ -15847,7 +15847,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 25 (JURITEXT000055193503, Cass. com.) : les recours contre les decisions du directeur general de l'INPI sont des recours en annulation (controle de legalite sans substitution d'appreciation), sauf pour les decisions de nullite, de decheance ou d'opposition, qui sont des recours en reformation.",
+  "regle": "Le recours contre les décisions du directeur général de l'INPI est un recours en annulation : la cour d'appel vérifie que les conditions légales sont réunies, puis rejette le recours ou annule, sans substituer sa propre décision (JURITEXT000055193503, points 11 à 14) ; il est en réformation pour la nullité ou la déchéance de marques et l'opposition aux brevets (anciens art. L. 411-4 et R. 411-19).",
   "source": "Cass. com., JURITEXT000055193503 ; CPI art. L. 411-4 et R. 411-19",
   "option": "",
   "reserve": ""
@@ -15860,7 +15860,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 13 (Cass. 24-14680, REJETTE) : le droit au titre de propriete industrielle appartient a l inventeur ou a son ayant cause (enonce inline de L. 611-6 al. 1, verifie dans pi_ancien.txt et cite par la cour au considering 11) ; regle absente du code pi publie hors inventions de salaries. b167 MANQUE confirme ; lignes de registre pi lues (2-72, R-pi-4, T-496 a T-498, T-571) : aucune ne documente cette omission comme choix.",
+  "regle": "Le droit au titre appartient à l'inventeur ou à son ayant cause, mais le demandeur est réputé y avoir droit et peut agir en contrefaçon contre tout tiers jusqu'au succès de l'action en revendication de la personne lésée (JURITEXT000054339856, points 11 à 13 ; anciens art. L. 611-6 et L. 611-8).",
   "source": "Code de la propriete intellectuelle art. L. 611-6 ; Cass. 24-14680 (JURITEXT000054339856)",
   "option": "",
   "reserve": ""
@@ -16123,7 +16123,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 7 (JURITEXT000055128158, Cass.) : en saisie immobilière, les demandes incidentes formées après l'audience d'orientation sont irrecevables (art. R. 311-5 du CPCE).",
+  "regle": "En saisie immobilière, les contestations et demandes incidentes formées après l'audience d'orientation sont irrecevables, sauf si elles portent sur des actes postérieurs ou si, nées de circonstances postérieures, elles sont de nature à interdire la poursuite de la saisie (JURITEXT000055128158, point 5 ; art. R. 311-5 CPCE).",
   "source": "Cass., JURITEXT000055128158 ; CPCE art. R. 311-5",
   "option": "",
   "reserve": ""
@@ -16423,7 +16423,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Manche red/blue (décision JURITEXT000055190568, Cass., art. 6 §1 CEDH) : la caducité de la déclaration d'appel ne peut résulter d'une erreur imputable à la juridiction (désignation de l'intimé, avis de fixation).",
+  "regle": "Lorsque l'intimé est mal désigné par une erreur imputable à la juridiction, le délai d'appel (erreur dans le jugement) et le délai de signification de la déclaration d'appel (erreur dans l'avis du greffe) ne courent pas contre l'appelant (JURITEXT000055190568, points 8 et 11 à 13).",
   "source": "CPC art. 908 ; CEDH art. 6 §1 ; décision JURITEXT000055190568",
   "option": "",
   "reserve": ""
@@ -16449,7 +16449,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 1 (décision JURITEXT000055166749, Cass. 2e civ., 26 nov. 2026) : convention d'honoraires écrite obligatoire (sauf urgence, force majeure ou aide juridictionnelle totale) ; l'honoraire de résultat n'est dû qu'à l'issue irrévocable de l'instance et le bâtonnier peut réduire un honoraire manifestement excessif.",
+  "regle": "L'honoraire de résultat n'est dû que si un acte ou une décision juridictionnelle irrévocable a mis fin à l'instance ; l'avocat dont la mission s'est achevée avant ne peut y prétendre, et, en cas de dessaisissement, le juge de l'honoraire peut le réduire s'il est exagéré (JURITEXT000055166749, points 8 à 14).",
   "source": "Cass. 2e civ., 26 nov. 2026, JURITEXT000055166749 ; art. 10 de la loi n° 71-1130 du 31 déc. 1971",
   "option": "",
   "reserve": ""
@@ -16462,7 +16462,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 2 (JURITEXT000055188836, Cass.) : le pourvoi est irrecevable en ce qu'il est dirigé contre une partie décédée ; le demandeur doit diriger son pourvoi contre la succession.",
+  "regle": "Le demandeur au pourvoi qui a connaissance du décès d'une partie doit diriger son pourvoi contre la succession, à peine d'irrecevabilité à l'égard de la personne décédée (JURITEXT000055188836, points 5 à 8).",
   "source": "Cass., JURITEXT000055188836",
   "option": "",
   "reserve": ""
@@ -16475,7 +16475,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 4 (JURITEXT000055278900, Cass. 1re civ., 17 déc. 2026) : toute contestation relative au montant ou au recouvrement des honoraires d'avocat est portée devant le premier président de la cour d'appel, qui statue par ordonnance et surseoit à statuer sur l'identité du débiteur dans l'attente de la juridiction compétente (art. 174 du décret n° 91-1197, art. 49 et 378 CPC).",
+  "regle": "La contestation sur le montant ou le recouvrement des honoraires est portée devant le bâtonnier puis, sur recours, devant le premier président, qui surseoit à statuer sur l'identité du débiteur sauf si elle n'est pas sérieusement contestable (Cass. 2e civ., 17 déc. 2026, 25-16.486, JURITEXT000055278900, points 1, 3 et 4).",
   "source": "Cass. 1re civ., JURITEXT000055278900 ; décret n° 91-1197 art. 174 ; CPC art. 49, 378",
   "option": "",
   "reserve": ""
@@ -16488,7 +16488,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 7 (JURITEXT000055190108, Cass.) : la caducité de la déclaration d'appel peut être relevée d'office ou sur demande de toute partie dans les quinze jours, la demande de relevé étant recevable par voie électronique (art. 468 CPC).",
+  "regle": "La caducité de la déclaration d'appel prononcée faute de comparution peut être rapportée si l'appelant fait connaître au greffe, dans les quinze jours et au besoin par courriel, le motif légitime qu'il n'a pu invoquer en temps utile (JURITEXT000055190108, points 5 et 7 ; art. 468 CPC).",
   "source": "Cass., JURITEXT000055190108 ; CPC art. 468",
   "option": "",
   "reserve": ""
@@ -16514,7 +16514,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 12 (JURITEXT000055251633, Cass.) : le désistement du pourvoi est constaté par ordonnance du premier président sans acceptation du défendeur (art. 1026 CPC).",
+  "regle": "Le désistement du pourvoi est constaté par ordonnance, ou par arrêt après le dépôt du rapport ; il n'a à être accepté que s'il contient des réserves ou si le défendeur a préalablement formé un pourvoi incident (JURITEXT000055251633 ; anciens art. 1024 et 1026 CPC).",
   "source": "Cass., JURITEXT000055251633 ; CPC art. 1026",
   "option": "",
   "reserve": ""
@@ -16527,7 +16527,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 18 (JURITEXT000055189686, Cass. civ.) : le premier président de la Cour de cassation ou son délégué peut, à la demande d'une partie ou d'office, réduire les délais prévus pour le dépôt des mémoires en cassation.",
+  "regle": "Le premier président de la Cour de cassation ou son délégué peut, à la demande d'une partie ou d'office et après avis du procureur général, réduire les délais de dépôt des mémoires et des pièces (JURITEXT000055189686 ; ancien art. 1009 CPC).",
   "source": "Cass. civ., JURITEXT000055189686 ; CPC art. 1009 al. 1",
   "option": "",
   "reserve": ""
@@ -17099,7 +17099,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 1 (décision JURITEXT000055221463, Cass. ch. crim., 9 déc. 2026, cassation par voie de retranchement) : en cas de déclaration d'irresponsabilité pénale pour cause de trouble mental pour des infractions punies de cinq ans d'emprisonnement, la décision de ne pas inscrire la personne au FIJAIS appartient au procureur de la République.",
+  "regle": "En cas d'irresponsabilité pénale pour trouble mental, pour des infractions sexuelles ou violentes de l'ancien article 706-47 punies de cinq ans d'emprisonnement, la décision de ne pas inscrire la personne au FIJAISV appartient au procureur de la République (JURITEXT000055221463, point 6).",
   "source": "Cass. ch. crim., 9 déc. 2026, JURITEXT000055221463 ; CPP ancien art. 706-53-2",
   "option": "",
   "reserve": ""
@@ -17112,7 +17112,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 2 (JURITEXT000054167498, Cass. ch. crim.) : toute requête en annulation d'un mandat d'arrêt ou autre mesure privative de liberté, y compris en matière d'extradition, est examinée dans les plus brefs délais (art. 5, § 4, CEDH) ; à défaut, le mandat est levé d'office.",
+  "regle": "La chambre de l'instruction saisie d'une requête en nullité d'un mandat d'arrêt par une personne placée sous écrou extraditionnel à l'étranger statue dans un délai de deux mois au plus ; le dépassement n'entraîne pas la mise en liberté mais peut ouvrir droit à réparation (JURITEXT000054167498, points 15 à 20).",
   "source": "Cass. ch. crim., JURITEXT000054167498 ; art. 5 § 4 CEDH",
   "option": "",
   "reserve": ""
@@ -17138,7 +17138,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 3 (JURITEXT000054929444, Cass. ch. crim., 16 sept. 2026) : lorsqu'un animal vivant a été saisi, le juge peut ordonner sa cession à titre onéreux par ordonnance motivée ; cette ordonnance et la décision de non-restitution peuvent être déférées au premier président de la cour d'appel, qui statue d'abord sur le recours contre la décision de non-restitution (art. 99-1 et 41-4 CPP).",
+  "regle": "La cession à titre onéreux d'un animal vivant saisi n'est possible que dans les cas de l'ancien article 99-1 du CPP (placement dangereux ou nuisible à l'animal, frais supérieurs à sa valeur), par ordonnance motivée sur réquisitions et après avis d'un vétérinaire ou d'un expert agricole ; le premier président saisi des deux recours statue sur la non-restitution avant de statuer sur la cession.",
   "source": "Cass. ch. crim., JURITEXT000054929444 ; CPP art. 99-1, 41-4",
   "option": "",
   "reserve": ""
@@ -17151,7 +17151,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 4 (JURITEXT000054929323, Cass. ch. crim., 9 sept. 2026) : la cour d'assises spécialement composée en matière de terrorisme renvoie l'examen des intérêts civils devant le tribunal judiciaire compétent, qui est le tribunal judiciaire de Paris (art. 706-16-1 CPP, art. L. 217-6 COJ).",
+  "regle": "En matière de terrorisme, y compris pour les infractions de droit commun connexes dont la poursuite a été jointe, la cour d'assises spécialement composée renvoie les demandes de réparation au tribunal judiciaire de Paris sans statuer sur la recevabilité des constitutions de partie civile, sauf contestation au cours des débats sur l'action publique, tranchée par arrêt incident.",
   "source": "Cass. ch. crim., JURITEXT000054929323 ; CPP art. 706-16-1 ; COJ art. L. 217-6",
   "option": "",
   "reserve": ""
@@ -17177,7 +17177,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 5 (JURITEXT000054167182, Cass. ch. crim.) : l'exploitation d'un téléphone portable, assimilable à une perquisition, ne peut être effectuée durant l'enquête préliminaire sans l'assentiment exprès et écrit de son titulaire (art. 57-1 CPP).",
+  "regle": "En enquête préliminaire, l'assentiment exprès et écrit à la fouille et à la saisie des objets utiles, ou l'autorisation de perquisition du JLD, vaut pour l'exploitation des données des téléphones saisis à cette occasion ; aucun assentiment distinct n'est exigé.",
   "source": "Cass. ch. crim., JURITEXT000054167182 ; CPP art. 57-1",
   "option": "",
   "reserve": ""
@@ -17190,7 +17190,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 7 (CETATEXT000055297126, CE) : toute personne peut demander au ministre de l'intérieur si elle est inscrite au fichier des personnes recherchées, avec un droit d'accès partiel soumis à l'exception de sûreté de l'État (art. 230-19 CPP).",
+  "regle": "CAA Paris (et non CE), CETATEXT000055297126 : toute personne peut demander au ministre de l'intérieur les informations la concernant au fichier des personnes recherchées, hors celles qui intéressent la sûreté de l'État et sans que soit révélée l'existence d'un mandat ou d'une recherche en cours.",
   "source": "CE, CETATEXT000055297126 ; CPP art. 230-19",
   "option": "",
   "reserve": ""
@@ -17203,7 +17203,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 13/14 (JURITEXT000055192637, Cass. crim., QPC n° 2026-1235) : la détention provisoire du parent exerçant l'autorité parentale, même conjointement, sur un mineur de seize ans résidant chez lui, exige la recherche préalable de mesures de protection de l'enfant ; l'exclusion selon le chef poursuivi est censurée (art. 6 DDHC, intérêt supérieur de l'enfant).",
+  "regle": "Le placement en détention provisoire de la personne qui fait connaître, lors de l'interrogatoire préalable, qu'elle exerce l'autorité parentale, même conjointe, sur un mineur de seize ans au plus résidant chez elle exige une recherche préalable de mesures de protection, y compris en matière criminelle ; seuls sont exclus le délit commis contre un mineur et le non-respect du contrôle judiciaire (CPP art. 145-5 après la décision n° 2026-1235 QPC du 4 décembre 2026).",
   "source": "Cass. crim., JURITEXT000055192637 ; QPC 2026-1235 ; CPP art. 145-5",
   "option": "",
   "reserve": ""
@@ -17242,7 +17242,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 20 (JURITEXT000055193584, Cass. crim.) : le demandeur en cassation peut déposer, en faisant sa déclaration ou dans les dix jours suivants, au greffe de la juridiction qui a rendu la décision, un mémoire signé par lui contenant ses moyens de cassation ; déposé hors délai, il est irrecevable.",
+  "regle": "Le mémoire personnel se dépose au greffe de la juridiction qui a statué, avec la déclaration ou dans les dix jours ; ensuite, seul le demandeur condamné pénalement peut l'adresser directement à la Cour de cassation, dans le mois du pourvoi. Hors délai, il est irrecevable, sauf impossibilité absolue indépendante de la volonté du demandeur (CPP art. 584, 585 et 585-1).",
   "source": "Cass. crim., JURITEXT000055193584 ; CPP art. 584",
   "option": "",
   "reserve": ""
@@ -17307,7 +17307,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "CRPC sans homologation : ni le ministère public ni les parties ne peuvent faire état devant la juridiction des déclarations faites ou documents remis au cours de la procédure, et les mentions qui y font référence sont retirées du dossier (énoncé inline).",
+  "regle": "CRPC non homologuée : ni le ministère public ni les parties ne peuvent faire état des déclarations faites ou des documents remis ; si des conclusions en font état, la juridiction n'a pas à les retirer du dossier, mais ne peut se fonder sur ces déclarations.",
   "source": "CPP art. 495-14 (VIGUEUR) ; Cass. crim. 25-81866 (JURITEXT000055190035) §10-15",
   "option": "",
   "reserve": ""
@@ -17359,7 +17359,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Differé du lot 177 tranche (PRIORITE HAUTE parent) — vague 17 (Cass. crim. 22 sept. 2026, 26-80.218, casse partielle + question prejudicielle renvoyee a la CJUE) : la collecte de donnees biometriques aux fins d'identifier une personne physique n'est mise en oeuvre que lorsqu'elle est absolument necessaire a la realisation des objectifs concrets poursuis et que ceux-ci ne peuvent pas etre atteints par des mesures constituant une ingerence de moindre gravite pour les droits et libertes de la personne (art. 10 directive (UE) 2016/680, exigence de « necessite absolue » citee VERBATIM dans la decision, tant dans la question prejudicielle que dans le moyen). r177 fondee + b177 PARTIEL convergeaient sur le trou ; proc_pen L. 89 (TAJ) et R. 17 ne contiennent aucune exigence de necessite absolue pour la biometrie ; csi L. 14 ne vise que les principes generaux de la directive. Reserve : la CJUE est saisie d'une question prejudicielle sur l'interpretation de l'art. 10 — la correction retablit le standard textuel cite par la decision, a reviser apres l'arret CJUE.",
+  "regle": "La collecte de données biométriques au TAJ suppose une nécessité absolue (directive (UE) 2016/680, art. 10, invoqué par le moyen). Selon la Cour, l'irrégularité de la collecte, de l'enregistrement ou de la conservation relève du contentieux de l'effacement et non des nullités de procédure (Cass. crim. 26-80.218). Aucune question préjudicielle n'a été transmise à la CJUE.",
   "source": "Directive (UE) 2016/680 art. 10 (cite verbatim dans Cass. crim. 26-80.218, JURITEXT000055189058)",
   "option": "",
   "reserve": "Question prejudicielle pendante devant la CJUE sur l'art. 10 dir. 2016/680 — reviser apres l'arret."
@@ -17372,7 +17372,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 18, lot 189 (CAA Nancy 24NC02669, 9 nov. 2026) : seuls les personnels specialement habilites des services de la police et de la gendarmerie nationales designes a cet effet, ainsi que les personnels specialement habilites de l'Etat investis par la loi d'attributions de police judiciaire (notamment agents des douanes, agents des services fiscaux, inspecteurs de l'environnement), peuvent acceder aux informations du TAJ (ancien art. 230-10 CPP, verbatim verifie dans code_procedure_penale.xml, etat VIGUEUR ; le moyen de la decision portait sur la consultation par un agent non competent). r189 fondee ; b189 COUVERT ne portait que sur la regle de la mention (deja inline : les donnees mentionnees ne peuvent etre consultees dans les enquetes administratives, ce qui couvre la substance du R. 40-29). L'art. 89 publie lu integralement (post-T-731) : aucune regle d'habilitation. Reserve : le perimetre exact du R. 40-29 (enquetes administratives visees) n'a pas ete repris integralement — la regle de la mention inline le couvre en substance.",
+  "regle": "Accèdent au TAJ les personnels spécialement habilités de la police, de la gendarmerie et de l'État investis d'attributions de police judiciaire, les magistrats du parquet et les magistrats instructeurs pour leurs saisines (CPP art. 230-10), ainsi que, pour les enquêtes administratives, les agents individuellement désignés et habilités par le préfet (CPP art. R. 40-29).",
   "source": "CPP art. 230-10 (code_procedure_penale.xml, VIGUEUR) ; CAA Nancy 24NC02669 (CETATEXT000055079060)",
   "option": "",
   "reserve": "Volet R. 40-29 (perimetre des enquetes administratives) couvert en substance par la regle de la mention inline — a revisiter si une affair le conteste."
@@ -17385,7 +17385,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague 42, lacune lue par les lecteurs (Cass. crim. 6 oct. 2026, 24-… , casse partielle) : l'appel est juge a l'audience sur le rapport oral d'un conseiller (ancien art. 513 CPP, verbatim verifie dans code_procedure_penale.xml, etat VIGUEUR, loi 2025-622 : « L'appel est juge a l'audience sur le rapport oral d'un conseiller ; le prevenu est interrogé. » ; la Cour a casse pour inobservation de cette formalite substantielle accomplie a peine de nullite avant tout debat). Lecteur l42a LACUNE haute ; l'art. 62 publie lu integralement (aucune mention du rapport oral) ; aucun choix au registre. Regle enoncee inline, rimee au verbatim.",
+  "regle": "L'appel est jugé à l'audience sur le rapport oral d'un conseiller (CPP art. 513). Le rapport fait après les débats sur un incident ou une exception joints au fond satisfait à cette exigence ; les moyens de nullité ont été rejetés (JURITEXT000055190492, points 11 à 14).",
   "source": "CPP art. 513 (code_procedure_penale.xml, VIGUEUR) ; Cass. crim. 6 oct. 2026 (JURITEXT000055190492)",
   "option": "",
   "reserve": ""
@@ -17398,7 +17398,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague 42, lacune lue par les lecteurs (Cass. crim. 10 nov. 2026) : la copie de la requete en nullite est adressee au juge d'instruction, a peine d'irrecevabilite (ancien art. 173 al. 3 CPP, verbatim verifie dans code_procedure_penale.xml, etat VIGUEUR : « dont elle adresse, a peine d'irrecevabilite, copie au juge d'instruction » ; la chambre de l'instruction avait declare la demande irrecevable sur ce fondement selon le moyen). Lecteur l42a LACUNE ; l'art. 48 publie lu (ne retient que le depot au greffe) ; la concordance art. 48 (anciens 173-1, 174..175, 385 SIMPLIFIE) ne couvre pas l'art. 173 lui-meme ; aucun choix au registre. Reserve : la Cour de cassation a declare le pourvoi irrecevable — le dispositif ne repose pas clairement sur l'art. 173 al. 3, holding a confirmer sur une affair ou le point est decisif.",
+  "regle": "La partie ou le témoin assisté qui dépose une requête en nullité en adresse copie au juge d'instruction le jour même du dépôt au greffe de la chambre de l'instruction, à peine d'irrecevabilité (CPP art. 173, al. 3 ; JURITEXT000055193409, points 9 à 11).",
   "source": "CPP art. 173 al. 3 (code_procedure_penale.xml, VIGUEUR) ; Cass. crim. 10 nov. 2026 (JURITEXT000055193409)",
   "option": "",
   "reserve": "Dispositif de l'affaire (pourvoi irrecevable) ne reposant pas clairement sur l'art. 173 al. 3 — a confirmer."
@@ -17463,7 +17463,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 47, lot 210 (JURITEXT000055189052, Cour de cassation, PV d'audition) : les déclarations des personnes entendues sont consignées dans un procès-verbal ; les personnes entendues procèdent elles-mêmes à sa lecture, peuvent y faire consigner leurs observations et y apposent leur signature (anc. art. 61 CPP). Formalité disparue du code publié (« lecture »/« relu » : zéro occurrence) ; concordance mappe 61..62 vers art. 17 SIMPLIFIE sans la règle ; registre muet. r210 fondée, b210 COUVERT sur extrait tronqué. Arbitrage arb210_s4 : CORRECTION validée. Source : art. 61 CPP (code_procedure_penale.xml, VIGUEUR). Règle inline, sans renvoi numérique. La distinction déclarations sommaires/précises reste laissée au juge.",
+  "regle": "Les déclarations des personnes entendues sont consignées dans un procès-verbal qu'elles lisent, peuvent faire compléter de leurs observations et signent (CPP art. 61). Ces formalités ne s'appliquent pas au recueil de déclarations sommaires (JURITEXT000055189052, point 7).",
   "source": "CPP art. 61 (code_procedure_penale.xml, VIGUEUR) ; JURITEXT000055189052",
   "option": "",
   "reserve": ""
@@ -17476,7 +17476,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 48, lot 214 (JURITEXT000055136499, Cass. crim. 20/10/2026, n° F 26-85.117, PV du débat contradictoire de détention provisoire) : la cour statue sur le PV prévu par l'art. 145 CPP et juge qu'« aucune autre signature que celles du juge et de son greffier n'est nécessaire à la validité » de ce PV (cons. 5), le moyen sur les conditions de signature et de lecture étant inopérant (cons. 6). L'art. 41 publié ne règle plus rien du PV ; l'art. 79 n'abroge que hors art. 306 à 380-15 ; registre muet (précédent T-774, lot 210, arbitré CORRECTION). r214 FONDEE, b214 PARTIEL (concédait l'absence de règle sur le PV). Arbitrage arb214_s5 : CORRECTION amendée — PV du débat, signatures, lecture (rimé aux anc. art. 145 « Mention de ces formalités est faite au procès-verbal », art. 106 et 61 CPP, code_procedure_penale.xml VIGUEUR, + verbatim cons. 5). Règle inline, sans renvoi numérique.",
+  "regle": "Le procès-verbal du débat contradictoire sur la détention provisoire est signé du juge et de son greffier ; aucune autre signature n'est nécessaire à sa validité, et les conditions dans lesquelles la personne l'a signé sont sans effet (Crim., 20 octobre 2026, n° 26-85.117).",
   "source": "CPP art. 145, 106 et 61 (code_procedure_penale.xml, VIGUEUR) ; JURITEXT000055136499, cons. 5-6",
   "option": "",
   "reserve": ""
@@ -17730,7 +17730,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Differe vague 6 resolu (CAA Paris 25PA04134) : conditions d'agrement des comites d'ethique (competence pluridisciplinaire des membres, charte nationale d'ethique de l'experimentation animale, principes relatifs a l'evaluation ethique, garanties d'independance et d'impartialite, moyens de fonctionnement permettant l'evaluation dans les delais impartis) et mise en demeure avec delai maximal de six mois avant suspension ou retrait de l'agrement (enonce inline) ; retablit le II et le III de l'article R. 214-117 du code rural (concordance art. 27), omis du texte publie.",
+  "regle": "Un comité d'éthique qui ne remplit plus les conditions d'agrément est mis en demeure de se mettre en conformité dans un délai de six mois au plus ; s'il ne l'a pas fait à l'expiration du délai et après observations, le ministre peut suspendre l'agrément pour trois mois au plus ou le retirer (ancien R. 214-117, III, du code rural).",
   "source": "Code rural art. R. 214-117 II et III ; CAA Paris 25PA04134 (CETATEXT000055297089)",
   "option": "",
   "reserve": ""
@@ -18579,7 +18579,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 15 (CETATEXT000055176967, CAA Toulouse) : la créance en répétition d'un indu d'aide de l'Union européenne se prescrit par quatre ans à compter de la réalisation de l'irrégularité, sans pouvoir excéder huit ans après interruption (règlement (CE, Euratom) n° 2988/95) ; l'erreur de l'autorité compétente fait obstacle à la récupération lorsque le bénéficiaire a agi de bonne foi (confiance légitime, art. 65 du règlement (UE) 2021/2116).",
+  "regle": "L'indu d'aide de l'Union européenne se prescrit par quatre ans à compter de l'irrégularité ou, si elle est plus tardive, de l'octroi définitif de l'aide ; la confiance légitime ne fait pas obstacle à la récupération lorsqu'un opérateur prudent et avisé pouvait prévoir un contrôle après paiement, même s'il avait déclaré sa situation (CAA Toulouse, 26 novembre 2026).",
   "source": "CAA Toulouse, CETATEXT000055176967 ; règlement 2988/95 art. 3 ; règlement 2021/2116 art. 65",
   "option": "",
   "reserve": ""
@@ -19264,7 +19264,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 11 (CETATEXT000055259115) : pour les victimes des essais nucléaires, la causalité de la maladie est présumée dès lors que la dose reçue atteint ou dépasse 1 mSv/an (loi n° 2010-2 du 5 janvier 2010, CIVEN).",
+  "regle": "La victime des essais nucléaires qui remplit les conditions de lieu, de période et de maladie bénéficie d'une présomption de causalité, que l'administration ne renverse qu'en prouvant une dose annuelle inférieure à 1 mSv (loi n° 2010-2 du 5 janvier 2010, art. 4, V).",
   "source": "CETATEXT000055259115 ; loi n° 2010-2",
   "option": "",
   "reserve": ""
@@ -20234,7 +20234,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 2 (JURITEXT000054838532, Cass. 2e civ.) : en cas de résidence alternée mise en œuvre de manière effective et équivalente, chaque parent est considéré comme assumant la charge effective et permanente de l'enfant ; l'attribution d'une prestation familiale ne peut être refusée à l'un au seul motif que l'autre en bénéficie (art. L. 513-1, L. 531-5, R. 513-1 CSS).",
+  "regle": "En résidence alternée effective et équivalente, une prestation familiale ne peut être refusée à un parent au seul motif que l'autre en bénéficie, sauf si les règles légales propres à cette prestation y font obstacle ou si sa double attribution suppose une modification de la loi (2e Civ., 3 septembre 2026, n° 24-10.786).",
   "source": "Cass. 2e civ., JURITEXT000054838532 ; CSS art. L. 513-1, L. 531-5, R. 513-1",
   "option": "",
   "reserve": ""
@@ -20247,7 +20247,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 12 (JURITEXT000055190590, Cass. soc.) : la victime d'un accident du travail ou d'une maladie professionnelle conserve la compétence du conseil de prud'hommes pour les préjudices étrangers au risque couvert (manquement à l'obligation de prévention), hors du champ de la réparation du livre IV (art. L. 451-1 CSS).",
+  "regle": "Le salarié peut demander au conseil de prud'hommes réparation du préjudice causé par les manquements de l'employeur à son obligation de prévention du harcèlement moral antérieurs à la prise en charge de son affection ; les dommages résultant de la maladie professionnelle relèvent du pôle social (Soc., 7 octobre 2026, n° 25-11.362).",
   "source": "Cass. soc., JURITEXT000055190590 ; CSS art. L. 451-1",
   "option": "",
   "reserve": ""
@@ -20260,7 +20260,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 21 (JURITEXT000055189412, Cass.) : tout contrôle de l'article L. 243-7 est précédé, au moins trente jours avant la première visite, d'un avis de contrôle mentionnant la date de la première visite et faisant état de la charte du cotisant contrôlé (procédures et droits de la personne contrôlée).",
+  "regle": "Le contrôle est précédé, au moins trente jours avant la première visite, sauf recherche de travail dissimulé, d'un avis qui signale la charte du cotisant contrôlé, l'adresse électronique où la consulter et son envoi sur demande ; ces mentions suffisent, sans que l'organisme ait à prouver l'accès effectif au site (2e Civ., 24 septembre 2026, n° 24-12.226 ; ancien R. 243-59).",
   "source": "Cass., JURITEXT000055189412 ; CSS art. R. 243-59",
   "option": "",
   "reserve": ""
@@ -20273,7 +20273,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 23 (JURITEXT000055193488, Cass.) : en cas de demande de retrait du compte de l'employeur des dépenses d'une maladie professionnelle, la caisse qui a inscrit les dépenses à ce compte rapporte la preuve que la victime a été exposée au risque dans ses conditions concrètes d'emploi, par tout moyen.",
+  "regle": "Lorsque l'employeur demande le retrait de son compte des dépenses d'une maladie professionnelle, la caisse qui les a inscrites prouve que la victime a été exposée au risque chez lui, par tout moyen, y compris par présomptions graves, précises et concordantes (2e Civ., 12 novembre 2026, n° 24-13.929).",
   "source": "Cass., JURITEXT000055193488 ; code civil art. 1353 ; CSS art. D. 242-6-5, D. 242-6-7",
   "option": "",
   "reserve": ""
@@ -20299,7 +20299,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 26 (CETATEXT000055159948, CAA) : la victime ou ses ayants droit doivent indiquer les caisses auxquelles elle est ou etait affiliee et les appeler en declaration de jugement commun ; la meconnaissance entache le jugement d'irrégularite (L. 376-1 al. 8 CSS, cite par la decision).",
+  "regle": "La victime indique ses caisses, même étrangères, et les appelle en déclaration de jugement commun ; le juge administratif les met lui-même en cause, à peine d'irrégularité relevée au besoin d'office en appel ; la nullité du jugement définitif peut être demandée pendant deux ans par le ministère public, les caisses ou le tiers responsable (ancien L. 376-1, al. 8).",
   "source": "CAA, CETATEXT000055159948 ; CSS art. L. 376-1 al. 8",
   "option": "",
   "reserve": ""
@@ -20390,7 +20390,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 49, lot 218 (JURITEXT000055193494, Cass. 2e civ. 12/11/2026, n° 24-10.634) : la cour applique l'art. D. 242-6-17 CSS (cons. 6 et 9) — taux nets collectifs applicables aux établissements nouvellement créés durant l'année de création et les deux années civiles suivantes, avec définition de l'établissement nouvellement créé. Règle absente : art. 59 secu ne maintient que l'instruction AT/MP, R. 29 abroge le reste, « 242-6-17 »/« taux net collectif » = 0 occurrence dans les 50 codes, registre muet (T-266, T-746 sans rapport). r218 FONDEE, b218 MANQUE. Arbitrage arb218_s6 : CORRECTION validée telle que proposée — règle d'origine réglementaire (décret) → R. 14 (reglement) via data/ajustements_reglement ; phrases rimées au verbatim de D. 242-6-17 (Code de la sécurité sociale,.xml) ; pas de clause de maintien (renvoi mort vers D. 242-6-1 abrogé), réécriture inline limitée à la règle appliquée.",
+  "regle": "Un établissement nouvellement créé relève des taux nets collectifs l'année de sa création et les deux années civiles suivantes, sauf si sa catégorie de risque existe déjà dans une entreprise en tarification individuelle ou mixte : le taux de l'entreprise pour cette catégorie s'applique alors. N'est pas nouveau l'établissement issu d'un précédent, avec une activité similaire, les mêmes moyens de production et au moins la moitié du personnel.",
   "source": "CSS art. D. 242-6-17 (Code de la sécurité sociale,.xml, VIGUEUR) ; JURITEXT000055193494, cons. 6 et 9",
   "option": "",
   "reserve": ""
@@ -20758,7 +20758,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Redevances aéroportuaires : fixation selon les règles de fixation des prix des services rendus du code de commerce ; en délégation de service public, tarifs fixés sur proposition du concessionnaire après approbation de l'autorité concédante, et tarifs de l'exploitant conformes à ceux approuvés par le concédant (énoncé inline).",
+  "regle": "Redevances aéroportuaires en délégation de service public : l'autorité délégante fixe les tarifs ou en charge l'exploitant. Si le contrat prévoit son approbation, celle-ci est expresse, sauf clause contraire, et les tarifs de l'exploitant doivent être conformes aux tarifs approuvés.",
   "source": "C. transports art. L. 6325-1 et R. 6325-1 ; CAA Douai 26DA00397 (CETATEXT000055297187) §8-9",
   "option": "",
   "reserve": ""
@@ -20771,7 +20771,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 16, lot 179 (Cass. crim. 24-85190, 14 jan. 2026, rejet) : est consideree comme gens de mer toute personne salariee ou non salariee exerçant a bord d'un navire une activite professionnelle a quelque titre que ce soit ; est considere comme marin tout gens de mer exerçant une activite directement liee a l'exploitation du navire, notamment a sa marche, sa conduite ou son entretien (ancien L. 5511-1 et R. 5511-1, lus dans transports_ancien.txt, etat VIGUEUR ; la cour a qualifie le requireur de « marin » au sens de ces textes pour ecarter la prescription, cons. 4-6). r179 fondee ; b179 COUVERT ne portait que sur la prescription (T-387) ; l'art. 21 publie ne definissait ni gens de mer ni marin alors que la qualification commande le regime applicable. Definitions enoncees inline, sans renvoi numerique.",
+  "regle": "Est gens de mer toute personne exerçant à bord d'un navire une activité professionnelle à quelque titre que ce soit ; est marin le gens de mer dont l'activité est directement liée à l'exploitation du navire. Le directeur d'exploitation qui assure régulièrement des rotations comme capitaine garde le statut de marin (Cass. soc., 14 octobre 2026, n° 25-12.343).",
   "source": "Code des transports art. L. 5511-1 et R. 5511-1 (transports_ancien.txt) ; Cass. crim. 24-85190 (JURITEXT000055191413)",
   "option": "",
   "reserve": ""
@@ -21909,7 +21909,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 4 (JURITEXT000055190636, Cass. soc.) : le transfert d'un salarié protégé effectué sans l'autorisation administrative préalable est nul, principe général y compris pour une convention tripartite ; le salarié peut demander à être maintenu dans son emploi aux mêmes conditions (art. L. 2414-1 du code du travail).",
+  "regle": "Le transfert d'un salarié protégé exige l'autorisation préalable de l'inspecteur du travail, y compris en exécution d'une convention tripartite. À défaut, la convention est nulle et le salarié peut demander à être maintenu dans son emploi aux mêmes conditions de travail et de rémunération.",
   "source": "Cass. soc., JURITEXT000055190636 ; C. trav. art. L. 2414-1",
   "option": "",
   "reserve": ""
@@ -21922,7 +21922,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 7 (CETATEXT000055271169, Cass. soc.) : le changement de lieu de travail hors de la zone définie par une clause de mobilité constitue une modification du contrat de travail soumise à l'accord exprès du salarié (art. L. 1222-1 du code du travail).",
+  "regle": "Le refus par un salarié protégé d'un changement de ses conditions de travail rendu nécessaire par la perte d'un marché constitue en principe une faute ; l'employeur doit renoncer au changement ou demander l'autorisation de licencier. L'affectation dans la même zone géographique, sans autre changement, n'est pas une modification du contrat (cour administrative d'appel, 15 décembre 2026).",
   "source": "Cass. soc., CETATEXT000055271169 ; C. trav. art. L. 1222-1",
   "option": "",
   "reserve": ""
@@ -21948,7 +21948,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 16 (JURITEXT000055192812, Cass.) : demeurent en vigueur les articles L. 6315-1 et L. 6315-2 du code du travail antérieur (entretien professionnel biennal et entretien d'appréciation), et le préjudice subi du fait du manquement à ces obligations est nécessaire, non à prouver.",
+  "regle": "Demeurent en vigueur les articles L. 6315-1 et L. 6315-2 du code du travail antérieur (entretien professionnel et état des lieux récapitulatif). Le manquement de l'employeur n'ouvre pas, à lui seul, droit à réparation : le salarié doit prouver son préjudice.",
   "source": "Cass., JURITEXT000055192812 ; C. trav. art. L. 6315-1, L. 6315-2",
   "option": "",
   "reserve": ""
@@ -21961,7 +21961,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 21 (JURITEXT000055188817, Cass. soc.) : les membres représentants du personnel de la CSSCT sont désignés par le comité social et économique parmi ses membres élus, en assurant la représentation de chaque collège électoral ; à défaut de membre élu issu d'un collège, le siège à pourvoir lui est réservé par priorité.",
+  "regle": "La commission santé, sécurité et conditions de travail comprend au moins trois représentants du personnel désignés par le comité parmi ses membres, dont au moins un élu du deuxième collège ou, s'il existe, du troisième. La règle vaut à la mise en place, au remplacement et à l'ajout d'un membre (C. trav., art. L. 2315-39).",
   "source": "Cass. soc., JURITEXT000055188817 ; code du travail art. L. 2315-38",
   "option": "",
   "reserve": ""
@@ -22013,7 +22013,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague 43, lacune lue par les lecteurs (Cass. 2e civ. 3 sept. 2026, taux reduit « artistes du spectacle voix off », cassation partielle) : sont consideres comme artistes du spectacle, notamment, l'artiste lyrique, dramatique, choregraphique, de varietes, le musicien, le chansonnier, l'artiste de complement, le chef d'orchestre, l'arrangeur-orchestrateur, le metteur en scene, le realisateur et le choregraphe pour l'execution materielle de leur conception artistique, l'artiste de cirque, le marionnettiste et les personnes dont l'activite est reconnue comme un metier d'artiste-interprete par les conventions collectives du spectacle vivant etendues. Holding lu : la Cour vise L. 7121-2 C. trav. (enumération non limitative), L. 311-3, 15°, CSS et l'arrete du 24 janvier 1975, et derive de l'enumeration la qualification d'artiste du spectacle (jeu de scene, interpretation personnelle). Lecteurs l43 LACUNE ; l'art. 122 publie (2°) ne pose que la presomption de contrat de travail pour le concours d'un artiste du spectacle ou d'un mannequin, SANS la definition — la concordance travail ne range pas L. 7121-2 ; aucun choix au registre. Regle enoncee inline, rimee au verbatim de L. 7121-2 VIGUEUR (Code du travail,.xml, 1°-13°).",
+  "regle": "Sont artistes du spectacle, notamment, les personnes énumérées par l'ancien article L. 7121-2 et, plus largement, celles qui participent à une manifestation artistique destinée à un public et faisant appel à leur talent personnel. Le juge vérifie concrètement ces conditions pour une « voix off ».",
   "source": "C. travail art. L. 7121-2 (Code du travail,.xml, VIGUEUR) ; Cass. 2e civ. 3 sept. 2026 (JURITEXT000054838534)",
   "option": "",
   "reserve": "Le gloss jurisprudentiel « jeu de scene impliquant une interpretation personnelle » n'est pas repris inline (jurisprudence, non texte)."
@@ -22091,7 +22091,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague 50, lot 222 (JURITEXT000055181422, Cass. soc., mise à pied conservatoire) : l'arrêt fonde sa motivation sur l'anc. L. 1332-3 (cons. 8-10, VIGUEUR), abrogé sans reprise (art. 103 §1 ; R. 42/R. 44 inapplicables ; registre muet). Volet prise d'acte rejeté (jurisprudentiel). r222 FONDEE, b222 MANQUE. Arbitrage arb222_s6 : CORRECTION amendée (ancre étendue à 138 car. uniques, l'extrait rouge figurait 2 fois dans l'atelier) — procédure préalable rétablie inline à l'art. 33 (loi).",
+  "regle": "Après une mise à pied conservatoire, aucune sanction définitive ne peut être prise pour les mêmes faits sans l'entretien préalable. La mise à pied ne devient une sanction que si l'employeur retarde sans justification l'engagement de la procédure (Cass. 1re civ., 4 novembre 2026, n° 24-16.726).",
   "source": "C. trav. antérieur art. L. 1332-3 (Code du travail,.xml VIGUEUR) ; JURITEXT000055181422, cons. 8-10",
   "option": "",
   "reserve": ""
@@ -22792,7 +22792,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 2 (CETATEXT000055173074, CE/TA référé) : dans une commune dépourvue de document d'urbanisme, le maire statue après avis conforme du préfet ; un avis conforme défavorable fait obstacle à la délivrance de l'autorisation, y compris tacite (art. L. 422-5 du code de l'urbanisme).",
+  "regle": "Sur un terrain qu'aucun document d'urbanisme ne couvre, le maire recueille l'avis conforme du préfet, et un avis défavorable s'impose à lui. Il n'empêche pas la naissance d'un permis tacite : ce permis est illégal, sauf si l'avis est lui-même illégal (juge des référés de la cour administrative d'appel de Marseille, 26 novembre 2026 ; code de l'urbanisme, art. L. 422-5).",
   "source": "CE, CETATEXT000055173074 ; CU art. L. 422-5",
   "option": "",
   "reserve": ""
@@ -22805,7 +22805,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 4 (CETATEXT000055142402, CE/CAA) : toute coupe ou abattage d'arbres situé dans un espace boisé classé par le plan parcellaire est soumis à déclaration préalable, sauf enlèvement des arbres dangereux, chablis et bois morts (art. L. 113-1 et R. 421-23, R. 421-23-2 du code de l'urbanisme).",
+  "regle": "Toute coupe ou tout abattage d'arbres dans un espace boisé classé est soumis à déclaration préalable, sauf dans les cinq cas de l'ancien article R. 421-23-2 : arbres dangereux, chablis et bois morts ; livre II du code forestier ; document de gestion agréé ou approuvé ; catégories autorisées par le préfet ; débroussaillement légal. Des pins seulement penchés ne sont pas des arbres dangereux.",
   "source": "CE, CETATEXT000055142402 ; CU art. L. 113-1, R. 421-23",
   "option": "",
   "reserve": ""
@@ -22818,7 +22818,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 5 (CETATEXT000055080654, CE) : le délai de recours des tiers court à compter d'une période continue de deux mois d'affichage d'un panneau lisible de la voie publique ou des espaces ouverts au public (art. R. 424-17 et R. 600-2 du code de l'urbanisme).",
+  "regle": "Le délai de recours des tiers court du premier jour d'un affichage continu de deux mois, lisible de la voie publique ou, si le terrain n'est pas desservi par elle, d'une voie privée ouverte à la circulation du public. À défaut de telles voies, le panneau est placé en bordure de la plus proche, sans effet contre les voisins qui empruntent la voie de desserte pour leurs besoins propres (code de l'urbanisme, art. R. 424-15 et R. 600-2).",
   "source": "CE, CETATEXT000055080654 ; CU art. R. 424-17, R. 600-2",
   "option": "",
   "reserve": ""
@@ -22831,7 +22831,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 12 (CETATEXT000055290469) : la procédure de péril ordinaire (art. L. 511-1 à L. 511-21 du CCH) et le privilège spécial immobilier (art. L. 541-1 à L. 541-6) demeurent en vigueur.",
+  "regle": "Demeurent en vigueur les articles L. 511-1 à L. 511-21 et L. 541-1 à L. 541-6 du code de la construction et de l'habitation antérieur. La publication de l'arrêté de péril au fichier immobilier informe les tiers ; elle ne crée, par elle-même, aucun privilège au profit de la commune.",
   "source": "CETATEXT000055290469 ; CCH art. L. 511-1 à L. 511-21, L. 541-1 à L. 541-6",
   "option": "",
   "reserve": ""
@@ -22844,7 +22844,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 13 (CETATEXT000055135808) : le juge surseoit à statuer lorsque le terrain est compris dans un périmètre d'étude (art. L. 424-1 du code de l'urbanisme).",
+  "regle": "Il peut être sursis à statuer lorsqu'un projet compromet ou rend plus onéreuse une opération d'aménagement prise en considération, dont les terrains ont été délimités et dont la décision a été publiée avant le dépôt de la demande ; la seule délimitation d'un périmètre d'étude, sans projet d'aménagement précis, ne suffit pas (ancien L. 424-1, 3°).",
   "source": "CETATEXT000055135808 ; CU art. L. 424-1",
   "option": "",
   "reserve": ""
@@ -22857,7 +22857,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 17 (CETATEXT000055297082, CAA Paris) : le retrait de l'autorisation tacite après trois mois ne joue pas en cas de fraude (art. L. 13 du CRPA).",
+  "regle": "En cas de fraude, l'autorisation d'urbanisme comme la décision de non-opposition à une déclaration préalable peuvent être retirées sans condition de délai.",
   "source": "CAA Paris, CETATEXT000055297082",
   "option": "",
   "reserve": ""
@@ -22896,7 +22896,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 20 (CETATEXT000055232592) : lorsque le juge pénal a ordonné la démolition, la mise en conformité ou la remise en état en fixant un délai d'exécution, le maire ou le préfet peut, à l'expiration de ce délai, faire procéder d'office aux travaux nécessaires aux frais et risques du bénéficiaire.",
+  "regle": "À l'expiration du délai fixé par le juge pénal, le maire ou le préfet peut faire exécuter d'office la démolition, la mise en conformité ou la remise en état aux frais et risques du bénéficiaire des travaux irréguliers ; si des droits acquis par des tiers sont atteints, une décision préalable du tribunal judiciaire est nécessaire.",
   "source": "CAA, CETATEXT000055232592 ; CU art. L. 480-7, L. 480-9",
   "option": "",
   "reserve": ""
@@ -22909,7 +22909,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Constatation des infractions d'urbanisme : lorsque le maire ou le président de l'EPCI compétent a connaissance d'une infraction, il est tenu d'en faire dresser procès-verbal (énoncé inline, reprenant l'ancien L. 480-1 étendue au PLU par L. 610-1).",
+  "regle": "Lorsque le préfet ou, s'il est compétent pour délivrer les autorisations, le maire ou le président de l'établissement public de coopération intercommunale a connaissance d'une infraction d'urbanisme, y compris au plan, il est tenu d'en faire dresser procès-verbal.",
   "source": "Code de l'urbanisme art. L. 480-1 et L. 610-1 ; CAA Lyon 24LY02570 (CETATEXT000055172930)",
   "option": "",
   "reserve": ""
@@ -22922,7 +22922,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 10 (CAA Bordeaux 24BX02809) : dans les secteurs deja urbanises autres que les agglomerations, bourgs et villages, des constructions et installations peuvent etre autorisees en dehors de la bande littorale de cent metres et des espaces proches du rivage, a des fins exclusives d amelioreation de l offre de logement ou d hebergement et d implantation de services publics, sans etendre le perimetre bati existant ni modifier significantly ses caracteristiques (enonce inline de l art. L. 121-8 al. 2, sans mecanisme SCoT/PLU ni renvoi numerique) ; regle absente de l art. 13 publie, registre muet, aucune clause de maintien ne vise L. 121-8.",
+  "regle": "Dans les secteurs déjà urbanisés autres que les agglomérations, bourgs et villages, distincts de l'urbanisation diffuse par leur densité, leur continuité, leurs voies et réseaux ou leurs équipements collectifs, des constructions peuvent être autorisées hors bande littorale, espaces proches du rivage et rives des plans d'eau, pour le logement, l'hébergement ou les services publics, sans étendre le périmètre bâti ni en modifier significativement les caractéristiques ; elles sont refusées si elles portent atteinte à l'environnement ou aux paysages.",
   "source": "Code de l urbanisme art. L. 121-8 al. 2 ; CAA Bordeaux 24BX02809 (CETATEXT000055142403)",
   "option": "",
   "reserve": ""
@@ -23013,7 +23013,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 22, lot 207 (CETATEXT000055079041, CAA) : les emplacements réservés délimités par le plan en vue de la réalisation de programmes de logements sont opposables et l'autorité administrative est tenue de refuser toute demande, même émanant de la personne bénéficiaire de la réserve, dont l'objet ne serait pas conforme à la destination de l'emplacement réservé. Holding lu (par. 13) : la cour cite l'art. L. 151-41 C. urb. et applique cette règle à une opposition à déclaration préalable de ravalement (par. 13-14 : « la commune a donc pu légalement s'opposer aux travaux litigieux »). L'art. 2 publié énumère limitativement les règles du plan parcellaire sans les emplacements réservés et n'énonce pas l'obligation de refus ; registre muet sur les emplacements réservés (vérifié). Source : art. L. 151-41 C. urb. (verbatim cité par le holding par. 9 et 13, vérifié dans Code de l'urbanisme,.xml VIGUEUR). Règle énoncée inline, rimée au holding, sans renvoi numérique. RÉSERVE : l'art. 17 dispense « les ravalements courants » de toute formalité ; la qualification de « ravalement courant » est laissée au juge.",
+  "regle": "Les emplacements réservés du plan (voies et ouvrages publics, installations d'intérêt général, espaces verts, programmes de logements) sont opposables : toute demande non conforme à leur destination est refusée tant que le plan n'est pas modifié, sauf projet mixte comprenant l'opération réservée et un autre projet compatible.",
   "source": "CAA, CETATEXT000055079041 (par. 9, 13-14) ; C. urb. art. L. 151-41 (Code de l'urbanisme,.xml, VIGUEUR)",
   "option": "",
   "reserve": "Articulation art. 2 / art. 17 (dispense des « ravalements courants ») : qualification laissée au juge, non tranchée par la présente correction."
@@ -23052,7 +23052,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 47, lot 210 (CETATEXT000055079055, CAA, plan en coupe) : le plan en coupe exigé dans le dossier de déclaration préalable (anc. R. 431-10, b) et R. 431-36 C. urb.) a disparu : art. R. 39 abroge l'ancien régime hors transpositions UE et maintenances (aucune plage R. 431), concordance et registre muets. La notice descriptive (R. 431-8, reprise par T-770) est une pièce DISTINCTE du plan en coupe (R. 431-10, b). r210 fondée, b210 COUVERT via R. 11 + R. 12. Arbitrage arb210_s4 : CORRECTION validée (précédent direct T-770/arb207_s23, affaire jumelle 5195450). Source : R. 431-10, b) et R. 431-36 (Code de l'urbanisme,.xml, VIGUEUR). Partie réglementaire : data/ajustements_reglement/code_urba_construction_minimal.json.",
+  "regle": "Un plan en coupe précisant l'implantation de la construction par rapport au profil du terrain est joint à la demande de permis de construire et, s'il y a lieu, à la déclaration préalable ; il montre l'état initial et l'état futur seulement si le profil du terrain est modifié.",
   "source": "C. urb. art. R. 431-10, b) et R. 431-36 (Code de l'urbanisme,.xml, VIGUEUR) ; CETATEXT000055079055",
   "option": "",
   "reserve": ""
@@ -23065,7 +23065,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 48, lot 215 (CETATEXT000055195460, CE 4 déc. 2026, n° 507899, demande de pièces complémentaires par courriel et permis tacite) : la forme de la demande de pièces manquantes a décidé du litige — cons. 3 : elle doit prendre la forme soit d'une lettre recommandée avec demande d'avis de réception, soit, sous réserve du recueil préalable de l'accord exprès de l'usager, d'un procédé électronique permettant de désigner l'expéditeur, de garantir l'identité du destinataire et d'établir si le document a été remis (anc. R. 423-38 C. urb. + L. 112-15 CRPA) ; cons. 6 : au cas d'espèce, la réception étant établie, le défaut de forme n'a pas fait naître de permis tacite. Le R. 12 publié ne fixait ni canal ni effet. r215 FONDEE, b215 PARTIEL d'accord sur le défaut. Arbitrage arb215_s5 : CORRECTION amendée — la version rouge inversait le holding (cons. 6) et prêtait au guichet un horodatage absent du texte ; la version validée rétablit inline la seule règle de forme du cons. 3, rimée au verbatim de l'anc. R. 423-38 (Code de l'urbanisme,.xml, VIGUEUR). Partie RÉGLEMENTAIRE : data/ajustements_reglement/code_urba_construction_minimal.json. Ne contredit pas le choix T-305 (demande unique sous 15 jours).",
+  "regle": "La demande de pièces manquantes est adressée par lettre recommandée avec avis de réception ou, avec l'accord exprès de l'usager, par un procédé électronique équivalent ; toutefois, si le dossier était dépourvu de la plupart des pièces exigées et que la réception effective de la demande est établie, le seul usage d'un simple courriel ne fait pas naître d'autorisation tacite.",
   "source": "C. urb. antérieur art. R. 423-38 (Code de l'urbanisme,.xml, VIGUEUR) ; CRPA art. L. 112-15 ; CETATEXT000055195460, cons. 3 et 6",
   "option": "",
   "reserve": "La version rouge inversait le holding (cons. 6) ; version validée limitée à la règle de forme du cons. 3."
@@ -23117,7 +23117,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Arbitrage arb227_s6 (CETATEXT000055008729) : delai 3 mois etendu a la non-opposition a DP (L. 424-5) art. 16. Attaque fondée. La décision (Conseil d'État 512240 du 2026-10-21, cons. 3-5) a jugé que la décision de non-opposition à déclaration préalable relève du délai spécial de trois mois de l'art. L. 424-5 CU, disposition spéciale excluant le délai de quatre mois de l'art. L. 242-1 CRPA. Dans le projet, l'art. 16 §5 ne vise que « L'autorisation, explicite ou tacite » ; « non-opposition » est absent du code (0 occurrence) et l'art. 17 comme le R. 14 distinguent « autorisation d'urbanisme » et « déclaration préalable » ; à défaut de texte spécial applicable, le délai général de quatre mois du CRPA (art. 13, applicable de plein droit dans les codes sectoriels par l'art. 43) donnerait la solution inverse. La concordance mappe pourtant le bloc L. 424-1..L. 424-9 (incluant L. 424-5) à l'art. 16 avec l'",
+  "regle": "La décision de non-opposition à une déclaration préalable, tacite ou explicite, ne peut être retirée ou abrogée que si elle est illégale et dans les trois mois suivant sa date ; passé ce délai, elle ne peut l'être que sur demande expresse de son bénéficiaire, sauf fraude. Le délai général de quatre mois ne s'applique pas.",
   "source": "Voir motivation arb227_s6 ; CETATEXT000055008729",
   "option": "",
   "reserve": ""
@@ -23303,7 +23303,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 5 (CETATEXT000055259081, TA/ CAA) : la responsabilité du gestionnaire de voirie s'étend aux dommages causés aux riverains et aux tiers par un défaut d'entretien de tous ses ouvrages, notamment les ouvrages d'évacuation des eaux pluviales.",
+  "regle": "Le gestionnaire de voirie répond envers les tiers, même sans faute, des dommages causés par les ouvrages publics dont il a la garde ; cette responsabilité sans faute ne s'applique pas aux préjudices nés de l'absence d'un ouvrage public, notamment d'un réseau d'eaux pluviales.",
   "source": "TA/CAA, CETATEXT000055259081 ; code de la voirie routière art. L. 116-1",
   "option": "",
   "reserve": ""
@@ -23329,7 +23329,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 13 (CETATEXT000055119153) : l'entrepreneur de travaux publics répond sans faute du préjudice anormal et spécial causé par l'exécution des travaux, comme le gestionnaire (art. L. 116-1 du code de la voirie routière).",
+  "regle": "Même sans faute, le maître de l'ouvrage et, le cas échéant, l'entrepreneur répondent des dommages que l'exécution de travaux publics cause aux tiers, sauf force majeure ou faute de la victime ; le tiers prouve le lien de causalité. Le caractère grave et spécial n'est exigé que du riverain qui se plaint de la gêne due aux travaux.",
   "source": "CETATEXT000055119153 ; code de la voirie art. L. 116-1",
   "option": "",
   "reserve": ""
