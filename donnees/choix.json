@@ -4471,6 +4471,19 @@
   "reserve": ""
  },
  {
+  "id": "T-819",
+  "code": "cgi",
+  "articles": [
+   "L4"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb227_s6 (CETATEXT000055290468) : prime : mise a disposition vs encaissement, clause de reputition art. 4. Attaque fondée dans sa substance ; correction rouge rejetée ; correction amendée validée. La décision (CAA de VERSAILLES 24VE00688 du 2026-12-17, cons. 10 et 13) a jugé que la prime inscrite en compte de charges à payer en 2016 était imposable en 2016 bien qu'encaissée en 2017 : règle de la mise à disposition (« quand bien même il a effectivement perçu la prime... au cours de l'année 2017..., l'administration a pu, à bon droit, considérer que M. L... avait eu à disposition, dès 2016, la somme en cause et la réintégrer dans son revenu imposable... au titre de cette même année »). L'art. 4 publié mandate au contraire l'encaissement (« imposés sur les sommes encaissées ») : sur les mêmes faits, solution inverse. Aucun choix du registre n'enregistre cette déviation (le « CHOIX différente voulu",
+  "source": "Voir motivation arb227_s6 ; CETATEXT000055290468",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -5919,6 +5932,19 @@
   "reserve": "Correction portée en partie réglementaire (R. 25) car la règle maintenue est d'origine décret ; le rouge la plaçait en partie législative."
  },
  {
+  "id": "T-817",
+  "code": "civil",
+  "articles": [
+   "L75"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb226_s6 (JURITEXT000055128013) : effet interruptif du PV de difficulties (art. 2241) ajoute a l'art. 75. Trou reconnu des deux côtés (bleu MANQUE d’accord). Holding vérifié verbatim (¶10) — civil_ancien.txt étant absent, la citation de la cour fait foi (T-716) : le procès-verbal de difficultés dressé par le notaire désigné par le jugement de divorce interrompt la prescription des créances entre ex-époux mentionnées dans cet acte. Or l’art. 2241 est mappé à l’art. 75 (concordance : anciens 2240..2244, SIMPLIFIE) sans être maintenu (l’art. 75 ne maintient que 2250 et 2251 ; l’art. 89 abroge l’ancien code sans clause générale) et la liste d’interruption de l’art. 75 ne le mentionne pas (recherche « difficultés » : aucun résultat dans tout le code). Seule la ligne T-634 enregistre une autre extension jurisprudentielle de l’art. 2241, reprise inline ; aucune ligne n’enregistre l’abandon de l’effet",
+  "source": "Voir motivation arb226_s6 ; JURITEXT000055128013",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -6444,6 +6470,19 @@
   "position": "",
   "regle": "Vague 50, lot 222 (CETATEXT000055157716, CAA Versailles, référé-provision entre privés) : l'art. 21 limite la provision aux créances « contre une personne publique », alors que R. 541-1 (source enregistrée de l'art. 21, concordance SIMPLIFIE sans la restriction) ne pose aucune restriction de débiteur ; la CAA a alloué une provision entre privés sur le fondement de R. 541-1. Volet cg3p rejeté (non-reprise L. 2125-8 = choix enregistré ABROGE). r222 FONDEE (volet cja), b222 PARTIEL. Arbitrage arb222_s6 : CORRECTION — restriction supprimée de l'art. 21 (loi), ancre unique.",
   "source": "CJA antérieur art. R. 541-1 (cja_ancien.txt) ; CETATEXT000055157716, cons. 1, 4, 10-11 ; concordance cja art. 21",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-818",
+  "code": "cja",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb227_s6 (CETATEXT000055100622) : rejet sans instruction etendu au refere-liberte (anc. L. 522-3) art. 17. Attaque fondée. La décision (Conseil d'État 521354 du 2026-11-17) a rejeté sans instruction ni audience une demande de référé-liberté (L. 521-2) faute d'urgence caractérisée, en appliquant l'art. L. 522-3 (cons. 1 et 4). Dans le projet, cette règle ne figure qu'à l'art. 18 (référé-suspension ; énoncé inline enregistré au registre T-700) ; l'art. 17 (référé-liberté) ne la contient pas, le R. 12 réglementaire organise au contraire l'instruction (communication à la partie adverse et observations) pour les référés des art. 17, 18 et 21, et la concordance renvoie le bloc L. 522-1..L. 522-3 à TRANSFERE_DECRET. Un juge n'ayant que le projet ne peut donc rejeter sans audience une demande de référé-liberté non urgente : solution inverse de la décision. Correction rouge validée : ancre unique (53 ca",
+  "source": "Voir motivation arb227_s6 ; CETATEXT000055100622",
   "option": "",
   "reserve": ""
  },
@@ -17234,6 +17273,32 @@
   "reserve": "Ne touche pas au choix T-490 (crédits automatiques, art. 27 pénitentiaire)."
  },
  {
+  "id": "T-815",
+  "code": "proc_pen",
+  "articles": [
+   "L49"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb226_s6 (JURITEXT000055166706) : motivation detention : exemption controle judiciaire (art. 49). Attaque fondée ; défense COUVERT non fondée. Holding vérifié verbatim (¶9) : le placement prononcé pour sanctionner l’inexécution des obligations du contrôle judiciaire n’a pas à être motivé sur le caractère insuffisant des mesures moins restrictives. La défense méconnaît l’art. 41 : la réserve « Sous réserve de l'article 49 » ne porte que sur le seuil de peine de trois ans, et l’exception expresse « non-respect du contrôle judiciaire » est attachée à la clause d’enquête préalable de protection du mineur, non à la phrase de motivation, qui reste applicable à tout placement ; l’art. 49 est muet sur la motivation et la recherche « n'a pas à » ne trouve aucune exemption dans tout le code (loi + reglement). Aucune ligne de registre ni la concordance (art. 49, obs muettes) n’enregistre l’abando",
+  "source": "Voir motivation arb226_s6 ; JURITEXT000055166706",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-820",
+  "code": "proc_pen",
+  "articles": [
+   "L3"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb227_s6 (JURITEXT000055189341) : action civile apres relaxe (anc. art. 4-1 CPP) retablie art. 3. Attaque fondée ; correction rouge amendée. La décision (Cour de cassation 25-12051 du 2026-09-23, cons. 7-8) a jugé, sur le fondement de l'art. 4-1 CPP, que « le prononcé d'une relaxe du chef d'homicide involontaire... ne fait pas obstacle à l'exercice devant la juridiction civile d'une action fondée sur le régime de la responsabilité du fait des produits défectueux » (art. 1245 s. c. civ.). Or l'art. 79 du projet abroge l'ancien CPP sans maintenir l'art. 4-1 (seuls sont maintenus les art. 306 à 380-15, 728-2 et 728-56 et certaines dispositions réglementaires), la concordance ne mappe 4-1 à aucun article (0 occurrence), et l'art. 3 ne vise que la partie civile agissant devant le tribunal répressif : un juge n'ayant que le projet n'a aucun texte pour répondre à l'exception tirée de l'autori",
+  "source": "Voir motivation arb227_s6 ; JURITEXT000055189341",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -20082,6 +20147,19 @@
   "reserve": ""
  },
  {
+  "id": "T-822",
+  "code": "secu",
+  "articles": [
+   "L51"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb228_s6 (JURITEXT000054339879) : distinction classement/taux + forclusion propre art. 51. Holding lu intégralement (Cass. 2e civ., 23-20.587) : le classement de l'établissement dans une catégorie de risque « constitue une décision faisant grief, que l'employeur doit, en cas de désaccord, contester dans le délai de deux mois suivant sa notification » (par. 9) ; la contestation du taux n'ouvre pas le classement et le recours tardif est forclos (par. 10-11). C'est cette distinction qui a décidé du litige. Or elle est absente du code : script sur secu.json — zéro occurrence de « classement » ou « catégorie de risques » (hors « reclassement » de personnels) ; l'anc. L. 242-5 (mécanisme de classement avec « sauf recours ») est simplifié à l'art. 37 (« son taux tient compte des risques de son entreprise ») et le bloc contentieux L. 142-1..L. 146-9 est ABROGE avec obs « Contentieux rég",
+  "source": "Voir motivation arb228_s6 ; JURITEXT000054339879",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-67",
   "code": "transports",
   "articles": [
@@ -22741,6 +22819,32 @@
   "source": "Décret n° 67-223 du 17 mars 1967, art. 27 al. 2 et 42 (citation verbatim de JURITEXT000054929464) ; précédent arb220_s6 (5189027)",
   "option": "",
   "reserve": "Correction narrowée à R. 32 : le maintien général du décret 67-223 proposé par le rouge défait le choix T-244 (interdit)."
+ },
+ {
+  "id": "T-816",
+  "code": "urba_construction",
+  "articles": [
+   "L24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb226_s6 (CETATEXT000055278636) : invitation prealable avant sursis a statuer (anc. L. 600-5-1) art. 24. Trou reconnu des deux côtés (bleu PARTIEL d’accord sur la condition manquante). Holding vérifié verbatim : le CE (cons. 3-4) juge que, avant de surseoir à statuer sur le fondement de l’art. L. 600-5-1 CU, le juge est tenu d’indiquer aux parties les vices et de les inviter à présenter leurs observations, à peine de procédure irrégulière et d’annulation ; l’ancien L. 600-5-1 (cité verbatim cons. 2) l’exigeait expressément. Ni l’art. 24 du code urbana/construction minimal ni l’art. 16 du CJA minimal ne reprennent cette garantie (recherche « invite » : aucun résultat dans tout le code), et aucune ligne de registre (T-71, T-301, T-428, T-626, T-708) ni la concordance (art. 24, obs muettes) n’en enregistre l’abandon : disparition silencieuse d’une garantie décisive. Correction valide : ancien un",
+  "source": "Voir motivation arb226_s6 ; CETATEXT000055278636",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-821",
+  "code": "urba_construction",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb227_s6 (CETATEXT000055008729) : delai 3 mois etendu a la non-opposition a DP (L. 424-5) art. 16. Attaque fondée. La décision (Conseil d'État 512240 du 2026-10-21, cons. 3-5) a jugé que la décision de non-opposition à déclaration préalable relève du délai spécial de trois mois de l'art. L. 424-5 CU, disposition spéciale excluant le délai de quatre mois de l'art. L. 242-1 CRPA. Dans le projet, l'art. 16 §5 ne vise que « L'autorisation, explicite ou tacite » ; « non-opposition » est absent du code (0 occurrence) et l'art. 17 comme le R. 14 distinguent « autorisation d'urbanisme » et « déclaration préalable » ; à défaut de texte spécial applicable, le délai général de quatre mois du CRPA (art. 13, applicable de plein droit dans les codes sectoriels par l'art. 43) donnerait la solution inverse. La concordance mappe pourtant le bloc L. 424-1..L. 424-9 (incluant L. 424-5) à l'art. 16 avec l'",
+  "source": "Voir motivation arb227_s6 ; CETATEXT000055008729",
+  "option": "",
+  "reserve": ""
  },
  {
   "id": "R-voirie-1",

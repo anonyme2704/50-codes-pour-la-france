@@ -96,7 +96,7 @@ En matière d'urbanisme et d'environnement, et sauf délai différent fixé par 
 
 **Article 17. Référé-liberté**
 
-Le juge des référés ordonne, sur demande justifiée par l'urgence, dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique, ou un organisme privé chargé d'un service public, porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures.
+Le juge des référés ordonne, sur demande justifiée par l'urgence, dans les quarante-huit heures toutes mesures nécessaires à la sauvegarde d'une liberté fondamentale à laquelle une personne publique, ou un organisme privé chargé d'un service public, porte une atteinte grave et manifestement illégale. Son ordonnance, provisoire, est susceptible d'appel devant le Conseil d'État dans les quinze jours de sa notification ; le juge d'appel statue dans les quarante-huit heures. Lorsque la condition d'urgence n'est pas remplie ou que la demande apparaît manifestement irrecevable ou mal fondée, le juge des référés peut la rejeter par une ordonnance motivée sans instruction ni audience.
 
 
 **Article 18. Référé-suspension**
