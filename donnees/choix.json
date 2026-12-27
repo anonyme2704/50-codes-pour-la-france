@@ -2070,6 +2070,45 @@
   "reserve": "Tension avec le choix 4-3 documentee : 4-3 vise L. 435-1 (admission exceptionnelle), pas le titre soins de l'art. 21."
  },
  {
+  "id": "T-777",
+  "code": "ceseda",
+  "articles": [
+   "L19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 47, lot 211 (CETATEXT000055148966, Conseil d'État, récépissé) : la délivrance du récépissé emporte enregistrement de la demande MÊME SI le dossier est incomplet ; dans ce cas, le silence gardé par l'administration fait naître une décision implicite de rejet qui FAIT GRIEF (cons. 5-6 : annulation de l'ordonnance). Or l'art. 19 publié dit l'inverse pour les dossiers incomplets. Maintenances inopérantes (art. 11 maintient L. 411-1 à L. 433-7 mais L. 431-3 ne porte que sur le document provisoire) ; T-707 constate « registre muet sur l'enregistrement ». r211 fondée, b211 COUVERT. Arbitrage arb211_s4 : CORRECTION validée (verbatim du cons. 5). Volet non-grief de T-707 préservé (première phrase inchangée). Règle inline, sans renvoi numérique.",
+  "source": "CE, CETATEXT000055148966, cons. 5 ; construction R. 431-12 + R. 432-1/2 CESEDA antérieur",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-778",
+  "code": "ceseda",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 47, lot 213 (CETATEXT000055148869, CAA Versailles 24VE03261, amende emploi d'étranger sans titre — PRIORITAIRE) : l'amende administrative est prononcée par le MINISTRE chargé de l'immigration (L. 8253-1 C. trav., cons. 8 : directeur général de l'OFII, délégataire du ministre), qui fixe le montant selon les QUATRE critères légaux (cons. 12-13 : capacités financières, degré d'intentionnalité, degré de gravité de la négligence, frais d'éloignement ; taux maximal de 5 000 jugé « excessif et disproportionné », ramené à 3 500). Or l'art. 22 publié attribue les sanctions au PRÉFET sans critère. Le registre R-ceseda-7 (type « droit_actuel », source L. 8253-1) ne porte que sur les plafonds ; l'écart d'autorité n'y figure qu'au champ reserve, qui signale un défaut ouvert à traiter, pas un choix validé. Quatre critères absents de tous les 50 codes. r213 fondée, b213 CHOIX via R-ceseda-7. Arbitrage arb213_s4 : CORRECTION validée avec retouche (rimée aux verbatim de L. 8253-1 et R. 8253-4 C. trav., Code du travail,.xml VIGUEUR). Fermeture temporaire maintenue au préfet (R. 8272-7 C. trav.). Plafonds 5 000/15 000 inchangés. Lève la réserve de R-ceseda-7. Alignement du règlement R. 12 §2 : T-782. Transparence : la vague 25 avait rejeté une attaque identique comme CHOIX (affaire 5079021, batch121) sans que les quatre critères soient en cause ; le présent arbitrage repris sur sources primaires retient la lecture inverse.",
+  "source": "Code du travail art. L. 8253-1 et R. 8253-4 (Code du travail,.xml, VIGUEUR) ; R. 8272-7 ; CETATEXT000055148869",
+  "option": "",
+  "reserve": "Précédent vague 25 (batch121, affaire 5079021) avait conclu CHOIX via R-ceseda-7 ; présent arbitrage sur sources primaires conclut CORRECTION (la réserve constate l'écart au lieu de le valider ; les quatre critères, décisifs ici, n'étaient pas en cause dans le précédent)."
+ },
+ {
+  "id": "T-782",
+  "code": "ceseda",
+  "articles": [
+   "R12"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Alignement du règlement sur la correction T-778 (art. 22 loi, CETATEXT000055148869, lot 213, arb213_s4) : l'art. 12 §2 du règlement attribuait aussi l'amende administrative au préfet sans choix enregistré. Désormais : amende administrative prononcée par le ministre chargé de l'immigration (L. 8253-1 C. trav., Code du travail,.xml VIGUEUR), fermeture temporaire maintenue au préfet du département (R. 8272-7 C. trav.). Partie réglementaire : data/ajustements_reglement/code_ceseda_minimal.json.",
+  "source": "Code du travail art. L. 8253-1 et R. 8272-7 (Code du travail,.xml, VIGUEUR) ; T-778",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -3373,6 +3412,19 @@
   "reserve": ""
  },
  {
+  "id": "T-780",
+  "code": "cgfp",
+  "articles": [
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Réserve documentée dans les arbitrages s23 (affaires 5157728/5259130, non décisive pour ces holdings) : phrase orpheline de l'art. 42 publié — « (avertissement, blâme, exclusion temporaire sans traitement, rétrogradation ou révocation/licenciement) prononcée par l'autorité employeur… » commence par une parenthèse, le verbe « prononcée » sans sujet. Défaut né de la collision des corrections T-131 (liste des sanctions) et T-587 (non bis in idem inséré juste avant). Origine ancien droit (concordance art. 42 : L. 530-1, L. 532-1..13, L. 533-1..3) : liste = L. 533-1, pouvoir = L. 532-1. Arbitrage arb_reserves_s4 : COMPLÉTER — sujet « Toute sanction figurant parmi les sanctions suivantes … est » rétabli devant la parenthèse, rimant avec « prononcée ».",
+  "source": "CGFP antérieur art. L. 533-1 (liste des sanctions) et L. 532-1 (pouvoir de l'autorité employeur) ; concordance art. 42",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-1",
   "code": "cgi",
   "articles": [
@@ -4582,6 +4634,19 @@
   "position": "",
   "regle": "Manche red/blue (décision CETATEXT000055157739, CE, 17 oct. 2023, n° 475983, TICFE) : les accises recouvrées par la DGFiP par voie d'avis de mise en recouvrement relèvent de la juridiction administrative (a contrario de l'article 357 bis du code des douanes antérieur).",
   "source": "Code des douanes art. 357 bis ; LPF L. 199 ; décision CETATEXT000055157739",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-775",
+  "code": "cibs",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 47, lot 210 (JURITEXT000054060958, Cour de cassation, site industriel électro-intensif — PRIORITAIRE, les DEUX côtés s'accordent sur le trou) : le ratio decidendi (par. 17) est la règle de périmètre du « site industriel électro-intensif » ouvrant droit au tarif réduit d'accise sur l'électricité (art. 266 quinquies C C. douanes, décret n° 2010-1725) : établissement REE du consommateur final ; pour les réseaux de chaleur, la consommation finale est effectuée par l'exploitant du réseau, le périmètre n'incluant pas les locaux des clients. Absent de tous les 50 codes (« 266 quinquies », « REE », « TICFE » : zéro occurrence). r210 FONDEE + b210 MANQUE. Arbitrage arb210_s4 : CORRECTION fortement amendée (le rouge ne rétablissait que la classification CIBS 6,75 % ; l'arbitre a rétabli la règle de périmètre, ratio decidendi). Art. 266 quinquies C absent des sources de travail → citations verbatim de la décision font foi (règle T-716). Règle inline, sans renvoi numérique.",
+  "source": "C. douanes art. 266 quinquies C et décret n° 2010-1725 art. 2 (citations verbatim de JURITEXT000054060958, par. 17)",
   "option": "",
   "reserve": ""
  },
@@ -8428,6 +8493,19 @@
   "position": "",
   "regle": "Vague red/blue 19 (JURITEXT000055188772, Cass. com.) : le consentement du payeur doit porter sur l'opération et sur son bénéficiaire ; un simple message de changement de RIB du bénéficiaire ne vaut pas consentement au nouveau compte, l'opération étant alors réputée non autorisée et remboursée.",
   "source": "Cass. com., JURITEXT000055188772 ; CMF art. L. 133-3 II c, L. 133-7",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-773",
+  "code": "comofi",
+  "articles": [
+   "L27"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 47, lot 210 (JURITEXT000055128017, Cour de cassation, SICAV luxembourgeoise) : la commercialisation en France de parts d'un fonds d'investissement étranger non agréé et sans autorisation préalable de l'AMF est illicite et emporte nullité de la souscription (anc. L. 214-1 II CMF, d'ordre public ; art. 1128 C. civ.). Absente de tous les 50 codes : art. 59 abroge l'ancien CMF hors liste de maintien, art. 27 = renvoi vide « demeurant encadrée », aucun maintien ne vise L. 214-1/214-1-1, T-394 muet. r210 fondée, b210 PARTIEL. Arbitrage arb210_s4 : CORRECTION, nouveau amendé pour rimer au verbatim de L. 214-1-1 CMF (« autre que de type fermé », « à l'exclusion d'un OPCVM ou d'un FIA »). Règle enoncée inline, sans renvoi numérique.",
+  "source": "CMF art. L. 214-1 et L. 214-1-1 (code_monetaire_financier.xml, VIGUEUR) ; JURITEXT000055128017",
   "option": "",
   "reserve": ""
  },
@@ -16805,6 +16883,19 @@
   "reserve": ""
  },
  {
+  "id": "T-774",
+  "code": "proc_pen",
+  "articles": [
+   "L17"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 47, lot 210 (JURITEXT000055189052, Cour de cassation, PV d'audition) : les déclarations des personnes entendues sont consignées dans un procès-verbal ; les personnes entendues procèdent elles-mêmes à sa lecture, peuvent y faire consigner leurs observations et y apposent leur signature (anc. art. 61 CPP). Formalité disparue du code publié (« lecture »/« relu » : zéro occurrence) ; concordance mappe 61..62 vers art. 17 SIMPLIFIE sans la règle ; registre muet. r210 fondée, b210 COUVERT sur extrait tronqué. Arbitrage arb210_s4 : CORRECTION validée. Source : art. 61 CPP (code_procedure_penale.xml, VIGUEUR). Règle inline, sans renvoi numérique. La distinction déclarations sommaires/précises reste laissée au juge.",
+  "source": "CPP art. 61 (code_procedure_penale.xml, VIGUEUR) ; JURITEXT000055189052",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -18577,6 +18668,19 @@
   "source": "CAA, CETATEXT000055232626 (par. 3) ; CSP art. L. 6143-7 (Code de la santé publique,.xml, VIGUEUR)",
   "option": "",
   "reserve": "Fragment « ou, en cas d'urgence, par le préfet de département » de l'art. 34 publié : défaut de texte observé, à traiter (texte voulu non déterminé)."
+ },
+ {
+  "id": "T-779",
+  "code": "sante",
+  "articles": [
+   "L34"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Réserve documentée au registre T-768 (champ reserve : « défaut de texte observé, à traiter ») : l'art. 34 publié contenait un fragment orphelin « . ou, en cas d'urgence, par le préfet de département. » détaché après « Il en réfère immédiatement aux autorités compétentes… ». Reliquat de la phrase « La suspension est prononcée par l'Autorité nationale de sécurité sanitaire. », seul hôte grammatical possible. Preuve dans le code : l'art. 63 attribue au préfet de département « les suspensions prévues aux articles 21 et 34 » ; supprimer le fragment contredirait l'art. 63. Origine : CSP L. 6122-13 II et CASF L. 313-16 II (urgence, représentant de l'État dans le département). Arbitrage arb_reserves_s4 : COMPLÉTER — fragment déplacé (en UN remplacement contigu) pour compléter la phrase de suspension. Lève la réserve de T-768.",
+  "source": "CSP art. L. 6122-13 II ; CASF art. L. 313-16 II ; art. 63 du code sante publié ; registre T-768 (champ reserve)",
+  "option": "",
+  "reserve": ""
  },
  {
   "id": "1-35",
@@ -21263,6 +21367,19 @@
   "reserve": ""
  },
  {
+  "id": "T-772",
+  "code": "travail",
+  "articles": [
+   "L103"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 47, lot 210 (CETATEXT000055176887, CAA, fermeture hebdomadaire des boulangeries) : le mécanisme de l'ancien art. L. 3132-29 (fermeture préfectorale des établissements d'une profession sur accord syndical, abrogation à la demande des organisations exprimant la volonté de la majorité de la profession) a décidé du litige (holding par. 3-4 : arrêté de 1997 maintenu, disparition de la volonté de la majorité non démontrée). Abrogé par l'art. 103 §1 et repris nulle part (concordance : art. 42 SIMPLIFIE sans L. 3132-29). r210 fondée, b210 PARTIEL concédait la condition de majorité « reprise nulle part ». Arbitrage arb210_s4 : CORRECTION, placement amendé en art. 103 §4 (liste fermée des maintiens législatifs) plutôt qu'art. 42. L. 3132-29 et L. 3132-30 vérifiés VIGUEUR dans Code du travail,.xml. Clause de maintien inline, sans renvoi numérique.",
+  "source": "Code du travail antérieur, art. L. 3132-29 et L. 3132-30 (Code du travail,.xml, VIGUEUR) ; CETATEXT000055176887",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-22",
   "code": "urba_construction",
   "articles": [
@@ -22180,6 +22297,32 @@
   "position": "",
   "regle": "Vague red/blue 22, lot 207 (CETATEXT000055195450, CAA) : une notice descriptive est jointe à la demande de permis, précisant l'état initial du terrain et de ses abords ainsi que les partis retenus pour assurer l'insertion du projet dans son environnement et la prise en compte des paysages. Holding lu (par. 3 et 5) : la cour cite verbatim l'art. R. 431-8 C. urb. (« Le projet architectural comprend une notice précisant : 1° L'état initial du terrain et de ses abords [...] 2° Les partis retenus pour assurer l'insertion du projet dans son environnement et la prise en compte des paysages [...] ») et examine le contenu de la notice du dossier. Le R. 11 publié réduit le dossier à quatre pièces sans notice : « notice » absent de tout le code (script) ; concordance R. 431-7 à R. 431-9 mappée nulle part ; registre muet (aucun choix enregistré sur le contenu du dossier — T-305 « demande unique de pièces sous 15 jours » vise un autre sujet). Correction réglementaire appliquée via data/ajustements_reglement/code_urba_construction_minimal.json + construire_reglement.py. Texte rimé au verbatim de R. 431-8 (vérifié dans Code de l'urbanisme,.xml VIGUEUR), inline, sans renvoi numérique.",
   "source": "CAA, CETATEXT000055195450 (par. 3 et 5) ; C. urb. art. R. 431-8 (Code de l'urbanisme,.xml, VIGUEUR)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-776",
+  "code": "urba_construction",
+  "articles": [
+   "L62"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 47, lot 211 (CETATEXT000054928006, CAA, transmission des PV au parquet) : la copie des procès-verbaux constatant une infraction est transmise sans délai au ministère public pour TOUTE infraction (anc. L. 480-1 C. urb., holding cons. 6 et 8 : L. 480-4 / L. 610-1). Or l'art. 62 publié ne transmet que les PV « constatant un délit » et l'art. 55, 2 définit les délits restrictivement. Aucune clause de maintien (art. 60 §4 ne vise pas 55/62) ; T-680 muet sur la transmission. r211 fondée, b211 COUVERT. Arbitrage arb211_s4 : CORRECTION validée, rimée au verbatim de l'ancien L. 480-1 (Code de l'urbanisme,.xml, VIGUEUR). Règle inline, sans renvoi numérique.",
+  "source": "C. urb. antérieur art. L. 480-1 (Code de l'urbanisme,.xml, VIGUEUR) ; CETATEXT000054928006",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-781",
+  "code": "urba_construction",
+  "articles": [
+   "R11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 47, lot 210 (CETATEXT000055079055, CAA, plan en coupe) : le plan en coupe exigé dans le dossier de déclaration préalable (anc. R. 431-10, b) et R. 431-36 C. urb.) a disparu : art. R. 39 abroge l'ancien régime hors transpositions UE et maintenances (aucune plage R. 431), concordance et registre muets. La notice descriptive (R. 431-8, reprise par T-770) est une pièce DISTINCTE du plan en coupe (R. 431-10, b). r210 fondée, b210 COUVERT via R. 11 + R. 12. Arbitrage arb210_s4 : CORRECTION validée (précédent direct T-770/arb207_s23, affaire jumelle 5195450). Source : R. 431-10, b) et R. 431-36 (Code de l'urbanisme,.xml, VIGUEUR). Partie réglementaire : data/ajustements_reglement/code_urba_construction_minimal.json.",
+  "source": "C. urb. art. R. 431-10, b) et R. 431-36 (Code de l'urbanisme,.xml, VIGUEUR) ; CETATEXT000055079055",
   "option": "",
   "reserve": ""
  },
