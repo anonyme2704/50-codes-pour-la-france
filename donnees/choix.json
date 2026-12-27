@@ -2109,6 +2109,19 @@
   "reserve": ""
  },
  {
+  "id": "T-784",
+  "code": "ceseda",
+  "articles": [
+   "L56"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 214 (CETATEXT000055195438, CAA Bordeaux 25BX02091, APS parcours de sortie de la prostitution) : la cour applique la combinaison de l'ancien L. 425-4 CESEDA et de l'art. L. 121-9 CASF (cons. 4-5, motif décisif cons. 10). L'art. 11 maintient bien la plage L. 411-1 à L. 433-7 (inclut L. 425-4) mais le renvoi vers le CASF L. 121-9 est mort (bloc abrogé sans reprise, aucune clause de maintien du CASF ne le vise) et l'art. 56 l'ignore. r214 FONDEE, b214 PARTIEL. Arbitrage arb214_s5 : CORRECTION amendée — 5° autonome ajouté à l'art. 56 (mécanisme d'autorisation du parcours défini inline d'après L. 121-9 II, sans renvoi au CASF abrogé), rimé aux verbatim des anciens L. 425-4 (ceseda_ancien.txt) et L. 121-9 (casf_ancien.txt). Lève la contradiction entre la plage de l'art. 11 et la liste limitative de l'art. 56. Règle inline, sans renvoi numérique.",
+  "source": "CESEDA antérieur art. L. 425-4 (ceseda_ancien.txt) ; CASF art. L. 121-9 (casf_ancien.txt) ; CETATEXT000055195438, cons. 4-5 et 10",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -5785,6 +5798,32 @@
   "position": "",
   "regle": "Vague 21, differé leve (JURITEXT000055189428) : la condition suspensive est reputee accomplie si celui qui y avait interet en a empeche l accomplissement — citation VERBATIM de la cour, Reponse de la Cour par. 9 (art. 1304-3 al. 1er C. civ.) ; civil_ancien.txt absent, precedent T-716. Enonce inline dans l art. 59. Reserve : l application restrictive (pas reputee accomplie quand c est l autre partie qui a provoquee la defaillance) est jurisprudentielle.",
   "source": "Cass., JURITEXT000055189428, par. 9 (art. 1304-3 C. civ.)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-791",
+  "code": "civil",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 216 (CETATEXT000055195457, CE, opposition à l'acquisition de la nationalité par déclaration) : la condition qui a structuré le contrôle — le défaut d'assimilation devait être « autre que linguistique » (art. 21-4 C. civ., cité verbatim par le CE cons. 1 et 3) — a disparu de l'art. 5 VI publié (« pour indignité ou défaut d'assimilation » sans l'exclusion). Aucun maintien, concordance muette sur l'exclusion, registre R-civil-1 muet. r216 FONDEE, b216 COUVERT. Arbitrage arb216_s5 : CORRECTION — ajout du verbatim « , autre que linguistique » (citation de la décision ; civil_ancien.txt absent des sources de travail → citation verbatim de la cour, règle T-716). Règle inline, sans renvoi numérique.",
+  "source": "C. civ. art. 21-4 (citation verbatim de CETATEXT000055195457, cons. 1 et 3 — civil_ancien.txt absent, règle T-716)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-792",
+  "code": "civil",
+  "articles": [
+   "L63"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 216 (JURITEXT000054293632, Cass., paiement sur IBAN frauduleux, créancier apparent) : la cassation repose expressément sur l'art. 1342-3 C. civ. (cons. 6-7) — « Le paiement fait de bonne foi à un créancier apparent est valable » ; n'est pas créancier apparent le tiers qui usurpe l'identité du créancier. Règle mappée FUSIONNE vers l'art. 63 par la concordance mais absente du texte publié (seuls 1342-10 et 1343-1 maintenus) ; « créancier apparent » introuvable dans les 50 codes ; registre muet. r216 FONDEE, b216 COUVERT. Arbitrage arb216_s5 : CORRECTION — verbatim du cons. 6 + holding du cons. 7 rétablis inline à l'art. 63 (civil_ancien.txt absent → citation verbatim de la cour, règle T-716). Règle inline, sans renvoi numérique.",
+  "source": "C. civ. art. 1342-3 (citation verbatim de JURITEXT000054293632, cons. 6-7 — civil_ancien.txt absent, règle T-716)",
   "option": "",
   "reserve": ""
  },
@@ -10337,6 +10376,19 @@
   "reserve": ""
  },
  {
+  "id": "T-790",
+  "code": "csi",
+  "articles": [
+   "L34"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 215 (CETATEXT000055290589, CAA, carte professionnelle d'agent de sécurité privée, condition de séjour) : l'art. 34 publié contenait une phrase corrompue — la clause de maintien des art. L. 6342-1 à L. 6342-4 du code des transports (choix enregistré T-594) était insérée en plein milieu de « Nul ne peut être employé pour exercer une activité de sécurité privée [...] s'il ne détient une carte professionnelle ou un agrément en cours de validité. ». r215 FONDEE sur les deux vices ; b215 PARTIEL d'accord sur le défaut. Arbitrage arb215_s5 : CORRECTION limitée à la réparation de la phrase corrompue par réordonnancement des seuls fragments verbatim (choix T-594 préservé intégralement) ; le vice n° 1 (contradiction avec le 4° bis de l'ancien L. 612-20) est REJETÉ — L. 612-20 est maintenu (art. 35, maintenus.json, concordance) et appliqué par la cour ; la correction rouge était un renvoi numérique interdit.",
+  "source": "Code csi publié art. 34 (fragments verbatim) ; registre T-594 ; CETATEXT000055290589",
+  "option": "",
+  "reserve": "Le vice n° 1 allégué par le rouge (contradiction art. 34 / 4° bis L. 612-20) est REJETÉ : L. 612-20 maintenu (art. 35, maintenus.json) et appliqué par la cour."
+ },
+ {
   "id": "3-65",
   "code": "defense",
   "articles": [
@@ -10633,6 +10685,19 @@
   "position": "",
   "regle": "Choix propres au projet : pas de délai chiffré pour les entrepôts et régimes particuliers (art. 8) ; remboursement des droits indûment perçus avec intérêts moratoires au taux légal, sans délai impératif de 30 jours supprimé (art. 10, test exige « intérêts moratoires ») ; amende forfaitaire au plus de 3 700 € quand aucun droit n'est éludé, dans une logique de proportionnalité (art. 29, ancien L. 515-2) ; transaction librement consentie par écrit après conseil d'un avocat, sur demande de l'auteur (art. 31, sans délai de réflexion chiffré).",
   "source": "tests compile_code_douanes_minimal.py ; code des douanes L. 515-2 ; règlement (UE) 952/2013 art. 42",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-785",
+  "code": "douanes",
+  "articles": [
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 214 (JURITEXT000055128052, Cass. crim. 18/11/2026, n° P 25-85.580, détention de marchandises de fraude) : la cour fonde la cassation sur l'ancien art. 392 devenu L. 522-3 C. douanes (cons. 9, 20) — le détenteur est réputé responsable de la fraude et ne peut combattre cette présomption qu'en rapportant la preuve des diligences effectuées pour s'assurer de la nature de la marchandise transportée afin d'établir sa bonne foi. Absent du code publié (0 occurrence « réputé »/« présomption »/« 522-3 ») ; la concordance annonce un remplacement par les art. 28-30 et 46 qui ne la reprend pas ; l'art. 47 n'est que transitoire ; registre muet (T-461 énumère les sources de l'art. 46 sans L. 522-3). r214 FONDEE, b214 COUVERT via l'art. 47 (transitoire uniquement). Arbitrage arb214_s5 : CORRECTION amendée pour coller au verbatim (phrase 1 = anc. L. 522-3 al. 1, douanes_ancien.txt ; phrase 2 = cons. 9/20 de la décision). Règle inline, sans renvoi numérique.",
+  "source": "C. douanes antérieur art. L. 522-3 (douanes_ancien.txt) ; JURITEXT000055128052, cons. 9 et 20",
   "option": "",
   "reserve": ""
  },
@@ -12006,6 +12071,32 @@
   "reserve": ""
  },
  {
+  "id": "T-787",
+  "code": "electoral",
+  "articles": [
+   "L42"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 215 (CETATEXT000055181032, contentieux des conseillers des Français de l'étranger — affaire classée « hors codes loi 2013-659 » mais le défaut vise le code electoral publié) : l'art. 42 publié contenait une phrase corrompue — « Les élections des conseillers des Français de l'étranger sont contestées. » suivi des fragments orphelins « Nul n'est éligible... » puis « devant le Conseil d'État statuant comme juge des élections, dans les conditions prévues par la loi organique n° 76-97 du 31 janvier 1976. » — rendant inintelligible le renvoi au juge des élections enregistré au registre (T-535). r215 FONDEE, b215 COUVERT (l affaire elle-même hors codes). Arbitrage arb215_s5 : CORRECTION — réparation par réordonnancement des seuls fragments verbatim du texte publié (phrase complète rétablie, puis phrase d'éligibilité conservée), sans ajouter de texte nouveau. Ne défait aucun choix (rétablit T-535).",
+  "source": "Code electoral publié art. 42 (fragments verbatim) ; registre T-535 ; CETATEXT000055181032",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-789",
+  "code": "electoral",
+  "articles": [
+   "L24"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 215 (CETATEXT000055239308, élections municipales de Gelos, exclusion d'assesseurs) : les règles qui faisaient de l'exclusion des assesseurs un vice — présence d'au moins deux membres du bureau pendant tout le cours des opérations (anc. R. 42), récépissé valant titre garantissant les droits d'assesseur (anc. R. 46) — sont abrogées par l'art. R. 23 sans remplacement et hors de ses réserves. r215 FONDEE, b215 PARTIEL. Arbitrage arb215_s5 : CORRECTION amendée — la version rouge ajoutait une phrase non sourcée et déformait le verbatim de R. 46 ; la version validée rétablit inline les garanties des anc. R. 42 et R. 46 (electoral_ancien.txt, verbatim vérifié) ainsi que le droit énoncé par le holding (cons. 5), compléter le choix T-115 sans le contredire. Règle inline, sans renvoi numérique.",
+  "source": "C. élect. antérieur art. R. 42 et R. 46 (electoral_ancien.txt) ; CETATEXT000055239308, cons. 5",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-71",
   "code": "energie",
   "articles": [
@@ -12876,6 +12967,32 @@
   "reserve": "L'abrogation du regime d'enregistrement pour les demandes NOUVELLES demeure voulue (reglement11) — seul le sort des procedures en cours est corrige."
  },
  {
+  "id": "T-783",
+  "code": "environnement",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 214 (CETATEXT000055086555, CAA Douai 24DA02332, installation de stockage de peroxydes organiques antérieure à 2008) : la cour applique l'al. 4 de l'ancien L. 512-10 C. env. (cons. 10-12) — sauf motif tiré de la sécurité, de la santé ou de la salubrité publiques ou du respect des engagements internationaux, les prescriptions relatives aux dispositions constructives concernant le gros œuvre ne peuvent s'appliquer aux installations existantes. Règle absente du code publié (0 occurrence « gros œuvre »/« constructives »/« 512-10 ») ; les clauses de maintien des art. 13, 17 et 59 ne visent pas L. 512-10 (plages lues largement) ; la concordance mappe L. 512-7..L512-10 à l'art. 13 SIMPLIFIE sans reprendre la règle ; registre muet (T-329/T-752). r214 FONDEE, b214 COUVERT via R. 12 (ne reproduit pas la protection). Arbitrage arb214_s5 : CORRECTION amendée — forme inline exigée (le rouge proposait un renvoi numérique en clause de maintien), verbatim de environnement_ancien.txt [L. 512-10]. Règle inline, sans renvoi numérique.",
+  "source": "C. env. antérieur art. L. 512-10 al. 4 (environnement_ancien.txt) ; CETATEXT000055086555, cons. 10-12",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-794",
+  "code": "environnement",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 216 (CETATEXT000055088346, CAA, parc éolien de Berlats — PARTIEL du bleu fondé) : la règle de distance de l'anc. L. 515-44 (cons. 35-36 : délivrance de l'autorisation d'exploiter subordonnée au respect d'une distance d'éloignement entre les installations et les constructions à usage d'habitation ; minimum 500 mètres), citée et appliquée par la cour, n'est couverte par AUCUNE clause de maintien (art. 13, 17, 59 vérifiées une à une), ni inline, ni concordance, ni registre. r216 non fondée sur ce point, b216 PARTIEL l'alléguait. Arbitrage arb216_s5 : CORRECTION — restauration inline à l'art. 13, rimée strictement au verbatim de environnement_ancien.txt [L. 515-44]. Règle inline, sans renvoi numérique.",
+  "source": "C. env. antérieur art. L. 515-44 (environnement_ancien.txt) ; CETATEXT000055088346, cons. 35-36",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-83",
   "code": "expropriation",
   "articles": [
@@ -13071,6 +13188,19 @@
   "position": "",
   "regle": "Office du juge de l'expropriation statuant sur les indemnités de dépossession limité à leur fixation : il ne peut condamner l'exproprié à payer une indemnité d'occupation, qui relève d'une instance tendant à l'expulsion des occupants ou à la résolution d'une difficulté d'exécution (énoncé inline).",
   "source": "Code de l'expropriation art. L. 311-5, L. 231-1, R. 231-1, R. 311-23 ; Cass. 24-18350 (JURITEXT000055190903) §11",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-793",
+  "code": "expropriation",
+  "articles": [
+   "L4"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 216 (CETATEXT000055259036, DUP et arrêté de cessibilité, Conservatoire du littoral, Kerouiny Trégunc) : la limite de nécessité de l'anc. L. 132-1 (cons. 18-19 : « L'autorité compétente déclare cessibles les parcelles ou les droits réels immobiliers dont l'expropriation est nécessaire à la réalisation de l'opération d'utilité publique »), mappée FUSIONNE vers l'art. 4 sans être reprise, est absente du texte publié ; les maintiens (art. 8 et 23, art. 34/R. 19) ne couvrent pas la cessibilité ; registre muet. r216 FONDEE, b216 COUVERT. Arbitrage arb216_s5 : CORRECTION amendée — seule la limite de nécessité est rétablie inline (verbatim anc. L. 132-1, expropriation_ancien.txt) ; le volet « notification de l'arrêté » du rouge est écarté (déjà couvert par l'art. 6/R. 4 et T-463). Règle inline, sans renvoi numérique.",
+  "source": "C. exprop. antérieur art. L. 132-1 (expropriation_ancien.txt) ; CETATEXT000055259036, cons. 18-19",
   "option": "",
   "reserve": ""
  },
@@ -16892,6 +17022,19 @@
   "position": "",
   "regle": "Vague red/blue 47, lot 210 (JURITEXT000055189052, Cour de cassation, PV d'audition) : les déclarations des personnes entendues sont consignées dans un procès-verbal ; les personnes entendues procèdent elles-mêmes à sa lecture, peuvent y faire consigner leurs observations et y apposent leur signature (anc. art. 61 CPP). Formalité disparue du code publié (« lecture »/« relu » : zéro occurrence) ; concordance mappe 61..62 vers art. 17 SIMPLIFIE sans la règle ; registre muet. r210 fondée, b210 COUVERT sur extrait tronqué. Arbitrage arb210_s4 : CORRECTION validée. Source : art. 61 CPP (code_procedure_penale.xml, VIGUEUR). Règle inline, sans renvoi numérique. La distinction déclarations sommaires/précises reste laissée au juge.",
   "source": "CPP art. 61 (code_procedure_penale.xml, VIGUEUR) ; JURITEXT000055189052",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-786",
+  "code": "proc_pen",
+  "articles": [
+   "L41"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 214 (JURITEXT000055136499, Cass. crim. 20/10/2026, n° F 26-85.117, PV du débat contradictoire de détention provisoire) : la cour statue sur le PV prévu par l'art. 145 CPP et juge qu'« aucune autre signature que celles du juge et de son greffier n'est nécessaire à la validité » de ce PV (cons. 5), le moyen sur les conditions de signature et de lecture étant inopérant (cons. 6). L'art. 41 publié ne règle plus rien du PV ; l'art. 79 n'abroge que hors art. 306 à 380-15 ; registre muet (précédent T-774, lot 210, arbitré CORRECTION). r214 FONDEE, b214 PARTIEL (concédait l'absence de règle sur le PV). Arbitrage arb214_s5 : CORRECTION amendée — PV du débat, signatures, lecture (rimé aux anc. art. 145 « Mention de ces formalités est faite au procès-verbal », art. 106 et 61 CPP, code_procedure_penale.xml VIGUEUR, + verbatim cons. 5). Règle inline, sans renvoi numérique.",
+  "source": "CPP art. 145, 106 et 61 (code_procedure_penale.xml, VIGUEUR) ; JURITEXT000055136499, cons. 5-6",
   "option": "",
   "reserve": ""
  },
@@ -22325,6 +22468,19 @@
   "source": "C. urb. art. R. 431-10, b) et R. 431-36 (Code de l'urbanisme,.xml, VIGUEUR) ; CETATEXT000055079055",
   "option": "",
   "reserve": ""
+ },
+ {
+  "id": "T-788",
+  "code": "urba_construction",
+  "articles": [
+   "R12"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 48, lot 215 (CETATEXT000055195460, CE 4 déc. 2026, n° 507899, demande de pièces complémentaires par courriel et permis tacite) : la forme de la demande de pièces manquantes a décidé du litige — cons. 3 : elle doit prendre la forme soit d'une lettre recommandée avec demande d'avis de réception, soit, sous réserve du recueil préalable de l'accord exprès de l'usager, d'un procédé électronique permettant de désigner l'expéditeur, de garantir l'identité du destinataire et d'établir si le document a été remis (anc. R. 423-38 C. urb. + L. 112-15 CRPA) ; cons. 6 : au cas d'espèce, la réception étant établie, le défaut de forme n'a pas fait naître de permis tacite. Le R. 12 publié ne fixait ni canal ni effet. r215 FONDEE, b215 PARTIEL d'accord sur le défaut. Arbitrage arb215_s5 : CORRECTION amendée — la version rouge inversait le holding (cons. 6) et prêtait au guichet un horodatage absent du texte ; la version validée rétablit inline la seule règle de forme du cons. 3, rimée au verbatim de l'anc. R. 423-38 (Code de l'urbanisme,.xml, VIGUEUR). Partie RÉGLEMENTAIRE : data/ajustements_reglement/code_urba_construction_minimal.json. Ne contredit pas le choix T-305 (demande unique sous 15 jours).",
+  "source": "C. urb. antérieur art. R. 423-38 (Code de l'urbanisme,.xml, VIGUEUR) ; CRPA art. L. 112-15 ; CETATEXT000055195460, cons. 3 et 6",
+  "option": "",
+  "reserve": "La version rouge inversait le holding (cons. 6) ; version validée limitée à la règle de forme du cons. 3."
  },
  {
   "id": "R-voirie-1",
