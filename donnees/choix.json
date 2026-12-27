@@ -16792,6 +16792,19 @@
   "reserve": ""
  },
  {
+  "id": "T-771",
+  "code": "proc_pen",
+  "articles": [
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 22 (suite, session s23), lot 212 (CONSTEXT000055239468, Conseil constitutionnel, QPC n° 2026-1240, séance du 9 déc. 2026, publiée le 10 déc. 2026) : la forclusion des exceptions de nullité « avant toute défense au fond » ne s'applique pas lorsque le prévenu n'a pu avoir connaissance de l'irrégularité d'un acte ou d'une pièce de procédure qu'après s'être défendu au fond ; il revient alors à la juridiction compétente de statuer sur ce moyen de nullité. Holding lu intégral (dec.json) : article 1er déclare CONTRAIRE À LA CONSTITUTION le dernier alinéa de l'art. 385 CPP (rédaction loi n° 2025-532 du 13 juin 2025) ; par. 13 : aucune disposition législative ne prévoit d'exception pour le prévenu qui n'aurait pu connaître l'irrégularité qu'après s'être défendu au fond (droits de la défense, recours juridictionnel effectif) ; par. 17-18 : invocable dans les instances non jugées définitivement à la publication. L'art. 48 publié reproduisait la forclusion devant le tribunal correctionnel SANS exception (l'exception « sauf si la partie n'a pu connaître l'irrégularité » du même article ne vise que le délai de quatre mois) ; concordance ancien art. 385 → art. 48 SIMPLIFIE ; aucun choix du registre ne couvre cette forclusion sans exception (T-38/T-196/T-739 muets). Attaque r212 fondée ; le bleu b212 avait conclu COUVERT sur extrait tronqué (solution incertaine) sans voir l'exception manquante. Règle énoncée inline, rimée strictement aux verbatim de la décision (par. 13 et 18), sans renvoi numérique. Correction de conformité constitutionnelle — priorité haute.",
+  "source": "Conseil constitutionnel, QPC n° 2026-1240 du 10 déc. 2026 (CONSTEXT000055239468), article 1er et par. 13, 17-18 ; CPP art. 385 dernier alinéa (rédaction loi n° 2025-532 du 13 juin 2025)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
