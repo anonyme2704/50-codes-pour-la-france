@@ -74,7 +74,7 @@ Les quelque cent vingt catégories de titres de séjour du code antérieur sont 
 
 3° au jeune majeur qui réside habituellement en France, avec au moins un de ses parents, depuis l'âge de treize ans au plus ;
 
-4° au jeune majeur qui a été confié à l'aide sociale à l'enfance ou à un tiers digne de confiance entre l'âge de seize ans et l'âge de dix-huit ans et qui justifie suivre depuis au moins six mois une formation destinée à lui apporter une qualification professionnelle, au regard du caractère réel et sérieux de cette formation ;
+4° au jeune majeur qui a été confié à l'aide sociale à l'enfance ou à un tiers digne de confiance entre l'âge de seize ans et l'âge de dix-huit ans et qui justifie suivre depuis au moins six mois une formation destinée à lui apporter une qualification professionnelle, au regard du caractère réel et sérieux de cette formation, de la nature de ses liens avec sa famille restée dans le pays d'origine et de l'avis de la structure d'accueil ou du tiers digne de confiance sur son insertion dans la société française. La condition d'entrée régulière sur le territoire n'est pas opposable à la délivrance de ce titre ;
 
 5° à l'étranger qui n'entre dans aucune catégorie ouvrant droit à un autre titre de séjour ou au regroupement familial et dont le refus de séjour porterait une atteinte disproportionnée à la vie privée et familiale ; ces liens sont appréciés au regard de leur intensité, de leur ancienneté et de leur stabilité, des conditions d'existence de l'étranger, de son insertion dans la société française et de la nature de ses liens avec sa famille restée dans son pays d'origine ;
 

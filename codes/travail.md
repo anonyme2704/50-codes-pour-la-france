@@ -336,7 +336,7 @@ L'employeur assure l'adaptation des salariés à leur poste et veille au maintie
 
 L'employeur peut prononcer une sanction proportionnée à tout manquement fautif du salarié, après lui avoir permis de présenter ses observations écrites ou orales. Aucun fait fautif ne peut à lui seul donner lieu à l'engagement de poursuites disciplinaires plus de deux mois après que l'employeur en a eu connaissance, sauf poursuites pénales engagées dans ce délai. Une sanction de plus de trois ans ne peut être invoquée à l'appui d'une nouvelle. L'établissement d'un règlement intérieur n'est pas obligatoire.
 
-Sauf pour un avertissement ou une sanction de même nature, le salarié est d'abord convoqué à un entretien, dont l'objet lui est indiqué et où il peut se faire assister par un membre du personnel. Toute sanction est écrite et motivée ; après un entretien, elle est notifiée au moins deux jours ouvrables et au plus un mois plus tard. Les amendes et autres sanctions pécuniaires sont interdites.
+Sauf pour un avertissement ou une sanction de même nature, le salarié est d'abord convoqué à un entretien, dont l'objet lui est indiqué et où il peut se faire assister par un membre du personnel. Toute sanction est écrite et motivée ; après un entretien, elle est notifiée au moins deux jours ouvrables et au plus un mois plus tard. Les amendes et autres sanctions pécuniaires sont interdites. Lorsqu'une mesure conservatoire de mise à pied à effet immédiat a été prononcée, aucune sanction définitive relative aux faits qui ont motivé cette mesure ne peut être prise sans que l'entretien préalable prévu au présent article ait été respecté.
 
 
 **Article 34. Maladie et accident**

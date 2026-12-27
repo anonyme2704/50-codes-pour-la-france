@@ -116,7 +116,7 @@ Le refus de communication d'un document administratif ou d'une donnée publique 
 
 **Article 21. Référé-provision**
 
-Le juge des référés peut, même en l'absence d'une demande au fond, accorder dans les meilleurs délais une provision dont il fixe le montant à la créance non sérieusement contestable détenue par une entreprise ou un citoyen contre une personne publique ; il peut, même d'office, subordonner le versement de la provision à la constitution d'une garantie.
+Le juge des référés peut, même en l'absence d'une demande au fond, accorder dans les meilleurs délais une provision dont il fixe le montant à la créance non sérieusement contestable détenue par une entreprise ou un citoyen contre une personne publique ou à toute autre créance dont l'existence n'est pas sérieusement contestable ; il peut, même d'office, subordonner le versement de la provision à la constitution d'une garantie.
 
 
 **Article 22. Délai de recours**

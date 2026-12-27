@@ -439,6 +439,19 @@
   "reserve": ""
  },
  {
+  "id": "T-810",
+  "code": "activites",
+  "articles": [
+   "L32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 50, lot 224 (CETATEXT000055297079, interdiction de stade) : le pouvoir du préfet d'imposer l'obligation de répondre aux convocations (3e al. anc. L. 332-16, verbatim + proportionnalité, cons. 10-11) a disparu ; R. 332-4 à R. 332-6 abrogés ; contraire à l'arrêt et au registre R-activites-8. r224 FONDEE, b224 PARTIEL (reconnaît le trou). Arbitrage arb224_s6 : CORRECTION amendée — rétablit inline le pouvoir de convocations à l'art. 32 (loi), ancre unique.",
+  "source": "C. sécurité intérieure antérieur art. L. 332-16 al. 3 (activites_ancien.txt) ; CETATEXT000055297079, cons. 10-11 ; registre R-activites-8",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-71",
   "code": "assurances",
   "articles": [
@@ -2144,6 +2157,19 @@
   "position": "",
   "regle": "Vague red/blue 49, lot 220 (CETATEXT000055271197, CAA Bordeaux 26BX01822, gravité haute) : cons. 11 — le préfet pouvait refuser le délai de départ volontaire pour le seul 1° de l'art. L. 612-3 (entrée irrégulière sans demande de titre de séjour, risque de fuite regardé comme établi). Contradiction interne confirmée : la liste inline de l'art. 35 ne reprend que les cas 4°, 5°, 7°, 8° de L. 612-3 ; les cas 1°, 2°, 3°, 6° en sont omis ; or R. 19 (texte effectif vérifié) rend la liste EXCLUSIVE (« seuls critères énumérés à l'article 35 ») et la clause de maintien écarte les textes contraires : le motif décisif serait neutralisé, inversant la solution. T-367 ramène au droit actuel. r220 FONDEE, b220 PARTIEL (constate le même trou). Arbitrage arb220_s6 : CORRECTION amendée — ajout inline à l'art. 35 (loi) des cas 1°, 2°, 3° et 6°, rimé strictement au verbatim de ceseda_ancien.txt [L. 612-3] (chapeau « sauf circonstance particulière ») et du cons. 8 ; ancre unique (76 car.) ; lève la contradiction pour l'ensemble des cas 1° à 8°.",
   "source": "CESEDA antérieur art. L. 612-3 (ceseda_ancien.txt) ; CETATEXT000055271197, cons. 8 et 11 ; ceseda.json R. 19 (texte effectif)",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-814",
+  "code": "ceseda",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 50, lot 225 (CETATEXT000055195487, CAA Toulouse 3 déc. 2026, jeune majeur ASE) : contradiction réelle art. 11 4° (plein droit, critère unique) / art. 20 (maintient L. 435-1 à 435-3 « non contraires » — or le régime discrétionnaire à trois critères de L. 435-3 EST contraire au 4° publié, rendant la clause inopérante) ; le registre tranche pour le rouge (T-684 a déjà aligné le 4° sur L. 435-3 ; T-729 précédent). r225 FONDEE, b225 CHOIX. Arbitrage arb225_s6 : CORRECTION amendée — alignement du 4° sur L. 435-3 (trois critères + non-opposabilité inline) à l'art. 11 (loi), point final supprimé, ancre unique.",
+  "source": "CESEDA antérieur art. L. 435-3 (ceseda_ancien.txt) ; CETATEXT000055195487, cons. 2-4 ; registre T-684/T-729",
   "option": "",
   "reserve": ""
  },
@@ -4690,6 +4716,19 @@
   "reserve": ""
  },
  {
+  "id": "T-811",
+  "code": "cibs",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 50, lot 224 (JURITEXT000055190574, Cass. com., accise électricité Cogestar) : le ratio de l'arrêt (bénéfice suivant l'usage, sans condition de fabricant, cons. 5 et 7) n'est pas reproduit ; contradiction interne I/III ; l'ancien droit fixait le taux à 0 (L. 312-64), le minimal l'a perdu. r224 FONDEE, b224 COUVERT. Arbitrage arb224_s6 : CORRECTION amendée — ancre déplacée du I à la phrase électricité ; ratio decidendi ajouté à l'art. 16 (loi), sources 265 C/266 quinquies absentes → règle T-716, ancre unique.",
+  "source": "CIBS : ratio decidendi de JURITEXT000055190574, cons. 5 et 7 (sources 265 C/266 quinquies absentes → règle T-716) ; anc. L. 312-64 (cibs_ancien.txt)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-10",
   "code": "civil",
   "articles": [
@@ -6392,6 +6431,19 @@
   "position": "",
   "regle": "Differé documenté vague 45 / batch202 (CAA, CETATEXT000055232691, gravité haute) : référé contractuel. L'art. 19 publié errait sur les délais (les 11/16 j sont les standstills de l'ancien L. 551-15, pas des délais de recours) et supprimait les sanctions L. 551-18/L. 551-20 (abrogées par l'art. 44, non maintenues par art. 46/47) ; le délai réel R. 551-7 (31 j / 6 mois, verbatim cja_ancien.txt) n'étant maintenu que « en tant qu'elle n'est pas contraire », la demande était déclarée tardive et la pénalité imprononçable (solution inverse : recevable à 31 j, pénalité 10 000 € sur L. 551-20). Correctif : délai R. 551-7 restaté inline (verbatim) + clause de maintien des sanctions L. 551-18/L. 551-20 dans l'art. 19. Aucun choix au registre.",
   "source": "CJA art. R. 551-7, L. 551-18, L. 551-20 (cja_ancien.txt) ; CETATEXT000055232691",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-806",
+  "code": "cja",
+  "articles": [
+   "L21"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 50, lot 222 (CETATEXT000055157716, CAA Versailles, référé-provision entre privés) : l'art. 21 limite la provision aux créances « contre une personne publique », alors que R. 541-1 (source enregistrée de l'art. 21, concordance SIMPLIFIE sans la restriction) ne pose aucune restriction de débiteur ; la CAA a alloué une provision entre privés sur le fondement de R. 541-1. Volet cg3p rejeté (non-reprise L. 2125-8 = choix enregistré ABROGE). r222 FONDEE (volet cja), b222 PARTIEL. Arbitrage arb222_s6 : CORRECTION — restriction supprimée de l'art. 21 (loi), ancre unique.",
+  "source": "CJA antérieur art. R. 541-1 (cja_ancien.txt) ; CETATEXT000055157716, cons. 1, 4, 10-11 ; concordance cja art. 21",
   "option": "",
   "reserve": ""
  },
@@ -12175,6 +12227,19 @@
   "reserve": ""
  },
  {
+  "id": "T-812",
+  "code": "electoral",
+  "articles": [
+   "L58"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 50, lot 224 (CETATEXT000055117915, éligibilité DDI) : le 7° de l'anc. L. 231 (directeurs et chefs de bureau de préfecture) a disparu de la liste de l'art. 58 (0 occurrence « bureau de préfecture ») alors que l'arrêt statue sur son champ ; contre T-386/T-144/T-522. r224 FONDEE, b224 COUVERT. Arbitrage arb224_s6 : CORRECTION amendée — 7° restauré (verbatim) à l'art. 58 (loi) ; n'inverse pas le holding (DDI toujours éligibles), ancre unique.",
+  "source": "C. élect. antérieur art. L. 231 7° (electoral_ancien.txt) ; CETATEXT000055117915 ; registre T-386/T-144/T-522",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-71",
   "code": "energie",
   "articles": [
@@ -14830,6 +14895,19 @@
   "reserve": "Concordance penal : bloc 434-16..434-26 ABROGE « non reprises » — tension documentee, tranchée en faveur de la sanction inline."
  },
  {
+  "id": "T-809",
+  "code": "penal",
+  "articles": [
+   "L12"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 50, lot 223 (JURITEXT000054256224, Cass. crim., interdiction de gérer) : l'art. 12 prévoit l'interdiction de gérer « toute entreprise » sans la limite actuelle (art. 131-27 CP : entreprise commerciale ou société commerciale) ; sous le projet la peine serait légale → plus de cassation ; contredit le registre T-210. r223 FONDEE, b223 COUVERT (thèse fausse). Arbitrage arb223_s6 : CORRECTION validée — limite rétablie à l'art. 12 (loi), alignée sur T-210 et la concordance (131-27 FUSIONNE), ancre unique.",
+  "source": "CP art. 131-27 (limite entreprise commerciale) ; concordance penal art. 12 (131-27 FUSIONNE) ; registre T-210 ; JURITEXT000054256224",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-22",
   "code": "penitentiaire",
   "articles": [
@@ -15227,6 +15305,19 @@
   "source": "CPMIV art. L. 311-1 et R. 311-22 version applicable au litige (CETATEXT000055259091, points 5-6) ; R. 347-4 et R. 311-17-1 (pensions_ancien.txt)",
   "option": "",
   "reserve": "Le retrait de « automatiquement » vaut pour le prédicat commun (carte et retraite du combattant) ; aucune ligne du registre ne protège un caractère automatique de la retraite du combattant. La version actuelle de R. 311-22 (postérieure au litige) permet aux ayants cause de demander la carte — point à re-tester si une décision le met en cause."
+ },
+ {
+  "id": "T-805",
+  "code": "pensions",
+  "articles": [
+   "R20"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 50, lot 222 (CETATEXT000055278643, CE, comparution du ministre des finances) : le holding repose sur l'art. R*66 CPCR (VIGUEUR vérifié dans Code des pensions civiles et militaires de retraite,.xml), abrogé par l'art. 44 loi et le R. 20 reglement sans reprise ni choix enregistré (concordance et registre muets). r222 FONDEE, b222 MANQUE. Arbitrage arb222_s6 : CORRECTION — clause de maintien de R*66 ajoutée au R. 20 (reglement, forme « Demeure en vigueur… »), ancre unique vérifiée dans le texte effectif.",
+  "source": "CPCR art. R*66 (Code des pensions civiles et militaires de retraite,.xml VIGUEUR, pensions_ancien.txt) ; CETATEXT000055278643, cons. 2-3",
+  "option": "",
+  "reserve": ""
  },
  {
   "id": "2-69",
@@ -17128,6 +17219,19 @@
   "source": "CPP art. 145, 106 et 61 (code_procedure_penale.xml, VIGUEUR) ; JURITEXT000055136499, cons. 5-6",
   "option": "",
   "reserve": ""
+ },
+ {
+  "id": "T-813",
+  "code": "proc_pen",
+  "articles": [
+   "L79"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 50, lot 225 (JURITEXT000055136496, Cass. crim. 21 oct. 2026, transfèrement entrant État tiers) : aucun texte ne fonde l'exécution en France d'une condamnation d'État tiers après transfèrement entrant — art. 15 proc_pen = UE seulement, art. 13 pénitentiaire = sortants seulement, art. 79 ne maintient que 306 à 380-15, concordance bloc 728-2..728-76 ABROGE en renvoyant à des articles qui ne le couvrent pas ; aucune ligne T- n'enregistre l'abrogation (T-490 sans rapport). r225 FONDEE, b225 CHOIX (T-490 invoqué à tort). Arbitrage arb225_s6 : CORRECTION amendée — maintien des art. 728-2 et 728-56 CPP (VIGUEUR vérifiés) ajouté à l'art. 79 (loi), insertion en fin de phrase, sans toucher T-490, ancre unique.",
+  "source": "CPP art. 728-2 et 728-56 (code_procedure_penale.xml VIGUEUR) ; JURITEXT000055136496, cons. 9-11",
+  "option": "",
+  "reserve": "Ne touche pas au choix T-490 (crédits automatiques, art. 27 pénitentiaire)."
  },
  {
   "id": "2-74",
@@ -21640,6 +21744,19 @@
   "reserve": ""
  },
  {
+  "id": "T-807",
+  "code": "travail",
+  "articles": [
+   "L33"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 50, lot 222 (JURITEXT000055181422, Cass. soc., mise à pied conservatoire) : l'arrêt fonde sa motivation sur l'anc. L. 1332-3 (cons. 8-10, VIGUEUR), abrogé sans reprise (art. 103 §1 ; R. 42/R. 44 inapplicables ; registre muet). Volet prise d'acte rejeté (jurisprudentiel). r222 FONDEE, b222 MANQUE. Arbitrage arb222_s6 : CORRECTION amendée (ancre étendue à 138 car. uniques, l'extrait rouge figurait 2 fois dans l'atelier) — procédure préalable rétablie inline à l'art. 33 (loi).",
+  "source": "C. trav. antérieur art. L. 1332-3 (Code du travail,.xml VIGUEUR) ; JURITEXT000055181422, cons. 8-10",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-22",
   "code": "urba_construction",
   "articles": [
@@ -22611,6 +22728,19 @@
   "source": "C. urb. antérieur art. L. 153-15 (Code de l'urbanisme,.xml, VIGUEUR) ; CETATEXT000055188040, cons. 2-3",
   "option": "",
   "reserve": ""
+ },
+ {
+  "id": "T-808",
+  "code": "urba_construction",
+  "articles": [
+   "R32"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague 50, lot 223 (JURITEXT000054929464, copropriété, décret 67-223 art. 27 al. 2 et 42) : la règle décisive (secrétariat de séance) n'est maintenue par aucune clause (confirmé par arb220_s6 sur 5189027) ; trou réel non excusé par T-244/T-303. r223 FONDEE, b223 COUVERT (erroné). Arbitrage arb223_s6 : CORRECTION amendée — narrowée à R. 32 (reglement) avec substance inline rimée au verbatim de la cour ; le maintien général proposé par le rouge défait T-244 (interdit).",
+  "source": "Décret n° 67-223 du 17 mars 1967, art. 27 al. 2 et 42 (citation verbatim de JURITEXT000054929464) ; précédent arb220_s6 (5189027)",
+  "option": "",
+  "reserve": "Correction narrowée à R. 32 : le maintien général du décret 67-223 proposé par le rouge défait le choix T-244 (interdit)."
  },
  {
   "id": "R-voirie-1",
