@@ -2122,6 +2122,32 @@
   "reserve": ""
  },
  {
+  "id": "T-800",
+  "code": "ceseda",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 49, lot 219 (CETATEXT000055290577, CAA Paris 26PA00955, 17 déc. 2026) : le refus de renouvellement fondé sur la seule menace à l'ordre public (sans condamnation ≥ 5 ans) est annulé pour défaut d'examen de la vie privée et familiale — « défaut d'examen, constitutif d'une erreur de droit » (cons. 2-3). L'art. 18 II ne codifie cet examen que pour les condamnations d'au moins cinq ans ; l'art. 18 I et l'art. 11 ne l'exigent pas ; le L. 432-1 maintenu n'exige qu'une décision motivée ; trou reconnu par les deux équipes (b219 PARTIEL). Aucun choix enregistré ne réserve l'examen aux condamnations de cinq ans (choix 4-8 = retrait obligatoire, T-19 = APS). r219 FONDEE, b219 PARTIEL. Arbitrage arb219_s6 : CORRECTION validée — généralisation à tout refus fondé sur l'ordre public de l'examen déjà codifié au II de l'art. 18, ancre unique (57 car.), phrase rimée au verbatim de l'art. 18 II et du cons. 2, inline sans renvoi numérique.",
+  "source": "CESEDA minimal art. 18 II (examen codifié) ; CETATEXT000055290577, cons. 2-3",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-803",
+  "code": "ceseda",
+  "articles": [
+   "L35"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 49, lot 220 (CETATEXT000055271197, CAA Bordeaux 26BX01822, gravité haute) : cons. 11 — le préfet pouvait refuser le délai de départ volontaire pour le seul 1° de l'art. L. 612-3 (entrée irrégulière sans demande de titre de séjour, risque de fuite regardé comme établi). Contradiction interne confirmée : la liste inline de l'art. 35 ne reprend que les cas 4°, 5°, 7°, 8° de L. 612-3 ; les cas 1°, 2°, 3°, 6° en sont omis ; or R. 19 (texte effectif vérifié) rend la liste EXCLUSIVE (« seuls critères énumérés à l'article 35 ») et la clause de maintien écarte les textes contraires : le motif décisif serait neutralisé, inversant la solution. T-367 ramène au droit actuel. r220 FONDEE, b220 PARTIEL (constate le même trou). Arbitrage arb220_s6 : CORRECTION amendée — ajout inline à l'art. 35 (loi) des cas 1°, 2°, 3° et 6°, rimé strictement au verbatim de ceseda_ancien.txt [L. 612-3] (chapeau « sauf circonstance particulière ») et du cons. 8 ; ancre unique (76 car.) ; lève la contradiction pour l'ensemble des cas 1° à 8°.",
+  "source": "CESEDA antérieur art. L. 612-3 (ceseda_ancien.txt) ; CETATEXT000055271197, cons. 8 et 11 ; ceseda.json R. 19 (texte effectif)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -5828,6 +5854,32 @@
   "reserve": ""
  },
  {
+  "id": "T-795",
+  "code": "civil",
+  "articles": [
+   "R25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 49, lot 218 (CETATEXT000055271223, CAA Marseille 25MA03654, 14/12/2026, classement sans suite d'une demande de naturalisation) : la cour applique les art. 37-1 (justificatifs de situation fiscale exigibles) et 40 (mise en demeure puis classement sans suite) du décret n° 93-1362 du 30 décembre 1993 (cons. 5-6, citations verbatim). Ces articles sont abrogés sans maintien : art. 89/90 du code civil minimal ne les maintiennent pas, R. 25 abroge les dispositions réglementaires d'application, « 93-1362 » = 0 occurrence dans les 50 codes, concordance bloc 17..33-2 ABROGE « non repris hors article 5 », registre muet (T-657, T-49 sans rapport). Sous les codes minimaux le CRPA art. 2 imposerait une solution différente (demande réputée complète, silence valant rejet) non enregistrée. r218 FONDEE, b218 MANQUE. Arbitrage arb218_s6 : CORRECTION amendée — clause de maintien déplacée de l'art. 5 (loi) vers R. 25 (reglement), la règle étant d'origine décret ; forme « Demeurent en vigueur… », titre du décret rimé aux citations verbatim de la cour (civil_ancien.txt absent, règle T-716).",
+  "source": "Décret n° 93-1362 du 30 décembre 1993, art. 37-1 et 40 (citations verbatim de CETATEXT000055271223, cons. 5-6 — civil_ancien.txt absent, règle T-716) ; civil.json R. 25 (texte effectif)",
+  "option": "",
+  "reserve": "Correction portée en partie réglementaire (R. 25) car la règle maintenue est d'origine décret ; le rouge la plaçait en partie législative."
+ },
+ {
+  "id": "T-802",
+  "code": "civil",
+  "articles": [
+   "R25"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 49, lot 220 (CETATEXT000055135875, CAA Nantes 25NT03177, gravité haute) : la compétence territoriale pour un recours contre un classement sans suite de naturalisation repose sur la distinction du décret n° 93-1362 entre le classement sans suite préfectoral (art. 40) et les décisions du ministre (art. 45), via R. 312-18 CJA. Or « 93-1362 » = 0 occurrence dans les 50 codes, maintenus.json et registre ; le décret est abrogé par R. 25 du code civil minimal sans maintien (art. 89/90 loi ne le maintiennent pas) ; l'art. 44 CJA maintient R. 312-18 mais ne peut ressusciter un décret abrogé par un autre code : le renvoi est mort et le pouvoir de classer sans suite sans base légale. r220 FONDEE, b220 COUVERT (art. 44 CJA insuffisant). Arbitrage arb220_s6 : CORRECTION amendée — déplacée de l'art. L. 5 (loi) vers R. 25 (reglement), la règle étant d'origine décret et l'abrogation créant le trou étant R. 25 ; clause d'exception « Demeurent en vigueur… » rimée aux verbatim de la cour (cons. 4-6, règle T-716 car civil_ancien.txt absent), qui maintient les art. 37-1, 40, 43, 44, 45 et réactive le renvoi de R. 312-18.",
+  "source": "Décret n° 93-1362 du 30 décembre 1993, art. 37-1, 40, 43, 44, 45 (citations verbatim de CETATEXT000055135875, cons. 1, 4-6 — civil_ancien.txt absent, règle T-716) ; CJA art. R. 312-18 (cja_ancien.txt) ; civil.json R. 25 (texte effectif)",
+  "option": "",
+  "reserve": "Correction portée en partie réglementaire (R. 25) car la règle maintenue est d'origine décret ; le rouge la plaçait en partie législative."
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -8206,6 +8258,19 @@
   "reserve": ""
  },
  {
+  "id": "T-796",
+  "code": "commerce",
+  "articles": [
+   "L69"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 49, lot 218 (JURITEXT000054929428, Cass. com. 16/09/2026, n° 24-22.763) : cons. 21 — dans le silence des statuts, l'héritier d'un associé décédé qui n'a pas la qualité d'associé est seulement créancier de la valeur des droits sociaux de son auteur, déterminée au jour du décès (visa art. 1843-4 C. civ., L. 227-14 et L. 227-18 C. com.). Règle absente : concordance bloc civil 1832..1873-18 ABROGE « non repris hors articles 31 et 74 » (art. 31 = indivision, art. 74 = sociétés civiles, aucun ne fixe de date) ; art. 150 commerce abroge sans maintenir L. 227-14/227-18 ; concordance art. 69 FUSIONNE L. 227-5..L. 227-20 sans reprise de la règle ; registre muet. r218 FONDEE, b218 MANQUE. Arbitrage arb218_s6 : CORRECTION amendée — « nouveau » rimé strictement sur le verbatim du cons. 21 (la version rouge paraphrasait), ancre unique vérifiée, règle d'origine législative → art. 69 (loi).",
+  "source": "C. com. antérieur art. L. 227-14 et L. 227-18 (commerce_ancien.txt) ; C. civ. art. 1843-4 ; JURITEXT000054929428, cons. 21",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-28",
   "code": "comofi",
   "articles": [
@@ -9927,6 +9992,19 @@
   "position": "",
   "regle": "Vague 20, lacune vague 44 (CETATEXT000055135806, decision implicite de rejet non motivee) : a defaut de communication des motifs dans le mois, la decision est entachee d'illegalite — holding lu : la cour applique L. 211-2 CRPA (« la decision de refus... est entachee d'un defaut de motivation et doit etre annulee », le prefet n'ayant jamais repondu a la demande de communication des motifs). L'art. 48 III publie pose l'obligation de communication dans le mois et la prorogation du delai de recours mais pas la sanction. Regle enoncee inline, rimee au holding.",
   "source": "CRPA art. L. 211-2 applique par CETATEXT000055135806 ; art. 48 III publie lu integralement",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-801",
+  "code": "crpa",
+  "articles": [
+   "L47"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 49, lot 219 (CETATEXT000055148864, CAA Versailles 24VE02956, 24 nov. 2026) : la contribution spéciale et la contribution forfaitaire sont annulées parce que le courrier de l'OFII n'informait pas l'employeur de son droit à demander communication du procès-verbal d'infraction — méconnaissance des droits de la défense (cons. 13), sur le fondement de l'ancien art. L. 122-2 CRPA (cons. 10, verbatim vérifié dans Code des relations entre le public et l'administration,.xml VIGUEUR). L'art. 44 CRPA abroge l'ancien code sans maintien ; l'art. 47 (issu de T-220) ne codifie que l'existence du droit, non le devoir d'en informer ; le R. 12 ceseda ne prévoit que l'information des faits. r219 FONDEE, b219 PARTIEL. Arbitrage arb219_s6 : CORRECTION validée — art. 47 CRPA (loi), ancre unique (93 car.), phrase rimée au verbatim de L. 122-2 (« mise à même de demander la communication du dossier ») et du cons. 13, prolonge T-220 sans le défaire.",
+  "source": "CRPA antérieur art. L. 122-2 (Code des relations entre le public et l'administration,.xml, VIGUEUR) ; CETATEXT000055148864, cons. 10 et 13",
   "option": "",
   "reserve": ""
  },
@@ -15138,6 +15216,19 @@
   "reserve": "Regle rimee au holding (texte CPCR non verifiable dans travail/) ; l'articulation precise avec l'indemnisation complementaire sans faute reste a preciser sur une affaire dedicated."
  },
  {
+  "id": "T-804",
+  "code": "pensions",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 49, lot 221 (CETATEXT000055259091, CAA Marseille 25MA01270, 3 nov. 2026) : point 6 — la carte du combattant est attribuée au combattant lui-même et sur sa demande ; aucune disposition ne prévoit son attribution à titre posthume à l'ayant droit (fondement : L. 311-1 et R. 311-22 version applicable au litige). Condition disparue : art. 22 pensions (« délivrées automatiquement… sur justification des services »), art. 44 abroge L. 311-1, reg. 20 abroge R. 311-22 sans maintien applicable aux demandes nouvelles (réserve R-pensions-2 limitée à la liquidation des droits acquis) ; registre muet sur le mode de délivrance. Volet CADA couvert (art. 18 CRPA). r221 FONDEE (second volet), b221 PARTIEL. Arbitrage arb221_s6 : CORRECTION validée telle que proposée — art. 22 (loi), ancre unique (94 car.), nouveau rimé au holding (point 6), à R. 347-4 et R. 311-17-1 (pensions_ancien.txt) ; réserve « hors attribution de plein droit prévue par la loi » préservant le Mort pour la France (cohérent R-pensions-2) ; retrait de « automatiquement » documenté (aucune ligne du registre ne protège ce caractère pour la retraite du combattant).",
+  "source": "CPMIV art. L. 311-1 et R. 311-22 version applicable au litige (CETATEXT000055259091, points 5-6) ; R. 347-4 et R. 311-17-1 (pensions_ancien.txt)",
+  "option": "",
+  "reserve": "Le retrait de « automatiquement » vaut pour le prédicat commun (carte et retraite du combattant) ; aucune ligne du registre ne protège un caractère automatique de la retraite du combattant. La version actuelle de R. 311-22 (postérieure au litige) permet aux ayants cause de demander la carte — point à re-tester si une décision le met en cause."
+ },
+ {
   "id": "2-69",
   "code": "pi",
   "articles": [
@@ -19874,6 +19965,19 @@
   "reserve": "Art. 71 (reparation integrale des prejudices « non couverts par le present code ») lu partiellement — avec T-749 le DFP est « non couvert » donc reparable ; lecture integrale de l'art. 71 a confirmer."
  },
  {
+  "id": "T-797",
+  "code": "secu",
+  "articles": [
+   "R14"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 49, lot 218 (JURITEXT000055193494, Cass. 2e civ. 12/11/2026, n° 24-10.634) : la cour applique l'art. D. 242-6-17 CSS (cons. 6 et 9) — taux nets collectifs applicables aux établissements nouvellement créés durant l'année de création et les deux années civiles suivantes, avec définition de l'établissement nouvellement créé. Règle absente : art. 59 secu ne maintient que l'instruction AT/MP, R. 29 abroge le reste, « 242-6-17 »/« taux net collectif » = 0 occurrence dans les 50 codes, registre muet (T-266, T-746 sans rapport). r218 FONDEE, b218 MANQUE. Arbitrage arb218_s6 : CORRECTION validée telle que proposée — règle d'origine réglementaire (décret) → R. 14 (reglement) via data/ajustements_reglement ; phrases rimées au verbatim de D. 242-6-17 (Code de la sécurité sociale,.xml) ; pas de clause de maintien (renvoi mort vers D. 242-6-1 abrogé), réécriture inline limitée à la règle appliquée.",
+  "source": "CSS art. D. 242-6-17 (Code de la sécurité sociale,.xml, VIGUEUR) ; JURITEXT000055193494, cons. 6 et 9",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-67",
   "code": "transports",
   "articles": [
@@ -21523,6 +21627,19 @@
   "reserve": ""
  },
  {
+  "id": "T-798",
+  "code": "travail",
+  "articles": [
+   "L114"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 49, lot 218 (JURITEXT000055189152, Cass. soc. 23/09/2026, n° 25-13.914) : cons. 7 et 12 — dispositions d'ordre public, l'employeur est tenu d'organiser une réunion de la CSSCT à la demande motivée de deux membres représentants du personnel sur des sujets de santé, sécurité ou conditions de travail (visa L. 2315-27 al. 1-2). Règle absente : art. 103 abroge l'ancien code du travail sans maintenir L. 2315-27 (ni transposition UE, ni §4) ; art. 114 ne reprend que la création de la CSSCT et la désignation des membres (T-629) ; concordance art. 114 FUSIONNE L. 2311-1..L. 2317-2 sans reprise ; registre : seule T-629 existe. r218 FONDEE, b218 MANQUE. Arbitrage arb218_s6 : CORRECTION validée telle que proposée — art. 114 (loi), ancre unique, phrase ajoutée rimée au verbatim de L. 2315-27 (Code du travail,.xml) et du cons. 7, T-629 préservée.",
+  "source": "C. trav. antérieur art. L. 2315-27 al. 1-2 (Code du travail,.xml, VIGUEUR) ; JURITEXT000055189152, cons. 7 et 12",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-22",
   "code": "urba_construction",
   "articles": [
@@ -22481,6 +22598,19 @@
   "source": "C. urb. antérieur art. R. 423-38 (Code de l'urbanisme,.xml, VIGUEUR) ; CRPA art. L. 112-15 ; CETATEXT000055195460, cons. 3 et 6",
   "option": "",
   "reserve": "La version rouge inversait le holding (cons. 6) ; version validée limitée à la règle de forme du cons. 3."
+ },
+ {
+  "id": "T-799",
+  "code": "urba_construction",
+  "articles": [
+   "L2"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 49, lot 218 (CETATEXT000055188040, CAA Lyon 24/11/2026, n° 24LY01644) : cons. 2 cite l'art. L. 153-15 C. urb. — avis défavorable d'une commune membre de l'EPCI → l'organe délibérant délibère à nouveau et arrête le projet à la majorité des deux tiers des suffrages exprimés ; cons. 3 écarte le moyen (avis « favorable avec réserves » non défavorable). Règle absente : art. 60 §1 abroge les deux anciens codes, liste de maintien du §4 lue intégralement sans L. 153-15, clauses des art. 8/11/14/15/29/35/36/38/45/47/48/50 passées en revue, art. 2 §4 ne prévoit que l'approbation après participation du public ; concordance art. 2 FUSIONNE L. 151-1..L. 154-4 sans reprise ; registre muet. r218 FONDEE, b218 MANQUE. Arbitrage arb218_s6 : CORRECTION amendée — la version rouge mélangeait deux rédactions de L. 153-15 ; version validée rimée strictement sur le texte en vigueur du XML (Code de l'urbanisme,.xml), adaptée au vocabulaire du code (« plan »), art. 2 (loi).",
+  "source": "C. urb. antérieur art. L. 153-15 (Code de l'urbanisme,.xml, VIGUEUR) ; CETATEXT000055188040, cons. 2-3",
+  "option": "",
+  "reserve": ""
  },
  {
   "id": "R-voirie-1",

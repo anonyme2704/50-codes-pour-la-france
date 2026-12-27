@@ -127,7 +127,7 @@ Les victimes civiles d'actes de terrorisme et les agents publics (policiers, gen
 
 **Article 22. Carte et retraite du combattant**
 
-La carte du combattant et la retraite du combattant exonérée d'impôt sont délivrées automatiquement par voie numérique sur justification des services en opérations.
+La carte du combattant et la retraite du combattant exonérée d'impôt sont délivrées par voie numérique sur justification des services en opérations. La carte du combattant est attribuée au combattant lui-même, sur sa demande présentée auprès de l'Office national des combattants et des victimes de guerre ; elle ne peut être délivrée à titre posthume à l'ayant droit, hors attribution de plein droit prévue par la loi..
 
 
 **Article 23. Emplois réservés et reconversion des blessés**
