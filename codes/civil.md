@@ -414,7 +414,7 @@ Celui qui réclame l'exécution d'une obligation doit la prouver ; celui qui se 
 
 **Article 65. Contrats internationaux et loi applicable**
 
-Conformément au règlement (CE) n° 593/2008 relatif à la loi applicable aux obligations contractuelles, le contrat international est régi par la loi choisie par les parties en vertu du principe de liberté de choix, dans les limites prévues par ce règlement, notamment en faveur des consommateurs et des travailleurs et au titre des lois de police. Les obligations non contractuelles sont régies par le règlement (CE) n° 864/2007.
+Conformément au règlement (CE) n° 593/2008 relatif à la loi applicable aux obligations contractuelles, le contrat international est régi par la loi choisie par les parties en vertu du principe de liberté de choix, dans les limites prévues par ce règlement, notamment en faveur des consommateurs et des travailleurs et au titre des lois de police. Les obligations non contractuelles sont régies par le règlement (CE) n° 864/2007. Les conventions internationales auxquelles la France est partie demeurent applicables, notamment pour déterminer la loi qui régit les intérêts moratoires, leur point de départ, leur taux et leur capitalisation.
 
 
 **Article 66. Vente et transfert immédiat de propriété**

@@ -2174,6 +2174,58 @@
   "reserve": ""
  },
  {
+  "id": "T-833",
+  "code": "ceseda",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb235_s6 (CETATEXT000055142407) : retrait titre : articulation 18 II / L. 432-4 maintenu art. 18. Contradiction interne confirmée (ACCORD_SUR_LE_TROU). Holding lu : la cour cite l'art. L. 432-4 (retrait possible pour simple « menace pour l'ordre public », sans condamnation) et L. 432-5, et écarte le moyen : « le requérant a donc été mis à même de présenter ses observations » — le requérant était en détention provisoire, non condamné définitivement ; le retrait est donc maintenu. Or l'art. 18 II du CESEDA minimal ne codifie le retrait que pour l'étranger « condamné définitivement pour un crime ou pour un délit puni d'au moins cinq ans d'emprisonnement », tandis que l'art. 11 maintient les art. L. 411-1 à L. 433-7 (dont L. 432-4) « en tant qu'ils ne sont pas contraires » et que la concordance dit l'art. 18 SIMPLIFIE L. 432-4 : sous lecture limitative de l'art. 18 II, le retrait serait an",
+  "source": "Voir motivation arb235_s6 ; CETATEXT000055142407",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-834",
+  "code": "ceseda",
+  "articles": [
+   "L11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb236_s6 (CETATEXT000055079042) : parent enfant francais : alignement 2° sur L. 423-9 art. 11. Holding lu (CAA Versailles, 25VE03256/25VE03257) : la cour cite L. 423-7 et L. 423-9 et annule le refus de renouvellement. Vérifié sur pièces : l'art. 11 2° exige un « enfant français mineur » et le même article pose « Le titre est retiré ou n'est pas renouvelé [...] si ses conditions ne sont plus remplies » ; la clause de maintien vise L. 411-1 à L. 433-7 « en tant qu'ils ne sont pas contraires » — or L. 423-9 (verbatim ceseda_ancien.txt) est directement contraire : sous le code minimal, le refus serait confirmé à la majorité, issue inverse de l'annulation. Même schéma que le registre T-814 (contradiction art. 11 / clause de maintien, tranche pour le rouge, remède = alignement inline de l'art. 11 sur l'ancien texte) ; P-19 (cas limitatifs) vise la délivrance et n'est pas touché. La « lect",
+  "source": "Voir motivation arb236_s6 ; CETATEXT000055079042",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-835",
+  "code": "ceseda",
+  "articles": [
+   "L19"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb236_s6 (CETATEXT000055157715) : point de depart silence 3 mois (depot physique) art. 19. Holding lu (CAA Versailles, 26VE01338/26VE01629) : une décision implicite de rejet est née « à l'issue d'un délai de quatre mois suivant sa présentation personnelle en préfecture », l'ordonnance d'irrecevabilité est annulée — la naissance de la décision implicite et son point de départ ont décidé de la recevabilité. Vérifié : l'art. 19 minimal pose « Le silence gardé pendant trois mois vaut décision de rejet » SANS point de départ, et son mécanisme récépissé ↔ enregistrement (phrases inline issues de T-707/T-777) laisse indeterminé le cas d'un dépôt à l'accueil physique sans récépissé délivré — précisément l'espèce. Clauses de maintien toutes vérifiées : R. 27 abroge les dispositions réglementaires antérieures (art. 57 = transitoire pour instances en cours seulement) ; concordance art. 19",
+  "source": "Voir motivation arb236_s6 ; CETATEXT000055157715",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-836",
+  "code": "ceseda",
+  "articles": [
+   "L35"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb236_s6 (CETATEXT000055142427) : obstacle OQTF + examen complet art. 35. ACCORD_SUR_LE_TROU confirmé. Holding lu (cons. 3-4) : « le dépôt d'une demande de titre de séjour faisait obstacle à ce qu'il édicte une obligation de quitter le territoire français [...] en fondant sa décision sur l'absence de présentation d'une telle demande », et « le préfet a entaché cette décision d'un défaut d'examen complet de la situation de l'intéressée » — annulation confirmée. Les deux équipes constatent que cette règle n'est codifiée nulle part ; la matière (décisions de retour) est dans le champ de l'art. 35, donc lacune imputable au projet (frontière arb235_s6). Vérifié : l'art. 20 ne maintient que L. 435-1 à L. 435-3 (concordance idem, L. 435-4 abrogé sans reprise) — mais rétablir L. 435-4 défait le choix enregistré 4-3 / l'art. 20 (admission exceptionnelle exclue après entr",
+  "source": "Voir motivation arb236_s6 ; CETATEXT000055142427",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-46",
   "code": "cg3p",
   "articles": [
@@ -4523,6 +4575,32 @@
   "reserve": ""
  },
  {
+  "id": "T-832",
+  "code": "cgi",
+  "articles": [
+   "L52"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb235_s6 (CETATEXT000055100586) : motivation titres de recouvrement (decret GBCP art. 24) art. 52. Trou confirmé des deux côtés (ACCORD_SUR_LE_TROU). Holding lu : la cour annule les décisions des 13 octobre et 8 décembre 2021, les titres étant « sans mentionner les bases de la liquidation de la créance ni les éléments de calcul sur lesquels il se fonde », « aux termes de l'art. 24 du décret du 7 novembre 2012 » : « Ces deux décisions ne sont, par suite, pas suffisamment motivées ». Recherches exhaustives dans les 50 codes (« 2012-1246 », « gestion budg », « bases de la liquidation », « ordre de recouvrer », « créance liquidée », « éléments de calcul ») : aucun résultat pertinent (seuls recherche L. 3/R. 6 citent le décret 2012-1246 pour le contrôle financier des laboratoires) et aucune clause de maintien, y compris générale réglementaire, ne la reprend ; seul l'art. L. 252 A LPF (recevabili",
+  "source": "Voir motivation arb235_s6 ; CETATEXT000055100586",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-837",
+  "code": "cgi",
+  "articles": [
+   "L68"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb236_s6 (CETATEXT000055088241) : 119 bis : independence depositaire/gestionnaire art. 68. Holding lu : restitution refusée, l'indépendance effective entre dépositaire et gestionnaire ayant décidé du litige. Vérifié : l'art. 119 bis est bien maintenu par la clause de l'art. 68 IV CGI, MAIS son 2° (verbatim cgi_ancien.txt) subordonne l'exonération à des caractéristiques similaires à celles d'OPC « relevant de la section 1, des paragraphes 1,2,3,5 et 6 de la sous-section 2, de la sous-section 3, ou de la sous-section 4 de la section 2 du chapitre IV du titre Ier du livre II du code monétaire et financier » — architecture abrogée par l'art. 59 COMOFI (liste de maintien : art. 2, 10, 11, 17, 18, 19, 31, 32, 37, 51, 52, 72, 75, 76 — ni 27 ni 68) : renvoi mort, comparaison inexécutable. L'exigence d'indépendance « dans le seul intérêt des porteurs de parts » (L. 214-9 et L. 214-24-3,",
+  "source": "Voir motivation arb236_s6 ; CETATEXT000055088241",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -6010,6 +6088,19 @@
   "reserve": ""
  },
  {
+  "id": "T-838",
+  "code": "civil",
+  "articles": [
+   "L65"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb236_s6 (JURITEXT000055166644) : convention La Haye 1955 : interets moratoires art. 65. ACCORD_SUR_LE_TROU confirmé, mais pas HORS. Holding lu (Cass. 1re civ., 25 nov. 2026, n° 25-15.122, cons. 7-11) : les intérêts « inhérents à la dette [...] sont régis par la loi applicable à cette obligation » ; « la loi que cette Convention désigne pour régir le contrat régit également les intérêts moratoires, en ce compris leur point de départ, leur taux et leur capitalisation » — pourvoi rejeté (taux légal polonais + capitalisation). Contrairement aux affaires de compétence externe (arb235_s6, fiscalité polynésienne : aucun code ne prétend régir la matière), ici la matière EST prétendument régie par le code civil minimal — art. 65 « Contrats internationaux et loi applicable » et R. 23 (liste des conventions applicables en DI privé) : l'omission est une lacune imputable au projet, consta",
+  "source": "Voir motivation arb236_s6 ; JURITEXT000055166644",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "3-55",
   "code": "cja",
   "articles": [
@@ -6548,6 +6639,19 @@
   "position": "",
   "regle": "Arbitrage arb227_s6 (CETATEXT000055100622) : rejet sans instruction etendu au refere-liberte (anc. L. 522-3) art. 17. Attaque fondée. La décision (Conseil d'État 521354 du 2026-11-17) a rejeté sans instruction ni audience une demande de référé-liberté (L. 521-2) faute d'urgence caractérisée, en appliquant l'art. L. 522-3 (cons. 1 et 4). Dans le projet, cette règle ne figure qu'à l'art. 18 (référé-suspension ; énoncé inline enregistré au registre T-700) ; l'art. 17 (référé-liberté) ne la contient pas, le R. 12 réglementaire organise au contraire l'instruction (communication à la partie adverse et observations) pour les référés des art. 17, 18 et 21, et la concordance renvoie le bloc L. 522-1..L. 522-3 à TRANSFERE_DECRET. Un juge n'ayant que le projet ne peut donc rejeter sans audience une demande de référé-liberté non urgente : solution inverse de la décision. Correction rouge validée : ancre unique (53 ca",
   "source": "Voir motivation arb227_s6 ; CETATEXT000055100622",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-831",
+  "code": "cja",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb234_s6 (CETATEXT000055135819) : sursis a statuer pendant AJ (decret 2020-1717 art. 51 II) art. 22. Trou confirmé. Holding intégral (CAA Lyon 25LY02580, cons. 2-3) : l'ordonnance est annulée précisément parce que la présidente du tribunal a statué avant la décision sur la demande d'aide juridictionnelle, en méconnaissance de l'art. 51 II du décret n° 2020-1717. Script sur les 50 codes : cette obligation de surseoir à statuer n'y figure nulle part (cja L. 22/L. 30 = interruption du délai de recours seulement ; coj L. 30/R. 16 = instruction de l'AJ seulement ; les occurrences de « sursoit à statuer » sont sans rapport). Registre T-623 et T-701 (cja L. 22) ne couvrent que l'interruption du délai (source : décret 2020-1717 art. 43) : la correction ne les défait pas et n'inverse pas le holding. Ancre vérifiée par script : 122 caractères, 1 seule occurrence dans tout le code (cja, loi, art. 22). Phrase",
+  "source": "Voir motivation arb234_s6 ; CETATEXT000055135819",
   "option": "",
   "reserve": ""
  },
