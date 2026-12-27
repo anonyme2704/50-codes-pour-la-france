@@ -4484,6 +4484,45 @@
   "reserve": ""
  },
  {
+  "id": "T-828",
+  "code": "cgi",
+  "articles": [
+   "L48"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb232_s6 (CETATEXT000055086580) : rescrit : cessation de garantie pour l'avenir art. 48. Holding intégral lu (CE 511370, cons. 7-8) : le rescrit « fait obstacle aux rectifications fondées sur une position différente de celle initialement exprimée, s'agissant des impositions dont le fait générateur est antérieur à un tel changement de position » mais « ne revêt pas, par elle-même, le caractère d'une décision créatrice de droits » (L. 242-1 et L. 242-2 CRPA inapplicables), l'administration pouvant revenir sur sa position pour l'avenir. Or l'art. 48 publié rend la réponse expresse opposable avec une liste limitative de cessation qui ne vise pas le changement de doctrine (seul l'accord tacite est rapportable « pour l'avenir ») : sous le code minimal, la réversion pour l'avenir serait illégale, solution différente du holding. Cette divergence n'est enregistrée nulle part : observat",
+  "source": "Voir motivation arb232_s6 ; CETATEXT000055086580",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-829",
+  "code": "cgi",
+  "articles": [
+   "L33"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb232_s6 (CETATEXT000055188100) : maintien L. 80 O LPF (amende 1770 duodecies) art. 33. Holding intégral lu (CAA Marseille 25MA03215, cons. 12) : décharge de l'amende de l'art. 1770 duodecies car l'administration n'a pas remis le procès-verbal de l'art. L. 80 O « l'informant qu'elle disposait d'un délai de trente jours pour formuler ses observations et, le cas échéant, fournir l'attestation ou le certificat ». L. 80 O vérifié dans cgi_ancien.txt ([L. 80O] : PV informant du délai de trente jours, « Si l'intéressé apporte les justificatifs demandés dans le délai imparti, l'amende prévue à l'article 1770 duodecies n'est pas appliquée »). Abrogé par l'art. 59 ; aucune clause de maintien ne le vise : la plage générale de l'art. 51 s'arrête à « L. 10 à L. 80 », et les art. L. 80 A (art. 49), L. 80 B (art. 23), L. 80 C et L. 80 CB (art. 48), L. 80 D et L. 80 E (art. 55) font l'objet d",
+  "source": "Voir motivation arb232_s6 ; CETATEXT000055188100",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-830",
+  "code": "cgi",
+  "articles": [
+   "L13"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb232_s6 (CETATEXT000055259029) : valorisation actif net (38 quinquies annexe III) art. 13. ACCORD_SUR_LE_TROU confirmé par les sources. Holding intégral lu (CAA Lyon 26LY00990, cons. 2) : la cour cite verbatim l'art. 38 quinquies de l'annexe III au CGI (« b. Pour les immobilisations acquises à titre gratuit, de la valeur vénale ») et en déduit que l'administration est fondée à substituer la valeur vénale au prix d'acquisition volontairement minoré ; l'art. 38 CGI, maintenu par la clause de l'art. 13, définit le bénéfice net par « les valeurs de l'actif net » sans règle de valorisation. Or l'art. 59 abroge « les annexes I à IV », la concordance ne mappe aucun article Code général des impôts, annexe III,:38 et suivants, le registre est muet (T-665 vise la valeur vénale en matière d'activité illicite, art. L. 55, sans rapport), et l'art. 13 publié pose que le bénéfice net est « corrigé des seules règles pré",
+  "source": "Voir motivation arb232_s6 ; CETATEXT000055259029",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-22",
   "code": "cibs",
   "articles": [
@@ -5941,6 +5980,32 @@
   "position": "",
   "regle": "Arbitrage arb226_s6 (JURITEXT000055128013) : effet interruptif du PV de difficulties (art. 2241) ajoute a l'art. 75. Trou reconnu des deux côtés (bleu MANQUE d’accord). Holding vérifié verbatim (¶10) — civil_ancien.txt étant absent, la citation de la cour fait foi (T-716) : le procès-verbal de difficultés dressé par le notaire désigné par le jugement de divorce interrompt la prescription des créances entre ex-époux mentionnées dans cet acte. Or l’art. 2241 est mappé à l’art. 75 (concordance : anciens 2240..2244, SIMPLIFIE) sans être maintenu (l’art. 75 ne maintient que 2250 et 2251 ; l’art. 89 abroge l’ancien code sans clause générale) et la liste d’interruption de l’art. 75 ne le mentionne pas (recherche « difficultés » : aucun résultat dans tout le code). Seule la ligne T-634 enregistre une autre extension jurisprudentielle de l’art. 2241, reprise inline ; aucune ligne n’enregistre l’abandon de l’effet",
   "source": "Voir motivation arb226_s6 ; JURITEXT000055128013",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-825",
+  "code": "civil",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb230_s6 (CETATEXT000054928017) : critere histoire/culture naturalisation art. 5. Holding intégral lu (CAA Nantes, 29 sept. 2026, 25NT02071, rejet, cons. 2 et 5) : sur le fondement de l'art. 21-24 C. civ. et de l'art. 48 du décret n° 93-1362 cités verbatim, « dans le cadre de cet examen d'opportunité, il peut légalement prendre en compte le degré de connaissance par le postulant de l'histoire, de la culture et de la société françaises et des droits et devoirs conférés par la nationalité française » ; l'ajournement est validé (pas d'erreur manifeste d'appréciation). Attaque rouge fondée, vérifiée par script : « histoire »/« culture »/« 21-24 » = 0 occurrence dans civil.json ; art. 89 abroge l'ancien code civil sans maintenir l'art. 21-24 ; R. 25 ne maintient du décret n° 93-1362 que ses art. 37-1, 40, 43, 44 et 45 (ni l'art. 37 — contenu du contrôle de connaissance — ni",
+  "source": "Voir motivation arb230_s6 ; CETATEXT000054928017",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-827",
+  "code": "civil",
+  "articles": [
+   "L80"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb231_s6 (JURITEXT000055192793) : decheance caution : interets de retard seulement art. 80. Les deux côtés s'accordent sur le trou (ACCORD_SUR_LE_TROU). Holding vérifié (cons. 8-10) : le non-respect de l'obligation d'information annuelle de la caution personne physique entraîne la déchéance du créancier des seuls pénalités ou intérêts de retard échus depuis la précédente information jusqu'à la communication de la nouvelle, à l'exclusion des intérêts stipulés à titre de contrepartie des fonds prêtés (cassation). L'art. 80 II du code civil publié sanctionne par « sous peine de perdre les intérêts et pénalités » — libellé plus large que le holding, qui se lit comme une déchéance de tous les intérêts, y compris conventionnels → solution différente sous le projet. Registre R-civil-27 : le maintien de l'information annuelle est documenté (L. 80/R. 21, droit_actuel) mais la portée de la déc",
+  "source": "Voir motivation arb231_s6 ; JURITEXT000055192793",
   "option": "",
   "reserve": ""
  },
@@ -13387,6 +13452,19 @@
   "reserve": ""
  },
  {
+  "id": "T-826",
+  "code": "expropriation",
+  "articles": [
+   "R4"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb231_s6 (CETATEXT000055259106) : REGLEMENT: modalites notification (JAL+LRAR) R. 4. Attaque fondée. Holding vérifié (cons. 10) : notification par seul affichage en mairie portant la mention « propriétaire décédé – Recherches infructueuses » tenue pour régulière, le cabinet ayant accompli toutes les démarches pour identifier les héritiers. L'ancien R. 131-6 (verbatim expropriation_ancien.txt) ne requérait, en cas de domicile inconnu, que la double copie au maire avec affichage ; l'art. 6 publié ajoute des modalités cumulatives (publication dans un journal d'annonces légales + LRAR aux locataires et preneurs à bail rural) et dispose que « le défaut de notification rend la procédure inopposable ». Sous le projet, le mode validé par la cour (seul affichage) ne satisfait pas ces modalités cumulatives si le cas entre dans « introuvable », et le cas du propriétaire décédé aux hé",
+  "source": "Voir motivation arb231_s6 ; CETATEXT000055259106",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-82",
   "code": "forestier",
   "articles": [
@@ -17299,6 +17377,19 @@
   "reserve": ""
  },
  {
+  "id": "T-823",
+  "code": "proc_pen",
+  "articles": [
+   "L46"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb230_s6 (JURITEXT000055233063) : cosaisine/cosignature renvoi (art. 83-2/186-3 CPP) art. 46. Holding intégral lu (Crim. 8 déc. 2026, rejet, cons. 9-13) : seule l'absence de cosignature de l'ordonnance de renvoi ouvre l'appel en cas de cosaisine, l'avis de fin d'information n'étant pas une ordonnance — règle des art. 186-3 al. 2 et 83-2 CPP, état VIGUEUR, verbatim vérifiés dans code_procedure_penale.xml. Attaque rouge fondée, chaque point vérifié par script/grep : « cosaisine »/« cosignature » = 0 occurrence dans les 50 codes publiés ; art. 79 abroge le CPP antérieur sans maintenir 83-2/186-3 (maintiens limités : art. 306 à 380-15, 728-2, 728-56, textes réglementaires) ; art. 46 ne maintient que l'art. 183 ; concordance : bloc 79..190 ABROGE, art. 46 FUSIONNE range 175, 176..177, 179..181, 188, 186 mais ni 83-2 ni 186-3 ; registre muet (grep direct sur choix.json — 1531 entrées — e",
+  "source": "Voir motivation arb230_s6 ; JURITEXT000055233063",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-74",
   "code": "recherche",
   "articles": [
@@ -20156,6 +20247,19 @@
   "position": "",
   "regle": "Arbitrage arb228_s6 (JURITEXT000054339879) : distinction classement/taux + forclusion propre art. 51. Holding lu intégralement (Cass. 2e civ., 23-20.587) : le classement de l'établissement dans une catégorie de risque « constitue une décision faisant grief, que l'employeur doit, en cas de désaccord, contester dans le délai de deux mois suivant sa notification » (par. 9) ; la contestation du taux n'ouvre pas le classement et le recours tardif est forclos (par. 10-11). C'est cette distinction qui a décidé du litige. Or elle est absente du code : script sur secu.json — zéro occurrence de « classement » ou « catégorie de risques » (hors « reclassement » de personnels) ; l'anc. L. 242-5 (mécanisme de classement avec « sauf recours ») est simplifié à l'art. 37 (« son taux tient compte des risques de son entreprise ») et le bloc contentieux L. 142-1..L. 146-9 est ABROGE avec obs « Contentieux rég",
   "source": "Voir motivation arb228_s6 ; JURITEXT000054339879",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-824",
+  "code": "secu",
+  "articles": [
+   "L71"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Arbitrage arb230_s6 (JURITEXT000054392284) : action reconventionnelle caisse faute inexcusable (L. 452-2/3) art. 71. ACCORD_SUR_LE_TROU : les deux argumentaires constatent le trou, le bleu concédant que « l'issue n'est pas garantie ». Holding intégral lu (Cass. 2e civ. 25 juin 2026, cassation partielle, cons. 3-4) : en cas de faute inexcusable reconnue, la caisse est fondée à exercer son action récursoire pour récupérer le capital représentatif de la majoration de rente et les sommes allouées au titre de la réparation des préjudices, sans attendre le versement à la victime ou à ses ayants droit — fondement : L. 452-2 al. 6, L. 452-3 et D. 452-1 CSS, VIGUEUR, verbatim vérifiés dans Code de la sécurité sociale,.xml. Trou vérifié : l'art. 37 publié renvoie l'action récursoire aux art. 70 et 71, mais l'art. 71 n'écrit aucun recours de la caisse pour la majoration et la réparation en faute inexcusable (seulement l'avanc",
+  "source": "Voir motivation arb230_s6 ; JURITEXT000054392284",
   "option": "",
   "reserve": ""
  },
