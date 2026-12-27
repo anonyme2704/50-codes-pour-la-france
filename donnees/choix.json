@@ -3360,6 +3360,19 @@
   "reserve": "Revision de T-529/T-580 (lecture inversee) — les verdicts REJET des affairs du lot 192 (…180993, …173055, …180919) demeurent valables sous la regle revisee."
  },
  {
+  "id": "T-765",
+  "code": "cgfp",
+  "articles": [
+   "L22"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 22, lot 203 (CETATEXT000055258886, CAA Versailles) : la retenue opérée sur le traitement d'un agent public pour absence de service fait ne peut excéder la quotité saisissable de cette rémunération ; l'excédent est restitué. Holding lu (point 12) : la cour endosse l'annulation de l'arrêté « en tant seulement que la retenue décidée sur son traitement du mois d'avril 2021 excédait la quotité saisissable de ce traitement » (retenue de 19 jours pour absence de service fait). Règle absente des 50 codes : « saisissable » absent de cgfp.json et cgfp_ancien.txt (script), plages maintenues de l'art. 22 sans rapport, renvoi travail R. 10 §3 limité aux « retenues sur salaire », aucun choix au registre (T-374/T-377 muets). Source de la règle : C. trav. L. 3252-1 (applicable « à toute personne salariée ou travaillant, à quelque titre ou en quelque lieu que ce soit, pour un ou plusieurs employeurs ») et L. 3252-2, verbatim vérifiés dans Code du travail,.xml VIGUEUR. Règle énoncée inline, rimée aux termes du holding, sans renvoi numérique. Attaque du rapport zombie batch203_rouge.json vérifiée sur sources (arb203_s23) puis revérifiée par la session.",
+  "source": "CAA Versailles, CETATEXT000055258886 (point 12) ; C. trav. art. L. 3252-1 et L. 3252-2 (Code du travail,.xml, VIGUEUR)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "1-1",
   "code": "cgi",
   "articles": [
@@ -15908,6 +15921,19 @@
   "reserve": ""
  },
  {
+  "id": "T-766",
+  "code": "proc_civ",
+  "articles": [
+   "L44"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 22, lot 203 (JURITEXT000055251640, Cass., ordonnance de désistement du 3 déc. 2026) : le désistement du pourvoi est constaté par ordonnance du premier président, de son délégué ou du président de la chambre à laquelle l'affaire a été distribuée (art. 1026 al. 1 CPC, verbatim vérifié dans proc_civ_ancien.txt). Holding lu : ordonnance rendue par « M. Éloi Buat-Ménard, conseiller référendaire, délégué par le premier président de la Cour de cassation », « En application de l'article 1026 du code de procédure civile ». L'art. 44 publié ne désigne pas l'auteur de l'ordonnance ; « 1026 » absent de tous les codes publiés (script) ; concordance de l'art. 44 ne la mappe pas. Complète T-596 selon sa propre source (art. 1026), sans l'inverser. Règle énoncée inline, rimée au verbatim, sans renvoi numérique.",
+  "source": "Cass., JURITEXT000055251640 ; CPC art. 1026 al. 1 (proc_civ_ancien.txt)",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "4-74",
   "code": "proc_pen",
   "articles": [
@@ -18525,6 +18551,19 @@
   "source": "JURITEXT000055190133 ; loi n° 2000-1257 ; décret n° 2001-963",
   "option": "",
   "reserve": ""
+ },
+ {
+  "id": "T-768",
+  "code": "sante",
+  "articles": [
+   "L34"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 22, lot 207 (CETATEXT000055232626, CAA) : le directeur d'un centre hospitalier qui, aux termes de l'article L. 6143-7 CSP, exerce son autorité sur l'ensemble du personnel peut, dans des circonstances exceptionnelles où sont mises en péril la continuité du service et la sécurité des patients, décider de suspendre les activités cliniques et thérapeutiques d'un praticien hospitalier, À CONDITION D'EN RÉFÉRER IMMÉDIATEMENT AUX AUTORITÉS COMPÉTENTES POUR PRONONCER LA NOMINATION DU PRATICIEN CONCERNÉ. Holding lu (par. 3, verbatim). L'art. 34 publié reprend le pouvoir sans la condition : « réfère » et « nomination » absents de tout le code sante (script) ; T-602 n'enregistre que l'ajout du pouvoir, pas l'omission de la condition ; aucun choix enregistré. Règle énoncée inline, rimée au verbatim du holding, sans renvoi numérique. RÉSERVE : le fragment « . ou, en cas d'urgence, par le préfet de département. » qui suit dans l'art. 34 publié est un autre défaut de texte observé, non corrigé ici (texte voulu non déterminé) — à traiter après lecture des sources.",
+  "source": "CAA, CETATEXT000055232626 (par. 3) ; CSP art. L. 6143-7 (Code de la santé publique,.xml, VIGUEUR)",
+  "option": "",
+  "reserve": "Fragment « ou, en cas d'urgence, par le préfet de département » de l'art. 34 publié : défaut de texte observé, à traiter (texte voulu non déterminé)."
  },
  {
   "id": "1-35",
@@ -22089,6 +22128,45 @@
   "position": "",
   "regle": "Vague 20, lacune vague 44 (CETATEXT000055086550, refus d'abrogation d'un classement en zone agricole) : peuvent etre classes en zone agricole les secteurs de la commune, equipes ou non, a proteger en raison du potentiel agronomique, biologique ou economique des terres agricoles (R. 151-22 C. urb., verbatim verifie dans Code de l'urbanisme,.xml VIGUEUR ; applique par la cour pour justifier le classement). Absent du publie (reglement40 ne maintain pas le reglementaire anterieur). Maintien par clause rimee au verbatim, forme usuelle.",
   "source": "C. urbanisme art. R. 151-22 (Code de l'urbanisme,.xml, VIGUEUR) ; CETATEXT000055086550",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-767",
+  "code": "urba_construction",
+  "articles": [
+   "L16"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Défaut de texte observé directement dans l'art. 16 §2 publié (signalé par r203 sur CETATEXT000055290621, lot 203 ; l'attaque sur le holding de cette affaire est rejetée : recevabilité couverte par l'art. 22 cja, permis modificatif = choix 5-27) : la phrase était corrompue (« y compris tacite., immédiatement exécutoire »), corruption présente dans la source livres.py dès l'origine (commit 7dc08609), sans version propre dans l'historique. Texte voulu déterminé par le registre : T-540 (l'avis conforme défavorable du préfet fait obstacle à la délivrance « y compris tacite », art. L. 422-5 C. urb., verbatim vérifié dans Code de l'urbanisme,.xml VIGUEUR) et T-301 (« délai exécutoire démolition (15 jours) » voulu) ; la réparation restaure « L'autorisation est » sans retirer aucun mot ni règle existante (« attestée » s'accorde avec le sujet féminin rétabli).",
+  "source": "Registre T-540 et T-301 ; C. urb. art. L. 422-5 (Code de l'urbanisme,.xml, VIGUEUR) ; CETATEXT000055290621",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-769",
+  "code": "urba_construction",
+  "articles": [
+   "L2"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 22, lot 207 (CETATEXT000055079041, CAA) : les emplacements réservés délimités par le plan en vue de la réalisation de programmes de logements sont opposables et l'autorité administrative est tenue de refuser toute demande, même émanant de la personne bénéficiaire de la réserve, dont l'objet ne serait pas conforme à la destination de l'emplacement réservé. Holding lu (par. 13) : la cour cite l'art. L. 151-41 C. urb. et applique cette règle à une opposition à déclaration préalable de ravalement (par. 13-14 : « la commune a donc pu légalement s'opposer aux travaux litigieux »). L'art. 2 publié énumère limitativement les règles du plan parcellaire sans les emplacements réservés et n'énonce pas l'obligation de refus ; registre muet sur les emplacements réservés (vérifié). Source : art. L. 151-41 C. urb. (verbatim cité par le holding par. 9 et 13, vérifié dans Code de l'urbanisme,.xml VIGUEUR). Règle énoncée inline, rimée au holding, sans renvoi numérique. RÉSERVE : l'art. 17 dispense « les ravalements courants » de toute formalité ; la qualification de « ravalement courant » est laissée au juge.",
+  "source": "CAA, CETATEXT000055079041 (par. 9, 13-14) ; C. urb. art. L. 151-41 (Code de l'urbanisme,.xml, VIGUEUR)",
+  "option": "",
+  "reserve": "Articulation art. 2 / art. 17 (dispense des « ravalements courants ») : qualification laissée au juge, non tranchée par la présente correction."
+ },
+ {
+  "id": "T-770",
+  "code": "urba_construction",
+  "articles": [
+   "R11"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Vague red/blue 22, lot 207 (CETATEXT000055195450, CAA) : une notice descriptive est jointe à la demande de permis, précisant l'état initial du terrain et de ses abords ainsi que les partis retenus pour assurer l'insertion du projet dans son environnement et la prise en compte des paysages. Holding lu (par. 3 et 5) : la cour cite verbatim l'art. R. 431-8 C. urb. (« Le projet architectural comprend une notice précisant : 1° L'état initial du terrain et de ses abords [...] 2° Les partis retenus pour assurer l'insertion du projet dans son environnement et la prise en compte des paysages [...] ») et examine le contenu de la notice du dossier. Le R. 11 publié réduit le dossier à quatre pièces sans notice : « notice » absent de tout le code (script) ; concordance R. 431-7 à R. 431-9 mappée nulle part ; registre muet (aucun choix enregistré sur le contenu du dossier — T-305 « demande unique de pièces sous 15 jours » vise un autre sujet). Correction réglementaire appliquée via data/ajustements_reglement/code_urba_construction_minimal.json + construire_reglement.py. Texte rimé au verbatim de R. 431-8 (vérifié dans Code de l'urbanisme,.xml VIGUEUR), inline, sans renvoi numérique.",
+  "source": "CAA, CETATEXT000055195450 (par. 3 et 5) ; C. urb. art. R. 431-8 (Code de l'urbanisme,.xml, VIGUEUR)",
   "option": "",
   "reserve": ""
  },
