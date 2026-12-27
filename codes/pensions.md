@@ -107,7 +107,7 @@ La pension militaire d'invalidité répare les infirmités résultant de blessur
 
 **Article 18. Présomption d'imputabilité au service**
 
-Est présumée imputable au service toute blessure constatée dans le temps et le lieu du service, toute blessure ou pathologie constatée durant une opération extérieure ou jusqu'au soixantième jour suivant le retour sur le lieu d'affectation habituelle, et toute maladie des tableaux de maladies professionnelles ; elle cède devant la preuve d'une faute personnelle détachable du service ou d'une cause étrangère au service. La demande de PMI est instruite numériquement dans un délai maximal de trente jours ; le silence gardé pendant quatre mois sur une demande de pension militaire d'invalidité vaut décision de rejet, susceptible de recours.
+Est présumée imputable au service toute blessure constatée dans le temps et le lieu du service, toute blessure ou pathologie constatée durant une opération extérieure ou jusqu'au soixantième jour suivant le retour sur le lieu d'affectation habituelle, et toute maladie des tableaux de maladies professionnelles ; elle cède devant la preuve d'une faute personnelle détachable du service ou d'une cause étrangère au service. La demande de PMI est instruite numériquement dans un délai maximal de trente jours ; le silence gardé pendant quatre mois sur une demande de pension militaire d'invalidité vaut décision de rejet, susceptible de recours. Le taux d'invalidité est évalué à la date du dépôt de la demande, sans tenir compte d'une aggravation postérieure. La pension est due à compter de cette même date ; il en va de même de la pension révisée pour aggravation ou pour infirmité nouvelle.
 
 
 **Article 19. Soins et appareillages des blessés**

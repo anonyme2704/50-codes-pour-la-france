@@ -44,7 +44,7 @@ for (c, p, n), t in TX.items():
             v = (NOMS[x["nom"]] if x else c, "L", int(q))
             if v not in TX or not GARDE.search(TX[v]): err.append(f"{c} {p}{n} : l'article {q} de {v[0]} ne maintient aucun ancien texte")
 # phrases cassées : un ajout inséré au milieu d'une phrase laisse un point suivi d'une minuscule ou une double ponctuation
-CASSE = re.compile(r"[a-zà-ÿœ»)]{2}\. (?=[a-zà-ÿœ]{2})|\.\s*[,;]|[,;:]\s*\.|,\s*,|;\s*;|\.\.")
+CASSE = re.compile(r"[a-zà-ÿœ»)]{2}\. (?=[a-zà-ÿœ]{2}|à )|,\s*;|[a-zà-ÿ]{2}\.[A-ZÀÉ][a-zà-ÿ]|; (?=(?:La|Le|Les|Un|Une|Il|Elle|Cette|Toute?) [a-zà-ÿ])|\.\s*[,;]|[,;:]\s*\.|,\s*,|;\s*;|\.\.")
 for (c, p, n), t in TX.items():
     for m in CASSE.finditer(t.replace("(R., D. et A.)", "")): err.append(f"{c} {p}{n} : phrase cassée « {t.replace('(R., D. et A.)', '')[max(0, m.start() - 40):m.end() + 40]} »")
 ids = set()

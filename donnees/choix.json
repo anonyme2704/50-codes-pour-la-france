@@ -3471,7 +3471,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 10 (CETATEXT000055239343) : aucune sanction disciplinaire ne peut être prononcée à raison de faits ayant déjà fait l'objet d'une condamnation pénale définitive (non bis in idem, art. 4 du Protocole n° 7 à la CEDH).",
+  "regle": "Les mêmes faits ne peuvent donner lieu à deux sanctions disciplinaires ; la sanction disciplinaire est indépendante de la peine pénale (rectifié : la rédaction précédente interdisait à tort toute sanction après une condamnation pénale).",
   "source": "CETATEXT000055239343 ; Protocole n° 7 CEDH art. 4",
   "option": "",
   "reserve": ""
@@ -4597,6 +4597,19 @@
   "position": "",
   "regle": "Arbitrage arb236_s6 (CETATEXT000055088241) : 119 bis : independence depositaire/gestionnaire art. 68. Holding lu : restitution refusée, l'indépendance effective entre dépositaire et gestionnaire ayant décidé du litige. Vérifié : l'art. 119 bis est bien maintenu par la clause de l'art. 68 IV CGI, MAIS son 2° (verbatim cgi_ancien.txt) subordonne l'exonération à des caractéristiques similaires à celles d'OPC « relevant de la section 1, des paragraphes 1,2,3,5 et 6 de la sous-section 2, de la sous-section 3, ou de la sous-section 4 de la section 2 du chapitre IV du titre Ier du livre II du code monétaire et financier » — architecture abrogée par l'art. 59 COMOFI (liste de maintien : art. 2, 10, 11, 17, 18, 19, 31, 32, 37, 51, 52, 72, 75, 76 — ni 27 ni 68) : renvoi mort, comparaison inexécutable. L'exigence d'indépendance « dans le seul intérêt des porteurs de parts » (L. 214-9 et L. 214-24-3,",
   "source": "Voir motivation arb236_s6 ; CETATEXT000055088241",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-839",
+  "code": "cgi",
+  "articles": [
+   "L5"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "La société a trente jours pour indiquer les bénéficiaires d'un excédent de distribution avant l'amende.",
+  "source": "CETATEXT000055258983 ; CGI antérieur art. 117",
   "option": "",
   "reserve": ""
  },
@@ -8486,7 +8499,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 22 (CETATEXT000055079035, CE) : la demande d'autorisation de dispense du plafond d'honoraires de services autres que la certification (SACC) peut être présentée après la réalisation des services et faire l'objet d'une régularisation postérieure à la facturation.",
+  "regle": "Le dépassement du plafond d'honoraires des services autres que la certification doit être autorisé avant la réalisation et la facturation des services (rectifié : la rédaction précédente reprenait la thèse de la société, rejetée par la cour).",
   "source": "CE, CETATEXT000055079035 ; code de commerce art. L. 823-18 III, R. 823-21-2",
   "option": "",
   "reserve": ""
@@ -8527,6 +8540,20 @@
   "position": "",
   "regle": "Vague red/blue 49, lot 218 (JURITEXT000054929428, Cass. com. 16/09/2026, n° 24-22.763) : cons. 21 — dans le silence des statuts, l'héritier d'un associé décédé qui n'a pas la qualité d'associé est seulement créancier de la valeur des droits sociaux de son auteur, déterminée au jour du décès (visa art. 1843-4 C. civ., L. 227-14 et L. 227-18 C. com.). Règle absente : concordance bloc civil 1832..1873-18 ABROGE « non repris hors articles 31 et 74 » (art. 31 = indivision, art. 74 = sociétés civiles, aucun ne fixe de date) ; art. 150 commerce abroge sans maintenir L. 227-14/227-18 ; concordance art. 69 FUSIONNE L. 227-5..L. 227-20 sans reprise de la règle ; registre muet. r218 FONDEE, b218 MANQUE. Arbitrage arb218_s6 : CORRECTION amendée — « nouveau » rimé strictement sur le verbatim du cons. 21 (la version rouge paraphrasait), ancre unique vérifiée, règle d'origine législative → art. 69 (loi).",
   "source": "C. com. antérieur art. L. 227-14 et L. 227-18 (commerce_ancien.txt) ; C. civ. art. 1843-4 ; JURITEXT000054929428, cons. 21",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-840",
+  "code": "commerce",
+  "articles": [
+   "L41",
+   "L69"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Une clause d'exclusion d'associé n'est valable que dans les statuts ; la rémunération du gérant de SARL est fixée par les statuts ou par une décision des associés prouvée par un procès-verbal signé.",
+  "source": "JURITEXT000055271680 ; JURITEXT000055191362 ; code de commerce antérieur art. L. 223-18 et R. 223-24",
   "option": "",
   "reserve": ""
  },
@@ -15541,6 +15568,19 @@
   "reserve": ""
  },
  {
+  "id": "T-841",
+  "code": "pensions",
+  "articles": [
+   "L18"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Le taux d'invalidité est évalué à la date de la demande, qui fixe aussi le point de départ de la pension.",
+  "source": "CETATEXT000055259090 ; code des pensions militaires d'invalidité antérieur art. L. 151-2",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "2-69",
   "code": "pi",
   "articles": [
@@ -17215,7 +17255,7 @@
   ],
   "type": "correction",
   "position": "",
-  "regle": "Vague red/blue 22 (JURITEXT000054929400, Cass. crim.) : l'avis d'audience de la chambre de l'instruction est notifié à la personne privée de liberté au lieu où elle est retenue, y compris en rétention administrative (art. 6 CEDH).",
+  "regle": "L'avis d'audience de la chambre de l'instruction est envoyé à la dernière adresse déclarée par la personne non détenue, qui doit signaler tout changement, y compris un placement en rétention administrative (rectifié : la rédaction précédente reprenait le moyen rejeté par la Cour de cassation).",
   "source": "Cass. crim., JURITEXT000054929400 ; CPP art. 116, 194",
   "option": "",
   "reserve": ""
@@ -17490,6 +17530,20 @@
   "position": "",
   "regle": "Arbitrage arb230_s6 (JURITEXT000055233063) : cosaisine/cosignature renvoi (art. 83-2/186-3 CPP) art. 46. Holding intégral lu (Crim. 8 déc. 2026, rejet, cons. 9-13) : seule l'absence de cosignature de l'ordonnance de renvoi ouvre l'appel en cas de cosaisine, l'avis de fin d'information n'étant pas une ordonnance — règle des art. 186-3 al. 2 et 83-2 CPP, état VIGUEUR, verbatim vérifiés dans code_procedure_penale.xml. Attaque rouge fondée, chaque point vérifié par script/grep : « cosaisine »/« cosignature » = 0 occurrence dans les 50 codes publiés ; art. 79 abroge le CPP antérieur sans maintenir 83-2/186-3 (maintiens limités : art. 306 à 380-15, 728-2, 728-56, textes réglementaires) ; art. 46 ne maintient que l'art. 183 ; concordance : bloc 79..190 ABROGE, art. 46 FUSIONNE range 175, 176..177, 179..181, 188, 186 mais ni 83-2 ni 186-3 ; registre muet (grep direct sur choix.json — 1531 entrées — e",
   "source": "Voir motivation arb230_s6 ; JURITEXT000055233063",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-842",
+  "code": "proc_pen",
+  "articles": [
+   "L79",
+   "L89"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "La personne relaxée peut demander réparation d'une constitution de partie civile abusive et une indemnité pour ses frais ; une décision administrative défavorable fondée sur le fichier d'antécédents exige la saisine préalable de la police et du procureur.",
+  "source": "JURITEXT000055190495 ; CETATEXT000054960375 ; code de procédure pénale antérieur art. 472, 800-2 et R. 40-29",
   "option": "",
   "reserve": ""
  },
@@ -22043,6 +22097,20 @@
   "reserve": ""
  },
  {
+  "id": "T-843",
+  "code": "travail",
+  "articles": [
+   "L93",
+   "L103"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "L'accord de branche exige des signataires représentant 30 % des suffrages et l'absence d'opposition majoritaire sous quinze jours ; les règles du procès-verbal et de l'enregistrement des séances du comité social et économique sont maintenues.",
+  "source": "JURITEXT000055233027 ; JURITEXT000055190614 ; code du travail antérieur art. L. 2232-6, L. 2315-34 et D. 2315-27",
+  "option": "",
+  "reserve": ""
+ },
+ {
   "id": "5-22",
   "code": "urba_construction",
   "articles": [
@@ -23051,6 +23119,19 @@
   "position": "",
   "regle": "Arbitrage arb227_s6 (CETATEXT000055008729) : delai 3 mois etendu a la non-opposition a DP (L. 424-5) art. 16. Attaque fondée. La décision (Conseil d'État 512240 du 2026-10-21, cons. 3-5) a jugé que la décision de non-opposition à déclaration préalable relève du délai spécial de trois mois de l'art. L. 424-5 CU, disposition spéciale excluant le délai de quatre mois de l'art. L. 242-1 CRPA. Dans le projet, l'art. 16 §5 ne vise que « L'autorisation, explicite ou tacite » ; « non-opposition » est absent du code (0 occurrence) et l'art. 17 comme le R. 14 distinguent « autorisation d'urbanisme » et « déclaration préalable » ; à défaut de texte spécial applicable, le délai général de quatre mois du CRPA (art. 13, applicable de plein droit dans les codes sectoriels par l'art. 43) donnerait la solution inverse. La concordance mappe pourtant le bloc L. 424-1..L. 424-9 (incluant L. 424-5) à l'art. 16 avec l'",
   "source": "Voir motivation arb227_s6 ; CETATEXT000055008729",
+  "option": "",
+  "reserve": ""
+ },
+ {
+  "id": "T-844",
+  "code": "urba_construction",
+  "articles": [
+   "L55"
+  ],
+  "type": "correction",
+  "position": "",
+  "regle": "Le montant de l'astreinte est modulé selon l'ampleur des travaux prescrits et les conséquences de l'inexécution.",
+  "source": "CETATEXT000055259100 ; code de l'urbanisme antérieur art. L. 481-1",
   "option": "",
   "reserve": ""
  },
