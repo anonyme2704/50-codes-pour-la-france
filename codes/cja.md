@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -315,7 +315,7 @@ La partie qui demande le remboursement de ses frais peut produire les justificat
 
 **Article R. 5. Modalités de répartition des affaires et de spécialisation**
 
-Le chef de juridiction répartit les affaires entre le juge unique spécialisé et la formation collégiale selon un tableau de roulement annuel qu'il arrête. Les contentieux mentionnés à l'article 5 de la partie législative sont inscrits au rôle du juge unique spécialisé. Les questions nouvelles ou complexes sont renvoyées à la formation collégiale par ordonnance du président de chambre. Le rapporteur public intervient dans les seules affaires prévues à l'article 7 de la partie législative. Le chef de juridiction fixe la spécialisation des magistrats.
+Le chef de juridiction répartit les affaires entre le juge unique spécialisé et la formation collégiale selon un tableau de roulement annuel qu'il arrête. Les affaires relevant des matières énumérées par le décret en Conseil d'État prévu à l'article 5 de la partie législative sont inscrites au rôle du juge unique. Les questions nouvelles ou complexes sont renvoyées à la formation collégiale par ordonnance du président de chambre. Le rapporteur public expose ses conclusions sur les requêtes, sauf dispense prononcée dans les matières énumérées par le décret en Conseil d'État prévu à l'article 7 de la partie législative. Le chef de juridiction fixe la spécialisation des magistrats.
 
 
 **Article R. 6. Modalités de calcul et de publication des indicateurs de délais**
@@ -325,7 +325,7 @@ Chaque juridiction publie chaque mois sur le portail numérique unique ses déla
 
 **Article R. 7. Modalités de déclaration et de conservation du registre des intérêts**
 
-Le magistrat administratif établit la déclaration d'intérêts prévue à l'article 9 de la partie législative et la remet, selon le cas, au vice-président du Conseil d'État ou au chef de la juridiction à laquelle il est affecté, dans les conditions fixées par les textes propres à son statut que maintient l'article 46. La déclaration n'est pas rendue publique, conformément à l'article 9. Il la met à jour dans le mois suivant tout changement. Le magistrat qui estime qu'un doute légitime pèse sur son impartialité dans une affaire en informe sans délai le président de la formation de jugement et s'abstient d'y siéger.
+Le magistrat administratif établit la déclaration d'intérêts prévue à l'article 9 de la partie législative et la remet, selon le cas, au vice-président du Conseil d'État ou au chef de la juridiction à laquelle il est affecté, dans les conditions fixées par les articles 46 et 48 à 52 de la partie législative et leurs décrets en Conseil d'État d'application. La déclaration n'est pas rendue publique, conformément à l'article 9. Il la met à jour dans le mois suivant tout changement. Le magistrat qui estime qu'un doute légitime pèse sur son impartialité dans une affaire en informe sans délai le président de la formation de jugement et s'abstient d'y siéger.
 
 
 ### Livre III — Procédure contentieuse
@@ -364,7 +364,7 @@ La demande de référé est déposée sur le portail numérique unique ou au gre
 
 **Article R. 13. Modalités de saisine et de traitement des référés en commande publique**
 
-La demande de référé précontractuel ou contractuel est déposée sur le portail numérique unique et communiquée sans délai à l'acheteur ou à l'autorité concédante et au candidat retenu. Le juge fixe le délai de présentation des observations, qui ne peut être inférieur à quarante-huit heures. La médiation est proposée par le juge ou demandée par les parties ; elle suspend les délais de recours dans les conditions prévues à l'article 12 de la partie législative. L'accord homologué est notifié aux parties par voie électronique.
+La demande de référé précontractuel ou contractuel est déposée sur le portail numérique unique et communiquée sans délai à l'acheteur ou à l'autorité concédante et au candidat retenu. Le juge fixe le délai de présentation des observations, qui ne peut être inférieur à quarante-huit heures. La médiation est proposée par le juge ou demandée par les parties ; elle interrompt les délais de recours contentieux et suspend les prescriptions dans les conditions prévues à l'article 12 de la partie législative. L'accord homologué est notifié aux parties par voie électronique.
 
 
 **Article R. 14. Modalités de recouvrement de l'amende pour recours abusif**
@@ -374,7 +374,7 @@ L'amende civile pour recours abusif prévue à l'article 15 de la partie législ
 
 **Article R. 15. Modalités de calcul de l'astreinte et de mandatement**
 
-Le juge fixe, dans la décision qui prononce l'injonction, le montant journalier de l'astreinte, exécutoire dans les conditions prévues à l'article 27 de la partie législative. Il la liquide et peut la moduler ou la supprimer lors de la liquidation. Le greffe notifie la décision à l'administration et suit son exécution dans le dossier numérique. Toute condamnation pécuniaire définitive d'une personne publique est payée dans le délai de trente jours prévu à l'article 28 de la partie législative ; au-delà, les intérêts majorés de cinq points courent de plein droit. Le comptable public signale au greffe tout retard de paiement.
+Le juge fixe, dans la décision qui prononce l'injonction, le montant journalier de l'astreinte, exécutoire dans les conditions prévues à l'article 27 de la partie législative. Il la liquide dans les conditions prévues à l'article 27 de la partie législative ; seule l'astreinte provisoire peut être modérée ou supprimée, l'astreinte définitive ne pouvant être modifiée qu'en cas de cas fortuit ou de force majeure. Le greffe notifie la décision à l'administration et suit son exécution dans le dossier numérique. Toute condamnation pécuniaire définitive d'une personne publique est payée dans le délai de trente jours prévu à l'article 28 de la partie législative ; au-delà, les intérêts majorés de cinq points courent de plein droit. Le comptable public signale au greffe tout retard de paiement.
 
 
 **Article R. 16. Modalités de transmission des pourvois et des questions prioritaires de constitutionnalité**

@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -367,7 +367,7 @@ I. Nul ne peut enseigner contre rémunération la danse classique, contemporaine
 
 **Article R. 1. Textes d'application**
 
-1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire ou par un acte contraignant de l'Union européenne. Conformément à l'article 51 de la partie législative, aucune circulaire ni instruction ne peut imposer aux établissements autonomes ou aux familles de contrainte pédagogique, d'affectation ou de formalité non expressément prévue par la loi.
+1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire ou par un acte contraignant de l'Union européenne. Conformément à l'article 51 de la partie législative, aucune circulaire ni instruction ne peut imposer aux établissements autonomes ou aux familles de contrainte pédagogique, d'affectation ou de formalité non expressément prévue par la loi ou par la présente partie réglementaire.
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
@@ -414,7 +414,7 @@ Chaque établissement publie annuellement en données ouvertes son projet pédag
 
 **Article R. 9. Modalités de publication des indicateurs et de changement d'établissement**
 
-Chaque établissement public ou privé sous contrat transmet annuellement à l'autorité académique, avant le 31 octobre, les résultats aux évaluations nationales standardisées, aux examens nationaux, la valeur ajoutée pédagogique, le taux d'heures de cours non remplacées et les indicateurs de climat scolaire, selon un format et un schéma de données fixés par arrêté. Le chef d'établissement peut prononcer le changement d'établissement d'un élève auteur de harcèlement grave ou de violence dans les conditions de l'article 18 de la partie législative : notification écrite des griefs et délai d'au moins cinq jours ouvrés pour les observations. La décision est motivée et notifiée à la famille.
+Chaque établissement public ou privé sous contrat transmet annuellement à l'autorité académique, avant le 31 octobre, les résultats aux évaluations nationales standardisées, aux examens nationaux, la valeur ajoutée pédagogique, le taux d'heures de cours non remplacées et les indicateurs de climat scolaire, selon un format et un schéma de données fixés par arrêté. Dans les collèges et lycées, le chef d'établissement peut prononcer l'exclusion définitive d'un élève auteur de harcèlement grave ou de violence dans les conditions de l'article 18 de la partie législative : notification écrite des griefs, accès au dossier, information sur le droit de garder le silence et délai d'au moins cinq jours ouvrés pour présenter des observations avec l'assistance de la personne de son choix, l'autorité académique assurant l'inscription dans un autre établissement sous huit jours si l'élève est soumis à l'obligation d'instruction. La décision est motivée et notifiée à la famille.
 
 
 **Article R. 10. Modalités de recrutement et de rémunération des personnels**
@@ -429,9 +429,9 @@ Les épreuves du certificat de fin d'école primaire, avec sa session de rattrap
 
 **Article R. 12. Modalités de la procédure disciplinaire et d'organisation des cours**
 
-1. Le chef d'établissement prononce, après échange contradictoire avec la famille, l'exclusion temporaire d'un élève perturbant gravement les cours ou portant atteinte aux enseignants. La convocation à l'échange contradictoire fixe un délai de réponse d'au moins trois jours ouvrés.
+1. Le chef d'établissement prononce, après notification écrite des griefs, accès au dossier, information sur le droit de garder le silence et échange contradictoire avec l'élève et ses représentants légaux — ou l'élève majeur seul — assistés de la personne de leur choix, l'exclusion temporaire, pour huit jours au plus, d'un élève perturbant gravement les cours ou portant atteinte aux enseignants. La convocation fixe un délai de défense d'au moins deux jours ouvrables.
 
-2. L'exclusion définitive ne peut être prononcée qu'après notification écrite des griefs à l'élève et à ses représentants légaux, qui disposent d'un délai d'au moins cinq jours ouvrés pour présenter leurs observations, assistés de la personne de leur choix. Pour un élève soumis à l'obligation d'instruction, l'autorité académique assure son inscription dans un autre établissement dans un délai de huit jours.
+2. Dans les collèges et lycées, l'exclusion définitive ne peut être prononcée qu'après notification écrite des griefs, accès au dossier et information sur le droit de garder le silence à l'élève et à ses représentants légaux — ou à l'élève majeur seul —, qui disposent d'un délai d'au moins cinq jours ouvrés pour présenter leurs observations, assistés de la personne de leur choix. Pour un élève soumis à l'obligation d'instruction, l'autorité académique assure son inscription dans un autre établissement dans un délai de huit jours.
 
 3. La décision est motivée et notifiée à la famille.
 
@@ -442,7 +442,7 @@ Les épreuves du certificat de fin d'école primaire, avec sa session de rattrap
 
 **Article R. 13. Modalités de déclaration de grève et d'accréditation des organismes de formation**
 
-En cas de grève, la déclaration individuelle est adressée au chef d'établissement quarante-huit heures à l'avance, selon un formulaire électronique fixé par arrêté. Le chef d'établissement et la commune organisent le service minimum d'accueil des enfants des familles qui travaillent. Les organismes de formation pratique des futurs enseignants déposent un dossier d'accréditation dont les pièces, le format et les délais d'instruction sont fixés par arrêté. Le contrôle des organismes accrédités s'exerce selon un référentiel et une périodicité fixés par arrêté.
+En cas de grève dans une école maternelle ou élémentaire publique, la déclaration individuelle de l'enseignant est adressée à l'autorité administrative au moins quarante-huit heures comprenant au moins un jour ouvré à l'avance, selon un formulaire électronique fixé par arrêté. L'État assure gratuitement le service d'accueil de tout enfant scolarisé dans une école maternelle ou élémentaire publique ou privée sous contrat lorsque le nombre d'enseignants déclarés grévistes est inférieur à 25 % dans l'école ; à partir de ce seuil, la commune organise l'accueil. Les organismes de formation pratique des futurs enseignants déposent un dossier d'accréditation dont les pièces, le format et les délais d'instruction sont fixés par arrêté. Le contrôle des organismes accrédités s'exerce selon un référentiel et une périodicité fixés par arrêté.
 
 
 **Article R. 14. Modalités de convention d'utilisation des bâtiments scolaires**
@@ -455,7 +455,7 @@ Les conventions de mise à disposition des bâtiments scolaires, librement concl
 
 **Article R. 15. Modalités d'admission dans les établissements d'enseignement supérieur**
 
-Les candidatures en premier cycle sont déposées sur les portails des universités ; dans les formations à capacité limitée, les candidats sont classés sur leurs résultats scolaires et aux examens. Les établissements fixent leurs critères pour le master et le doctorat. Les critères sont publiés au moins deux mois avant l'ouverture des candidatures. Les décisions de refus d'admission sont motivées et notifiées au candidat dans un délai maximal de deux mois à compter de la clôture des candidatures.
+Les candidatures en premier cycle sont déposées sur les portails des universités ; dans les formations à capacité limitée, les candidats sont classés sur leurs résultats scolaires et aux examens. Les établissements fixent leurs critères pour la première année de master et le doctorat, l'accès en deuxième année de master étant de droit pour les étudiants ayant validé la première année de cette formation. Les critères sont publiés au moins deux mois avant l'ouverture des candidatures. Les décisions de refus d'admission sont motivées et notifiées au candidat dans un délai maximal de deux mois à compter de la clôture des candidatures.
 
 
 **Article R. 16. Modalités d'attribution des bourses**
@@ -514,7 +514,7 @@ La demande de validation des acquis de l'expérience est déposée auprès de to
 
 **Article R. 24. Modalités de recours et de transmission des données au ministère**
 
-Toute décision individuelle de refus ou de résiliation de contrat, d'opposition à ouverture d'école, de refus d'autorisation d'instruction dans la famille, de refus d'inscription, d'affectation en internat disciplinaire, de refus d'admission dans l'enseignement supérieur public ou de sanction disciplinaire est motivée et notifiée à l'intéressé avec l'indication des voies et délais de recours. Le ministère chargé de l'éducation collecte auprès des établissements les données nécessaires à l'évaluation nationale et à la publication des données ouvertes, selon un schéma de données et une périodicité fixés par arrêté.
+Toute décision individuelle de refus ou de résiliation de contrat, d'opposition à l'ouverture d'une école, de fermeture d'un établissement ou de classes, de mise en demeure, de refus d'autorisation d'instruction dans la famille, de refus d'inscription, d'affectation en internat disciplinaire, de refus d'admission dans l'enseignement supérieur public ou de sanction disciplinaire est motivée et notifiée à l'intéressé avec l'indication des voies et délais de recours. Le ministère chargé de l'éducation collecte auprès des établissements les données nécessaires à l'évaluation nationale et à la publication des données ouvertes, selon un schéma de données et une périodicité fixés par arrêté.
 
 
 **Article R. 25. Abrogation des dispositions réglementaires antérieures**
@@ -531,7 +531,7 @@ La présente partie réglementaire entre en vigueur à la même date que la part
 
 1. À la rentrée scolaire d'entrée en vigueur du présent code, les collèges et lycées publics deviennent des établissements publics autonomes au sens de l'article 13 de la partie législative et le chèque éducation est versé pour les élèves de ces établissements et des établissements privés sous contrat du second degré.
 
-2. À la rentrée scolaire suivante, les écoles primaires publiques deviennent des établissements publics autonomes et le chèque éducation est versé pour l'ensemble des élèves mentionnés à l'article 2 de la partie législative. Le déploiement est achevé à cette date. La suppression de la carte scolaire en milieu urbain suit le calendrier de trois rentrées de l'article 3 de la partie législative.
+2. À la rentrée scolaire suivante, les écoles élémentaires publiques deviennent des établissements publics autonomes, sous réserve des dispositions de l'article 4 de la partie législative relatives aux écoles maternelles et aux écoles primaires regroupant des classes maternelles et élémentaires, et le chèque éducation est versé pour l'ensemble des élèves mentionnés à l'article 2 de la partie législative. Le déploiement est achevé à cette date. La suppression de la carte scolaire en milieu urbain suit le calendrier de trois rentrées de l'article 3 de la partie législative.
 
 3. Les personnels administratifs des rectorats, des inspections académiques et des organismes dissous reçoivent, dans les six mois suivant l'entrée en vigueur du présent code, une proposition d'affectation dans un établissement public autonome ou dans un service du ministère. Les titulaires conservent leur grade, leur rémunération et leur déroulement de carrière ; les contractuels conservent les stipulations de leur contrat. À défaut d'accord sur une proposition, l'autorité académique affecte d'office les titulaires dans un établissement public autonome, qui ne peut les refuser.
 

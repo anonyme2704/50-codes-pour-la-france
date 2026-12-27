@@ -255,7 +255,7 @@
    "num": 1,
    "livre": "Livre I — Dispositions générales et anti-bureaucratisation",
    "titre": "Textes d'application",
-   "texte": "1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire par un acte contraignant de l'Union européenne ou par les actes réglementaires que l'article 39 maintient. Ils ne peuvent ajouter aux directives européennes de contrainte technique routière que dans les conditions prévues à l'article 31.\n2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.\n3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve des actes, plans d'alignement et servitudes que l'article 39 maintient en vigueur jusqu'à leur remplacement."
+   "texte": "1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire, par un acte contraignant de l'Union européenne ou par les actes réglementaires que l'article 39 maintient. Ils ne peuvent ajouter aux directives européennes de contrainte technique routière que dans les conditions prévues à l'article 31.\n2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.\n3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve des actes, plans d'alignement et servitudes que l'article 39 maintient en vigueur jusqu'à leur remplacement."
   },
   {
    "num": 2,
@@ -291,7 +291,7 @@
    "num": 7,
    "livre": "Livre III — Voirie et domanialité",
    "titre": "Permissions de voirie pour réseaux et coordination des chantiers",
-   "texte": "Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'électricité, de chaleur ou de bornes de recharge sont délivrées dans un délai de trente jours à compter de la réception du dossier complet. Le silence gardé pendant ce délai vaut accord, sauf dans les cas où l'article 7 prévoit qu'il vaut rejet. Les collectivités publient un calendrier numérique des travaux de voirie, mis à jour mensuellement, permettant aux opérateurs de mutualiser les tranchées. La redevance d'occupation est fixée par l'autorité gestionnaire du domaine, en tenant compte des avantages procurés à l'occupant, dans les conditions prévues à l'article 41."
+   "texte": "Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'électricité, de gaz, de chaleur ou de bornes de recharge sont délivrées dans un délai de trente jours à compter de la réception du dossier complet. Le silence gardé pendant ce délai vaut accord, sauf dans les cas où l'article 7 prévoit qu'il vaut rejet. Les collectivités publient un calendrier numérique des travaux de voirie, mis à jour mensuellement, permettant aux opérateurs de mutualiser les tranchées. La redevance d'occupation est fixée par l'autorité gestionnaire du domaine, en tenant compte des avantages procurés à l'occupant, dans les conditions prévues à l'article 41."
   },
   {
    "num": 8,
@@ -315,13 +315,13 @@
    "num": 11,
    "livre": "Livre IV — Autoroutes, péages et concessions",
    "titre": "Modalités de publicité et de mise en concurrence des concessions",
-   "texte": "Les contrats de concession et leurs avenants, les trafics et les marges sont publiés gratuitement en open data dans un délai de trente jours après leur signature, sous la seule réserve du secret des affaires protégé par l'article 22 du Code des relations entre le public et l'administration minimal. La procédure de mise en concurrence est conduite conformément à la directive 2014/23/UE, sans recopie de ses annexes. Un arrêté précise le format des données publiées et la périodicité de leur mise à jour."
+   "texte": "Les contrats de concession autoroutière et leurs avenants, les recettes de péage, les coûts d'entretien et les taux de rentabilité sont publiés gratuitement en open data dans un délai de trente jours après leur signature ou leur arrêté, sans que les clauses tarifaires ni les engagements de travaux puissent être occultés, sous la seule réserve du secret des affaires protégé par l'article 22 du Code des relations entre le public et l'administration minimal. La procédure de mise en concurrence est conduite conformément à la directive 2014/23/UE, sans recopie de ses annexes. Un arrêté précise le format des données publiées et la périodicité de leur mise à jour."
   },
   {
    "num": 12,
    "livre": "Livre IV — Autoroutes, péages et concessions",
    "titre": "Modalités techniques du péage en flux libre et de l'interopérabilité",
-   "texte": "Le péage sans barrière en flux libre est mis en œuvre sous réserve d'une signalisation claire, d'un délai minimal de quinze jours pour régler sans frais et d'une notification loyale avant toute pénalité. Les données collectées sont traitées conformément au règlement (UE) 2016/679 et ne sont conservées que le temps nécessaire au recouvrement. Les systèmes de télépéage assurent l'interopérabilité du service européen de télépéage conformément à la directive (UE) 2019/520 et permettent l'usage d'un badge unique sans surcoût. Un arrêté fixe les spécifications techniques."
+   "texte": "Le péage sans barrière en flux libre est mis en œuvre sous réserve d'une signalisation claire, d'un délai minimal de quinze jours à compter de la notification de l'avis de paiement pour acquitter le péage assorti d'une indemnité forfaitaire réduite de dix euros, puis d'un délai de deux mois pour régler ou contester avant toute majoration, dans les conditions prévues à l'article 18. Les données collectées sont traitées conformément au règlement (UE) 2016/679 et ne sont conservées que le temps nécessaire au recouvrement. Les systèmes de télépéage assurent l'interopérabilité du service européen de télépéage conformément à la directive (UE) 2019/520 et permettent l'usage d'un badge unique sans surcoût. Un arrêté fixe les spécifications techniques."
   },
   {
    "num": 13,
@@ -363,7 +363,7 @@
    "num": 19,
    "livre": "Livre VI — Dispositions finales",
    "titre": "Abrogation des articles réglementaires antérieurs",
-   "texte": "Sont abrogées les dispositions réglementaires antérieures du code de la voirie routière, sous réserve des actes réglementaires, plans d'alignement et servitudes que l'article 39 de la partie législative maintient en vigueur, qui demeurent applicables, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur remplacement. Les instances et poursuites pour contravention de grande voirie engagées avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures jusqu'à leur terme, dans les conditions prévues à l'article 39."
+   "texte": "Sont abrogées les dispositions réglementaires antérieures du code de la voirie routière, sous réserve des actes réglementaires, plans d'alignement et servitudes que l'article 39 de la partie législative maintient en vigueur, qui demeurent applicables, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur remplacement. Les instances et poursuites pour contravention de grande voirie engagées avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures jusqu'à leur terme, sous réserve de l'application immédiate des dispositions répressives plus douces, dans les conditions prévues à l'article 39."
   },
   {
    "num": 20,

@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -368,7 +368,7 @@ L'ordre d'écrou est transmis au chef d'établissement par voie numérique. Dans
 
 **Article R. 6. Placement en quartier de haute sécurité et contrôle des contacts**
 
-La décision de placement en quartier de haute sécurité est prise par le directeur d'établissement, sur proposition écrite du service de renseignement pénitentiaire, pour une durée initiale de six mois renouvelable par décision motivée, dans la limite prévue à l'article 5. Le détenu reçoit notification des motifs et dispose de quarante-huit heures pour présenter ses observations écrites ; la décision est susceptible de recours devant le juge. Les parloirs sont équipés d'hygiaphones. Les fouilles de cellule sont réalisées au moins une fois par semaine et consignées dans le registre numérique unique. Les modalités de contrôle des visites et de contrôle d'accès aux locaux d'entretien avec l'avocat, sans atteinte à la confidentialité des échanges garantie par l'article 23, sont fixées par arrêté.
+La décision de placement en quartier de haute sécurité est prise par le ministre de la justice, après avis du juge de l'application des peines et sur proposition écrite du service de renseignement pénitentiaire, pour une durée initiale de six mois renouvelable par décision motivée, dans la limite prévue à l'article 5. Préalablement à la décision, le détenu reçoit notification des motifs et dispose de quarante-huit heures pour présenter ses observations orales ou écrites, assisté s'il le souhaite de son avocat ; la décision est susceptible de recours devant le juge. Les parloirs sont équipés d'hygiaphones. Les fouilles de cellule sont réalisées au moins une fois par semaine et consignées dans le registre numérique unique. Les modalités de contrôle des visites et de contrôle d'accès aux locaux d'entretien avec l'avocat, sans atteinte à la confidentialité des échanges garantie par l'article 23, sont fixées par arrêté.
 
 
 **Article R. 7. Modalités d'équipement et de consignation des saisies**
@@ -378,12 +378,12 @@ Chaque établissement est équipé de brouilleurs de téléphonie mobile, de sys
 
 **Article R. 8. Modalités de réalisation des fouilles et de procédure disciplinaire**
 
-Les fouilles intégrales sont réalisées par des agents du même sexe que le détenu et font l'objet d'un compte rendu écrit versé au dossier numérique. Les fouilles de cellule sont réalisées en présence du détenu ou, à défaut, de deux agents. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables. La sanction de cellule disciplinaire est prononcée après la procédure contradictoire prévue à l'article 44, pour une durée qui ne peut excéder trente jours. La commission disciplinaire siège, autant que possible, dans un délai de quarante-huit heures suivant la constatation des faits ; le dépassement de ce délai n'entraîne pas la nullité de la procédure. La personne détenue dispose d'au moins vingt-quatre heures pour préparer sa défense. Les modalités de convocation, d'assistance et de consignation sont fixées par arrêté.
+Les fouilles intégrales sont réalisées par des agents du même sexe que le détenu et font l'objet d'un compte rendu écrit versé au dossier numérique. Les fouilles de cellule sont réalisées en présence du détenu ou, à défaut, de deux agents. Le placement préventif en quartier disciplinaire ne peut excéder deux jours ouvrables. La sanction de cellule disciplinaire est prononcée après la procédure contradictoire prévue à l'article 44, pour une durée qui ne peut excéder vingt jours, portée à trente jours en cas d'acte de violence physique contre les personnes. La commission disciplinaire siège, autant que possible, dans un délai de quarante-huit heures suivant la constatation des faits ; le dépassement de ce délai n'entraîne pas la nullité de la procédure. La personne détenue dispose d'au moins vingt-quatre heures pour préparer sa défense. Les modalités de convocation, d'assistance et de consignation sont fixées par arrêté.
 
 
 **Article R. 9. Modalités d'anonymisation et d'équipement des agents**
 
-Lorsque l'anonymisation de l'identité d'un agent a été autorisée par le procureur de la République dans les conditions prévues à l'article 9, l'agent est désigné dans les procédures judiciaires et disciplinaires par un identifiant numérique unique généré par le système d'information de l'administration pénitentiaire ; la juridiction saisie peut ordonner la communication de son identité dans les conditions prévues au même article. La déclaration d'incident est déposée via le guichet numérique unique ; la protection fonctionnelle est accordée dès sa réception. Les équipements de protection et l'armement des escortes et des périmètres extérieurs sont conformes aux spécifications techniques fixées par arrêté conjoint des ministres de la justice et de l'intérieur. Les modalités de génération de l'identifiant et de traçabilité sont fixées par arrêté.
+Lorsque l'anonymisation de l'identité d'un agent a été autorisée par le chef de l'établissement pénitentiaire ou le directeur du service pénitentiaire d'insertion et de probation dans les conditions prévues à l'article 9, l'agent est désigné dans les procédures judiciaires et disciplinaires par un identifiant numérique unique généré par le système d'information de l'administration pénitentiaire ; la juridiction saisie peut ordonner la communication de son identité dans les conditions prévues au même article. La déclaration d'incident est déposée via le guichet numérique unique ; la protection fonctionnelle est accordée dès sa réception. Les équipements de protection et l'armement des escortes et des périmètres extérieurs sont conformes aux spécifications techniques fixées par arrêté conjoint des ministres de la justice et de l'intérieur. Les modalités de génération de l'identifiant et de traçabilité sont fixées par arrêté.
 
 
 **Article R. 10. Modalités techniques de la visioconférence sécurisée**
@@ -409,9 +409,7 @@ Les demandes de permission de sortir sont déposées via le guichet numérique u
 
 4. Une part égale à 10 % des sommes excédant la part insaisissable est affectée au pécule de libération.
 
-5. La contribution aux frais d'entretien prévue à l'article 16 est égale à 10 % de la rémunération du travail excédant la part insaisissable.
-
-6. Le détenu est informé de chaque prélèvement et peut le contester devant le juge de l'application des peines. Les modalités de versement et de consignation dans le dossier numérique unique sont précisées par arrêté du ministre de la justice.
+5. Le détenu est informé de chaque prélèvement et peut le contester devant le juge de l'application des peines. Les modalités de versement et de consignation dans le dossier numérique unique sont précisées par arrêté du ministre de la justice.
 
 
 **Article R. 13. Modalités de conventionnement des ateliers et de formation professionnelle**
@@ -421,7 +419,7 @@ La convention d'implantation d'un atelier de production est conclue entre l'éta
 
 **Article R. 14. Modalités d'exécution et de contrôle du travail d'intérêt général**
 
-Les peines de travail d'intérêt général sont exécutées dans un délai de soixante jours à compter de la date à laquelle la condamnation est devenue exécutoire. Les conventions d'accueil des communes sont conclues via le guichet numérique unique selon un modèle fixé par arrêté du ministre de la justice. Les incidents d'exécution sont signalés au juge de l'application des peines dans les quarante-huit heures par voie numérique. Les modalités de contrôle, de signalement et de consignation dans le dossier numérique unique sont fixées par arrêté du ministre de la justice.
+Les peines de travail d'intérêt général sont exécutées dans le délai fixé par la juridiction, dans la limite de dix-huit mois prévue à l'article 20, à compter de la date à laquelle la condamnation est devenue exécutoire. Les conventions d'accueil des communes sont conclues via le guichet numérique unique selon un modèle fixé par arrêté du ministre de la justice. Les incidents d'exécution sont signalés au juge de l'application des peines dans les quarante-huit heures par voie numérique. Les modalités de contrôle, de signalement et de consignation dans le dossier numérique unique sont fixées par arrêté du ministre de la justice.
 
 
 ### Livre IV — Santé, droits fondamentaux et contrôle
@@ -434,12 +432,12 @@ Les soins médicaux et psychiatriques sont assurés par des professionnels de sa
 
 **Article R. 16. Modalités matérielles des échanges avec l'avocat et de l'exercice du culte**
 
-L'administration met à disposition des locaux et des lignes téléphoniques non soumis à l'enregistrement ni au brouillage pour les échanges avec l'avocat. Les modalités de réservation et de contrôle d'accès à ces locaux sont fixées par arrêté. Les détenus exercent leur culte dans les locaux affectés à cet usage ; les modalités d'accès et de contrôle sont fixées par arrêté. Tout acte de prosélytisme radical ou d'intimidation religieuse fait l'objet d'un signalement écrit au service de renseignement pénitentiaire et d'un placement en quartier d'isolement, en application de l'article 24, pour une durée maximale de quinze jours. Ce placement est renouvelable une fois par décision motivée du chef d'établissement, prise après que l'intéressé a été mis à même de présenter ses observations ; il est susceptible de recours devant le juge administratif.
+L'administration met à disposition des locaux et des lignes téléphoniques non soumis à l'enregistrement ni au brouillage pour les échanges avec l'avocat. Les modalités de réservation et de contrôle d'accès à ces locaux sont fixées par arrêté. Les détenus exercent leur culte dans les locaux affectés à cet usage ; les modalités d'accès et de contrôle sont fixées par arrêté. Tout acte de prosélytisme radical ou d'intimidation religieuse fait l'objet d'un signalement écrit au service de renseignement pénitentiaire et peut donner lieu, le cas échéant, à un placement à l'isolement dans les conditions et selon les garanties prévues aux articles 24 et 54, sans préjudice des poursuites disciplinaires.
 
 
 **Article R. 17. Modalités de visite, de recours et de prise en charge des frais**
 
-Les visites des magistrats et du contrôleur général des lieux de privation de liberté sont consignées dans le registre numérique unique, avec mention de la date, de la durée et des observations. Le recours prévu à l'article 35 peut être formé par tout moyen, y compris par déclaration au chef d'établissement, qui le transmet sans délai ; le juge statue dans le délai de quinze jours prévu à cet article à compter de sa saisine. Le requérant peut bénéficier de l'aide juridictionnelle dans les conditions prévues par la loi n° 91-647 du 10 juillet 1991. Les modalités de consignation et de transmission des recours sont fixées par arrêté.
+Les visites des magistrats et du contrôleur général des lieux de privation de liberté sont consignées dans le registre numérique unique, avec mention de la date, de la durée et des observations. Le recours prévu à l'article 35 peut être formé par tout moyen, y compris par déclaration au chef d'établissement, qui le transmet sans délai ; le juge statue dans le délai de quarante-huit heures en référé prévu à cet article à compter de sa saisine. Le requérant peut bénéficier de l'aide juridictionnelle dans les conditions prévues par la loi n° 91-647 du 10 juillet 1991. Les modalités de consignation et de transmission des recours sont fixées par arrêté.
 
 
 ### Livre V — Aménagement des peines, sortie et relations extérieures
@@ -467,14 +465,14 @@ La mise en relation avec les employeurs partenaires est opérée via le guichet 
 
 **Article R. 22. Modalités de la procédure disciplinaire et de consignation des sanctions**
 
-Le détenu est informé des faits reprochés par écrit et convoqué devant la commission disciplinaire dans un délai de quarante-huit heures. Il peut présenter ses observations et se faire assister d'un avocat. La commission est présidée par le chef d'établissement ; le placement en quartier disciplinaire est prononcé après avis de la commission. Les sanctions sont consignées dans le dossier numérique unique, avec mention de la date, de la nature et de la durée. Les modalités de convocation, d'assistance et de consignation sont fixées par arrêté du ministre de la justice.
+Le détenu est informé par écrit des faits reprochés et du droit qu'il a de se taire, et convoqué devant la commission disciplinaire dans un délai de quarante-huit heures. Il peut présenter ses observations et se faire assister d'un avocat. La commission, présidée par le chef d'établissement, siège dans la composition prévue à l'article 44 ; le placement en quartier disciplinaire est prononcé après avis de la commission. Les sanctions sont consignées dans le dossier numérique unique, avec mention de la date, de la nature et de la durée. Les modalités de convocation, d'assistance et de consignation sont fixées par arrêté du ministre de la justice.
 
 
 **Article R. 23. Liste des fautes et des sanctions disciplinaires**
 
-1. Constituent des fautes disciplinaires du premier degré : exercer ou tenter d'exercer des violences physiques sur une personne ; participer à une action collective de nature à compromettre la sécurité de l'établissement ; participer à une évasion ou à une tentative d'évasion ; détenir, introduire ou faire circuler des stupéfiants, des armes ou des objets dangereux ; détenir ou utiliser un téléphone ou tout matériel de communication non autorisé ; proférer des menaces graves ou se livrer à une intimidation, y compris religieuse ; publier un contenu sur un réseau social depuis l'établissement, conformément à l'article 40.
+1. Constituent des fautes disciplinaires du premier degré : exercer ou tenter d'exercer des violences physiques sur une personne ; participer à une action collective de nature à compromettre la sécurité de l'établissement ; participer à une évasion ou à une tentative d'évasion ; détenir, introduire ou faire circuler des stupéfiants, des armes ou des objets dangereux ; détenir ou utiliser un téléphone ou tout matériel de communication non autorisé ; proférer des menaces graves ou se livrer à une intimidation, y compris religieuse.
 
-2. Constituent des fautes du deuxième degré : insulter ou menacer verbalement une personne ; refuser de se soumettre à une mesure de sécurité ; commettre un vol ou dégrader un bien de l'établissement.
+2. Constituent des fautes du deuxième degré : insulter ou menacer verbalement une personne ; refuser de se soumettre à une mesure de sécurité ; commettre un vol ou dégrader un bien de l'établissement ; publier un contenu sur un réseau social depuis l'établissement, conformément à l'article 40.
 
 3. Constituent des fautes du troisième degré : refuser d'obtempérer aux injonctions des agents ; méconnaître le règlement intérieur ; troubler l'ordre de l'établissement par du tapage ou des jets d'objets.
 

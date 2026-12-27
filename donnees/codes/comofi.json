@@ -531,7 +531,7 @@
    "num": 12,
    "livre": "Livre III — Crédit, épargne et financement",
    "titre": "Traitement du surendettement",
-   "texte": "Le traitement des situations de surendettement des particuliers est régi par le code de la consommation, notamment par son article 61 relatif au surendettement des particuliers et par son article 78 pour les procédures en cours."
+   "texte": "Le traitement des situations de surendettement des personnes physiques est régi par l'article 24 et par le code de la consommation, notamment par son article 61 relatif au surendettement des particuliers et par son article 78 pour les procédures en cours."
   },
   {
    "num": 13,
@@ -591,7 +591,7 @@
    "num": 22,
    "livre": "Livre V — Lutte anti-blanchiment, sécurité et supervision",
    "titre": "Modalités de saisine du rescrit, du bac à sable et de la procédure de sanction",
-   "texte": "La demande de rescrit est adressée à l'ACPR ou à l'AMF via le guichet numérique unique mentionné à l'article R. 2 ; elle expose de manière précise et de bonne foi la situation de fait et la qualification envisagée. L'autorité accuse réception dans un délai de deux jours ouvrables et rend son rescrit dans un délai de trente jours. À défaut de réponse dans ce délai, les effets prévus à l'article 49 de la partie législative s'appliquent. La demande d'admission au bac à sable fintech est déposée selon les mêmes modalités ; la durée maximale d'admission est de vingt-quatre mois. La procédure de sanction devant l'ACPR et l'AMF est régie par les articles 50, 51 et 75 de la partie législative et, jusqu'à leur remplacement, par les dispositions réglementaires antérieures qui ne leur sont pas contraires."
+   "texte": "La demande de rescrit est adressée à l'ACPR ou à l'AMF via le guichet numérique unique mentionné à l'article R. 2 ; elle expose de manière précise et de bonne foi la situation de fait et la qualification envisagée. L'autorité accuse réception dans un délai de deux jours ouvrables et rend son rescrit dans un délai de trente jours. À défaut de réponse dans ce délai, les effets prévus à l'article 49 de la partie législative s'appliquent. La procédure de sanction devant l'ACPR et l'AMF est régie par les articles 50, 51 et 75 de la partie législative et, jusqu'à leur remplacement, par les dispositions réglementaires antérieures qui ne leur sont pas contraires."
   },
   {
    "num": 23,
@@ -603,7 +603,7 @@
    "num": 24,
    "livre": "Livre V — Lutte anti-blanchiment, sécurité et supervision",
    "titre": "Modalités de notification de la libre prestation de services",
-   "texte": "L'ACPR ou l'AMF accuse réception, dans un délai de deux jours ouvrables, de la notification transmise par l'autorité d'origine d'un établissement bancaire, prestataire de paiement, fonds ou prestataire de services sur crypto-actifs agréé dans un autre État membre. L'établissement exerce en France dans les conditions prévues par l'acte de l'Union applicable, sans autre formalité ni pièce."
+   "texte": "L'ACPR ou l'AMF accuse réception, dans un délai de deux jours ouvrables, de la notification transmise par l'autorité d'origine d'un établissement de crédit, d'une entreprise d'investissement, d'un prestataire de paiement, d'un gestionnaire de fonds ou d'un prestataire de services sur crypto-actifs agréé dans un autre État membre. L'établissement exerce en France dans les conditions prévues par l'acte de l'Union applicable, sans autre formalité ni pièce."
   },
   {
    "num": 25,

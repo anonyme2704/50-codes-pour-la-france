@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -548,7 +548,7 @@ Dans les tunnels de plus de 500 mètres du réseau routier transeuropéen, les e
 
 **Article R. 8. Modalités d'homologation des équipements de sécurité**
 
-Les équipements essentiels de sécurité et les pneumatiques répondent aux exigences de l'article 51 de la partie législative du présent code et du règlement (UE) 2019/2144. Seuls le gilet haute visibilité et le triangle de présignalisation sont requis, conformément à l'article 53 de la partie législative du présent code. Les caractéristiques techniques, les modalités d'homologation et les conditions d'installation des dispositifs homologués adaptés aux enfants de moins de dix ans sont précisées par l'instruction technique unique publiée en open data. Les modalités de contrôle en bord de route sont celles prévues par la directive 2014/47/UE.
+Les équipements essentiels de sécurité et les pneumatiques répondent aux exigences de l'article 51 de la partie législative du présent code et du règlement (UE) 2019/2144. Dans les véhicules à quatre roues, le gilet haute visibilité et le triangle de présignalisation demeurent requis, sans préjudice des autres équipements obligatoires mentionnés à l'article 53 de la partie législative du présent code. Les caractéristiques techniques, les modalités d'homologation et les conditions d'installation des dispositifs homologués adaptés aux enfants de moins de dix ans sont précisées par l'instruction technique unique publiée en open data. Les modalités de contrôle en bord de route sont celles prévues par la directive 2014/47/UE.
 
 
 **Article R. 9. Modalités de notification et de restitution du véhicule en fourrière**
@@ -566,12 +566,12 @@ Le permis de conduire est délivré selon le modèle communautaire harmonisé et
 
 **Article R. 11. Organisation des épreuves et agrément des enseignants**
 
-La formation payante est dispensée par un établissement agréé ; le candidat libre apprend avec un accompagnateur et s'inscrit directement. Les examinateurs sont désignés et les organisateurs agréés dans les conditions de l'article 39. Les enseignants indépendants exercent après agrément de leur établissement. Les pièces du dossier d'agrément et les conditions de contrôle sont fixées par arrêté du ministre chargé des transports.
+La formation payante est dispensée par un établissement agréé ; le candidat libre apprend avec un accompagnateur et s'inscrit directement. Les examinateurs sont désignés et les organisateurs agréés dans les conditions de l'article 39. Les enseignants indépendants exercent dans les conditions prévues aux articles 46, 93 et 94 de la partie législative, après obtention de l'autorisation d'enseigner et de l'agrément, sans obligation de local commercial dédié. Les pièces du dossier d'agrément et les conditions de contrôle sont fixées par arrêté du ministre chargé des transports.
 
 
 **Article R. 12. Modalités de stage de récupération de points et de reconstitution du capital**
 
-Tout conducteur peut, une fois par an au plus, récupérer quatre points par stage de deux jours consécutifs organisé par un établissement agréé, dans la limite du plafond de douze points. Les points sont reconstitués dans les conditions et délais de l'article 42 de la partie législative. Le contenu pédagogique et les modalités de transmission des attestations à l'autorité compétente sont fixées par arrêté du ministre chargé des transports. Les modalités de calcul et de notification du capital de points sont précisées par l'instruction technique unique publiée en open data.
+Tout conducteur peut, une fois par an au plus, récupérer quatre points par stage de deux jours consécutifs organisé par un établissement agréé, dans la limite du plafond de douze points. Les points sont reconstitués dans les conditions et délais de l'article 42 de la partie législative. Le contenu pédagogique et les modalités de transmission des attestations à l'autorité compétente sont fixés par arrêté du ministre chargé des transports. Les modalités de calcul et de notification du capital de points sont précisées par l'instruction technique unique publiée en open data.
 
 
 ### Livre IV — Véhicules et contrôle technique
@@ -589,7 +589,7 @@ Le contrôle technique périodique des voitures particulières (M1) et utilitair
 
 **Article R. 15. Modalités d'immatriculation en ligne, de rétrofit et de vérification de l'assurance**
 
-L'immatriculation d'un véhicule s'effectue instantanément en ligne. La conversion au bioéthanol ou à la motorisation électrique (rétrofit) et la circulation des véhicules de collection de plus de trente ans sont autorisées sur attestation technique simplifiée. L'assurance responsabilité civile obligatoire est vérifiée automatiquement via le fichier des véhicules assurés. L'historique kilométrique et des sinistres graves est accessible gratuitement en ligne. Les pièces du dossier d'attestation technique simplifiée, les modalités de vérification du fichier des véhicules assurés et les conditions de mise en demeure de remise en conformité sont fixées par arrêté du ministre chargé des transports.
+L'immatriculation d'un véhicule s'effectue instantanément en ligne. La conversion au bioéthanol ou à la motorisation électrique (rétrofit) est autorisée sur attestation d'un installateur habilité certifiant la conformité à un référentiel de sécurité fixé par arrêté, déclarée dans le mois pour modification du certificat d'immatriculation ; la circulation des véhicules de collection de plus de trente ans est librement autorisée dans les conditions prévues par la partie législative. L'assurance responsabilité civile obligatoire est vérifiée automatiquement via le fichier des véhicules assurés. L'historique kilométrique et des sinistres graves est accessible gratuitement en ligne. Les modalités de délivrance et de déclaration de l'attestation de conversion, les modalités de vérification du fichier des véhicules assurés et les conditions de mise en demeure de remise en conformité sont fixées par arrêté du ministre chargé des transports.
 
 
 ### Livre V — Infractions, sanctions et procédures

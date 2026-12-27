@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -293,7 +293,7 @@ I. Pour la recherche et la constatation des délits mentionnés à l'article 46,
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des opérateurs ou des voyageurs ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve des dispositions dont les articles 14, 24, 25 et 47 prévoient le maintien.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve des dispositions dont les articles 12 et 47 prévoient le maintien.
 
 
 **Article R. 2. Désignation des bureaux de douane**
@@ -308,12 +308,12 @@ Les déclarations en douane, mainlevées et contrôles documentaires sont effect
 
 **Article R. 4. Délais de délivrance des décisions douanières**
 
-Les décisions relatives aux renseignements tarifaires contraignants (RTC) et aux renseignements contraignants en matière d'origine (RCO) sont délivrées gratuitement par voie numérique dans les délais fixés par le règlement (UE) n° 952/2013, conformément à l'article 5. Les autorisations d'entrepôt douanier et de régimes particuliers sont délivrées dans le délai maximal de trente jours prévu à l'article 8, par décision expresse et motivée prise dans les conditions de l'article 22 de ce règlement. Le dépassement de ce délai ouvre au demandeur le recours prévu à l'article 32.
+Les décisions relatives aux renseignements tarifaires contraignants (RTC) et aux renseignements contraignants en matière d'origine (RCO) sont délivrées gratuitement par voie numérique dans les délais fixés par le règlement (UE) n° 952/2013, conformément à l'article 5. Les autorisations d'entrepôt douanier et de régimes particuliers sont délivrées par décision expresse et motivée prise dans les délais et conditions de l'article 22 de ce règlement, conformément à l'article 8. Le dépassement de ce délai ouvre au demandeur le recours prévu à l'article 32.
 
 
 **Article R. 5. Droit d'être entendu et garanties procédurales**
 
-Avant toute décision défavorable ou redressement, l'opérateur dispose d'un délai de trente jours pour présenter ses observations écrites ou orales. Ce délai peut être réduit ou écarté dans les cas prévus à l'article 22, paragraphe 6, du règlement (UE) n° 952/2013. L'opérateur peut se faire assister par un conseil de son choix. Dans les cas et conditions prévus à l'article 28, l'erreur rectifiée spontanément ou à la première demande de l'administration n'entraîne ni amende ni confiscation ; l'opérateur acquitte les droits dus et l'intérêt de retard.
+Avant toute décision défavorable ou redressement, l'opérateur dispose d'un délai de trente jours pour présenter ses observations écrites ou orales. Ce délai peut être réduit ou écarté dans les cas prévus à l'article 22, paragraphe 6, du règlement (UE) n° 952/2013. L'opérateur peut se faire assister par un conseil de son choix. Dans les cas et conditions prévus à l'article 28, l'erreur rectifiée spontanément ou à la première demande de l'administration n'entraîne ni amende ni confiscation ; l'opérateur acquitte les droits dus.
 
 
 ### Livre II — Dédouanement et régimes douaniers
@@ -336,12 +336,12 @@ La taxe sur la valeur ajoutée due à l'importation par les assujettis identifi�
 
 **Article R. 9. Zones franches, entrepôts et régimes particuliers**
 
-L'ouverture d'entrepôts douaniers et le recours aux régimes particuliers du code des douanes de l'Union (perfectionnement actif, admission temporaire, transit) sont accordés sous trente jours sur critères objectifs publiés. Les autorisations en cours demeurent valables. Le suivi des régimes s'effectue par voie électronique. Les contrôles a posteriori sont ciblés sur la base d'une analyse de risques et ne peuvent excéder trente jours sur site, sauf prolongation motivée notifiée à l'opérateur.
+L'ouverture d'entrepôts douaniers et le recours aux régimes particuliers du code des douanes de l'Union (perfectionnement actif, admission temporaire, transit) sont accordés sur critères objectifs publiés, dans les délais prévus à l'article 22 du règlement (UE) n° 952/2013. Les autorisations en cours demeurent valables. Le suivi des régimes s'effectue par voie électronique. Les contrôles a posteriori sont ciblés sur la base d'une analyse de risques et ne peuvent excéder trente jours sur site, sauf prolongation motivée notifiée à l'opérateur.
 
 
 **Article R. 10. Remboursement des droits indûment perçus et intérêts moratoires**
 
-Les droits de douane perçus à tort sont remboursés ou remis dans un délai maximal de trente jours à compter de la réception de la demande complète, par décision prise dans les conditions des articles 116 à 121 du règlement (UE) n° 952/2013, et assortis d'intérêts moratoires au taux légal. Les intérêts courent à compter du paiement indu jusqu'à la date du remboursement effectif. À défaut de décision dans le délai de trente jours, le demandeur peut exercer le recours prévu à l'article 32. La demande de remboursement peut être formée par voie électronique via le guichet numérique unique.
+Les droits et taxes indûment acquittés mentionnés à l'article 10 sont remboursés ou remis dans un délai maximal de trente jours à compter de la réception de la demande complète, assortis d'intérêts moratoires au taux légal ; le remboursement ou la remise des droits de douane obéit aux articles 116 à 121 du règlement (UE) n° 952/2013. Les intérêts courent à compter du paiement indu jusqu'à la date du remboursement effectif. À défaut de décision dans le délai de trente jours, le demandeur peut exercer le recours prévu à l'article 32. La demande de remboursement peut être formée par voie électronique via le guichet numérique unique.
 
 
 **Article R. 11. Certificats d'origine et justificatifs électroniques**
@@ -364,12 +364,12 @@ La demande du titulaire de droits est déposée par voie électronique selon le 
 
 **Article R. 14. Modalités de la visite des véhicules et marchandises**
 
-La personne visitée est informée oralement de la visite. En dehors des zones et lieux mentionnés au I de l'article 25 de la partie législative, la visite effectuée sans raisons plausibles de soupçonner une infraction n'est permise que pour rechercher les infractions portant sur les marchandises ou flux sensibles fixés par la loi, après information du procureur de la République, qui peut s'y opposer. À la demande de la personne, ou lorsque la visite a lieu en son absence, les agents établissent le procès-verbal prévu au III de l'article 25, sur formulaire type fixé par arrêté du ministre chargé des douanes, mentionnant l'heure de début et de fin, les motifs, les constatations et les moyens de détection utilisés. Le procès-verbal est remis ou notifié à l'intéressé dans les cinq jours ouvrés. Au-delà de quatre heures d'immobilisation, le procureur de la République est informé, sauf dans les cas prévus par la loi. Les modalités de conservation des procès-verbaux sont fixées par arrêté.
+La personne visitée est informée oralement de la visite. En dehors des zones et lieux mentionnés au I de l'article 25 de la partie législative, la visite effectuée sans raisons plausibles de soupçonner une infraction n'est permise que pour rechercher les infractions portant sur les marchandises ou flux sensibles fixés par la loi, après information du procureur de la République, qui peut s'y opposer. Les agents établissent le procès-verbal prévu au III de l'article 25, sur formulaire type fixé par arrêté du ministre chargé des douanes, mentionnant l'heure de début et de fin, les motifs, les constatations et les moyens de détection utilisés. Le procès-verbal est remis ou notifié à l'intéressé dans les cinq jours ouvrés. Au-delà de quatre heures d'immobilisation, le procureur de la République est informé, sauf dans les cas prévus par la loi. Les modalités de conservation des procès-verbaux sont fixées par arrêté.
 
 
 **Article R. 15. Modalités d'exécution des visites domiciliaires et de la retenue douanière**
 
-Sous réserve du cas d'urgence prévu à l'article 26, la demande d'ordonnance est présentée par écrit au juge des libertés et de la détention selon le formulaire fixé par arrêté du ministre chargé des douanes. L'ordonnance mentionne les locaux visés, les motifs et la durée maximale de la visite. Les agents tiennent un procès-verbal de visite contresigné par l'occupant ou son représentant. La retenue douanière fait l'objet d'un procès-verbal notifié à la personne retenue et transmis immédiatement au procureur de la République par voie électronique. La demande de prolongation est adressée par écrit motivé. Les modalités de tenue du registre des retenues sont fixées par arrêté.
+La demande d'ordonnance prévue à l'article 26 est présentée par écrit au juge des libertés et de la détention selon le formulaire fixé par arrêté du ministre chargé des douanes. L'ordonnance mentionne les locaux visés, les motifs et la durée maximale de la visite. Les agents tiennent un procès-verbal de visite contresigné par l'occupant ou son représentant. La retenue douanière fait l'objet d'un procès-verbal notifié à la personne retenue et transmis immédiatement au procureur de la République par voie électronique. La demande de prolongation est adressée par écrit motivé. Les modalités de tenue du registre des retenues sont fixées par arrêté.
 
 
 **Article R. 16. Modalités de ciblage et de notification des résultats de contrôle**
@@ -382,12 +382,12 @@ Les critères généraux de ciblage sont publiés annuellement sur le site de l'
 
 **Article R. 17. Modalités de calcul et de notification des sanctions**
 
-Le montant des amendes est déterminé, dans les limites de l'article 29, en fonction des droits éludés et de la gravité de la faute ; la décision en expose les motifs. Un barème indicatif peut être publié par l'administration. La décision de sanction est notifiée par voie électronique avec mention des voies et délais de recours. Dans les cas et conditions prévus à l'article 28, l'opérateur qui rectifie son erreur acquitte les droits dus et l'intérêt de retard calculé, pour les droits de douane, au taux prévu à l'article 114 du règlement (UE) n° 952/2013 et, pour les autres impositions, au taux légal, sans amende ni confiscation ; l'administration en accuse réception par écrit.
+Le montant des amendes est déterminé, dans les limites de l'article 29, en fonction des droits éludés et de la gravité de la faute ; la décision en expose les motifs. Un barème indicatif peut être publié par l'administration. La décision de sanction est notifiée par voie électronique avec mention des voies et délais de recours. Dans les cas et conditions prévus à l'article 28, l'opérateur qui rectifie son erreur acquitte les droits dus, sans amende ni confiscation ; l'administration en accuse réception par écrit.
 
 
 **Article R. 18. Modalités de la transaction et du recours administratif**
 
-La proposition de transaction est notifiée par écrit à l'opérateur, qui ne peut l'accepter avant l'expiration d'un délai de réflexion de quinze jours et après avoir pu consulter un avocat ; elle ne le prive pas de son droit de saisir le juge. L'acte de transaction est établi selon le modèle fixé par arrêté du ministre chargé des douanes et notifié par voie électronique. Le recours administratif est formé gratuitement par voie électronique via le guichet numérique unique ; il est présenté dans les trois ans de la notification de la créance ou, pour les autres décisions, dans les deux mois de leur notification. L'administration en accuse réception et statue dans un délai de soixante jours ; son silence vaut acceptation du recours. Toutefois, il vaut rejet lorsque le droit de l'Union européenne exige une décision expresse, notamment pour les droits de douane et les autres décisions prises en application du règlement (UE) n° 952/2013. Le tribunal judiciaire est saisi dans les deux mois de la décision ou de l'expiration de ce délai. Les statistiques de recours et de transactions sont publiées annuellement sous forme agrégée.
+La proposition de transaction est notifiée par écrit à l'opérateur, qui ne peut l'accepter avant l'expiration d'un délai de réflexion de quinze jours et après avoir pu consulter un avocat ; elle ne le prive pas de son droit de saisir le juge. L'acte de transaction est établi selon le modèle fixé par arrêté du ministre chargé des douanes et notifié par voie électronique. Le recours administratif est formé gratuitement par voie électronique via le guichet numérique unique ; il est présenté dans les trois ans de la notification de la créance ou, pour les autres décisions, dans les deux mois de leur notification. L'administration en accuse réception et statue dans le délai de six mois prévu à l'article 32 ; à défaut de réponse à l'expiration de ce délai, le silence vaut rejet du recours. Le tribunal judiciaire est saisi dans les deux mois de la décision ou de l'expiration de ce délai. Les statistiques de recours et de transactions sont publiées annuellement sous forme agrégée.
 
 
 **Article R. 19. Modalités du droit de communication et de la mainlevée contre garantie**

@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -311,7 +311,7 @@ Les échanges de pièces, observations, réponses et notifications entre les jur
 
 **Article R. 3. Recrutement au tour extérieur**
 
-1. Une nomination sur six au grade de conseiller référendaire à la Cour des comptes est réservée aux commissaires aux comptes, auditeurs financiers et économistes justifiant de dix années d'expérience professionnelle.
+1. Une nomination sur six au grade de conseiller référendaire à la Cour des comptes est réservée aux commissaires aux comptes, auditeurs financiers et économistes justifiant d'au moins vingt ans d'activité professionnelle.
 
 2. Les postes ouverts font l'objet d'un appel public à candidatures publié au Journal officiel.
 
@@ -329,7 +329,7 @@ Les échanges de pièces, observations, réponses et notifications entre les jur
 
 1. La certification des comptes de l'État et des organismes de sécurité sociale s'effectue dans les conditions et les délais prévus par la loi organique n° 2001-692 du 1er août 2001 et par les dispositions organiques du code de la sécurité sociale.
 
-2. Les établissements publics et agences de l'État dont le budget excède 50 millions d'euros transmettent à la Cour des comptes, par la plateforme numérique mentionnée à l'article 43 de la partie législative, leurs états financiers et les pièces justificatives dès l'arrêté de leurs comptes. La Cour notifie sa certification dans un délai de six mois à compter de cette réception.
+2. Pour les administrations publiques autres que l'État et la Sécurité sociale dont la Cour des comptes n'assure pas elle-même la certification, les rapports de certification et états financiers sont transmis à la Cour par la plateforme numérique mentionnée à l'article 43 de la partie législative afin qu'elle en rende compte au Parlement conformément à l'article 3 de la partie législative.
 
 3. Le montant de la dette publique est présenté au sens du règlement (CE) n° 479/2009 ; les engagements hors bilan de l'État et des régimes publics sont présentés selon les normes comptables qui leur sont applicables.
 
@@ -379,7 +379,7 @@ La saisine de la formation de jugement est enregistrée par le greffe, qui notif
 
 **Article R. 11. Modalités de calcul et de publication des sanctions financières**
 
-Le montant de l'amende est calculé sur la base de la rémunération annuelle brute perçue à la date de l'infraction, telle qu'attestée par les pièces que l'organisme employeur transmet dans un délai de quinze jours à la demande du magistrat chargé de l'instruction. En cas de pluralité d'infractions, le montant total des amendes ne peut excéder le plafond le plus élevé encouru. La décision est notifiée aux parties. Lorsque la chambre en a ordonné la publication, la décision n'est publiée qu'après être devenue définitive ; elle est publiée en open data, selon le format fixé par décision du Premier président de la Cour des comptes, après occultation des données à caractère personnel autres que les mentions nominatives ordonnées. Les mentions nominatives sont retirées à l'expiration d'un délai de cinq ans.
+Le plafond de l'amende est calculé sur la base du traitement indiciaire brut afférent à l'indice le plus élevé de la fonction publique, conformément aux articles 15 et 49 de la partie législative. En cas de pluralité d'infractions, le montant total des amendes ne peut excéder le plafond le plus élevé encouru. La décision est notifiée aux parties. Lorsque la chambre en a ordonné la publication, la décision n'est publiée qu'après être devenue définitive ; elle est publiée en open data, selon le format fixé par décision du Premier président de la Cour des comptes, après occultation préalable des nom et prénoms des personnes physiques parties ou tiers ainsi que, lorsque leur divulgation porterait atteinte à la sécurité ou au respect de la vie privée, de tout élément permettant d'identifier les parties, les tiers, les magistrats et les membres du greffe, conformément aux articles 15 et 40 de la partie législative.
 
 
 **Article R. 12. Modalités de signalement et de conservation des pièces**
@@ -397,7 +397,7 @@ L'appel contre les arrêts de la chambre du contentieux est formé par déclarat
 
 **Article R. 14. Modalités de regroupement et de proposition budgétaire**
 
-Le décret en Conseil d'État de regroupement des chambres régionales en pôles interrégionaux fixe le siège, le ressort, l'effectif et l'affectation des personnels, ainsi que les modalités de transfert des dossiers en cours. Lorsque la chambre est saisie dans les conditions prévues à l'article 27 de la partie législative, elle adresse sa proposition au préfet dans un délai de trente jours, accompagnée des pièces budgétaires et comptables justificatives. Le préfet statue dans les conditions et délais prévus par les dispositions auxquelles cet article renvoie. Les pièces sont échangées, y compris outre-mer, par la plateforme numérique mentionnée à l'article 43 de la partie législative.
+Le décret en Conseil d'État de regroupement des chambres régionales en pôles interrégionaux fixe le siège, le ressort, l'effectif et l'affectation des personnels, ainsi que les modalités de transfert des dossiers en cours. Lorsque la chambre est saisie dans les conditions prévues à l'article 27 de la partie législative, elle adresse sa proposition à la collectivité, avec copie au représentant de l'État, dans un délai de trente jours, accompagnée des pièces budgétaires et comptables justificatives. Le préfet statue dans les conditions et délais prévus par les dispositions auxquelles cet article renvoie. Les pièces sont échangées, y compris outre-mer, par la plateforme numérique mentionnée à l'article 43 de la partie législative.
 
 
 **Article R. 15. Modalités de ciblage des contrôles et de certification locale**
@@ -411,7 +411,7 @@ Le décret en Conseil d'État de regroupement des chambres régionales en pôles
 
 **Article R. 16. Modalités de la phase contradictoire et de publication**
 
-Les observations provisoires sont notifiées par la plateforme numérique mentionnée à l'article 43 de la partie législative à l'organisme contrôlé et à toute personne nominativement mise en cause, y compris les anciens dirigeants. Les destinataires disposent d'un délai de trente jours pour répondre ; ce délai est prorogé une fois pour une durée égale sur demande motivée. La phase contradictoire ne peut excéder soixante jours au total. Le rapport définitif est publié en open data, avec les réponses reçues, dans un délai de quinze jours après son adoption, selon le format fixé par décision du Premier président de la Cour des comptes, après occultation des données à caractère personnel et des mentions couvertes par les secrets mentionnés à l'article 40.
+Les observations provisoires sont notifiées par la plateforme numérique mentionnée à l'article 43 de la partie législative à l'organisme contrôlé et à toute personne nominativement mise en cause, y compris les anciens dirigeants. Les destinataires disposent d'un délai d'un mois pour répondre aux observations provisoires, puis d'un nouveau délai d'un mois après la notification du rapport d'observations définitives pour remettre leur réponse écrite au greffe, conformément à l'article 30 de la partie législative. Sous réserve de la période préélectorale prévue à l'article 6 de la partie législative, le rapport définitif est publié en open data, avec les réponses reçues, dans un délai de quinze jours à compter de l'expiration de ce second délai, selon le format fixé par décision du Premier président de la Cour des comptes, après occultation des données à caractère personnel et des mentions couvertes par les secrets mentionnés à l'article 40.
 
 
 ### Livre V — Dispositions diverses et transitoires

@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -309,7 +309,7 @@ La Fondation du patrimoine est une personne morale de droit privé à but non lu
 
 **Article R. 1. Textes d'application**
 
-1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire par un acte contraignant de l'Union européenne ou par les dispositions que la partie législative maintient et leurs textes d'application.
+1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire, par un acte contraignant de l'Union européenne ou par les dispositions que la partie législative maintient et leurs textes d'application.
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
@@ -328,7 +328,7 @@ Les démarches prévues par le présent code sont déposées sur le portail num�
 
 **Article R. 3. Modalités de l'avis de l'Architecte des Bâtiments de France**
 
-La demande d'avis est adressée par voie électronique à l'architecte des Bâtiments de France, avec le dossier de permis ou de déclaration, les plans de situation et des photographies de l'immeuble et de ses abords. L'architecte indique dans son avis motivé si les travaux portent sur la façade principale, sur une toiture visible depuis l'espace public ou sur un élément classé ; dans ce cas l'avis est conforme, sinon il est simple, sous réserve des cas où l'article 2 le dit toujours simple. Il rend son avis dans les deux mois de la saisine ; à défaut, l'avis est réputé favorable. L'avis est transmis en même temps à l'autorité compétente et au demandeur. Le recours contre un refus est adressé au préfet de région dans les deux mois de sa notification.
+La demande d'avis est adressée par voie électronique à l'architecte des Bâtiments de France, avec le dossier de permis ou de déclaration, les plans de situation et des photographies de l'immeuble et de ses abords. L'architecte indique dans son avis motivé si les travaux portent sur la façade principale, sur une toiture visible depuis l'espace public, sur un élément classé ou sur la démolition d'un immeuble protégé au titre des abords d'un monument historique ; dans ces cas l'avis est conforme, sinon il est simple, sous réserve des cas où l'article 2 le dit toujours simple. Il rend son avis dans les deux mois de la saisine ; à défaut, l'avis est réputé favorable. L'avis est transmis en même temps à l'autorité compétente et au demandeur. Le recours contre un refus est adressé au préfet de région dans les deux mois de sa notification.
 
 
 **Article R. 4. Modalités de la demande de déclassement et de l'indemnisation**
@@ -351,17 +351,17 @@ La déclaration d'aménagement de vitrines, devantures et enseignes commerciales
 
 **Article R. 7. Modalités de l'agrément des opérateurs archéologiques**
 
-La demande d'agrément d'opérateur archéologique est adressée au préfet de région, accompagnée des statuts, des moyens humains et matériels, des références scientifiques et d'une attestation d'assurance. L'agrément est délivré pour cinq ans par arrêté préfectoral dans un délai de trente jours à compter de la réception du dossier complet. Le silence gardé à l'expiration de ce délai vaut agrément. La liste des opérateurs agréés est publiée au recueil des actes administratifs. Sauf décision motivée prise en application de l'article 16 de la partie législative, le diagnostic archéologique est achevé dans un délai de quarante-cinq jours et la fouille préventive dans un délai de quatre-vingt-dix jours à compter de la notification de la prescription ; à l'expiration de ces délais, le chantier démarre de plein droit.
+La demande d'agrément d'opérateur archéologique est adressée au préfet de région, accompagnée des statuts, des moyens humains et matériels, des références scientifiques et d'une attestation d'assurance. L'agrément est délivré pour cinq ans par arrêté préfectoral dans un délai de trente jours à compter de la réception du dossier complet. Le silence gardé à l'expiration de ce délai vaut agrément. La liste des opérateurs agréés est publiée au recueil des actes administratifs. Le diagnostic archéologique est achevé dans un délai de quarante-cinq jours et la fouille préventive dans un délai de quatre-vingt-dix jours à compter de la notification de la prescription ; à l'expiration de ces délais, le chantier démarre de plein droit.
 
 
 **Article R. 8. Taxe, redevance d'archéologie préventive et indemnisation**
 
-La taxe et la redevance mentionnées à l'article 15 de la partie législative sont établies et recouvrées selon les dispositions que cet article maintient, avec les dispositions réglementaires prises pour leur application. En cas de découverte exceptionnelle mentionnée à l'article 16, le maître d'ouvrage adresse au préfet de région un état des surcoûts et du préjudice financier subi, en vue de l'indemnisation par l'État.
+La taxe et la redevance mentionnées à l'article 15 de la partie législative sont établies et recouvrées selon les dispositions que cet article maintient, avec les dispositions réglementaires prises pour leur application. Lorsqu'une prescription de fouille d'archéologie préventive est édictée, le maître d'ouvrage adresse au préfet de région sa demande de subvention au titre du Fonds national pour l'archéologie préventive dans les conditions de l'article 16.
 
 
 **Article R. 9. Modalités de déclaration des découvertes majeures**
 
-La déclaration électronique des découvertes majeures prévue à l'article 18 de la partie législative est adressée au service régional de l'archéologie par le portail mentionné à l'article R. 2. Elle comporte une description des objets, des photographies et leur localisation. Le service en délivre un récépissé électronique. Toute découverte fortuite est déclarée sans délai au maire, conformément à l'article 17. Les prospections non destructives conduites avec l'accord écrit du propriétaire du terrain ne sont soumises à aucune autorisation, sauf emploi d'un détecteur de métaux, qui exige une autorisation de l'État dans les conditions de l'article 18.
+La déclaration immédiate des découvertes prévue à l'article 18 de la partie législative est adressée au maire, qui la transmet au service régional de l'archéologie. Elle comporte une description des objets, des photographies et leur localisation et donne lieu à la délivrance d'un récépissé. Toute découverte fortuite est déclarée sans délai au maire, conformément à l'article 17. Les prospections non destructives conduites avec l'accord écrit du propriétaire du terrain ne sont soumises à aucune autorisation, sauf emploi d'un détecteur de métaux, qui exige une autorisation de l'État dans les conditions de l'article 18.
 
 
 **Article R. 10. Modalités de publication de la carte archéologique**
@@ -379,12 +379,12 @@ Les demandes de recherche, de notification et de mesures conservatoires adressé
 
 **Article R. 12. Modalités de délivrance des licences d'importation**
 
-La demande de licence d'importation et la déclaration de l'importateur prévues par le règlement (UE) 2019/880 sont déposées via le système électronique centralisé prévu à l'article 8 de ce règlement, accompagnées des seules pièces exigées par ce règlement et par son règlement d'exécution (UE) 2021/1079. Le ministre chargé de la culture statue sur la demande de licence dans un délai de trente jours à compter de la réception du dossier complet, sans excéder le délai prévu par le règlement (UE) 2019/880. Le silence gardé par le ministre ne vaut pas accord. La licence est transmise par voie électronique au demandeur et à l'administration des douanes.
+La demande de licence d'importation et la déclaration de l'importateur prévues par le règlement (UE) 2019/880 sont déposées via le système électronique centralisé prévu à l'article 8 de ce règlement, accompagnées des seules pièces exigées par ce règlement et par son règlement d'exécution (UE) 2021/1079 ainsi que, dans le cas prévu à l'article 24 de la partie législative, du certificat d'exportation délivré par l'État partie à la convention de l'Unesco du 17 novembre 1970. Le ministre chargé de la culture statue sur la demande de licence dans un délai de trente jours à compter de la réception du dossier complet, sans excéder le délai prévu par le règlement (UE) 2019/880. Le silence gardé par le ministre ne vaut pas accord. La licence est transmise par voie électronique au demandeur et à l'administration des douanes.
 
 
 **Article R. 13. Modalités de délivrance des autorisations d'exportation**
 
-La demande d'autorisation d'exportation est adressée par voie électronique au ministre chargé de la culture, accompagnée de la description du bien, de sa valeur, de son âge et de photographies. La décision expresse est délivrée par voie électronique dans un délai maximal de quinze jours à compter de la réception du dossier complet. Le refus de sortie est notifié par arrêté motivé publié au Journal officiel. La déclaration d'intérêt majeur est publiée au moins sept jours avant la vente publique.
+La demande d'autorisation d'exportation est adressée par voie électronique au ministre chargé de la culture, accompagnée de la description du bien, de sa valeur, de son âge et de photographies. La décision expresse est délivrée par voie électronique dans un délai maximal de quinze jours à compter de la réception du dossier complet. Le refus de sortie est notifié par arrêté motivé publié au Journal officiel.
 
 
 ### Livre V — Musées, archives et bibliothèques
@@ -402,7 +402,7 @@ Les demandes de communication des archives publiques sont adressées par voie é
 
 **Article R. 16. Modalités des conventions de numérisation**
 
-Les bibliothèques et archives publiques concluent librement leurs partenariats de numérisation. La convention ne peut conférer au partenaire privé aucune exclusivité perpétuelle sur les reproductions d'œuvres du domaine public. Ces reproductions sont librement et gratuitement réutilisables dans les conditions prévues à l'article 30 de la partie législative.
+Les bibliothèques et archives publiques concluent librement leurs partenariats de numérisation. La convention ne peut conférer au partenaire privé de droit d'exclusivité que dans les conditions et limites de durée prévues à l'article 35 de la partie législative. Les reproductions fidèles d'œuvres du domaine public sont librement réutilisables dans les conditions prévues à l'article 30 de la partie législative.
 
 
 ### Livre VI — Organisation administrative et financière
@@ -420,7 +420,7 @@ La demande de procédure simplifiée d'aménagement intérieur prévue à l'arti
 
 **Article R. 19. Modalités de la mise en demeure de régularisation**
 
-La mise en demeure de régularisation prévue à l'article 41 de la partie législative est adressée par le préfet de région au contrevenant, accompagnée d'un descriptif des travaux constatés. Elle fixe un délai de régularisation qui ne peut être inférieur à trois mois. Sont mineurs les travaux définis au même article. L'amende administrative ne peut être prononcée qu'en cas d'inexécution de la mise en demeure dans le délai imparti, dans la limite de 30 000 euros. Les subventions publiques de restauration ou d'acquisition culturelle supérieures à 5 000 euros sont publiées en open data dans un délai de quinze jours à compter de leur attribution, avec mention du bénéficiaire, du montant et de l'objet. Le portail numérique de publication est désigné par arrêté du ministre chargé de la culture.
+La mise en demeure de régularisation prévue à l'article 41 de la partie législative est adressée par le préfet de région au contrevenant, accompagnée d'un descriptif des travaux constatés. Elle fixe un délai de régularisation qui ne peut être inférieur à trois mois. Sont mineurs les travaux définis au même article. L'amende administrative ne peut être prononcée qu'en cas d'inexécution de la mise en demeure dans le délai imparti, dans la limite de 6 000 euros pour une personne physique et de 30 000 euros pour une personne morale. Les subventions publiques de restauration ou d'acquisition culturelle supérieures à 5 000 euros sont publiées en open data dans un délai de quinze jours à compter de leur attribution, avec mention du bénéficiaire, du montant et de l'objet. Le portail numérique de publication est désigné par arrêté du ministre chargé de la culture.
 
 
 **Article R. 20. Modalités de sécurité juridique des autorisations antérieures**

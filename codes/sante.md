@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -438,7 +438,7 @@ Sous réserve des compétences dévolues aux collectivités régies par les arti
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter du terme de la période de transition prévue à l'article 58, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve de ceux qui appliquent les dispositions maintenues en vigueur par le présent code.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés au terme de la période de transition prévue à l'article 58, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve de ceux qui appliquent les dispositions maintenues en vigueur par le présent code ou par un autre code minimal.
 
 
 **Article R. 2. Modalités de dépôt électronique et computation des délais**
@@ -466,7 +466,7 @@ Le professionnel remet une fiche d'information dont le contenu est fixé par arr
 
 **Article R. 6. Substances d'origine humaine (SoHO)**
 
-Le don volontaire et non rémunéré, la collecte, le contrôle, la conservation et la distribution du sang, des tissus, des cellules et des organes humains sont directement régis par le règlement (UE) 2024/1938 et le principe de non-patrimonialité du corps humain. Le prélèvement et la transplantation d'organes sont en outre régis par la directive 2010/53/UE, dans les conditions du titre III du livre II de la première partie du code antérieur maintenu par l'article 61. L'Autorité nationale de sécurité sanitaire est l'autorité compétente au sens de ces actes. Les établissements autorisés à exercer ces activités sont enregistrés auprès de l'Autorité, qui publie la liste actualisée en données ouvertes. Les délais d'autorisation et de renouvellement sont ceux fixés par le règlement précité.
+Le don volontaire et non rémunéré, la collecte, le contrôle, la conservation et la distribution du sang, des tissus et des cellules d'origine humaine sont directement régis par le règlement (UE) 2024/1938 et le principe de non-patrimonialité du corps humain. Le prélèvement et la transplantation d'organes sont régis par la directive 2010/53/UE, dans les conditions prévues à l'article 67 et par les dispositions du code antérieur qu'il maintient. L'Autorité nationale de sécurité sanitaire est l'autorité compétente au sens de ces actes. Les établissements autorisés à exercer ces activités sont enregistrés auprès de l'Autorité, qui publie la liste actualisée en données ouvertes. Les délais d'autorisation et de renouvellement sont ceux fixés par le règlement précité.
 
 
 **Article R. 7. Organisation de la prise en charge des demandes d'IVG**
@@ -489,7 +489,7 @@ Les contrôles sanitaires des eaux destinées à la consommation humaine sont r�
 
 **Article R. 10. Modalités de publication des indicateurs de qualité des soins**
 
-Les établissements publics et privés transmettent trimestriellement, dans un délai de trente jours après la fin du trimestre, les indicateurs de qualité, taux d'infections nosocomiales, délais d'attente et tarifs selon le format et le référentiel fixés par arrêté. La plateforme nationale unique agrège et publie ces données en données ouvertes. Les modalités de transmission, de contrôle de complétude et de correction des données sont fixées par arrêté. Les conditions techniques de réutilisation des données sont précisées par arrêté.
+Les établissements publics et privés transmettent chaque année à l'Autorité nationale de sécurité sanitaire, dans un délai de trente jours après la fin de l'année, les indicateurs de qualité, taux d'infections nosocomiales, délais d'attente et tarifs selon le format et le référentiel fixés par arrêté. L'Autorité agrège et publie ces données en données ouvertes sur une plateforme nationale unique, sans information permettant d'identifier un patient. Les modalités de transmission, de contrôle de complétude et de correction des données sont fixées par arrêté. Les conditions techniques de réutilisation des données sont précisées par arrêté.
 
 
 **Article R. 11. Accès aux études de santé**
@@ -509,7 +509,7 @@ Les épreuves de vérification des connaissances prévues à l'article 15 sont o
 
 **Article R. 14. Liberté d'installation et de cumul des praticiens**
 
-Tout professionnel de santé régulièrement qualifié s'installe librement sur l'ensemble du territoire national, choisit librement son mode d'exercice et peut exercer sur plusieurs sites. Aucune autorisation préalable d'installation, aucun quota territorial et aucune restriction au cumul d'activités ne peuvent être imposés. Le préfet publie chaque année, avec les représentants des soignants et les collectivités, la carte des territoires où l'offre de soins est insuffisante ; les conventions conclues avec les assureurs en tiennent compte conformément à l'article 16. Les infirmiers, pharmaciens, sages-femmes, masseurs-kinésithérapeutes, opticiens et orthoptistes peuvent recevoir directement les patients pour les soins courants, renouvellements d'ordonnances chroniques, vaccinations et bilans visuels relevant de leur champ de compétence. Ils prescrivent ou administrent les seuls produits et actes figurant, pour leur profession, sur la liste fixée par la présente partie réglementaire en application de l'article 17.
+Tout professionnel de santé régulièrement qualifié s'installe librement sur l'ensemble du territoire national, choisit librement son mode d'exercice et peut exercer sur plusieurs sites. Aucune autorisation préalable d'installation, aucun quota territorial et aucune restriction au cumul d'activités ne peuvent être imposés, sous réserve des règles applicables aux officines de pharmacie prévues aux articles 38 et 54. Le préfet de département publie par arrêté, tous les deux ans, après avis des soignants et des élus, la carte des territoires où l'offre de soins est insuffisante ; les conventions conclues avec les assureurs en tiennent compte conformément à l'article 16. Les infirmiers, pharmaciens, sages-femmes, masseurs-kinésithérapeutes, opticiens et orthoptistes peuvent recevoir directement les patients pour les soins courants, renouvellements d'ordonnances chroniques, vaccinations et bilans visuels relevant de leur champ de compétence. Ils prescrivent ou administrent les seuls produits et actes figurant, pour leur profession, sur la liste fixée par la présente partie réglementaire en application de l'article 17.
 
 
 **Article R. 15. Produits et actes prescrits ou administrés par certaines professions**
@@ -610,4 +610,4 @@ L'autorisation et la conduite des essais cliniques de médicaments sont directem
 
 **Article R. 29. Abrogation des articles réglementaires antérieurs et entrée en vigueur**
 
-À l'expiration de la période de transition prévue à l'article 58, sont abrogées les dispositions réglementaires antérieures du code de la santé publique (articles R, D et A), ainsi que les dispositions réglementaires contraires ou redondantes, sous réserve des dispositions réglementaires prises pour l'application des dispositions maintenues par le présent code, notamment des mesures de transposition de la directive 2013/59/Euratom, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article. La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, le premier jour du septième mois suivant sa promulgation, sous réserve des abrogations et dissolutions qui prennent effet au terme de la transition de dix-huit mois prévue à l'article 58.
+À l'expiration de la période de transition prévue à l'article 58, sont abrogées les dispositions réglementaires antérieures du code de la santé publique (articles R, D et A), ainsi que les dispositions réglementaires contraires ou redondantes, sous réserve des dispositions réglementaires maintenues en vigueur par le présent code ou par un autre code minimal et de celles prises pour l'application des dispositions qu'ils maintiennent en vigueur, notamment des mesures de transposition de la directive 2013/59/Euratom, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces codes. La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, le premier jour du septième mois suivant sa promulgation, sous réserve des abrogations et dissolutions qui prennent effet au terme de la transition de dix-huit mois prévue à l'article 58.

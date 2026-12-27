@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -1374,7 +1374,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 **Article R. 12. Rupture conventionnelle, précision des motifs et inaptitude médicale**
 
-1. La convention de rupture prévue à l'article 63 est écrite et signée par les deux parties ; chacune en reçoit un exemplaire. Après le délai de rétractation de quinze jours calendaires, la partie la plus diligente adresse la demande d'homologation à l'autorité administrative, qui dispose de quinze jours ouvrables ; son silence vaut homologation.
+1. La convention de rupture prévue à l'article 63 est écrite et signée par les deux parties ; chacune en reçoit un exemplaire. Après le délai de rétractation de quinze jours calendaires, la partie la plus diligente adresse la demande d'homologation à l'autorité administrative, qui dispose de quinze jours ouvrables ; son silence vaut homologation. Pour un salarié protégé, l'autorisation de l'inspection du travail remplace l'homologation.
 
 2. Le salarié peut, dans les quinze jours de la notification du licenciement, demander des précisions sur les motifs ; l'employeur répond dans les quinze jours de la réception de cette demande, par lettre recommandée ou remise contre récépissé.
 
@@ -1387,7 +1387,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 2. L'attestation peut être transmise à cet organisme par voie électronique, à partir des déclarations sociales nominatives déjà souscrites.
 
-3. Aucun autre document de fin de contrat n'est exigé ; les sommes versées à l'occasion de la rupture figurent sur le relevé de paie prévu à l'article 52.
+3. Aucun autre document de fin de contrat n'est exigé, sans préjudice du reçu pour solde de tout compte mentionné à l'article 70 ; les sommes versées à l'occasion de la rupture figurent sur le relevé de paie prévu à l'article 52.
 
 
 ### Livre III — Temps de travail, repos et congés
@@ -1404,7 +1404,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 **Article R. 15. Repos quotidien, repos hebdomadaire et plafond de 48 heures**
 
-1. Le suivi prévu à l'article R. 14 vérifie le respect des planchers européens impératifs : onze heures consécutives de repos quotidien, une pause d'au moins vingt minutes dès que le temps de travail quotidien atteint six heures, le repos hebdomadaire de l'article 42 (au plus six jours de travail par semaine et trente-cinq heures consécutives de repos, donné en principe le dimanche, les dérogations ne pouvant descendre sous une période de référence de quatorze jours) dix heures de travail par jour et quarante-huit heures par semaine au plus, sauf dérogations de l'article 38, paragraphe 1, pour la durée quotidienne et autorisation de l'article 39 pour la durée hebdomadaire, quarante-quatre heures en moyenne sur douze semaines, ou quarante-six dans les cas de l'article 38, paragraphe 2, et quarante-huit heures hebdomadaires en moyenne sur quatre mois, portés à six mois dans les activités mentionnées à l'article 50, paragraphe 1, ou à douze mois au plus par accord collectif.
+1. Le suivi prévu à l'article R. 14 vérifie le respect des planchers européens impératifs : onze heures consécutives de repos quotidien, une pause d'au moins vingt minutes dès que le temps de travail quotidien atteint six heures, le repos hebdomadaire de l'article 42 (au plus six jours de travail par semaine et trente-cinq heures consécutives de repos, donné en principe le dimanche, les dérogations ne pouvant descendre sous une période de référence de quatorze jours), dix heures de travail par jour et quarante-huit heures par semaine au plus, sauf dérogations de l'article 38, paragraphe 1, pour la durée quotidienne et autorisation de l'article 39 pour la durée hebdomadaire, quarante-quatre heures en moyenne sur douze semaines, ou quarante-six dans les cas de l'article 38, paragraphe 2, et quarante-huit heures hebdomadaires en moyenne sur quatre mois, portés à six mois dans les activités mentionnées à l'article 50, paragraphe 1, ou à douze mois au plus par accord collectif.
 
 2. En cas de dérogation sectorielle ou d'activité continue fondée sur l'article 50, le repos compensateur équivalent est attribué au plus tard dans les quatorze jours suivant la période concernée, sauf impossibilité objective donnant lieu à une protection appropriée.
 
@@ -1438,7 +1438,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 1. Le salarié informe l'employeur de la date prévue de l'accouchement au moins un mois à l'avance, et des dates et de la durée de chaque période du congé de paternité au moins un mois avant son début. La partie non obligatoire peut être fractionnée en deux périodes d'au moins cinq jours, prises dans les six mois de la naissance.
 
-2. Le salarié informe l'employeur au moins un mois avant le début du congé parental d'éducation ou du congé supplémentaire de naissance, sous réserve des délais plus courts prévus par les dispositions maintenues à l'article 103, et dès que possible pour le congé d'aidant, l'absence pour force majeure familiale ou un congé pour événement familial.
+2. Le salarié informe l'employeur au moins un mois avant le début du congé parental d'éducation ou du congé supplémentaire de naissance, sous réserve des délais plus courts prévus par les articles 36 et 107 et leurs décrets d'application, et dès que possible pour le congé d'aidant, l'absence pour force majeure familiale ou un congé pour événement familial.
 
 3. L'employeur qui refuse une demande de congé parental fractionné ou de formule souple de travail au sens de l'article 30 notifie une réponse écrite motivée par des raisons objectives de service dans un délai d'un mois.
 
@@ -1501,7 +1501,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 3. L'examen de reprise prévu à l'article 83 a lieu dans les huit jours de la reprise du travail après un congé de maternité, une absence pour maladie professionnelle, une absence d'au moins trente jours pour accident du travail ou une absence d'au moins soixante jours pour maladie ou accident non professionnel. L'examen de préreprise peut être demandé pour tout arrêt de plus de trente jours.
 
-4. Les modalités et la périodicité du suivi renforcé sont celles des dispositions maintenues à l'article 103.
+4. Les modalités et la périodicité du suivi renforcé sont fixées par les décrets en Conseil d'État pris pour l'application des articles 83 et 119.
 
 
 **Article R. 26. Travaux interdits aux jeunes travailleurs et aux femmes enceintes**
@@ -1529,14 +1529,14 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 2. Le vote a lieu à bulletin secret sous enveloppe ou par voie électronique.
 
-3. Le nombre de membres et les heures de délégation suivent les dispositions réglementaires maintenues par l'article 103, paragraphe 4, sauf stipulation du protocole préélectoral dans les limites de la loi.
+3. Le nombre de membres et les heures de délégation suivent les décrets en Conseil d'État pris pour l'application des articles 87, 89 et 114, sauf stipulation du protocole préélectoral dans les limites de la loi.
 
 
 **Article R. 29. Consultation du comité social et économique et heures de délégation**
 
 1. Dans les entreprises d'au moins cinquante salariés, l'employeur met à disposition du comité social et économique la base de données économiques, sociales et environnementales et lui transmet les informations nécessaires avant chaque consultation, par tout support numérique, avec un délai d'examen suffisant.
 
-2. Les réunions peuvent se tenir en visioconférence dans les conditions fixées par accord ou, à défaut, par les dispositions maintenues ; elles font l'objet d'un procès-verbal.
+2. Les réunions peuvent se tenir en visioconférence dans les conditions fixées par accord ou, à défaut, par les décrets en Conseil d'État pris pour l'application de l'article 114 ; elles font l'objet d'un procès-verbal, dans le respect des dispositions maintenues par l'article 103, paragraphe 4.
 
 3. Les heures de délégation de l'article 89 sont suivies par simple déclaration du représentant. De onze à quarante-neuf salariés, la délégation est reçue collectivement par l'employeur au moins une fois par mois.
 
@@ -1595,7 +1595,7 @@ Les parties au contrat de travail peuvent convenir, lors de la conclusion du con
 
 2. Elle met à disposition de chaque personne exécutant un travail une notice numérique claire décrivant les paramètres principaux des systèmes automatisés de surveillance ou de décision.
 
-3. Toute décision automatisée ayant une incidence sur les conditions de travail, notamment de restriction, suspension ou clôture de compte, fait, sur demande, l'objet d'un réexamen humain motivé dans un délai maximal de deux semaines à compter de la demande présentée via le canal sécurisé de la plateforme.
+3. Sans préjudice de l'interdiction des décisions de restriction, de suspension, de clôture de compte ou de licenciement prises exclusivement par un système automatisé prévue à l'article 2, paragraphe 5, toute décision automatisée ayant une incidence sur les conditions de travail fait, sur demande, l'objet d'un réexamen humain motivé dans un délai maximal de deux semaines à compter de la demande présentée via le canal sécurisé de la plateforme.
 
 
 **Article R. 36. Détachement transnational : déclaration préalable unique et personne de contact**

@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -244,12 +244,12 @@ Les anciens combattants et victimes de guerre, les militaires titulaires de la c
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve des dispositions dont les articles 22 et 42 de la partie législative prévoient le maintien.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve des dispositions dont les articles 18, 19, 28 et 42 de la partie législative prévoient le maintien et de celles nécessaires à l'application de l'article 43.
 
 
 **Article R. 2. Immatriculation numérique et agrément prudentiel**
 
-Les statuts des mutuelles sont déposés par voie électronique au registre national unique, par le guichet numérique unique mentionné à l'article R. 3. L'immatriculation est prononcée dans un délai de cinq jours ouvrés à compter de la réception d'un dossier complet. Toute mutuelle sollicitant un agrément pour la pratique d'opérations d'assurance, de réassurance ou de capitalisation adresse sa demande à l'Autorité de contrôle prudentiel et de résolution par ce même guichet. Sous réserve du régime prévu à l'article R. 11 pour les mutuelles relevant de l'article 13, l'Autorité statue dans un délai de trois mois à compter de la réception du dossier complet, conformément aux articles 18 à 24 de la directive 2009/138/CE.
+Les statuts des mutuelles sont déposés par voie électronique au registre national unique, par le guichet numérique unique mentionné à l'article R. 3. L'immatriculation est prononcée dans un délai de cinq jours ouvrés à compter de la réception d'un dossier complet. Toute mutuelle sollicitant un agrément pour la pratique d'opérations d'assurance ou de capitalisation adresse sa demande à l'Autorité de contrôle prudentiel et de résolution par ce même guichet. Sous réserve du régime prévu à l'article R. 11 pour les mutuelles relevant de l'article 13, l'Autorité statue dans un délai de trois mois à compter de la réception du dossier complet, conformément aux articles 18 à 24 de la directive 2009/138/CE.
 
 
 **Article R. 3. Démarches en ligne et délais de réponse**
@@ -267,7 +267,7 @@ La convocation, les documents préparatoires et les procès-verbaux sont mis à 
 
 **Article R. 5. Publication des frais de gestion et des rémunérations**
 
-Chaque mutuelle pratiquant des opérations d'assurance publie annuellement, au plus tard le 30 juin, sur son site internet et sur la plateforme open data de l'Autorité de contrôle prudentiel et de résolution, le pourcentage des cotisations reversé en prestations, le taux de frais de gestion et les rémunérations totales de ses dirigeants. Ces informations figurent également sur chaque avis d'échéance. Les données sont publiées dans un format électronique ouvert et réutilisable. Le défaut de publication donne lieu à une mise en demeure de l'Autorité, qui peut ensuite prononcer une sanction pécuniaire dans les conditions prévues à l'article 31 de la partie législative.
+Chaque mutuelle pratiquant des opérations d'assurance publie annuellement, au plus tard le 30 juin, sur son site internet et sur la plateforme open data de l'Autorité de contrôle prudentiel et de résolution, le pourcentage exact des cotisations reversé en prestations, le montant et la composition des frais de gestion et les rémunérations totales de ses dirigeants. Ces informations figurent également sur chaque avis d'échéance. Les données sont publiées dans un format électronique ouvert et réutilisable. Le défaut de publication donne lieu à une mise en demeure de l'Autorité, qui peut ensuite prononcer une sanction pécuniaire dans les conditions prévues à l'article 31 de la partie législative.
 
 
 **Article R. 6. Indépendance et compétence des dirigeants**
@@ -280,7 +280,7 @@ Les dirigeants effectifs et les administrateurs satisfont aux exigences de comp�
 
 **Article R. 7. Transformations, transferts, fusions et scissions**
 
-La demande d'autorisation de transformation ou de transfert de portefeuille prévue à l'article 34 est déposée par le guichet numérique unique mentionné à l'article R. 3. Les projets de fusion ou de scission sont notifiés à l'Autorité de contrôle prudentiel et de résolution par le même guichet. Le dossier comprend les statuts, l'état de solvabilité, le plan de transfert des engagements et, le cas échéant, l'avis des instances représentatives. L'Autorité de contrôle prudentiel et de résolution statue dans un délai de deux mois à compter de la réception d'un dossier complet. Le transfert de portefeuille exige une décision expresse ; pour la transformation, le silence vaut autorisation. La publication et l'information des adhérents prévues par l'article 39 de la directive 2009/138/CE sont effectuées selon les modalités fixées par arrêté.
+La demande d'autorisation de transformation ou de transfert de portefeuille prévue à l'article 34 est déposée par le guichet numérique unique mentionné à l'article R. 3. Les projets de fusion ou de scission sont notifiés à l'Autorité de contrôle prudentiel et de résolution par le même guichet. Le dossier comprend les statuts, l'état de solvabilité, le plan de transfert des engagements et, le cas échéant, l'avis des instances représentatives. Pour les transformations et les transferts de portefeuille, l'Autorité de contrôle prudentiel et de résolution statue dans un délai de deux mois à compter, pour les transformations, de la réception d'un dossier complet et, pour les transferts de portefeuille, de l'expiration du délai de deux mois imparti aux créanciers par l'avis publié au Journal officiel. Pour les fusions et scissions sans transfert de portefeuille, déclarées un mois avant leur réalisation définitive conformément à l'article 7, l'Autorité dispose de ce délai d'un mois pour s'y opposer. Le transfert de portefeuille exige une décision expresse ; pour la transformation, le silence vaut autorisation. La publication et l'information des adhérents prévues par l'article 39 de la directive 2009/138/CE sont effectuées selon les modalités fixées par arrêté.
 
 
 **Article R. 8. Modalités de la politique de placement et de gestion des risques**
@@ -310,7 +310,7 @@ Les établissements sanitaires, optiques, dentaires ou médico-sociaux gérés p
 
 4. Le fonds de garantie est égal au tiers de la marge de solvabilité exigée ; il ne peut être inférieur à 400 000 euros. La mutuelle qui ne constitue pas ce fonds de garantie peut satisfaire à cette exigence par une convention de substitution conclue avec une union ou une mutuelle agréée, qui se porte garante de l'intégralité de ses engagements.
 
-5. La mutuelle transmet chaque année par voie électronique, dans un délai de quatre mois après la clôture de l'exercice, un état de sa marge de solvabilité et de son fonds de garantie. Les mutuelles d'entraide bénévoles de proximité mentionnées à l'article 38 de la partie législative établissent cet état selon une comptabilité simplifiée.
+5. La mutuelle transmet chaque année par voie électronique, dans un délai de quatre mois après la clôture de l'exercice, un état de sa marge de solvabilité et de son fonds de garantie. Les petites mutuelles mentionnées aux articles 13 et 38 de la partie législative établissent cet état selon les allègements proportionnés prévus au même article 38.
 
 6. Lorsque les seuils de l'article 4 de la directive 2009/138/CE sont dépassés durant trois exercices consécutifs, ou lorsque la mutuelle sollicite le passeport européen, elle relève de plein droit de la directive dans les conditions prévues à l'article 13 de la partie législative.
 
@@ -325,17 +325,17 @@ Les transmissions de données de santé nécessaires à l'exécution du contrat 
 
 **Article R. 13. Modalités de présentation des garanties et de communication des tarifs**
 
-Les contrats présentent les garanties sous forme d'exemples chiffrés en euros réels sur les actes courants, permettant une comparaison directe, conformément à l'article 21 de la partie législative. Les documents tarifaires et contractuels sont mis à disposition sur support durable, y compris électronique. La mutuelle communique à l'Autorité de contrôle prudentiel et de résolution, sur demande, les conditions tarifaires et contractuelles dans un délai de quinze jours ouvrés. Les modalités de présentation des exemples chiffrés sont fixées par arrêté du ministre chargé de la mutualité.
+Les contrats présentent les garanties sous forme d'exemples chiffrés en euros réels sur les actes courants, permettant une comparaison directe, conformément à l'article 21 de la partie législative. Les documents tarifaires et contractuels sont mis à disposition sur support durable, y compris électronique. La mutuelle communique à l'Autorité de contrôle prudentiel et de résolution, sur demande, les conditions tarifaires et contractuelles dans un délai de quinze jours ouvrés. Les modalités de présentation des exemples chiffrés sont fixées par arrêté du ministre chargé de la sécurité sociale.
 
 
 **Article R. 14. Modalités techniques de la résiliation et du remboursement électroniques**
 
-La demande de résiliation est adressée par voie électronique via le guichet numérique unique de la mutuelle, selon un formulaire permettant sa réalisation en trois clics au plus. La mutuelle accuse réception électronique de la demande et notifie la date d'effet de la résiliation dans un délai maximal de trente jours. Les demandes de remboursement de frais de santé télétransmis sont traitées et les sommes versées sur le compte de l'adhérent dans un délai maximal de cinq jours ouvrés à compter de la réception de la demande complète.
+Sans préjudice du droit de l'adhérent de choisir un autre support durable conformément à l'article 27 de la partie législative, la demande de résiliation peut être adressée par voie électronique via le guichet numérique unique de la mutuelle, selon un formulaire permettant sa réalisation en trois clics au plus. La mutuelle accuse réception électronique de la demande et notifie la date d'effet de la résiliation dans un délai maximal de trente jours. Les demandes de remboursement de frais de santé télétransmis sont traitées et les sommes versées sur le compte de l'adhérent dans un délai maximal de cinq jours ouvrés à compter de la réception de la demande complète.
 
 
 **Article R. 15. Modalités de saisine du médiateur et de mise à disposition des documents d'information**
 
-La saisine du médiateur indépendant est adressée par voie électronique ou postale, gratuitement. Le médiateur statue dans un délai de trente jours à compter de la réception de la demande complète. Les documents d'information précontractuelle et de transparence sont fournis sur support durable, y compris électronique, selon les modalités prévues par la directive (UE) 2016/97. La mutuelle publie sur son site internet les coordonnées du médiateur, les modalités de saisine et le délai de traitement applicable.
+La saisine du médiateur indépendant est adressée par voie électronique ou postale, gratuitement. Le médiateur rend une proposition dans le délai prévu par le Code de la consommation minimal à compter de la réception de la demande complète. Les documents d'information précontractuelle et de transparence sont fournis sur support durable, y compris électronique, selon les modalités prévues par la directive (UE) 2016/97. La mutuelle publie sur son site internet les coordonnées du médiateur, les modalités de saisine et le délai de traitement applicable.
 
 
 ### Livre V — Supervision, résolution et contentieux

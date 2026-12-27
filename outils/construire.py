@@ -14,7 +14,7 @@ assert {c["code"] for c in codes} >= {*COMPARES, *TESTES}
 for c in codes: c["etat"] = 2 if c["code"] in COMPARES else int(c["code"] in TESTES)
 ETATS = ["Ébauche. Ce code n'a été ni comparé article par article à l'ancien droit, ni testé sur des décisions de justice. Des erreurs et des oublis sont probables.",
  "Ébauche. Ce code a été testé sur vingt décisions de justice, mais n'a pas été comparé article par article à l'ancien droit. Des erreurs et des oublis sont probables.",
- "Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche."]
+ "Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister."]
 LAT = "QUATERDECIES|QUINDECIES|SEXDECIES|SEPTDECIES|OCTODECIES|NOVODECIES|DUODECIES|TERDECIES|UNDECIES|QUINQUIES|SEPTIES|DECIES|SEXIES|OCTIES|NONIES|VICIES|QUATER|TER|BIS"
 def lis(n):
     m = re.match(r"^(LO|L|R|D|A)(?=\d)", n); p = m[1] if m else ""
@@ -89,7 +89,7 @@ if "--pdf" in sys.argv:
          Paragraph(f"{val['NL']} articles de loi et {val['NR']} articles réglementaires.", pt),
          Paragraph(f"Contribution citoyenne indépendante. Les choix politiques suivent les positions publiques de David Lisnard, relevées au {DATE_POS}. Ni David Lisnard ni Nouvelle Énergie n'ont demandé, relu ou approuvé ce travail.", pt),
          Paragraph("Textes rédigés avec une intelligence artificielle, sans relecture par un juriste. Ils ne valent pas conseil juridique. Une partie de l'ancien droit reste applicable par renvoi : la table de concordance du site dit ce que devient chaque ancien article de loi.", pt),
-         Paragraph("Les 50 parties législatives ont été comparées article par article à l'ancien droit par une intelligence artificielle, puis confrontées à 3 617 décisions de justice réelles. Les parties réglementaires restent des ébauches, hormis des ajustements ciblés.", pt), PageBreak(), Paragraph("Sommaire", h1), toc]
+         Paragraph("Les 50 parties législatives ont été comparées article par article à l'ancien droit par une intelligence artificielle, puis confrontées à 3 617 décisions de justice réelles. Les 50 parties réglementaires ont été alignées sur ces parties législatives, sans comparaison article par article aux anciens textes réglementaires.", pt), PageBreak(), Paragraph("Sommaire", h1), toc]
     for c in codes:
         F.append(PageBreak()); q = Paragraph(e(c["titre"]), h1); q.cle = c["code"]; F += [q, Paragraph(e(ETATS[c["etat"]]), pt)]
         for k, t, p in (("loi", "Partie législative", ""), ("reglement", "Partie réglementaire", "R. ")):

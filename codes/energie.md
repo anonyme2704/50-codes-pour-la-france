@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -454,7 +454,7 @@ La demande de changement de fournisseur est transmise par voie électronique au 
 
 **Article R. 5. Agrégateurs indépendants et publication des informations**
 
-L'agrégateur indépendant exerce son activité sans déclaration ni autorisation préalable. Il accède aux données de comptage du client qu'il représente avec l'accord de celui-ci, dans les conditions de l'article 15 de la partie législative. Les gestionnaires de réseaux publient en données ouvertes les informations nécessaires à la conclusion des contrats d'achat direct, selon un format et une périodicité fixés par l'autorité de régulation.
+L'agrégateur indépendant exerce son activité sans déclaration ni autorisation préalable, sous réserve de l'agrément technique prévu à l'article 13 de la partie législative pour les opérateurs d'effacement. Il accède aux données de comptage du client qu'il représente avec l'accord de celui-ci, dans les conditions de l'article 15 de la partie législative. Les gestionnaires de réseaux publient en données ouvertes les informations nécessaires à la conclusion des contrats d'achat direct, selon un format et une périodicité fixés par l'autorité de régulation.
 
 
 **Article R. 6. Modalités de raccordement des installations d'autoconsommation**
@@ -474,7 +474,7 @@ Le fournisseur adresse au client en situation d'impayé, avant toute réduction 
 
 **Article R. 9. Modalités de déclaration des fournisseurs et de désignation du fournisseur de dernier recours**
 
-La déclaration d'activité de fourniture est adressée à l'autorité de régulation. Elle mentionne l'identité du fournisseur et est accompagnée des justificatifs de ses capacités financières et de sa stratégie de couverture. L'autorité accuse réception dans un délai de quinze jours et peut demander des compléments dans un délai de trente jours. La procédure de désignation du fournisseur de dernier recours, les critères d'évaluation et le calendrier de candidature sont fixés par délibération publiée de l'autorité de régulation.
+La déclaration d'activité de fourniture est adressée à l'autorité de régulation. Elle mentionne l'identité du fournisseur et est accompagnée des justificatifs de ses capacités financières et de sa stratégie de couverture. L'autorité accuse réception dans un délai de quinze jours et peut demander des compléments dans un délai de trente jours. La procédure de désignation du fournisseur de dernier recours, les critères d'évaluation et le calendrier de candidature sont fixés par arrêté du ministre chargé de l'énergie pris après avis de l'autorité de régulation.
 
 
 ### Livre III — Réseaux, régulation et solidarité
@@ -482,7 +482,7 @@ La déclaration d'activité de fourniture est adressée à l'autorité de régul
 
 **Article R. 10. Modalités de publication des capacités d'accueil et de délivrance des propositions de raccordement**
 
-Les gestionnaires de réseaux publient en ligne et en temps réel, selon un format fixé par l'autorité de régulation, la capacité d'accueil disponible par poste et les tarifs d'utilisation. La proposition technique et financière de raccordement est délivrée dans les délais maximaux prévus à l'article 25 de la partie législative, à compter de la réception d'une demande complète au regard de la liste de pièces figurant dans la procédure de traitement des demandes de raccordement approuvée par l'autorité de régulation. Lorsque la demande est incomplète, le gestionnaire le signale au demandeur dans un délai de huit jours en indiquant les pièces manquantes. Ces délais ne peuvent être prorogés. Le dépassement injustifié donne lieu à la pénalité prévue à l'article 25, selon le barème publié par l'autorité de régulation.
+Les gestionnaires de réseaux publient en ligne et en temps réel, selon un format fixé par l'autorité de régulation, la capacité d'accueil disponible par poste et les tarifs d'utilisation. La proposition technique et financière de raccordement est délivrée dans les délais maximaux prévus à l'article 25 de la partie législative, à compter de la réception d'une demande complète au regard de la liste de pièces figurant dans la procédure de traitement des demandes de raccordement approuvée par l'autorité de régulation. Lorsque la demande est incomplète, le gestionnaire le signale au demandeur dans un délai de huit jours en indiquant les pièces manquantes. Ces délais ne peuvent être prorogés. Le dépassement injustifié donne lieu à la pénalité prévue à l'article 25, selon le barème fixé par décret.
 
 
 **Article R. 11. Modalités de publication des coûts et délais de raccordement**
@@ -497,7 +497,7 @@ La demande d'autorisation unique des ouvrages de transport d'électricité prév
 
 **Article R. 13. Modalités de saisine du comité de règlement des différends et de procédure contradictoire**
 
-1. La saisine du comité indépendant de règlement des différends s'effectue par voie électronique ou postale, accompagnée des pièces justifiant le différend. Le comité accuse réception dans un délai de sept jours et statue dans un délai maximal de deux mois à compter de la saisine.
+1. La saisine du comité de règlement des différends et des sanctions s'effectue par voie électronique ou postale, accompagnée des pièces justifiant le différend. Le comité accuse réception dans un délai de sept jours et statue dans le délai maximal de deux mois à compter de la saisine, sous réserve des prolongations prévues à l'article 47 de la partie législative.
 
 2. La mise en demeure prévue à l'article 45 de la partie législative fixe un délai de régularisation qui ne peut être inférieur à un mois, sauf dans les cas que cet article exclut.
 
@@ -536,7 +536,7 @@ La demande d'autorisation d'une installation nucléaire civile est adressée au 
 
 **Article R. 19. Modalités de déclaration des stocks pétroliers et de transmission des données de marché**
 
-Les opérateurs déclarent à l'entité centrale de stockage, selon le formulaire et la périodicité fixés par arrêté du ministre chargé de l'énergie, les quantités de stocks pétroliers d'urgence détenues ou mises à disposition, ainsi que les importations journalières nettes moyennes. L'entité centrale de stockage et l'administration peuvent contrôler les stocks déclarés sur pièces et, dans les conditions de l'article 8 de la partie législative, sur place. Les opérateurs transmettent à l'autorité de régulation les données de transaction requises par le règlement (UE) n° 1227/2011 selon les formats d'échange fixés par délibération publiée.
+Les opérateurs déclarent à l'entité centrale de stockage, selon le formulaire et la périodicité fixés par arrêté du ministre chargé de l'énergie, les quantités de stocks pétroliers d'urgence détenues ou mises à disposition, ainsi que les importations journalières nettes moyennes. L'entité centrale de stockage et l'administration peuvent contrôler les stocks déclarés sur pièces ; le contrôle sur place est exercé par les agents assermentés désignés par le ministre chargé de l'énergie dans les conditions de l'article 8 de la partie législative. Les opérateurs transmettent à l'autorité de régulation les données de transaction requises par le règlement (UE) n° 1227/2011 selon les formats d'échange fixés par délibération publiée.
 
 
 ### Livre V — Sobriété, bâtiments et obligations européennes
@@ -549,7 +549,7 @@ Les entreprises soumises à l'audit énergétique prévu à l'article 37 de la p
 
 **Article R. 21. Modalités de déclaration des consommations et de justification de l'installation des compteurs individuels**
 
-L'État et les organismes publics transmettent annuellement au ministre chargé de l'énergie, selon un format fixé par arrêté de ce ministre, les données de consommation finale d'énergie et de surface rénovée des bâtiments chauffés ou refroidis nécessaires au suivi des objectifs de l'article 40 de la partie législative. Dans les immeubles collectifs, le bailleur qui n'installe pas de compteurs individuels de chauffage ou de refroidissement au motif que leur installation n'est pas techniquement faisable ou pas économiquement rentable tient à la disposition de l'autorité administrative une note simplifiée exposant ce motif.
+L'État et les organismes publics, à l'exception des forces armées et des administrations de l'État servant à des fins de défense nationale, transmettent tous les deux ans au ministre chargé de l'énergie, selon un format fixé par arrêté de ce ministre, les données de consommation finale d'énergie et de surface rénovée des bâtiments chauffés ou refroidis nécessaires au suivi des objectifs de l'article 40 de la partie législative. Dans les immeubles collectifs, le bailleur qui n'installe pas de compteurs individuels de chauffage ou de refroidissement au motif que leur installation n'est pas techniquement faisable ou pas économiquement rentable tient à la disposition de l'autorité administrative une note simplifiée exposant ce motif.
 
 
 **Article R. 22. Modalités d'accès ouvert aux réseaux de transport et sites de stockage géologique de CO2**
@@ -567,7 +567,7 @@ L'autorité de régulation publie annuellement en données ouvertes, selon un fo
 
 **Article R. 24. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code de l'énergie, sous réserve de celles prises pour l'application des articles que les articles 3, 4, 16, 17 et 53 de la partie législative maintiennent et de celles nécessaires à l'application de ses articles 52 à 63, qui demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement, et notamment de celles relatives aux définitions, à la police des installations, aux servitudes, aux expropriations, aux concessions de distribution, aux missions des gestionnaires de réseaux de distribution, y compris les dispositifs de comptage communicants, aux obligations de service public et à la transposition du droit de l'Union non reprise dans le présent code. Les délibérations et décisions réglementaires de la Commission de régulation de l'énergie demeurent en vigueur dans les conditions du même article. Les dispositions abrogées demeurent applicables aux contrats, litiges et instances mentionnés aux 2 et 3 de l'article 50.
+Sont abrogées les dispositions réglementaires antérieures du code de l'énergie, sous réserve de celles prises pour l'application des articles que les articles 3, 4, 16, 17 et 53 de la partie législative maintiennent et de celles nécessaires à l'application de ses articles 52 à 63, qui demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement, et notamment de celles relatives aux définitions, à la police des installations, aux servitudes, aux expropriations, aux concessions de distribution, aux missions des gestionnaires de réseaux de distribution, y compris les dispositifs de comptage communicants, aux obligations de service public et à la transposition du droit de l'Union non reprise dans le présent code. Les délibérations et décisions réglementaires de la Commission de régulation de l'énergie demeurent en vigueur dans les conditions de l'article 49 de la partie législative. Les dispositions abrogées demeurent applicables aux contrats, litiges et instances mentionnés aux 2 et 3 de l'article 50.
 
 
 **Article R. 25. Entrée en vigueur**

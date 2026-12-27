@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -360,7 +360,7 @@ IV. — Les contrats conclus ou engagés avant l'entrée en vigueur du présent 
 
 1. Le guichet numérique unique national est accessible gratuitement et en continu. Au-dessus des seuils européens, les documents de la consultation sont mis à disposition, les candidatures et offres transmises et les échanges effectués par voie électronique via ce guichet ou tout dispositif conforme aux annexes du règlement d'exécution (UE) 2019/1783.
 
-2. Les données essentielles mentionnées à l'article 11 sont publiées en données ouvertes dans un délai de quinze jours à compter de la notification du contrat ou de l'avenant.
+2. Les données essentielles mentionnées à l'article 11 sont publiées en données ouvertes dans un délai de deux mois à compter de la notification du contrat ou de l'avenant.
 
 3. Pour l'application de l'article 55, ces données sont publiées sur le guichet numérique unique dans un fichier au format ouvert JSON ou CSV, encodé en UTF-8 et librement réutilisable sous licence ouverte. Chaque contrat y est identifié par un identifiant unique et comporte au moins : l'identification de l'acheteur, l'objet, le numéro SIRET ou l'identifiant du titulaire, le montant hors taxes, la durée, la date de notification et, le cas échéant, l'objet, le montant et la date de chaque avenant.
 
@@ -390,7 +390,7 @@ Les critères d'attribution et leur pondération sont indiqués dans les documen
 
 **Article R. 7. Modalités de notification et de conservation des pièces**
 
-L'acheteur notifie sans délai à chaque candidat et soumissionnaire les décisions d'attribution ou de déclaration sans suite. Au-dessus des seuils européens, sur demande écrite d'un soumissionnaire ayant présenté une offre recevable, il communique par écrit, dans un délai de quinze jours, les motifs du rejet, les caractéristiques et avantages relatifs de l'offre retenue et le nom de l'attributaire. Pour chaque marché d'un montant égal ou supérieur aux seuils européens, il établit un rapport succinct conforme à l'article 84 de la directive 2014/24/UE et conserve une copie du contrat pendant toute sa durée et au minimum trois ans à compter de l'attribution.
+L'acheteur notifie sans délai à chaque candidat et soumissionnaire les décisions d'attribution ou de déclaration sans suite. Sur demande écrite de tout candidat ou soumissionnaire dont la candidature ou l'offre a été rejetée, il communique par écrit, dans un délai de quinze jours à compter de la réception de la demande, les motifs du rejet, les caractéristiques et avantages relatifs de l'offre retenue et le nom de l'attributaire. Pour chaque marché d'un montant égal ou supérieur aux seuils européens, il établit un rapport succinct conforme à l'article 84 de la directive 2014/24/UE et conserve une copie du contrat pendant toute sa durée et au minimum trois ans à compter de l'attribution.
 
 
 **Article R. 8. Modalités d'exécution, de sous-traitance et de modification des marchés**
@@ -434,7 +434,7 @@ Au-dessus des seuils européens, la conclusion du marché ou de la concession ne
 
 **Article R. 14. Modalités procédurales des référés précontractuel et contractuel**
 
-Avant la signature, tout opérateur ayant intérêt à conclure le contrat et susceptible d'être lésé par un manquement aux obligations de publicité et de mise en concurrence peut saisir le juge des référés. La saisine suspend la signature du contrat jusqu'à la décision du juge, qui statue dans un délai de vingt jours. Après la signature, le juge peut prononcer l'absence d'effets du contrat ou une sanction alternative dans les cas prévus à l'article 48 ; le recours est introduit dans les délais fixés par cet article.
+Avant la signature, tout opérateur ayant intérêt à conclure le contrat et susceptible d'être lésé par un manquement aux obligations de publicité et de mise en concurrence peut saisir le juge des référés. La saisine suspend la signature du contrat jusqu'à la décision du juge, qui statue dans un délai de vingt jours. Après la signature, le juge prononce la nullité ou l'absence d'effets du contrat, ou une sanction alternative, dans les cas prévus à l'article 48 ; le recours est introduit dans les délais fixés par cet article.
 
 
 **Article R. 15. Modalités procédurales du recours en contestation de validité**
@@ -468,7 +468,7 @@ L'acheteur prend les mesures appropriées pour prévenir, détecter et corriger 
 
 **Article R. 19. Modalités de réservation de marchés et de preuve des conditions de participation**
 
-L'acheteur peut, sans jamais y être contraint, réserver un marché ou un lot à des ateliers protégés ou à des opérateurs économiques dont l'objectif principal est l'intégration sociale et professionnelle de personnes handicapées ou défavorisées, dès lors qu'au moins 30 % de leur personnel appartient à ces catégories. Les conditions de participation sont proportionnées ; le chiffre d'affaires minimal exigé ne peut excéder le double de la valeur estimée du marché, sauf circonstances dûment justifiées liées aux risques particuliers du contrat. La capacité peut être attestée par une déclaration sur l'honneur établie sous toute forme. Aucun quota ni objectif chiffré national ne peut être imposé.
+L'acheteur peut, sans jamais y être contraint, réserver un marché ou un lot à des ateliers protégés ou à des opérateurs économiques dont l'objectif principal est l'intégration sociale et professionnelle de personnes handicapées ou défavorisées, dès lors qu'au moins 50 % de leur personnel appartient à ces catégories. Les conditions de participation sont proportionnées ; le chiffre d'affaires minimal exigé ne peut excéder le double de la valeur estimée du marché, sauf circonstances dûment justifiées liées aux risques particuliers du contrat. La capacité peut être attestée par une déclaration sur l'honneur établie sous toute forme. Aucun quota ni objectif chiffré national ne peut être imposé.
 
 
 **Article R. 20. Modalités de recours aux procédures amiables et à l'arbitrage**
@@ -481,7 +481,7 @@ Les parties à un marché public ou à une concession peuvent recourir, sans aut
 
 **Article R. 21. Modalités de notification et de publication des modifications et résiliations de concessions**
 
-Les concessions peuvent être modifiées sans nouvelle mise en concurrence et résiliées dans les conditions prévues à l'article 42. Les modifications et résiliations sont notifiées au concessionnaire. Les avenants sont publiés en données ouvertes dans un délai de quinze jours à compter de leur notification, dans les conditions de l'article 11 et de l'article R. 2.
+Les concessions peuvent être modifiées sans nouvelle mise en concurrence et résiliées dans les conditions prévues à l'article 42. Les modifications et résiliations sont notifiées au concessionnaire. Les avenants sont publiés en données ouvertes dans un délai de deux mois à compter de leur notification, dans les conditions de l'article 11 et de l'article R. 2.
 
 
 ### Livre I — Dispositions générales

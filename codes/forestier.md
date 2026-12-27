@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -290,7 +290,7 @@ Le plan simple de gestion est déposé sur le portail numérique unique forestie
 
 **Article R. 4. Coupes sanitaires, éclaircies et choix des essences**
 
-Les coupes sanitaires de bois dépérissants, chablis, éclaircies et coupes de sécurisation sont libres et ne requièrent ni déclaration ni autorisation préalable. Le propriétaire choisit librement les essences de renouvellement adaptées au sol et au climat local, à l'exclusion des espèces invasives avérées. En cas d'attaque sanitaire grave, notamment de scolytes ou de nématode du pin, les coupes d'évacuation et les traitements autorisés au niveau européen s'exécutent sans délai.
+Les coupes sanitaires de bois dépérissants, chablis, éclaircies et coupes de sécurisation sont libres et ne requièrent ni déclaration ni autorisation préalable, sous réserve des dispositions de l'article 4. Le propriétaire choisit librement les essences de renouvellement adaptées au sol et au climat local, à l'exclusion des espèces invasives avérées. En cas d'attaque sanitaire grave, notamment de scolytes ou de nématode du pin, les coupes d'évacuation et les traitements autorisés au niveau européen s'exécutent sans délai.
 
 
 **Article R. 5. Instruction des demandes de défrichement**
@@ -305,7 +305,7 @@ La création et l'entretien des chemins de débardage et pistes forestières sur
 
 **Article R. 7. Ventes de bois, contrats et crédits carbone**
 
-Les propriétaires privés et publics vendent leurs coupes de bois de gré à gré, par contrat pluriannuel d'approvisionnement ou par enchères électroniques libres. Les ventes de bois public sont ouvertes sans quota discriminatoire aux scieries et transformateurs européens. Les crédits carbone volontaires issus de boisements ou de gestion durable peuvent être certifiés et cédés selon des standards indépendants, sans agrément national. Les contrats en cours demeurent valables jusqu'à leur terme.
+Les propriétaires privés vendent leurs coupes de bois de gré à gré, par contrat pluriannuel d'approvisionnement ou par enchères électroniques libres ; les ventes de coupes dans les bois et forêts relevant du régime forestier sont faites à la diligence de l'Office national des forêts conformément à l'article 8. Les ventes de bois public sont ouvertes sans quota discriminatoire aux scieries et transformateurs européens. Les crédits carbone volontaires issus de boisements ou de gestion durable peuvent être certifiés et cédés selon des standards indépendants, sans agrément national. Les contrats en cours demeurent valables jusqu'à leur terme.
 
 
 **Article R. 8. Réparation des dégâts forestiers de grand gibier**
@@ -323,7 +323,7 @@ Les bois et forêts des communes et collectivités qui relèvent du régime fore
 
 **Article R. 10. Forêts domaniales : équilibre financier, données ouvertes et cession des parcelles isolées**
 
-L'Office national des forêts gère les forêts domaniales de l'État à l'équilibre financier. Ses comptes et les volumes récoltés par massif sont publiés chaque année en données ouvertes sur le portail numérique unique. Les cartes d'inventaire forestier, d'aléa incendie et de desserte sont publiées gratuitement en données ouvertes. Les parcelles domaniales isolées de moins de cinquante hectares coûteuses à gérer peuvent être cédées aux enchères publiques après publicité, à un prix qui ne peut être inférieur à la valeur vénale estimée par l'autorité compétente.
+L'Office national des forêts gère les forêts domaniales de l'État à l'équilibre financier. Ses comptes et les volumes récoltés par massif sont publiés chaque année en données ouvertes sur le portail numérique unique. Les cartes d'inventaire forestier, d'aléa incendie et de desserte sont publiées gratuitement en données ouvertes. Les parcelles boisées domaniales isolées d'une contenance inférieure à 150 hectares remplissant les conditions prévues à l'article 21 peuvent être cédées aux enchères publiques après publicité, à un prix qui ne peut être inférieur à la valeur vénale estimée par l'autorité compétente.
 
 
 **Article R. 11. Manifestations sportives en forêt publique**
@@ -341,7 +341,7 @@ La création et l'entretien des pistes de défense des forêts contre l'incendie
 
 **Article R. 13. Exécution et contrôle des obligations de débroussaillement**
 
-L'arrêté préfectoral classant la commune à risque d'incendie est notifié aux propriétaires et publié sur le portail numérique unique forestier. Le délai d'exécution des travaux de débroussaillement est de douze mois à compter de cette notification. L'accès aux fonds voisins fait l'objet d'une information du propriétaire concerné quinze jours avant les travaux. Le contrôle est effectué par les agents habilités dans les six mois suivant l'expiration du délai. Les travaux sont dispensés de formalité préalable, sous réserve de l'article 46.
+L'arrêté conjoint des ministres chargés de la forêt, de l'environnement et de la sécurité civile classant la commune à risque d'incendie est porté à la connaissance des propriétaires et publié sur le portail numérique unique forestier. Le délai d'exécution des travaux de débroussaillement est de douze mois à compter de cette notification. L'accès aux fonds voisins fait l'objet d'une information du propriétaire concerné quinze jours avant les travaux. Le contrôle est effectué par les agents habilités dans les six mois suivant l'expiration du délai. Les travaux sont dispensés de formalité préalable, sous réserve du III de l'article 24 et de l'article 46.
 
 
 **Article R. 14. Période de risque extrême et manquements déclaratifs**
@@ -380,7 +380,7 @@ Le bilan triennal est publié sur le portail numérique unique forestier dans un
 
 **Article R. 19. Abrogation des dispositions réglementaires antérieures**
 
-Conformément à l'article 44 de la partie législative, les dispositions réglementaires du code forestier antérieur sont abrogées. Demeurent applicables, dans les conditions prévues à cet article, les articles L. 211-1, L. 211-2, L. 212-1 à L. 212-4, L. 214-1 à L. 214-14, L. 224-1, L. 124-5, L. 124-6, L. 131-1 à L. 131-9, L. 133-1, L. 133-2, L. 134-2 à L. 134-4, L. 141-1 à L. 144-1, L. 243-1 à L. 243-3, L. 312-1, L. 342-1, L. 221-1 à L. 221-8, L. 321-1 à L. 321-12, sous réserve de l'article 17, ainsi que L. 341-5 à L. 341-7 du code forestier antérieur. Les dispositions réglementaires antérieures prises pour l'application de ces articles demeurent applicables, dans leur rédaction en vigueur la veille de l'entrée en vigueur du présent code, jusqu'à leur remplacement, conformément à l'article 44. L'abrogation est sans effet sur les décisions individuelles prises antérieurement.
+Conformément à l'article 44 de la partie législative, les dispositions réglementaires du code forestier antérieur sont abrogées. Demeurent applicables, dans les conditions prévues à cet article, les articles L. 211-1, L. 211-2, L. 212-1 à L. 212-4, L. 214-1 à L. 214-14, L. 224-1, L. 124-5, L. 124-6, L. 131-1 à L. 131-9, L. 133-1, L. 133-2, L. 134-2 à L. 134-4, L. 243-1 à L. 243-3, L. 312-1, L. 342-1, L. 221-1 à L. 221-8 ainsi que L. 341-5 à L. 341-7 du code forestier antérieur. Les dispositions réglementaires antérieures prises pour l'application de ces articles demeurent applicables, dans leur rédaction en vigueur la veille de l'entrée en vigueur du présent code, jusqu'à leur remplacement, conformément à l'article 44. L'abrogation est sans effet sur les décisions individuelles prises antérieurement.
 
 
 **Article R. 20. Entrée en vigueur et dispositions transitoires**

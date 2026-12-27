@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -337,7 +337,7 @@ Le présent code entre en vigueur six mois après sa promulgation. Des décrets 
 
 **Article R. 2. Portail numérique de la justice civile**
 
-Le portail numérique unique de la justice civile permet le dépôt, la notification et la consultation des actes de procédure, des pièces et des décisions. Il est accessible en permanence et garantit l'intégrité, la confidentialité et l'horodatage des échanges conformément au règlement (UE) n° 910/2014. Les personnes physiques non représentées peuvent demander un accès papier ; le greffe y procède dans un délai de cinq jours ouvrés. L'indisponibilité du portail est constatée par son gestionnaire, qui en publie les dates et heures de début et de fin ; le délai qui expire pendant l'indisponibilité est prorogé dans les conditions prévues à l'article 12 de la partie législative, et l'acte peut alors être accompli par tout moyen permettant d'en établir la date.
+Le portail numérique unique de la justice civile permet le dépôt, la notification et la consultation des actes de procédure, des pièces et des décisions. Il est accessible en permanence et garantit l'intégrité, la confidentialité et l'horodatage des échanges conformément au règlement (UE) n° 910/2014. La voie électronique étant subordonnée au consentement exprès des personnes non représentées qui n'y sont pas légalement tenues, celles qui recourent à l'accès papier en bénéficient de droit ; lorsqu'elles demandent la remise sur support papier d'actes ou de pièces du portail, le greffe y procède dans un délai de cinq jours ouvrés. L'indisponibilité du portail est constatée par son gestionnaire, qui en publie les dates et heures de début et de fin ; le délai qui expire pendant l'indisponibilité est prorogé dans les conditions prévues à l'article 12 de la partie législative, et l'acte peut alors être accompli par tout moyen permettant d'en établir la date.
 
 
 **Article R. 3. Modalités de computation et de prorogation des délais**
@@ -370,7 +370,7 @@ La requête numérique simple est déposée sur le portail unique au moyen du fo
 
 **Article R. 8. Modalités de traitement numérique de l'injonction de payer**
 
-La requête numérique d'injonction de payer est déposée sur le portail unique avec la facture ou le contrat justifiant la créance, en format PDF/A. Le greffe enregistre la requête et la transmet au juge dans les deux jours ouvrés ; le juge statue dans les quinze jours. L'ordonnance est signifiée au débiteur ; elle ne peut lui être notifiée par voie électronique que dans les conditions de l'article 15. L'opposition est formée au moyen du formulaire numérique du greffe, qui enregistre la déclaration et convoque les parties à une audience dans les trente jours. Le greffe verse au dossier numérique les pièces de la procédure.
+La requête numérique d'injonction de payer est déposée sur le portail unique avec tout document probant justifiant la créance, en format PDF/A. Le greffe enregistre la requête et la transmet au juge dans les deux jours ouvrés ; le juge statue dans les quinze jours. L'ordonnance est signifiée au débiteur ; elle ne peut lui être signifiée par voie électronique que dans les conditions de l'article 15. L'opposition est formée au moyen du formulaire numérique du greffe, qui enregistre la déclaration et convoque les parties à une audience dans les trente jours. Le greffe verse au dossier numérique les pièces de la procédure.
 
 
 **Article R. 9. Modalités de dépôt et de notification des requêtes en référé**
@@ -410,12 +410,12 @@ La partie qui invoque une nullité dépose sur le portail unique un mémoire pr�
 
 **Article R. 16. Modalités de dépôt et de format des conclusions**
 
-Les conclusions sont déposées sur le portail unique dans un format structuré et synthétique, avec un bordereau de pièces numérotées, en distinguant formellement les moyens nouveaux dans les écritures ultérieures. Le greffe horodate le dépôt et le verse au dossier numérique. Les conclusions déposées après la clôture sont écartées d'office, sous réserve des écritures que le juge déclare recevables par décision motivée dans les cas prévus à l'article 21 de la partie législative. La demande de production de pièces ou le moyen relevé d'office est notifié par le greffe par voie numérique. L'amende civile est prononcée dans les conditions de l'article 6, après que l'intéressé a été mis en mesure de présenter ses observations, par décision motivée notifiée aux parties.
+Les conclusions sont déposées sur le portail unique dans un format structuré et synthétique, avec un bordereau de pièces numérotées, en distinguant formellement les moyens nouveaux dans les écritures ultérieures. Le greffe horodate le dépôt et le verse au dossier numérique. Les conclusions déposées après la clôture sont écartées d'office, sous réserve des écritures recevables de plein droit ou déposées après révocation de l'ordonnance de clôture par décision motivée dans les cas prévus à l'article 21 de la partie législative. La demande de production de pièces ou le moyen relevé d'office est notifié par le greffe par voie numérique. L'amende civile est prononcée dans les conditions de l'article 6, après que l'intéressé a été mis en mesure de présenter ses observations, par décision motivée notifiée aux parties.
 
 
 **Article R. 17. Modalités d'exercice des pouvoirs du juge de la mise en état**
 
-Le juge de la mise en état consigne dans le dossier numérique les mesures d'instruction ordonnées, les provisions accordées et les sanctions prononcées. L'amende civile est prononcée dans les conditions de l'article 6 de la partie législative, par ordonnance motivée notifiée par le greffe par voie numérique. Les ordonnances sont versées au dossier numérique et mentionnées dans le calendrier de procédure. Lorsqu'elles sont susceptibles d'appel, l'appel est formé par déclaration déposée sur le portail unique dans les conditions et délais prévus à l'article 39. Le greffe transmet le dossier à la cour dans les trois jours ouvrés.
+Le juge de la mise en état consigne dans le dossier numérique les mesures d'instruction ordonnées, les provisions accordées et les sanctions prononcées. L'amende civile est prononcée dans les conditions de l'article 6 de la partie législative, par ordonnance motivée notifiée par le greffe par voie numérique. Les ordonnances sont versées au dossier numérique et mentionnées dans le calendrier de procédure. Lorsqu'elles sont susceptibles d'appel, l'appel est formé par déclaration déposée sur le portail unique dans le délai de quinze jours prévu à l'article 23 et selon les conditions prévues à l'article 39. Le greffe transmet le dossier à la cour dans les trois jours ouvrés.
 
 
 **Article R. 18. Modalités de dépôt des demandes d'intervention et de jonction**
@@ -425,12 +425,12 @@ La demande d'intervention est formée par conclusions déposées sur le portail 
 
 **Article R. 19. Modalités de mise à disposition, de prononcé et de rectification du jugement**
 
-Le jugement est versé au dossier numérique et mis à disposition au greffe dans le délai cible de trente jours prévu à l'article 33 de la partie législative. Le greffe notifie aux parties la date de mise à disposition par voie électronique. La requête en rectification est déposée sur le portail unique au moyen du formulaire prévu ; le greffe la transmet au juge, qui statue sans audience dans les quinze jours. La décision rectificative est versée au dossier numérique et notifiée dans les deux jours. Le greffe mentionne la rectification en marge du jugement.
+Le jugement est versé au dossier numérique et mis à disposition au greffe dans le délai cible de trente jours prévu à l'article 33 de la partie législative. Le greffe notifie aux parties la date de mise à disposition par voie électronique. La requête en rectification est déposée sur le portail unique au moyen du formulaire prévu ; le greffe la transmet au juge, qui statue, après avoir entendu les parties ou celles-ci appelées, dans le délai cible de quinze jours. La décision rectificative est versée au dossier numérique et notifiée dans les deux jours. Le greffe mentionne la rectification en marge du jugement.
 
 
 **Article R. 20. Modalités de liquidation de l'astreinte et d'exécution provisoire**
 
-La demande de liquidation de l'astreinte est déposée sur le portail unique avec les pièces établissant l'inexécution. Le greffe la transmet au juge de l'exécution, qui statue dans les trente jours par décision notifiée par voie numérique. La décision de première instance mentionne expressément le caractère exécutoire à titre provisoire ou la décision motivée de l'écarter. Le greffe verse au dossier numérique la mention d'exécution provisoire. Les décisions exclues de l'exécution provisoire par l'article 36 sont identifiées dans le dossier, sauf décision spécialement motivée.
+La demande de liquidation de l'astreinte est déposée sur le portail unique avec les pièces établissant l'inexécution. Le greffe la transmet au juge de l'exécution ou, dans les cas prévus à l'article 35, au juge qui l'a ordonnée, qui statue dans les trente jours par décision notifiée par voie numérique. La décision de première instance mentionne expressément le caractère exécutoire à titre provisoire ou la décision motivée de l'écarter. Le greffe verse au dossier numérique la mention d'exécution provisoire. Les décisions exclues de plein droit de l'exécution provisoire par l'article 36 sont identifiées dans le dossier.
 
 
 **Article R. 21. Modalités de liquidation des dépens et des frais d'avocat**
@@ -440,7 +440,7 @@ La demande de somme au titre des frais non compris dans les dépens est déposé
 
 **Article R. 22. Modalités de constatation de la péremption d'instance**
 
-Le greffe tient un registre numérique des instances et signale au juge de la mise en état celles dans lesquelles aucune diligence n'a été accomplie pendant deux ans. Le juge constate la péremption par ordonnance, après avis aux parties notifié par voie numérique au moins quinze jours avant. L'ordonnance est versée au dossier numérique et notifiée aux parties. Lorsqu'elle est susceptible d'appel, l'appel est formé par déclaration déposée sur le portail unique dans les conditions et délais prévus à l'article 39 de la partie législative.
+Le greffe tient un registre numérique des instances et signale au juge de la mise en état celles dans lesquelles aucune diligence n'a été accomplie pendant deux ans. Le juge constate la péremption par ordonnance, après avis aux parties notifié par voie numérique au moins quinze jours avant. L'ordonnance est versée au dossier numérique et notifiée aux parties. Lorsqu'elle est susceptible d'appel, l'appel est formé par déclaration déposée sur le portail unique dans le délai de quinze jours prévu à l'article 23 et selon les conditions prévues à l'article 39 de la partie législative.
 
 
 ### Livre III — Voies de recours
@@ -466,7 +466,7 @@ Le pourvoi en cassation est déposé sur le portail unique avec une copie de la 
 
 **Article R. 26. Modalités de saisine du médiateur, d'homologation et d'exequatur**
 
-La demande de médiation est déposée sur le portail unique avec l'accord des parties et le nom du médiateur choisi. Le greffe notifie la désignation par voie numérique. La demande d'homologation ou d'apposition de la formule exécutoire est déposée sur le portail avec l'accord contresigné par avocats ; le greffe y procède dans les quinze jours. La demande d'exequatur d'une sentence arbitrale est déposée avec la sentence et la convention d'arbitrage ; le juge statue par ordonnance non contradictoire dans les quinze jours. Le greffe verse au dossier numérique les pièces et décisions.
+La demande de médiation est déposée sur le portail unique avec l'accord des parties et le nom du médiateur choisi. Le greffe notifie la désignation par voie numérique. La demande d'homologation judiciaire est déposée sur le portail avec l'accord et transmise au juge, qui statue dans un délai cible de quinze jours ; lorsque l'accord est contresigné par les avocats de chacune des parties, la demande d'apposition de la formule exécutoire est déposée sur le portail et le greffier y procède dans le même délai. La demande d'exequatur d'une sentence arbitrale est déposée avec la sentence et la convention d'arbitrage ; le juge statue par ordonnance non contradictoire dans les quinze jours. Le greffe verse au dossier numérique les pièces et décisions.
 
 
 ### Livre V — Dispositions finales

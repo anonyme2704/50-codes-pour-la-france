@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -286,7 +286,7 @@ Le présent code s'applique sous réserve :
 
 **Article R. 1. Textes d'application**
 
-1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire par un acte contraignant de l'Union européenne ou par les dispositions maintenues à l'article R. 20.
+1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire, par un acte contraignant de l'Union européenne ou par les dispositions maintenues à l'article R. 20.
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
@@ -318,12 +318,12 @@ La demande d'accès aux informations patrimoniales prévue à l'article 10 est a
 
 **Article R. 6. Modalités de notification électronique et de traitement de la saisie-attribution bancaire**
 
-La saisie-attribution sur compte bancaire est notifiée à l'établissement teneur de compte par voie électronique sécurisée, au moyen de la plateforme mentionnée à l'article 39. L'attribution de la créance disponible au créancier saisissant prend effet à la réception de cette notification, sous réserve du solde bancaire insaisissable. L'établissement déclare au commissaire de justice, dans un délai de deux jours ouvrés, les sommes disponibles au jour de la notification. Le montant forfaitaire du minimum vital légal mentionné à l'article 13 est égal au montant de base, hors composante logement, de l'Allocation sociale unique applicable à un foyer composé d'une seule personne ou, jusqu'au déploiement de celle-ci, au montant forfaitaire du revenu de solidarité active applicable au même foyer. Le débiteur peut désigner, auprès de l'un de ses établissements teneurs de compte, le compte sur lequel le solde bancaire insaisissable est laissé. À défaut de désignation, il est laissé sur le compte visé par la première saisie notifiée au cours du mois. Les établissements concernés s'informent par la plateforme mentionnée à l'article 39, afin que le solde ne soit laissé qu'une fois par débiteur et par mois. Sauf suspension prévue à l'article 15 de la partie législative, les fonds sont reversés au créancier dans un délai de quinze jours après l'expiration du délai de contestation d'un mois ; la contestation formée dans ce délai diffère le paiement, sauf décision du juge. La notification au tiers saisi d'une décision ordonnant la mainlevée met immédiatement fin à l'effet attributif et libère sans délai les sommes saisies.
+La saisie-attribution sur compte bancaire est notifiée à l'établissement teneur de compte par voie électronique sécurisée, au moyen de la plateforme mentionnée à l'article 39. L'attribution de la créance disponible au créancier saisissant prend effet à la réception de cette notification, sous réserve du solde bancaire insaisissable. L'établissement déclare au commissaire de justice, dans un délai de deux jours ouvrés, les sommes disponibles au jour de la notification. Le montant forfaitaire du minimum vital légal mentionné à l'article 13 est égal au montant de base, hors composante logement, de l'Allocation sociale unique applicable à un foyer composé d'une seule personne ou, jusqu'au déploiement de celle-ci, au montant forfaitaire du revenu de solidarité active applicable au même foyer. Le débiteur peut désigner, auprès de l'un de ses établissements teneurs de compte, le compte sur lequel le solde bancaire insaisissable est laissé. À défaut de désignation, il est laissé sur le compte visé par la saisie et, en cas de pluralité de comptes saisis simultanément, au regard de l'ensemble des soldes créditeurs. Les établissements concernés s'informent par la plateforme mentionnée à l'article 39 afin d'assurer la mise à disposition du solde bancaire insaisissable à chaque saisie, au regard de l'ensemble des soldes créditeurs. Sauf suspension prévue à l'article 15 de la partie législative, les fonds sont reversés au créancier dans un délai de quinze jours après l'expiration du délai de contestation d'un mois ; la contestation formée dans ce délai diffère le paiement, sauf décision du juge. La notification au tiers saisi d'une décision ordonnant la mainlevée met immédiatement fin à l'effet attributif et libère sans délai les sommes saisies.
 
 
 **Article R. 7. Modalités de la saisie-vente et de la vente aux enchères numériques**
 
-Le commandement de payer est signifié par le commissaire de justice, qui mentionne le délai de huit jours et les modalités de vente amiable. Le débiteur dispose de trente jours à compter de la saisie pour vendre amiablement les biens sous le contrôle du commissaire de justice. À défaut, la vente aux enchères est organisée dans un délai maximal de quinze jours sur la plateforme numérique nationale, selon les modalités techniques fixées par arrêté du ministre de la justice. Le produit de la vente est reversé ou distribué dans les conditions prévues à l'article 26 et à l'article R. 13.
+Le commandement de payer est signifié par le commissaire de justice, qui mentionne le délai de huit jours et les modalités de vente amiable. Le débiteur dispose d'un délai d'un mois à compter de la saisie pour vendre amiablement les biens sous le contrôle du commissaire de justice. À défaut, la vente aux enchères est organisée dans un délai maximal de quinze jours sur la plateforme numérique nationale, selon les modalités techniques fixées par arrêté du ministre de la justice. Le produit de la vente est reversé ou distribué dans les conditions prévues à l'article 26 et à l'article R. 13.
 
 
 **Article R. 8. Saisie des rémunérations et barème des fractions saisissables**
@@ -357,7 +357,7 @@ Le commandement de saisie immobilière est publié au registre foncier numériqu
 
 **Article R. 11. Modalités de présentation et de traitement des demandes de saisie conservatoire**
 
-La demande d'autorisation de saisie conservatoire ou de sûreté judiciaire est présentée au juge au moyen du téléservice désigné par arrêté du ministre de la justice, accompagnée des pièces justificatives fixées par arrêté. Le juge statue sous quarante-huit heures. La saisie conservatoire européenne des comptes bancaires est mise en œuvre conformément au règlement (UE) n° 655/2014, au moyen des formulaires et selon les modalités techniques fixés par arrêté. Les motifs de refus, de suspension ou de limitation sont ceux prévus par ce règlement. Les modalités de notification au débiteur sont précisées par arrêté.
+La demande d'autorisation de saisie conservatoire ou de sûreté judiciaire est présentée au juge au moyen du téléservice désigné par arrêté du ministre de la justice, accompagnée des pièces justifiant le principe de créance et les circonstances susceptibles d'en menacer le recouvrement. Le juge statue sous quarante-huit heures. La saisie conservatoire européenne des comptes bancaires est mise en œuvre conformément au règlement (UE) n° 655/2014, au moyen des formulaires et selon les modalités techniques fixés par arrêté. Les motifs de refus, de suspension ou de limitation sont ceux prévus par ce règlement. Les modalités de notification au débiteur sont précisées par arrêté.
 
 
 **Article R. 12. Modalités de la saisie-appréhension et de la remise forcée**
@@ -380,7 +380,7 @@ Dans les cas prévus au I de l'article 29, le préfet est saisi par voie électr
 
 **Article R. 15. Modalités du commandement de quitter les lieux et de l'appréciation des délais**
 
-Le commandement de quitter les lieux prévu à l'article 28 est signifié par le commissaire de justice. Lorsqu'il porte sur un lieu habité, il mentionne le délai de deux mois prévu à l'article 28 et la possibilité de demander les délais de l'article 32. Le commissaire de justice saisit le préfet en vue du relogement. Du 1er novembre au 31 mars, il est sursis à l'expulsion, sauf relogement assuré dans les conditions de l'article 30. Le commissaire de justice constate le relogement au vu des éléments produits. En cas de contestation, le juge de l'exécution, saisi par la partie la plus diligente, statue. Ce sursis ne bénéficie pas aux occupants entrés à l'aide de manœuvres, menaces, voies de fait ou contrainte et n'ouvre aucun droit à indemnité. Les délais supplémentaires sont accordés dans les conditions de l'article 32.
+Le commandement de quitter les lieux prévu à l'article 28 est signifié par le commissaire de justice. Lorsqu'il porte sur un lieu habité, il mentionne le délai de deux mois prévu à l'article 28 et la possibilité de demander les délais de l'article 32. Le commissaire de justice saisit le préfet en vue du relogement. Du 1er novembre au 31 mars, il est sursis à l'expulsion, sauf relogement assuré dans les conditions de l'article 30. Le commissaire de justice constate le relogement au vu des éléments produits. En cas de contestation, le juge de l'exécution, saisi par la partie la plus diligente, statue. Ce sursis ne s'applique pas lorsque l'expulsion a été prononcée en raison d'une introduction sans droit ni titre dans le domicile d'autrui à l'aide de manœuvres, menaces, voies de fait ou contrainte ; pour les autres lieux, le juge peut le supprimer ou le réduire. Le sursis n'ouvre aucun droit à indemnité. Les délais supplémentaires sont accordés dans les conditions de l'article 32.
 
 
 ### Livre IV — Contentieux de l'exécution
@@ -388,7 +388,7 @@ Le commandement de quitter les lieux prévu à l'article 28 est signifié par le
 
 **Article R. 16. Saisine, convocation et délais devant le juge de l'exécution**
 
-La saisine du juge de l'exécution s'effectue au moyen du téléservice désigné par arrêté du ministre de la justice, accompagnée des pièces du dossier fixées par arrêté. Le juge statue dans un délai maximal de trente jours après convocation et audition des parties, dans le respect du principe du contradictoire. Les modalités de convocation et de notification des décisions sont fixées par arrêté. La liquidation des astreintes est prononcée dans le même délai de trente jours, selon les modalités de calcul et de notification fixées par arrêté.
+La saisine du juge de l'exécution s'effectue au moyen du téléservice désigné par arrêté du ministre de la justice, accompagnée des pièces utiles au soutien de la demande. Le juge statue dans un délai maximal de trente jours après convocation et audition des parties, dans le respect du principe du contradictoire. Les modalités de convocation et de notification des décisions sont fixées par arrêté. La liquidation des astreintes est prononcée dans le même délai de trente jours, selon les modalités de calcul et de notification fixées par arrêté.
 
 
 **Article R. 17. Saisine du juge, information du parquet et échéancier**
@@ -403,7 +403,7 @@ L'autorisation spéciale du juge de pratiquer une mesure d'exécution entre ving
 
 **Article R. 19. Modalités de publication en données ouvertes et de publicité légale numérique**
 
-Le ministère de l'intérieur et le ministère de la justice publient chaque trimestre en données ouvertes, par département, le délai moyen d'octroi du concours de la force publique, le taux d'exécution des expulsions et le montant des indemnisations versées, selon les formats et modalités techniques fixés par arrêté du ministre de la justice. Les publicités légales de ventes forcées et d'enchères s'effectuent sur le portail national numérique gratuit selon les modalités de publication fixées par arrêté. Les modalités de publication sont fixées par arrêté du ministre de la justice.
+Le ministère de l'intérieur et le ministère de la justice publient chaque trimestre en données ouvertes, par département, le délai moyen d'octroi du concours de la force publique, le taux d'exécution des expulsions et le montant des indemnisations versées, selon les formats et modalités techniques fixés par arrêté du ministre de la justice. Les publicités légales de ventes forcées et d'enchères s'effectuent sur le portail national numérique gratuit selon les modalités fixées par arrêté du ministre de la justice.
 
 
 ### Livre V — Dispositions finales

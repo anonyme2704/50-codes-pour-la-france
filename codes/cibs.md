@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -335,7 +335,7 @@ I. Sont perçues selon les assiettes et tarifs votés en loi de finances : la ta
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve des dispositions dont les articles 2, 3, 15, 19, 27, 28, 30, 44, 46 et 47 de la partie législative prévoient le maintien.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve des dispositions dont les articles 4, 30, 35, 37, 44, 46 et 47 de la partie législative prévoient le maintien.
 
 
 **Article R. 2. Modalités de dépôt des demandes d'agrément et de rescrit**
@@ -358,12 +358,12 @@ Les exclusions, exonérations et tarifs réduits prévus aux articles 16, 18, 19
 
 **Article R. 5. Contrôle de la destination des produits marqués**
 
-Les tarifs prévus à l'article 19 pour la navigation maritime et pour les travaux agricoles et forestiers s'appliquent selon les modalités, de livraison de produits marqués ou de remboursement, des articles que cet article maintient et de leurs dispositions réglementaires. Le fournisseur conserve pendant trois ans les justificatifs de la destination des produits livrés. L'administration peut contrôler a posteriori la destination effective des produits.
+Les tarifs prévus à l'article 19 pour la navigation maritime et pour les travaux agricoles et forestiers s'appliquent par livraison de produits marqués ou par remboursement, dans les conditions prévues à l'article 52 de la partie législative et par la directive 2003/96/CE. Le fournisseur conserve pendant trois ans les justificatifs de la destination des produits livrés. L'administration peut contrôler a posteriori la destination effective des produits.
 
 
 **Article R. 6. Attestation d'utilisation et justificatifs de durabilité**
 
-L'exonération du carburéacteur fourni pour la navigation aérienne autre que l'aviation de tourisme privée s'applique à la livraison à l'exploitant aérien ; le fournisseur conserve l'attestation d'utilisation remise par l'exploitant. Les biocarburants satisfaisant aux critères de durabilité de la directive (UE) 2018/2001 bénéficient du tarif réduit fixé en loi de finances, dans les conditions de l'article 20 de la partie législative, sur justification de la conformité à ces critères. L'administration peut contrôler ces justifications a posteriori dans le délai de prescription prévu à l'article 36.
+L'exonération du carburéacteur fourni pour la navigation aérienne internationale commerciale s'applique à la livraison à l'exploitant aérien ; le fournisseur conserve l'attestation d'utilisation remise par l'exploitant. Les biocarburants satisfaisant aux critères de durabilité de la directive (UE) 2018/2001 bénéficient du tarif réduit fixé en loi de finances, dans les conditions de l'article 20 de la partie législative, sur justification de la conformité à ces critères. L'administration peut contrôler ces justifications a posteriori dans le délai de prescription prévu à l'article 36.
 
 
 ### Livre III — Accises sur les alcools, boissons alcooliques et tabacs
@@ -381,7 +381,7 @@ Les petites exploitations viticoles, brasseries artisanales et PME entrepositair
 
 **Article R. 9. Échéance et contenu de la déclaration trimestrielle simplifiée**
 
-La déclaration numérique simplifiée unique prévue à l'article 25 de la partie législative est déposée au plus tard le quinzième jour du mois suivant le trimestre écoulé. Elle mentionne les quantités produites, les quantités mises à la consommation et les droits dus. Les droits sont acquittés dans les conditions prévues à l'article 47.
+La déclaration numérique simplifiée unique prévue à l'article 25 de la partie législative est déposée au plus tard le quinzième jour du mois suivant le trimestre écoulé. Elle mentionne les quantités produites, les quantités mises à la consommation et les droits dus. Les droits sont acquittés dans les conditions prévues à l'article 50 et, à titre transitoire, à l'article 47.
 
 
 **Article R. 10. Modalités techniques de traçabilité électronique**

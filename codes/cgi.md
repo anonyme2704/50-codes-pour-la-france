@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -617,7 +617,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 2. Conformément à l'article 49, la doctrine publiée obéit à une opposabilité asymétrique : elle ne peut fonder aucune obligation, imposition ni sanction ; le contribuable de bonne foi peut s'en prévaloir au jour de l'opération.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions abrogées par l'article 59 sont abrogés à la date d'entrée en vigueur du présent code, à l'exception de ceux qui assurent l'application des dispositions maintenues par la partie législative.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions abrogées par l'article 59 sont abrogés à la date d'entrée en vigueur du présent code, à l'exception de ceux qui assurent l'application des dispositions maintenues par la partie législative ou par un autre code minimal.
 
 
 **Article R. 2. Portail fiscal numérique**
@@ -706,7 +706,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 **Article R. 11. Intégration fiscale et fusions**
 
-1. L'option pour la consolidation fiscale des groupes détenus à au moins 95 % prévue à l'article 18 s'effectue par notification électronique unique de la société mère sur le portail mentionné à l'article R. 2 avant la clôture de l'exercice, accompagnée de la liste des filiales intégrées et de leur accord dématérialisé.
+1. L'option pour la consolidation fiscale des groupes détenus à au moins 95 % prévue à l'article 18 s'effectue par notification électronique unique de la société mère sur le portail mentionné à l'article R. 2 dans le délai prévu à l'article 18, accompagnée de la liste des filiales intégrées et de leur accord dématérialisé.
 
 2. Les opérations de fusion, scission, apport partiel d'actifs et échange d'actions bénéficient directement de la neutralité fiscale de la directive 2009/133/CE mentionnée à l'article 18, sans agrément préalable, sauf pour le transfert des déficits dans les cas prévus par l'article 16, ni formulaires papier redondants.
 
@@ -726,7 +726,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 1. Les obligations déclaratives afférentes à l'impôt minimal mondial de 15 % prévu à l'article 21 s'appliquent exclusivement aux entités constitutives des groupes dont le chiffre d'affaires consolidé atteint au moins 750 000 000 euros, au strict périmètre de la directive (UE) 2022/2523.
 
-2. La déclaration d'information GloBE est déposée au format numérique standardisé de l'Union européenne sur le portail mentionné à l'article R. 2, sans formulaires papier supplémentaires ; le dépôt par l'entité mère ultime dans un État membre dispensant les entités françaises de tout dépôt redondant.
+2. La déclaration d'information GloBE est déposée au format numérique standardisé de l'Union européenne sur le portail mentionné à l'article R. 2, sans formulaires papier supplémentaires ; le dépôt par l'entité mère ultime dans un État membre dispense les entités françaises de tout dépôt redondant.
 
 3. Les petites, moyennes et entreprises de taille intermédiaire situées sous le seuil de 750 000 000 euros sont intégralement dispensées de toute déclaration ou attestation négative.
 
@@ -758,7 +758,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 2. Conformément à l'article 28, le remboursement est versé automatiquement par virement bancaire dans un délai maximal de trente jours calendaires à compter de la réception horodatée de la déclaration.
 
-3. Au-delà de trente jours, des intérêts moratoires au taux légal courent et sont versés automatiquement au profit de l'entreprise sans démarche supplémentaire. La suspension de ce délai pour contrôle de la réalité du crédit, plafonnée à soixante jours, exige une décision motivée notifiée sur le portail.
+3. Au-delà de trente jours, des intérêts moratoires au taux prévu à l'article 56 courent et sont versés automatiquement au profit de l'entreprise sans démarche supplémentaire. La suspension de ce délai pour contrôle de la réalité du crédit, plafonnée à soixante jours, exige une décision motivée notifiée sur le portail.
 
 
 **Article R. 17. Facturation électronique**
@@ -783,7 +783,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 1. L'immatriculation et la déclaration des ventes à distance de biens et de services aux consommateurs dans l'Union européenne prévues à l'article 30 s'effectuent directement sur l'interface dédiée aux guichets uniques européens OSS et IOSS intégrée au portail mentionné à l'article R. 2, un seul versement couvrant l'ensemble des États membres de consommation.
 
-2. Pour les opérations soumises à l'auto-liquidation B2B dans les secteurs sensibles limitativement énumérés à l'article 31, le prestataire ou vendeur émet une facture hors taxes portant la mention « Autoliquidation — article 31 ».
+2. Pour les opérations soumises à l'auto-liquidation B2B dans les cas prévus à l'article 31, le prestataire ou vendeur émet une facture hors taxes portant la mention « Autoliquidation — article 31 ».
 
 3. L'acheteur assujetti liquide et déduit simultanément la taxe sur sa déclaration périodique unique mentionnée à l'article R. 15.
 
@@ -838,7 +838,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 **Article R. 25. Vérification de comptabilité des petites entreprises**
 
-1. L'avis préalable de vérification prévu à l'article 51 est notifié au moins quinze jours avant la première intervention et mentionne les exercices contrôlés, les impôts visés et la faculté de se faire assister d'un conseil de son choix.
+1. Sauf le cas d'un contrôle inopiné prévu à l'article 51, l'avis préalable de vérification est notifié au moins quinze jours avant la première intervention et mentionne les exercices contrôlés, les impôts visés et la faculté de se faire assister d'un conseil de son choix.
 
 2. La durée de trois mois de la vérification sur place des petites entreprises, prévue à l'article 51, dans les limites de chiffre d'affaires et sous les exceptions que cet article retient, se décompte de la première à la dernière intervention sur place.
 
@@ -849,7 +849,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 1. Lorsque, au cours d'une vérification de comptabilité, l'administration demande la communication de la comptabilité, l'entreprise peut la remettre sous la forme du fichier des écritures comptables mentionné à l'article R. 8, par le portail sécurisé prévu à l'article R. 2 ; aucune copie papier des livres comptables ne peut être exigée.
 
-2. L'administration notifie au contribuable tout acte interrompant ou suspendant le délai de prescription de trois ans, ou le délai allongé en cas d'activité occulte, de revenus étrangers non déclarés ou de plainte pour fraude fiscale, fixés à l'article 50, en précisant le fondement légal et la date d'effet.
+2. L'administration notifie au contribuable tout acte interrompant ou suspendant le délai de prescription de trois ans, ou le délai allongé en cas d'activité occulte, de fausse domiciliation à l'étranger, de comptes, contrats ou structures détenus à l'étranger et non déclarés ou de plainte pour fraude fiscale, fixés à l'article 50, en précisant le fondement légal et la date d'effet.
 
 
 **Article R. 27. Visites domiciliaires et saisies informatiques sur ordonnance du JLD**
@@ -883,7 +883,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 1. Pour l'application de l'article 56, la somme allouée au contribuable ayant obtenu gain de cause au titre de ses frais exposés est fixée par le juge, dans les conditions de l'article 31 du Code de justice administrative minimal ou de l'article 37 du Code de procédure civile minimal, selon la complexité du litige et les justificatifs produits, sans pouvoir excéder les frais justifiés.
 
-2. Le contribuable peut saisir gratuitement en ligne le médiateur fiscal indépendant mentionné à l'article 57, qui rend un avis motivé dans un délai de trente jours ; cette saisine suspend les délais de recours contentieux.
+2. Le contribuable peut saisir gratuitement en ligne le médiateur fiscal indépendant mentionné à l'article 57, qui rend un avis motivé dans un délai de trente jours .
 
 3. Toute demande de transaction sur les pénalités déposée sur le portail prévu à l'article R. 2 reçoit une proposition écrite motivée dans un délai de trente jours.
 
@@ -899,7 +899,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 **Article R. 32. Coopération administrative fiscale européenne**
 
-1. Les échanges automatiques et sur demande d'informations fiscales prévus à l'article 54 s'effectuent exclusivement selon les schémas numériques harmonisés de la directive 2011/16/UE et de ses modifications en vigueur, sans aucune obligation déclarative nationale excédant le strict périmètre du droit de l'Union.
+1. Les échanges automatiques et sur demande d'informations fiscales avec les autres États membres de l'Union européenne prévus à l'article 54 s'effectuent exclusivement selon les schémas numériques harmonisés de la directive 2011/16/UE et de ses modifications en vigueur, sans aucune obligation déclarative nationale excédant le strict périmètre du droit de l'Union.
 
 2. Les déclarations transmises par les institutions financières, plateformes numériques ou intermédiaires s'effectuent par dépôt électronique unique sur le portail mentionné à l'article R. 2, qui assure la transmission interopérable aux autres États membres.
 
@@ -920,7 +920,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 **Article R. 34. Abrogation des annexes et de la partie réglementaire**
 
-1. Sont abrogés, à la date d'entrée en vigueur du présent code, les deux mille sept cent quatre articles réglementaires composant les annexes I, II, III et IV du code général des impôts et la partie réglementaire du livre des procédures fiscales, sous réserve de ceux que l'article 63 maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article, et de ceux nécessaires à l'application des dispositions que les autres articles de la partie législative, ou un autre code minimal, maintiennent.
+1. Sont abrogés, à la date d'entrée en vigueur du présent code, les deux mille sept cent quatre articles réglementaires composant les annexes I, II, III et IV du code général des impôts et la partie réglementaire du livre des procédures fiscales, sous réserve des procédures en cours mentionnées au II de l'article 63 et des dispositions réglementaires nécessaires à l'application des dispositions que la partie législative ou un autre code minimal maintient en vigueur.
 
 2. Les commentaires et instructions publiés au BOFiP suivent le régime du 3 de l'article R. 1.
 
@@ -929,7 +929,7 @@ II. — Conformément à la directive 2010/24/UE, l'administration fiscale fran�
 
 **Article R. 35. Entrée en vigueur et revue triennale**
 
-1. La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le 1er janvier de la deuxième année suivant sa promulgation conformément à l'article 60. Les dispositions maintenues par l'article 63 demeurent applicables dans les conditions et limites de durée fixées par cet article.
+1. La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le 1er janvier de la deuxième année suivant sa promulgation conformément à l'article 60.
 
 2. Le portail fiscal numérique unique prévu à l'article R. 2 et les interfaces de facturation électronique mentionnées à l'article R. 17 sont ouverts en préproduction au moins six mois avant l'entrée en vigueur.
 

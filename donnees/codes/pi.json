@@ -387,7 +387,7 @@
    "num": 4,
    "livre": "Livre II — Droit d'auteur et droits voisins",
    "titre": "Rémunération du prêt public en bibliothèque",
-   "texte": "La rémunération du prêt public en bibliothèque prévue à l'article 3 de la partie législative comprend deux parts. La part à la charge de l'État est fixée à 1,50 euro par usager inscrit dans les bibliothèques accueillant du public pour le prêt et à 1 euro par usager inscrit dans les bibliothèques des établissements d'enseignement supérieur. Le nombre d'usagers inscrits est établi chaque année par le ministre chargé de la culture. La seconde part, versée par les fournisseurs des bibliothèques, est égale à 6 % du prix public de vente hors taxes des livres achetés pour le prêt. La rémunération est versée à l'organisme de gestion collective agréé à cet effet par le ministre chargé de la culture, qui la répartit à parts égales entre les auteurs et les éditeurs."
+   "texte": "La rémunération du prêt public en bibliothèque prévue aux articles 3 et 59 de la partie législative comprend deux parts. La part à la charge de l'État est fixée à 1,50 euro par usager inscrit dans les bibliothèques accueillant du public pour le prêt, à l'exception des bibliothèques scolaires, et à 1 euro par usager inscrit dans les bibliothèques des établissements d'enseignement supérieur. Le nombre d'usagers inscrits est établi chaque année par le ministre chargé de la culture. La seconde part, versée par les fournisseurs des bibliothèques, est égale à 6 % du prix public de vente hors taxes des livres achetés pour le prêt. La rémunération est versée à un ou plusieurs organismes de gestion collective agréés à cet effet par le ministre chargé de la culture, qui la répartissent à parts égales entre les auteurs et les éditeurs à raison des achats de livres effectués par les bibliothèques, sous réserve de la part pouvant être affectée aux cotisations de retraite complémentaire des auteurs dans les conditions prévues à l'article 59 de la partie législative."
   },
   {
    "num": 5,
@@ -417,13 +417,13 @@
    "num": 9,
    "livre": "Livre III — Brevets et certificats complémentaires",
    "titre": "Dépôt électronique et examen des demandes de brevet",
-   "texte": "La demande de brevet est déposée par voie électronique auprès de l'INPI, qui délivre un accusé de réception dans un délai de deux jours ouvrés. L'INPI établit un rapport de recherche d'antériorité dans un délai de six mois à compter du dépôt. L'opposition prévue à l'article 24 est formée par voie électronique dans un délai de neuf mois suivant la délivrance du brevet. Les pièces justificatives sont produites dans un délai de deux mois suivant la notification. Les délais de réponse aux notifications de l'INPI sont de deux mois, prorogeables une fois pour une durée identique."
+   "texte": "La demande de brevet est déposée par voie électronique auprès de l'INPI, qui délivre un accusé de réception dans un délai de deux jours ouvrés. L'INPI établit un rapport de recherche d'antériorité dans un délai de six mois à compter du dépôt. L'opposition prévue à l'article 24 est formée par voie électronique dans un délai de neuf mois suivant la publication au Bulletin officiel de la propriété industrielle de la mention de la délivrance du brevet. Les pièces justificatives sont produites dans un délai de deux mois suivant la notification. Les délais de réponse aux notifications de l'INPI sont de deux mois, prorogeables une fois pour une durée identique."
   },
   {
    "num": 10,
    "livre": "Livre III — Brevets et certificats complémentaires",
    "titre": "Procédure applicable aux licences obligatoires",
-   "texte": "1. La demande de licence obligatoire fondée sur le défaut d'exploitation ou sur la dépendance d'un brevet est portée devant le tribunal judiciaire de Paris. L'assignation précise l'identité du demandeur, le brevet en cause, le motif invoqué parmi ceux prévus à l'article 23 de la partie législative, les éléments justifiant de la capacité technique et financière du demandeur et le programme d'exploitation envisagé. Le tribunal fixe l'étendue et la durée de la licence ainsi que l'indemnité juste et équitable due au titulaire.\n2. En cas d'urgence sanitaire ou de défense nationale avérée, la licence obligatoire est accordée par décret pris sur le rapport du ministre chargé de la propriété industrielle et, selon le cas, du ministre chargé de la santé ou du ministre de la défense. Le décret précise le brevet, le bénéficiaire, l'étendue et la durée de la licence. À défaut d'accord amiable, l'indemnité juste et équitable est fixée par le tribunal judiciaire de Paris."
+   "texte": "1. La demande de licence obligatoire fondée sur le défaut d'exploitation ou sur la dépendance d'un brevet est portée devant le tribunal judiciaire de Paris. L'assignation précise l'identité du demandeur, le brevet en cause, le motif invoqué parmi ceux prévus à l'article 23 de la partie législative, les éléments justifiant de la capacité technique et financière du demandeur et le programme d'exploitation envisagé. Le tribunal fixe l'étendue et la durée de la licence ainsi que l'indemnité juste et équitable due au titulaire.\n2. Dans les cas de santé publique ou de défense nationale prévus à l'article 23 de la partie législative, la licence d'office est accordée par décret pris sur le rapport du ministre chargé de la propriété industrielle et, selon le cas, du ministre chargé de la santé ou du ministre de la défense. Le décret précise le brevet, le bénéficiaire, l'étendue et la durée de la licence. À défaut d'accord amiable, l'indemnité juste et équitable est fixée par le tribunal judiciaire de Paris."
   },
   {
    "num": 11,
@@ -465,7 +465,7 @@
    "num": 17,
    "livre": "Livre V — Dessins et modèles, topographies et secrets d'affaires",
    "titre": "Modalités de dépôt des topographies de semi-conducteurs et transmission des dossiers d'obtentions végétales",
-   "texte": "Le dépôt d'une topographie originale de produit semi-conducteur, qui n'est pas une condition de la protection prévue à l'article 41, peut être effectué par voie électronique auprès de l'INPI dans un délai de deux ans suivant la première exploitation commerciale, accompagné des reproductions graphiques et du paiement de la redevance. L'INPI délivre un accusé de réception dans un délai de deux jours ouvrés. Le dépôt national simplifié d'une obtention végétale est transmis par l'INPI à l'Office communautaire des variétés végétales dans un délai de cinq jours ouvrés. Les formats de fichiers acceptés sont fixés par décision du directeur général de l'INPI."
+   "texte": "Le dépôt d'une topographie originale de produit semi-conducteur prévu à l'article 41 est effectué par voie électronique auprès de l'INPI dans un délai de deux ans suivant la première exploitation commerciale et de quinze ans au plus suivant la fixation ou le codage, accompagné des reproductions graphiques et du paiement de la redevance. L'INPI délivre un accusé de réception dans un délai de deux jours ouvrés. Le dépôt national simplifié d'une obtention végétale est transmis par l'INPI à l'Office communautaire des variétés végétales dans un délai de cinq jours ouvrés. Les formats de fichiers acceptés sont fixés par décision du directeur général de l'INPI."
   },
   {
    "num": 18,
@@ -489,7 +489,7 @@
    "num": 21,
    "livre": "Livre VI — Respect des droits, sanctions et règlement des litiges",
    "titre": "Médiation et représentation devant l'INPI",
-   "texte": "Les parties à un litige relatif à un brevet, une marque ou un dessin ou modèle peuvent recourir à la médiation conventionnelle dans les conditions prévues par le code de procédure civile. La représentation devant l'INPI obéit à l'article 50 de la partie législative."
+   "texte": "Les parties à un litige relatif à un brevet, une marque ou un dessin ou modèle peuvent recourir à la médiation conventionnelle dans les conditions prévues par le code de procédure civile. La représentation devant l'INPI obéit aux articles 50 et 60 de la partie législative."
   },
   {
    "num": 22,

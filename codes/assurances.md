@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -418,12 +418,12 @@ Le consommateur qui conclut un contrat d'assurance à distance dispose d'un dél
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve des dispositions dont les articles 2, 5, 10, 11, 13, 17, 19, 20, 21, 25, 45, 49, 50 et 51 et les articles de l'ancien code expressément maintenus par la partie législative prévoient le maintien.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve des dispositions dont les articles 2, 5, 18, 20, 22, 36, 45, 49, 50, 51, 52 et 53 à 61 et les articles de l'ancien code expressément maintenus par la partie législative prévoient le maintien.
 
 
 **Article R. 2. Démarches en ligne et délais de réponse**
 
-Toute demande, déclaration ou notification adressée à l'autorité de contrôle ou à un organisme mentionné au présent code est déposée via le guichet numérique unique, qui délivre un accusé de réception horodaté. Les pièces justificatives déjà déposées ne sont pas redemandées. Les pièces manquantes sont réclamées en une seule fois, dans les quinze jours de la réception de la demande ; à défaut, le dossier est réputé complet. Une erreur d'unité ou de format se corrige dans les dix jours, sans suspendre le délai. Le silence vaut accord, sauf lorsque le droit de l'Union exige une décision expresse, notamment pour l'agrément d'une entreprise d'assurance ou de réassurance.
+Sous réserve des modalités de saisine par voie postale ou par tout moyen prévues aux articles 18 et 19, toute demande, déclaration ou notification adressée à l'autorité de contrôle ou à un organisme mentionné au présent code est déposée via le guichet numérique unique, qui délivre un accusé de réception horodaté. Les pièces justificatives déjà déposées ne sont pas redemandées. Les pièces manquantes sont réclamées en une seule fois, dans les quinze jours de la réception de la demande ; à défaut, le dossier est réputé complet. Une erreur d'unité ou de format se corrige dans les dix jours, sans suspendre le délai. Le silence vaut accord, sauf lorsque le droit de l'Union exige une décision expresse, notamment pour l'agrément d'une entreprise d'assurance ou de réassurance.
 
 
 **Article R. 3. Information précontractuelle et documents normalisés**
@@ -517,7 +517,7 @@ Les distributeurs justifient d'une formation professionnelle continue d'au moins
 
 **Article R. 19. Modalités d'information sur la rémunération et de remise de la déclaration d'adéquation**
 
-Avant la conclusion du contrat, le distributeur informe le client de la nature de sa rémunération (honoraire, commission ou combinaison) et, lorsque le client paie directement des honoraires, de leur montant ou de leur méthode de calcul, par tout moyen, sur support durable. La déclaration d'adéquation est remise sur support durable avant signature. En cas de vente croisée, le distributeur précise le coût séparé de chaque composant et permet l'achat séparé. Le client peut demander une copie des informations précontractuelles par voie électronique dans un délai de sept jours.
+Avant la conclusion du contrat, le distributeur informe le client de la nature de sa rémunération (honoraire, commission ou combinaison) et, lorsque le client paie directement des honoraires, de leur montant ou de leur méthode de calcul, par tout moyen, sur support durable. La déclaration d'adéquation est remise sur support durable avant signature. En cas de vente croisée, le distributeur informe le client de la possibilité d'acheter les différents composants séparément et précise le coût séparé de chaque composant, conformément à l'article 41. Le client peut demander une copie des informations précontractuelles par voie électronique dans un délai de sept jours.
 
 
 **Article R. 20. Modalités de saisine du médiateur et renvoi au droit de l'Union**
@@ -540,7 +540,7 @@ Les contrats en cours à la date d'entrée en vigueur du présent code et les si
 
 **Article R. 23. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code des assurances, sous réserve de celles que les articles 45, 49 et 51 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles : dispositions applicables aux contrats en cours jusqu'à leur première échéance annuelle et aux sinistres survenus avant celle-ci, dispositions transposant un acte de l'Union européenne non reprises au présent code jusqu'à leur reprise ou leur codification dédiée, dispositions visées par d'autres codes ou lois sans disposition correspondante dans le présent code, dispositions prises pour l'application de l'article A. 121-1 du code antérieur, que l'article 2 maintient de manière pérenne, et dispositions nécessaires à l'application des articles 2, 5, 18, 20, 22, 36, 52 et 53 à 61 ainsi que des articles de l'ancien code expressément maintenus par la partie législative, jusqu'à leur remplacement. Le sort des arrêtés pris pour leur application est réglé par l'article R. 1.
+Sont abrogées les dispositions réglementaires antérieures du code des assurances, sous réserve de celles que les articles 45, 49 et 51 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles : dispositions applicables aux contrats en cours jusqu'à leur première échéance annuelle pour les contrats à tacite reconduction, pendant leur durée pour les contrats d'assurance sur la vie et les contrats à durée ferme, et aux sinistres survenus avant l'échéance, dispositions transposant un acte de l'Union européenne non reprises au présent code jusqu'à leur reprise ou leur codification dédiée, dispositions visées par d'autres codes ou lois sans disposition correspondante dans le présent code, dispositions prises pour l'application de l'article A. 121-1 du code antérieur, que l'article 2 maintient de manière pérenne, et dispositions nécessaires à l'application des articles 2, 5, 18, 20, 22, 36, 52 et 53 à 61 ainsi que des articles de l'ancien code expressément maintenus par la partie législative, jusqu'à leur remplacement. Le sort des arrêtés pris pour leur application est réglé par l'article R. 1.
 
 
 **Article R. 24. Entrée en vigueur**

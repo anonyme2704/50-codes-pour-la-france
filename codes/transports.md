@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -479,7 +479,7 @@ III. Est puni d'un an d'emprisonnement et de 75 000 € d'amende le fait de cond
 
 **Article R. 1. Encadrement des textes d'application**
 
-1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire par un acte contraignant de l'Union européenne ou par les dispositions que le II de l'article 59 maintient et leurs textes d'application. Conformément à l'article 56 de la partie législative, ils ne peuvent instituer ni numerus clausus, ni interdiction générale de ligne, ni tarif imposé, ni formalité préalable à l'exercice d'une activité de transport, sans préjudice des pouvoirs de police administrative.
+1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire, par un acte contraignant de l'Union européenne ou par les dispositions que le II de l'article 59 maintient et leurs textes d'application. Conformément à l'article 56 de la partie législative, sauf disposition législative expresse, notamment celles des articles 25 et 26, ou obligation résultant du droit de l'Union européenne, ils ne peuvent instituer ni numerus clausus, ni interdiction générale de ligne, ni tarif imposé, ni formalité préalable à l'exercice d'une activité de transport, sans préjudice des pouvoirs de police administrative.
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
@@ -501,7 +501,7 @@ L'avis de mise en concurrence est publié au moins quarante-cinq jours avant la 
 
 **Article R. 4. Déclaration de grève et plan de transport adapté**
 
-La déclaration individuelle de participation à une grève est adressée à l'employeur au plus tard quarante-huit heures avant la participation, par voie numérique ou par écrit ; la renonciation ou la reprise est signalée au plus tard vingt-quatre heures à l'avance. L'employeur informe les voyageurs du service assuré, au plus tard vingt-quatre heures avant le début de la perturbation, sur son site internet et sur le point d'accès national en données ouvertes. Le plan de transport adapté précise les fréquences, les plages horaires et les axes desservis selon les priorités de l'autorité organisatrice. Les informations tirées des déclarations ne servent qu'à organiser le service et sont couvertes par le secret professionnel.
+La déclaration individuelle de participation à une grève est adressée à l'employeur au plus tard quarante-huit heures avant la participation, par voie numérique ou par écrit ; la renonciation ou la reprise est signalée au plus tard vingt-quatre heures à l'avance, sauf lorsque la grève n'a pas lieu ou lorsque la prise ou la reprise du service est consécutive à la fin de la grève. L'employeur informe les voyageurs du service assuré, au plus tard vingt-quatre heures avant le début de la perturbation, sur son site internet et sur le point d'accès national en données ouvertes. Le plan de transport adapté précise les fréquences, les plages horaires et les axes desservis selon les priorités de l'autorité organisatrice. Les informations tirées des déclarations ne servent qu'à organiser le service et sont couvertes par le secret professionnel.
 
 
 **Article R. 5. Modalités de publication des données et de traitement des réclamations**
@@ -511,7 +511,7 @@ Les opérateurs publient en temps réel sur le point d'accès national en donné
 
 **Article R. 6. Modalités d'autorisation d'occupation du domaine public et de redevance**
 
-La demande d'autorisation d'occupation du domaine public pour le stationnement de flottes de véhicules en libre-service est déposée par voie électronique auprès de l'autorité gestionnaire, accompagnée des pièces suivantes : description de la flotte, plan d'implantation, calendrier d'exploitation et attestation d'assurance. L'autorité statue dans un délai de deux mois. La durée maximale de l'autorisation est de cinq ans. La redevance est calculée proportionnellement à la surface et à la durée d'occupation effectives, selon un barème fixé par délibération de l'autorité gestionnaire.
+La demande d'autorisation d'occupation du domaine public pour le stationnement de flottes de véhicules en libre-service est déposée par voie électronique auprès de l'autorité gestionnaire, accompagnée des pièces suivantes : description de la flotte, plan d'implantation, calendrier d'exploitation et attestation d'assurance. L'autorité recueille l'avis de l'autorité organisatrice de la mobilité et de l'autorité chargée de la police de la circulation et du stationnement, réputé favorable à l'expiration d'un délai de deux mois, et statue dans un délai de deux mois. La durée maximale de l'autorisation est de cinq ans. La redevance est calculée proportionnellement à la surface et à la durée d'occupation effectives, selon un barème fixé par délibération de l'autorité gestionnaire.
 
 
 ### Livre III — Transport ferroviaire
@@ -519,7 +519,7 @@ La demande d'autorisation d'occupation du domaine public pour le stationnement d
 
 **Article R. 7. Modalités de dépôt et d'instruction des demandes de sillons**
 
-Les demandes de sillons sont déposées auprès du gestionnaire d'infrastructure par voie électronique, au plus tard quatre mois avant l'horaire de service, selon le format et les annexes techniques publiés par le gestionnaire. Le gestionnaire statue dans un délai de deux mois à compter de la réception de la demande complète. En cas de demandes concurrentes, il applique les règles de priorité publiées au préalable. Les décisions sont motivées et notifiées par voie électronique. Les modalités de répartition des capacités et de tarification sont exercées par des entités distinctes dont l'organisation est précisée par arrêté.
+Les demandes de sillons sont déposées auprès du gestionnaire d'infrastructure par voie électronique, au plus tard quatre mois avant l'horaire de service, selon le format et les annexes techniques publiés par le gestionnaire. Le gestionnaire statue dans un délai de deux mois à compter de la réception de la demande complète. En cas de demandes concurrentes, il applique les règles de priorité publiées au préalable. Les décisions sont motivées et notifiées par voie électronique. Les fonctions essentielles de répartition des capacités et de tarification sont exercées en toute indépendance décisionnelle à l'égard de toute entreprise ferroviaire exploitante, dans les conditions et sous les exceptions prévues à l'article 14 de la partie législative ; leur organisation est précisée par arrêté.
 
 
 **Article R. 8. Modalités de publication des conditions d'accès et de traitement des demandes**
@@ -552,7 +552,7 @@ Le prix d'une course est affiché ou communiqué avant la prise en charge. La de
 
 **Article R. 13. Lignes régulières d'autocar et restrictions de circulation du fret**
 
-Tout transporteur titulaire d'une licence communautaire crée et exploite librement une ligne régulière d'autocar ; la déclaration prévue à l'article 28 précède l'ouverture des liaisons de cent kilomètres au plus. Il publie les horaires, arrêts et tarifs de la ligne sur le point d'accès national en données ouvertes, conformément à l'article 7 de la partie législative. Les restrictions de circulation du fret mentionnées à l'article 31 sont fixées par arrêté du ministre chargé des transports, après consultation des organisations professionnelles, et publiées au moins quinze jours avant leur entrée en vigueur.
+Tout transporteur titulaire d'une licence communautaire crée et exploite librement un service régulier interurbain par autocar, hors services intégralement inclus dans le ressort d'une autorité organisatrice et sans préjudice des règles européennes de cabotage ; la déclaration à l'Autorité de régulation des transports prévue à l'article 28 précède l'ouverture de tout service dont deux arrêts sont distants de cent kilomètres au plus. Il publie les horaires, arrêts et tarifs de la ligne sur le point d'accès national en données ouvertes, conformément à l'article 7 de la partie législative. Les restrictions de circulation du fret mentionnées à l'article 31 sont fixées par arrêté du ministre chargé des transports, après consultation des organisations professionnelles, et publiées au moins quinze jours avant leur entrée en vigueur.
 
 
 **Article R. 14. Modalités de contrôle des temps de conduite et de négociation contractuelle**
@@ -593,7 +593,7 @@ Les navires faisant escale sont soumis aux inspections prévues par la directive
 
 **Article R. 20. Délivrance électronique de l'immatriculation**
 
-La demande d'immatriculation sous pavillon français ou au Registre international français est déposée par voie électronique, accompagnée des pièces suivantes : titre de propriété, certificat de jauge, attestation d'assurance et identification de l'armateur. L'immatriculation est délivrée par voie électronique après instruction du dossier complet. Les transports maritimes internationaux et le cabotage maritime ne sont soumis à aucune déclaration préalable au titre du présent code, sans préjudice des obligations prévues par les dispositions que l'article 44 maintient. Le format des pièces est fixé par arrêté.
+La demande d'immatriculation sous pavillon français ou au Registre international français est déposée par voie électronique, accompagnée des pièces suivantes : titre de propriété, certificat de jauge, attestation d'assurance et identification de l'armateur. L'immatriculation est délivrée par voie électronique après instruction du dossier complet. Les transports maritimes internationaux et le cabotage maritime ne sont soumis à aucune déclaration préalable au titre du présent code, sans préjudice des obligations prévues par les dispositions que l'article 44 maintient et des conditions d'admission au cabotage prévues à l'article 45. Le format des pièces est fixé par arrêté.
 
 
 **Article R. 21. Modalités de concession, d'enregistrement et de publication des actes**
@@ -611,7 +611,7 @@ Le recours est adressé à l'Autorité de régulation des transports par voie é
 
 **Article R. 23. Modalités de procédure contradictoire et de publication des sanctions**
 
-La procédure de sanction est engagée par l'autorité de poursuite désignée au I de l'article 52 de la partie législative, par une notification électronique mentionnant les faits reprochés, les pièces du dossier et le délai de réponse de trente jours. L'intéressé peut présenter des observations écrites et demander une audition dans un délai de quinze jours. La sanction est prononcée dans un délai maximal de six mois à compter de l'ouverture de l'instruction, après procédure contradictoire. Le montant est calculé selon un barème publié, dans les limites prévues au I de l'article 52, après mise en demeure préalable. La décision est publiée.
+La procédure de sanction est engagée par l'autorité de poursuite désignée au I de l'article 52 de la partie législative, par une notification électronique mentionnant les faits reprochés, les pièces du dossier et le délai de réponse de trente jours. L'intéressé peut présenter des observations écrites dans ce délai de trente jours et demander une audition dans un délai de quinze jours. La sanction est prononcée dans un délai maximal de six mois à compter de l'ouverture de l'instruction, après procédure contradictoire. Le montant est calculé selon un barème publié, dans les limites prévues au I de l'article 52, après mise en demeure préalable. La décision est publiée.
 
 
 **Article R. 24. Organismes chargés de l'application des droits des passagers**

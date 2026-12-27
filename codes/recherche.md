@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -277,7 +277,7 @@ Toute activité de recherche scientifique marine menée dans la mer territoriale
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Conformément au II de l'article 46 de la partie législative, les arrêtés, instructions et circulaires pris pour l'application du code antérieur demeurent en vigueur, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur du présent code, sauf s'ils ont été repris dans le répertoire numérique unique avant cette date.
+3. Conformément au II de l'article 46 de la partie législative, les arrêtés, instructions et circulaires pris pour l'application du code antérieur demeurent en vigueur, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après l'entrée en vigueur du présent code.
 
 
 **Article R. 2. Démarches en ligne**
@@ -318,7 +318,7 @@ L'offre d'emploi est publiée sur le portail numérique unique pendant au moins 
 
 **Article R. 8. Déclaration de transparence en cas de mobilité**
 
-La déclaration de transparence prévue à l'article 13 de la partie législative est adressée par voie électronique à l'établissement. Elle mentionne l'objet de la mission ou de l'activité, sa durée et l'absence de conflit d'intérêts. La mission, la direction d'équipe ou la suspension temporaire des fonctions prend effet à la date indiquée dans la déclaration. L'établissement peut formuler des observations dans un délai de quinze jours ; ces observations ne font pas obstacle à l'exercice de la faculté prévue à l'article 13.
+La demande d'autorisation préalable prévue à l'article 13 de la partie législative est adressée par voie électronique à l'autorité dont relève le chercheur. Elle mentionne l'objet du concours scientifique, le contrat conclu avec la personne publique, sa durée, la quotité de temps de travail consacrée à ce concours, qui ne peut excéder 20 % du temps de travail, le niveau de participation au capital et aux droits de vote de l'entreprise ainsi que l'absence de conflit d'intérêts. L'autorité compétente se prononce dans un délai de trente jours à compter de la réception du dossier complet.
 
 
 **Article R. 9. Modalités de l'évaluation par les pairs internationaux**
@@ -346,7 +346,7 @@ La déclaration de prévention des conflits d'intérêts prévue à l'article 16
 
 **Article R. 13. Publication des aides à la recherche**
 
-Toute subvention publique de recherche supérieure à 5 000 euros est publiée en données ouvertes dans un délai de quinze jours à compter de sa notification, sur le portail numérique unique, dans un format ouvert et réutilisable. La publication mentionne le bénéficiaire, le montant, l'objet et la durée du financement. Le schéma de données est fixé par arrêté. Le manquement donne lieu à la mise en demeure et, le cas échéant, à l'amende administrative prévues à l'article 41, selon la procédure de l'article R. 18.
+Toute subvention publique de recherche supérieure à 5 000 euros est publiée en données ouvertes dans un délai de quinze jours à compter de sa notification, sur le portail numérique unique, dans un format ouvert et réutilisable. La publication mentionne le bénéficiaire, le montant, l'objet et la durée du financement. Le schéma de données est fixé par arrêté.
 
 
 ### Livre V — Recherche, éthique et données
@@ -354,7 +354,7 @@ Toute subvention publique de recherche supérieure à 5 000 euros est publiée e
 
 **Article R. 14. Modalités de dépôt en accès ouvert et de fouille de textes et de données**
 
-Les articles scientifiques mentionnés à l'article 25 de la partie législative sont rendus librement accessibles dès leur publication, notamment par dépôt dans une archive ouverte nationale, dans un format ouvert et réutilisable. Les fouilles de textes et de données mentionnées à l'article 28 ne sont soumises à aucune déclaration ni autorisation ; les copies sont stockées avec un niveau de sécurité approprié. Les jeux de données sont publiés selon les principes FAIR, dans un format ouvert et réutilisable, sur le portail numérique unique, sous les réserves prévues à l'article 31. Les modalités techniques de dépôt et de citation sont fixées par arrêté.
+Les écrits scientifiques mentionnés à l'article 25 de la partie législative peuvent être déposés par leur auteur, dans les conditions et délais prévus à cet article, notamment dans une archive ouverte nationale, dans un format ouvert et réutilisable. Les fouilles de textes et de données mentionnées à l'article 28 ne sont soumises à aucune déclaration ni autorisation ; les copies sont stockées avec un niveau de sécurité approprié. Les jeux de données sont publiés selon les principes FAIR, dans un format ouvert et réutilisable, sur le portail numérique unique, sous les réserves prévues à l'article 31. Les modalités techniques de dépôt et de citation sont fixées par arrêté.
 
 
 **Article R. 15. Modalités d'instruction des demandes de réutilisation des données de recherche**
@@ -390,7 +390,7 @@ La demande de qualification d'une unité détenant des savoirs ou technologies s
 
 **Article R. 20. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code de la recherche, sous réserve de celles que l'article 46 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article : les dispositions non contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après son entrée en vigueur ; celles relatives au statut des établissements publics à caractère scientifique et technologique et aux procédures disciplinaires, d'évaluation et d'autorisation en cours, dans les conditions que fixe cet article. Demeurent également en vigueur les dispositions réglementaires prises pour l'application des articles L. 251-1 à L. 251-3 du code antérieur, relatifs à la recherche marine, jusqu'à leur remplacement. Une table de concordance est publiée au Journal officiel avant l'entrée en vigueur.
+Sont abrogées les dispositions réglementaires antérieures du code de la recherche, sous réserve de celles que l'article 46 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article : les dispositions non contraires au présent code, jusqu'à leur abrogation et au plus tard deux ans après son entrée en vigueur ; celles relatives aux statuts particuliers des établissements publics de recherche mentionnés aux articles 47 et 48 et aux procédures disciplinaires, d'évaluation et d'autorisation en cours, dans les conditions que fixe cet article. Les dispositions réglementaires antérieures relatives à la recherche scientifique marine demeurent applicables dans les mêmes conditions jusqu'à l'entrée en vigueur du décret en Conseil d'État prévu à l'article 49 et au plus tard deux ans après l'entrée en vigueur du présent code. Une table de concordance est publiée au Journal officiel avant l'entrée en vigueur.
 
 
 **Article R. 21. Entrée en vigueur et continuité des contrats en cours**

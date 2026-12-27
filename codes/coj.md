@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -385,7 +385,7 @@ Les demandes d'entraide judiciaire entre les juridictions françaises et celles 
 
 3. Avant leur mise à disposition, les nom et prénoms des personnes physiques parties ou tiers sont occultés par le greffe de la juridiction qui a rendu la décision.
 
-4. Le président de la formation de jugement ou le magistrat qui a rendu la décision ordonne, d'office ou à la demande de toute personne intéressée, l'occultation de tout autre élément permettant d'identifier les parties, les tiers, les magistrats ou les membres du greffe, lorsque sa divulgation porte atteinte à leur sécurité ou au respect de leur vie privée.
+4. Le président de la formation de jugement ou le magistrat qui a rendu la décision ordonne, d'office ou à la demande de toute personne intéressée, l'occultation de tout autre élément permettant d'identifier les parties, les tiers, les magistrats ou les membres du greffe, lorsque sa divulgation est de nature à porter atteinte à leur sécurité ou au respect de leur vie privée ou de celle de leur entourage.
 
 5. Après la mise à disposition, toute personne intéressée peut demander au président de la juridiction qui a rendu la décision l'occultation d'un tel élément ou la rectification d'une occultation insuffisante. Le président statue par décision motivée ; la décision rectifiée est substituée à la précédente sur le portail.
 
@@ -394,7 +394,7 @@ Les demandes d'entraide judiciaire entre les juridictions françaises et celles 
 
 **Article R. 5. Indemnité forfaitaire pour dépassement du délai raisonnable**
 
-L'indemnité forfaitaire minimale prévue à l'article 2 de la partie législative est fixée à 100 euros par mois entier de dépassement du délai raisonnable. Elle est allouée par le tribunal judiciaire saisi de l'action en responsabilité, sans préjudice de la réparation intégrale du préjudice.
+L'action en responsabilité de l'État pour fonctionnement défectueux du service public de la justice prévue à l'article 2 de la partie législative est portée devant le tribunal judiciaire, dans les conditions prévues par le Code de procédure civile minimal.
 
 
 ### Livre II — Juridictions de première instance
@@ -484,7 +484,7 @@ Sont abrogées les dispositions réglementaires antérieures du code de l'organi
 
 1° des dispositions fixant le siège et le ressort des juridictions judiciaires, ainsi que des tableaux qui leur sont annexés, qui demeurent en vigueur jusqu'à leur remplacement dans les conditions prévues à l'article 40 de la partie législative ;
 
-2° des dispositions réglementaires prises pour l'application des règles législatives relatives à la composition et à la compétence d'attribution des juridictions pénales, spécialisées et d'exception que l'article 44 de la partie législative maintient en vigueur, qui demeurent applicables aussi longtemps que ces règles ;
+2° des dispositions réglementaires prises pour l'application des dispositions de loi organique maintenues en vigueur par l'article 44 de la partie législative conformément à l'article 43, ainsi que des dispositions relatives aux tribunaux paritaires des baux ruraux maintenues par le Code rural et de la pêche maritime minimal, qui demeurent applicables aussi longtemps que ces règles ;
 
 3° des dispositions réglementaires relatives aux juridictions commerciales et à leurs greffes, transférées par l'article 150 du Code de commerce minimal. Les instances en cours sont régies par l'article 38 de la partie législative. L'abrogation est sans effet sur les décisions individuelles prises sur le fondement des dispositions abrogées.
 

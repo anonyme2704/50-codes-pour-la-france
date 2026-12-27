@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -638,7 +638,7 @@ Les déclarations numériques prévues par le présent code sont effectuées sur
 
 **Article R. 3. Registre national numérique de l'état civil**
 
-Les officiers de l'état civil inscrivent les actes de naissance, de mariage et de décès au registre national numérique par voie électronique sécurisée, dans un délai de cinq jours suivant la déclaration de l'événement. Chacun obtient gratuitement en ligne la copie intégrale ou l'extrait de ses propres actes. La copie ou l'extrait certifié destiné à un usage à l'étranger est délivré sur demande, accompagné le cas échéant du formulaire multilingue prévu par le règlement (UE) 2016/1191. La transmission prévue à l'article 6 s'effectue par échange électronique sécurisé, dans le respect du règlement (UE) 2016/679 ; un décret en Conseil d'État fixe les destinataires et les données transmises. La demande de rectification d'un acte est adressée par voie électronique au procureur de la République ; lorsqu'il saisit le juge, il lui transmet l'acte contesté et les pièces produites.
+Les officiers de l'état civil inscrivent les actes de naissance, de mariage et de décès au registre national numérique par voie électronique sécurisée, dans un délai de cinq jours suivant la déclaration de l'événement. Chacun obtient gratuitement en ligne la copie intégrale ou l'extrait de ses propres actes. La copie ou l'extrait certifié destiné à un usage à l'étranger est délivré sur demande, accompagné le cas échéant du formulaire multilingue prévu par le règlement (UE) 2016/1191. La transmission prévue à l'article 6 s'effectue par échange électronique sécurisé, dans le respect du règlement (UE) 2016/679 ; un décret en Conseil d'État fixe les destinataires et les données transmises. La demande de rectification d'une erreur purement matérielle est adressée par voie électronique à l'officier de l'état civil ; les autres demandes de rectification sont adressées au président du tribunal judiciaire ou au procureur de la République, qui, lorsqu'il saisit le président du tribunal judiciaire, lui transmet l'acte contesté et les pièces produites.
 
 
 **Article R. 4. Déclaration de nationalité à raison du mariage et changement de nom**
@@ -661,7 +661,7 @@ Les officiers de l'état civil inscrivent les actes de naissance, de mariage et 
 
 2. La médiation familiale prévue à l'article 18 est conduite par un médiateur familial choisi par les parties ou, à défaut, désigné par le juge. L'accord est homologué dans un délai de quinze jours.
 
-3. Le barème indicatif de la prestation compensatoire prévu à l'article 14 est établi et publié en données ouvertes par le ministère de la justice ; il est actualisé chaque année.
+3. Le barème indicatif de la prestation compensatoire prévu à l'article 14 est fixé par décret et publié en données ouvertes par le ministère de la justice ; il est actualisé chaque année.
 
 
 **Article R. 7. Reconnaissance, adoption et recouvrement direct des contributions**
@@ -743,7 +743,7 @@ Le notaire chargé du règlement de la succession est l'autorité compétente po
 
 **Article R. 17. Signature électronique et clauses abusives**
 
-La signature électronique qualifiée mentionnée aux articles 55 et 64 est celle que définit le règlement (UE) n° 910/2014 ; sa validation s'effectue au moyen des prestataires de services de confiance inscrits sur les listes de confiance prévues par ce règlement. Le contrôle des clauses abusives dans les contrats conclus avec un consommateur s'effectue dans les conditions prévues par le code de la consommation, conformément à l'article 91.
+La signature électronique qualifiée mentionnée aux articles 47 et 55 est celle que définit le règlement (UE) n° 910/2014 ; sa validation s'effectue au moyen des prestataires de services de confiance inscrits sur les listes de confiance prévues par ce règlement. Le contrôle des clauses abusives dans les contrats conclus avec un consommateur s'effectue dans les conditions prévues par le code de la consommation, conformément à l'article 91.
 
 
 **Article R. 18. Mise en demeure et notification de la résolution**
@@ -797,7 +797,7 @@ Les décisions civiles sont mises à la disposition du public dans les condition
 
 **Article R. 25. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures prises pour l'application du code civil, à l'exception des articles 37-1, 40, 43, 44 et 45 du décret n° 93-1362 du 30 décembre 1993 relatif notamment aux décisions de naturalisation, qui demeurent en vigueur et fixent le classement sans suite de la demande ainsi que le recours préalable auprès du ministre chargé des naturalisations, et sous réserve de celles que les articles 89 et 90 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles. Demeurent en vigueur les articles 37-1 et 40 du décret n° 93-1362 du 30 décembre 1993 relatif aux déclarations de nationalité, aux décisions de naturalisation, de réintégration, de perte, de déchéance et de retrait de la nationalité française. Les dispositions réglementaires applicables aux contrats, baux et successions que les articles 87 et 92 laissent régis par la loi ancienne demeurent applicables à ces situations. L'abrogation est sans effet sur les décisions individuelles prises antérieurement.
+Sont abrogées les dispositions réglementaires antérieures prises pour l'application du code civil, à l'exception des articles 37-1, 40, 43, 44 et 45 du décret n° 93-1362 du 30 décembre 1993 relatif notamment aux décisions de naturalisation, qui demeurent en vigueur et fixent le classement sans suite de la demande ainsi que le recours préalable auprès du ministre chargé des naturalisations, et sous réserve de celles que les articles 89 et 90 de la partie législative maintiennent en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles. Les dispositions réglementaires applicables aux contrats, régimes matrimoniaux, baux et successions que les articles 87 et 92 laissent régis par la loi ancienne demeurent applicables à ces situations. L'abrogation est sans effet sur les décisions individuelles prises antérieurement.
 
 
 **Article R. 26. Entrée en vigueur et ouverture des registres numériques**

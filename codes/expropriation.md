@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -221,7 +221,7 @@ L'acte de cession amiable passé en vue d'une opération déclarée d'utilité p
 
 **Article R. 1. Textes d'application**
 
-1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire par un acte contraignant de l'Union européenne ou par les dispositions que les articles 8, 23 et 34 maintiennent et leurs textes d'application.
+1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire, par un acte contraignant de l'Union européenne ou par les dispositions que les articles 8, 23 et 34 maintiennent et leurs textes d'application.
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
@@ -253,7 +253,7 @@ L'autorité expropriante transmet au préfet, au moins six mois avant l'expirati
 
 **Article R. 6. Pièces justificatives de l'engagement de financement**
 
-Le dossier de déclaration d'utilité publique comporte une estimation sommaire des acquisitions et une pièce justifiant les crédits ouverts ou les autorisations d'engagement disponibles. La demande d'ordonnance d'expropriation est accompagnée de cette pièce, à peine d'irrecevabilité. En cas d'abandon après l'enquête publique, l'autorité expropriante notifie sa décision au propriétaire dans un délai de quinze jours et lui adresse une proposition d'indemnité au titre de l'article 27 dans un délai de six mois ; à défaut d'accord, le juge de l'expropriation est saisi par la partie la plus diligente.
+Le dossier de déclaration d'utilité publique comporte l'estimation sommaire du coût des acquisitions et, lorsqu'elle est demandée en vue de la réalisation de travaux ou d'ouvrages, l'appréciation sommaire des dépenses prévues à l'article 10. En cas d'abandon après l'enquête publique, l'autorité expropriante notifie sa décision au propriétaire dans un délai de quinze jours et lui adresse une proposition d'indemnité au titre de l'article 27 dans un délai de six mois ; à défaut d'accord, le juge de l'expropriation est saisi par la partie la plus diligente.
 
 
 **Article R. 7. Modalités de notification et de publication des décisions contentieuses**
@@ -266,32 +266,32 @@ La requête contre la déclaration d'utilité publique est déposée au greffe d
 
 **Article R. 8. Modalités de transmission et de conservation de l'offre amiable**
 
-L'offre d'acquisition amiable est transmise par lettre recommandée avec avis de réception et, le cas échéant, par voie électronique. Elle est motivée par référence à au moins trois mutations comparables issues de la base des demandes de valeurs foncières, dont elle mentionne les références, ou, à défaut, à l'avis du service du domaine, joint à l'offre. La réponse du propriétaire peut être adressée par les mêmes voies. L'offre, la réponse et les pièces justificatives sont versées au dossier numérique unique dans un délai de huit jours. À défaut d'accord, l'autorité expropriante ne peut saisir le juge qu'à l'expiration du délai de deux mois prévu à l'article 2, sous réserve de l'article 12, par requête accompagnée du dossier.
+L'offre d'acquisition amiable est transmise par lettre recommandée avec avis de réception et, le cas échéant, par voie électronique. Elle est motivée par référence à au moins trois mutations comparables issues de la base des demandes de valeurs foncières, dont elle mentionne les références, ou, à défaut, à l'avis du service du domaine, joint à l'offre. La réponse du propriétaire peut être adressée par les mêmes voies. L'offre, la réponse et les pièces justificatives sont versées au dossier numérique unique dans un délai de huit jours. À défaut d'accord, l'autorité expropriante ne peut saisir le juge qu'à l'expiration du délai d'un mois prévu à l'article 2, sous réserve de l'article 12, par requête accompagnée du dossier.
 
 
 **Article R. 9. Modalités de présentation et d'instruction de la demande de délaissement**
 
-La demande de délaissement est adressée à l'autorité expropriante par lettre recommandée avec avis de réception ou par voie électronique, accompagnée des pièces établissant l'impropriété du reliquat à son usage normal. L'autorité expropriante instruit la demande et notifie sa réponse motivée dans un délai de deux mois. À défaut d'accord, le dossier est transmis au juge de l'expropriation, qui statue dans un délai de quatre-vingt-dix jours. Les pièces sont versées au dossier numérique unique. L'indemnité est fixée selon les modalités prévues à l'article 14 du présent code.
+La demande d'emprise totale est adressée au juge de l'expropriation dans le délai d'un mois à compter de la notification des offres, conformément à l'article 8, accompagnée des pièces établissant que les conditions de cet article sont réunies. La mise en demeure d'acquérir prévue au second alinéa du même article est adressée à l'autorité expropriante par lettre recommandée avec avis de réception ou par voie électronique. Les pièces sont versées au dossier numérique unique. L'indemnité est fixée selon les modalités prévues à l'article 14 du présent code.
 
 
 **Article R. 10. Modalités de notification de l'ordonnance et de consignation de l'indemnité**
 
-L'ordonnance d'expropriation est notifiée aux parties par le greffe dans un délai de huit jours et publiée au service de la publicité foncière. La prise de possession est subordonnée à la production, par l'autorité expropriante, de la pièce attestant du versement effectif et intégral de l'indemnité ou de sa consignation. Elle n'intervient qu'un mois après ce paiement ou cette consignation, conformément à l'article 15. En cas d'extrême urgence, la prise de possession rapide est subordonnée au versement préalable d'une indemnité provisionnelle égale à l'estimation intégrale de la valeur de marché du bien, établie par une expertise, conformément à l'article 24. Les pièces sont versées au dossier numérique unique.
+L'ordonnance d'expropriation est notifiée aux parties par le greffe dans un délai de huit jours et publiée au service de la publicité foncière. La prise de possession est subordonnée à la production, par l'autorité expropriante, de la pièce attestant du versement effectif et intégral de l'indemnité ou de sa consignation. Elle n'intervient qu'un mois après ce paiement ou cette consignation, conformément à l'article 15. En cas d'extrême urgence, la prise de possession rapide est subordonnée au paiement ou, en cas d'obstacle au paiement, à la consignation dans la quinzaine d'une indemnité provisionnelle égale à l'évaluation de l'autorité administrative compétente ou à l'offre de l'autorité expropriante si celle-ci est supérieure, conformément à l'article 24. Les pièces sont versées au dossier numérique unique.
 
 
 **Article R. 11. Modalités de calcul et de paiement de l'indemnité d'expropriation**
 
-L'indemnité est calculée d'après la valeur vénale du bien au jour du jugement, estimée selon son usage effectif à la date de référence définie à l'article 14. Le juge y ajoute l'indemnité de remploi prévue à cet article et la détaille dans son jugement. La somme demandée au titre des frais d'avocat et d'expertise de l'article 20 est présentée avec ses justificatifs. À défaut de paiement ou de consignation dans les trente jours suivant la décision définitive, l'indemnité porte automatiquement intérêt au taux légal majoré de cinq points.
+L'indemnité est calculée d'après la valeur vénale du bien au jour du jugement, estimée selon son usage effectif à la date de référence définie à l'article 14. Le juge y ajoute l'indemnité de remploi prévue à cet article et la détaille dans son jugement. La somme demandée au titre des frais d'avocat et d'expertise de l'article 20 est présentée avec ses justificatifs. À défaut de paiement intégral ou de consignation dans un délai de trois mois à partir de la signification de la décision définitive ou de la signature de l'acte authentique de cession amiable, l'exproprié a droit, sur demande adressée par lettre recommandée avec avis de réception, aux intérêts au taux légal en matière civile dans les conditions de l'article 19.
 
 
 **Article R. 12. Modalités de communication de l'avis du commissaire du gouvernement et d'accès au dossier**
 
-Le commissaire du gouvernement dépose son avis écrit au greffe et le verse au dossier numérique unique au moins quinze jours avant l'audience. Les parties peuvent consulter l'avis et l'ensemble des pièces du dossier au greffe et sur le guichet numérique unique. Le propriétaire accède gratuitement à la base des valeurs foncières selon les modalités techniques fixées par arrêté. Le juge statue dans un délai de quatre-vingt-dix jours après sa saisine, porté à six mois en cas d'expertise. À l'expiration de ce délai, l'exproprié peut solliciter une provision égale à l'offre de l'autorité expropriante.
+Le commissaire du gouvernement dépose son avis écrit au greffe et le verse au dossier numérique unique au moins quinze jours avant l'audience. Les parties peuvent consulter l'avis et l'ensemble des pièces du dossier au greffe et sur le guichet numérique unique. Le propriétaire accède gratuitement à la base des valeurs foncières selon les modalités techniques fixées par arrêté. Après la saisine du juge et l'intervention de l'ordonnance d'expropriation, l'exproprié peut solliciter l'acompte prévu à l'article 22, représentant 50 % du montant des offres de l'expropriant dans la limite de 50 % des estimations de l'autorité administrative compétente.
 
 
 **Article R. 13. Modalités de demande et d'instruction des indemnités des occupants évincés**
 
-La demande d'indemnité est adressée à l'autorité expropriante par lettre recommandée avec avis de réception ou par voie électronique, accompagnée des pièces justifiant le droit au bail, la perte d'exploitation et les frais de relogement ou de réinstallation. L'autorité expropriante notifie une offre motivée dans un délai de deux mois. À défaut d'accord, le dossier est transmis au juge de l'expropriation, qui statue dans un délai de quatre-vingt-dix jours. Les occupants de bonne foi d'un logement bénéficient d'un délai de libération fixé par l'ordonnance et d'au moins deux propositions de relogement, dans les conditions de l'article 23.
+La demande d'indemnité est adressée à l'autorité expropriante par lettre recommandée avec avis de réception ou par voie électronique, accompagnée des pièces justifiant le droit au bail, la perte d'exploitation et les frais de relogement ou de réinstallation. L'autorité expropriante notifie une offre motivée dans un délai de deux mois. À défaut d'accord, le dossier est transmis au juge de l'expropriation, qui statue dans un délai de quatre-vingt-dix jours. Les occupants de bonne foi d'un logement bénéficient d'un délai de libération d'un mois après le paiement ou, en cas d'obstacle au paiement, la consignation de l'indemnité, ou après l'acceptation ou la validation de l'offre d'un local de remplacement, conformément aux articles 15 et 23 et d'au moins deux propositions de relogement, dans les conditions de l'article 23.
 
 
 **Article R. 14. Modalités de la demande d'exonération pour remploi**
@@ -304,7 +304,7 @@ Le propriétaire qui demande le bénéfice de l'exonération prévue à l'articl
 
 **Article R. 15. Indemnité provisionnelle et demandes d'indemnisation des servitudes**
 
-Pour les ouvrages déclarés d'extrême urgence par décret en Conseil d'État en application de l'article 24, la prise de possession rapide est subordonnée à la production de la pièce attestant du versement préalable de l'indemnité provisionnelle égale à l'estimation intégrale de la valeur de marché du bien, établie par une expertise. L'indemnité définitive est fixée par le juge de l'expropriation dans les délais prévus à l'article 22. La demande d'indemnisation ou de rachat intégral prévue à l'article 25 est adressée à l'autorité bénéficiaire de la servitude, accompagnée des pièces établissant l'inconstructibilité ou l'inexploitabilité du bien. L'autorité dispose d'un délai de deux mois pour répondre. À défaut d'accord, le juge de l'expropriation, compétent en application de l'article 25, est saisi par la partie la plus diligente et statue dans les délais prévus à l'article 22.
+Pour les ouvrages déclarés d'extrême urgence par décret pris sur l'avis conforme du Conseil d'État en application de l'article 24, la prise de possession rapide est subordonnée à la production de la pièce attestant du paiement ou, en cas d'obstacle au paiement, de la consignation dans la quinzaine de l'indemnité provisionnelle égale à l'évaluation de l'autorité administrative compétente ou à l'offre de l'autorité expropriante si celle-ci est supérieure. L'indemnité définitive est fixée par le juge de l'expropriation. La demande d'indemnisation ou de rachat intégral prévue à l'article 25 est adressée à l'autorité bénéficiaire de la servitude, accompagnée des pièces établissant l'inconstructibilité ou l'inexploitabilité du bien. L'autorité dispose d'un délai de deux mois pour répondre. À défaut d'accord, le juge de l'expropriation, compétent en application de l'article 25, est saisi par la partie la plus diligente.
 
 
 **Article R. 16. Modalités de la procédure simplifiée d'expropriation pour péril imminent ou insalubrité**
@@ -314,7 +314,7 @@ L'autorité expropriante notifie au propriétaire une offre d'acquisition dans u
 
 **Article R. 17. Modalités de présentation et d'instruction de la demande de rétrocession**
 
-La demande de rétrocession est adressée à l'autorité expropriante par lettre recommandée avec avis de réception ou par voie électronique, accompagnée des pièces établissant que les biens n'ont pas reçu la destination prévue par la déclaration d'utilité publique ou ont cessé de la recevoir. L'autorité expropriante dispose d'un délai de deux mois pour accepter ou refuser par décision motivée. En cas de rejet explicite ou implicite, le demandeur dispose d'un délai de deux mois à compter de sa notification pour saisir le tribunal judiciaire. Le prix de rétrocession est fixé, à défaut d'accord, par le juge de l'expropriation ; il ne peut excéder l'indemnité perçue actualisée.
+La demande de rétrocession est adressée à l'autorité expropriante par lettre recommandée avec avis de réception ou par voie électronique, accompagnée des pièces établissant que les biens n'ont pas reçu la destination prévue par la déclaration d'utilité publique ou ont cessé de la recevoir. L'autorité expropriante dispose d'un délai de deux mois pour accepter ou refuser par décision motivée. En cas de rejet explicite ou implicite, le demandeur dispose d'un délai de deux mois à compter de sa notification pour saisir le tribunal judiciaire. Le prix de rétrocession est fixé, à défaut d'accord, par le juge de l'expropriation en suivant les mêmes règles que pour l'expropriation, conformément à l'article 21.
 
 
 **Article R. 18. Publication des données et bilan triennal**
@@ -327,7 +327,7 @@ Les déclarations d'utilité publique, études d'incidences et cartes parcellair
 
 **Article R. 19. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code de l'expropriation pour cause d'utilité publique, sous réserve des suivantes, qui demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement : dispositions relatives à l'ordonnance d'expropriation et à ses effets sur les droits réels et personnels, y compris la purge des hypothèques et privilèges et l'extinction des baux, à la publicité foncière, à la consignation des indemnités, à la représentation des mineurs, des majeurs protégés et des indivisaires et aux voies de recours devant le juge de l'expropriation, et dispositions prises pour l'application des articles que les articles 8 et 23 de la partie législative maintiennent. Les procédures en cours à la date d'entrée en vigueur du présent code sont régies par l'article 28.
+Sont abrogées les dispositions réglementaires antérieures du code de l'expropriation pour cause d'utilité publique, sous réserve des dispositions réglementaires relatives à la représentation des mineurs, des majeurs protégés et des indivisaires et de celles prises pour l'application des articles que les articles 8 et 23 de la partie législative maintiennent, qui demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement, conformément à l'article 34. Les procédures en cours à la date d'entrée en vigueur du présent code sont régies par l'article 28.
 
 
 **Article R. 20. Entrée en vigueur**

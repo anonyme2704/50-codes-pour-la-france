@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -287,7 +287,7 @@ Les actes communaux sont transmis au haut-commissaire, par voie électronique lo
 
 **Article R. 4. Modalités de notification et de publication des groupements intercommunaux**
 
-La commune notifie son intention au haut-commissaire par voie électronique, avec copie de la délibération du conseil municipal. La convention constitutive et les statuts sont transmis au haut-commissaire dans un délai de quinze jours suivant leur adoption. Le retrait est notifié par délibération au haut-commissaire et aux autres communes membres au moins douze mois avant sa prise d'effet. Les statuts et comptes sont publiés en données ouvertes dans un délai de trois mois après la clôture de l'exercice.
+La commune notifie son intention au haut-commissaire par voie électronique, avec copie de la délibération du conseil municipal. La convention constitutive et les statuts sont transmis au haut-commissaire dans un délai de quinze jours suivant leur adoption. La demande de retrait est notifiée par délibération au comité du syndicat, au haut-commissaire et aux autres communes membres dans les conditions prévues à l'article 43. Les statuts et comptes sont publiés en données ouvertes dans un délai de trois mois après la clôture de l'exercice.
 
 
 **Article R. 5. Modalités de transmission budgétaire et de publication des marchés**
@@ -323,7 +323,7 @@ La Grande Chancellerie transmet son budget annuel à la Cour des comptes avant l
 
 **Article R. 10. Modalités déclaratives et assurantielles des architectes**
 
-L'attestation d'assurance responsabilité civile et décennale prévue à l'article 19 est produite lors de l'inscription au tableau de l'Ordre des architectes prévue à l'article 20. L'architecte peut autoriser son assureur à la déposer et à la mettre à jour directement auprès du conseil régional de l'Ordre. La déclaration préalable au client de tout lien d'intérêt financier avec une entreprise de construction est établie par écrit avant la signature du contrat. Les honoraires font l'objet d'un contrat écrit, conformément à l'article 17.
+L'attestation d'assurance responsabilité civile et décennale prévue à l'article 19 est produite lors de l'inscription au tableau de l'Ordre des architectes prévue à l'article 20. L'architecte peut autoriser son assureur à la déposer et à la mettre à jour directement auprès du conseil régional de l'Ordre. La déclaration préalable au client de tout lien d'intérêt mentionné à l'article 19 avec une entreprise de construction est établie par écrit avant la signature du contrat. Les honoraires font l'objet d'un contrat écrit, conformément à l'article 17.
 
 
 **Article R. 11. Modalités d'inscription au tableau de l'Ordre des architectes**

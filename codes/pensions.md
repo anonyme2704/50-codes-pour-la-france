@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -302,7 +302,7 @@ La mention « Mort pour la France » est attribuée, sur avis favorable du minis
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des pensionnés ou des agents ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve de ceux qui appliquent les dispositions que l'article 6 maintient et de ceux qui appliquent les dispositions que l'article 46 maintient pour les droits acquis et pour les situations régies par les articles 11 et 41.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve de ceux qui appliquent les dispositions que l'article 6 maintient et de ceux qui appliquent les dispositions que l'article 46 maintient pour les droits acquis et pour les situations régies par les articles 11, 16 et 41.
 
 
 **Article R. 2. Liste des commissions consultatives supprimées**
@@ -326,7 +326,7 @@ Toutes les démarches de retraite, de réversion et d'invalidité sont accessibl
 
 **Article R. 4. Modalités de dépôt et d'instruction de la demande de liquidation**
 
-La demande de liquidation est déposée par le portail numérique unique au moins quatre mois avant la date de départ, avec pièces d'identité, relevé de carrière et justificatif de date de départ. Le service à compétence nationale instruit le dossier et notifie sa décision dans un délai de trente jours à compter de la date de départ. À défaut, une avance égale au montant estimé de la pension est versée d'office à l'expiration de ce délai, conformément à l'article 8. Les erreurs matérielles sont rectifiées dans les trente jours du signalement. Les modalités de calcul de l'avance et de rectification sont fixées par arrêté.
+La demande de liquidation est déposée par le portail numérique unique au moins six mois avant la date de départ, avec pièces d'identité, relevé de carrière et justificatif de date de départ. Le service à compétence nationale instruit le dossier et notifie sa décision dans un délai de trente jours à compter de la date de départ. À défaut, une avance égale au montant estimé de la pension est versée d'office à l'expiration de ce délai, conformément à l'article 8. Les erreurs matérielles sont rectifiées dans les trente jours du signalement. Les modalités de calcul de l'avance et de rectification sont fixées par arrêté.
 
 
 **Article R. 5. Modalités d'instruction automatique de la pension de réversion**
@@ -387,12 +387,12 @@ Pour l'application de l'article 21, bénéficient des droits prévus aux article
 
 **Article R. 14. Modalités d'instruction des demandes d'indemnisation et de revalorisation**
 
-Les demandes d'indemnisation sont déposées sur le portail numérique unique avec les pièces justificatives des préjudices personnels et patrimoniaux non réparés par la pension. Elles sont instruites dans un délai de trois mois. La valeur du point d'indice de pension militaire d'invalidité est revalorisée chaque année au moins au niveau de l'inflation constatée, par arrêté publié avant le 31 décembre. Les modalités de constitution du dossier, d'expertise et de transmission des pièces sont fixées par arrêté.
+Les demandes d'indemnisation sont déposées sur le portail numérique unique avec les pièces justificatives des préjudices personnels et patrimoniaux non réparés par la pension. Elles sont instruites dans un délai de trois mois. La valeur du point de pension militaire d'invalidité évolue chaque année, au 1er janvier, proportionnellement à l'indice d'ensemble des traitements bruts de la fonction publique de l'État, sous réserve de la limitation ou de la suspension prévue aux articles 27 et 40 ; elle est constatée par arrêté. Les modalités de constitution du dossier, d'expertise et de transmission des pièces sont fixées par arrêté.
 
 
 **Article R. 15. Accès prioritaire, reconversion et démarches en ligne**
 
-Les demandes d'accès prioritaire aux emplois publics et de chèque reconversion sont déposées sur le portail numérique unique avec les pièces justificatives de la qualité de militaire blessé ou de pupille de la Nation. Elles sont examinées dans un délai de trente jours. L'Office national des combattants et des victimes de guerre assure un guichet numérique unique d'aide rapide aux blessés, veuves et anciens combattants, avec un délai de réponse de quinze jours. Les modalités de constitution du dossier et de transmission des pièces sont fixées par arrêté.
+Les demandes d'accès prioritaire aux emplois publics et de chèque reconversion sont déposées sur le portail numérique unique avec les pièces justificatives de la qualité ouvrant droit à l'accès prioritaire ou à l'aide à la reconversion mentionnée à l'article 23. Elles sont examinées dans un délai de trente jours. L'Office national des combattants et des victimes de guerre assure un guichet numérique unique d'aide rapide aux blessés, veuves et anciens combattants, avec un délai de réponse de quinze jours. Les modalités de constitution du dossier et de transmission des pièces sont fixées par arrêté.
 
 
 ### Livre IV — Marins et dispositions communes
@@ -400,12 +400,12 @@ Les demandes d'accès prioritaire aux emplois publics et de chèque reconversion
 
 **Article R. 16. Modalités de reconstitution des carrières et de liquidation des pensions des marins**
 
-Le service à compétence nationale assure la reconstitution des carrières et la liquidation des pensions des marins dans un délai de trente jours à compter de la date de départ, conformément à l'article 8, sous réserve d'une demande complète déposée sur le portail numérique unique au moins quatre mois avant cette date. Le dossier comprend les attestations d'embarquement, les relevés de cotisation et les justificatifs de bonification de campagne. Les modalités de coordination avec le régime universel sont fixées par décret en Conseil d'État. Les modalités de transmission des pièces sont fixées par arrêté.
+Le service à compétence nationale assure la reconstitution des carrières et la liquidation des pensions des marins dans un délai de trente jours à compter de la date de départ, conformément à l'article 8, sous réserve d'une demande complète déposée sur le portail numérique unique au moins six mois avant cette date. Le dossier comprend les attestations d'embarquement, les relevés de cotisation et les justificatifs de bonification de campagne. Les modalités de coordination avec le régime universel sont fixées par décret en Conseil d'État. Les modalités de transmission des pièces sont fixées par arrêté.
 
 
 **Article R. 17. Modalités de recouvrement des trop-perçus et de retenue**
 
-Les décisions de retenue sur pension sont motivées et notifiées par le service à compétence nationale dans un délai de trente jours à compter de la constatation de l'indu. Elles sont susceptibles de recours dans les conditions prévues à l'article 30. Hors fraude, les retenues ne peuvent excéder la quotité saisissable prévue par le Code des procédures civiles d'exécution minimal. Les modalités de calcul, d'échelonnement et de notification des retenues sont fixées par arrêté.
+Les décisions de retenue sur pension sont motivées et notifiées par le service à compétence nationale dans un délai de trente jours à compter de la constatation de l'indu. Elles sont susceptibles de recours dans les conditions prévues à l'article 30. Les retenues sur pension pour dettes envers l'État ou créances privilégiées ne peuvent excéder un cinquième du montant de la pension, et un tiers dans les autres cas, conformément à l'article 35. Les modalités de calcul, d'échelonnement et de notification des retenues sont fixées par arrêté.
 
 
 **Article R. 18. Modalités de vérification d'existence et de protection des données**
@@ -423,7 +423,7 @@ Les litiges relatifs aux pensions de retraite et d'invalidité sont jugés selon
 
 **Article R. 20. Abrogation des articles réglementaires antérieurs**
 
-Sont abrogées les dispositions réglementaires antérieures des codes des pensions civiles et militaires de retraite, des pensions militaires d'invalidité et des victimes de la guerre et des pensions de retraite des marins (articles R, D et A), sous réserve de celles que l'article 6 maintient en vigueur et de celles nécessaires à l'application des articles 20 et 46 à 52, qui demeurent applicables, ces dernières jusqu'à leur remplacement et dans leur rédaction en vigueur à la veille de leur abrogation, à la liquidation et au service des droits acquis ainsi qu'aux situations régies par les articles 11 et 41. Les décisions individuelles prises sur leur fondement demeurent valables. Demeure en vigueur l'article R*66 du code des pensions civiles et militaires de retraite antérieur (comparution du ministre chargé des finances dans les litiges relatifs à l'existence ou à l'étendue d'un droit à pension).
+Sont abrogées les dispositions réglementaires antérieures des codes des pensions civiles et militaires de retraite, des pensions militaires d'invalidité et des victimes de la guerre et des pensions de retraite des marins (articles R, D et A), sous réserve de celles que l'article 6 maintient en vigueur et de celles nécessaires à l'application des articles 20 et 46 à 52, qui demeurent applicables, ces dernières jusqu'à leur remplacement et dans leur rédaction en vigueur à la veille de leur abrogation, à la liquidation et au service des droits acquis ainsi qu'aux situations régies par les articles 11, 16 et 41. Les décisions individuelles prises sur leur fondement demeurent valables. Demeure en vigueur l'article R*66 du code des pensions civiles et militaires de retraite antérieur (comparution du ministre chargé des finances dans les litiges relatifs à l'existence ou à l'étendue d'un droit à pension).
 
 
 **Article R. 21. Service de paiement, transfert des missions et entrée en vigueur**

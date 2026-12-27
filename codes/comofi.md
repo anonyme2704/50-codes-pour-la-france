@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -553,7 +553,7 @@ La demande d'immatriculation des intermédiaires en opérations de banque et en 
 
 **Article R. 12. Traitement du surendettement**
 
-Le traitement des situations de surendettement des particuliers est régi par le code de la consommation, notamment par son article 61 relatif au surendettement des particuliers et par son article 78 pour les procédures en cours.
+Le traitement des situations de surendettement des personnes physiques est régi par l'article 24 et par le code de la consommation, notamment par son article 61 relatif au surendettement des particuliers et par son article 78 pour les procédures en cours.
 
 
 ### Livre IV — Marchés financiers et actifs numériques
@@ -613,7 +613,7 @@ Les prestataires de services de paiement transmettent au moins une fois par an �
 
 **Article R. 22. Modalités de saisine du rescrit, du bac à sable et de la procédure de sanction**
 
-La demande de rescrit est adressée à l'ACPR ou à l'AMF via le guichet numérique unique mentionné à l'article R. 2 ; elle expose de manière précise et de bonne foi la situation de fait et la qualification envisagée. L'autorité accuse réception dans un délai de deux jours ouvrables et rend son rescrit dans un délai de trente jours. À défaut de réponse dans ce délai, les effets prévus à l'article 49 de la partie législative s'appliquent. La demande d'admission au bac à sable fintech est déposée selon les mêmes modalités ; la durée maximale d'admission est de vingt-quatre mois. La procédure de sanction devant l'ACPR et l'AMF est régie par les articles 50, 51 et 75 de la partie législative et, jusqu'à leur remplacement, par les dispositions réglementaires antérieures qui ne leur sont pas contraires.
+La demande de rescrit est adressée à l'ACPR ou à l'AMF via le guichet numérique unique mentionné à l'article R. 2 ; elle expose de manière précise et de bonne foi la situation de fait et la qualification envisagée. L'autorité accuse réception dans un délai de deux jours ouvrables et rend son rescrit dans un délai de trente jours. À défaut de réponse dans ce délai, les effets prévus à l'article 49 de la partie législative s'appliquent. La procédure de sanction devant l'ACPR et l'AMF est régie par les articles 50, 51 et 75 de la partie législative et, jusqu'à leur remplacement, par les dispositions réglementaires antérieures qui ne leur sont pas contraires.
 
 
 **Article R. 23. Publication des coûts de supervision et déclarations des assujettis**
@@ -623,7 +623,7 @@ Les contributions perçues par l'ACPR et l'AMF sont établies et recouvrées dan
 
 **Article R. 24. Modalités de notification de la libre prestation de services**
 
-L'ACPR ou l'AMF accuse réception, dans un délai de deux jours ouvrables, de la notification transmise par l'autorité d'origine d'un établissement bancaire, prestataire de paiement, fonds ou prestataire de services sur crypto-actifs agréé dans un autre État membre. L'établissement exerce en France dans les conditions prévues par l'acte de l'Union applicable, sans autre formalité ni pièce.
+L'ACPR ou l'AMF accuse réception, dans un délai de deux jours ouvrables, de la notification transmise par l'autorité d'origine d'un établissement de crédit, d'une entreprise d'investissement, d'un prestataire de paiement, d'un gestionnaire de fonds ou d'un prestataire de services sur crypto-actifs agréé dans un autre État membre. L'établissement exerce en France dans les conditions prévues par l'acte de l'Union applicable, sans autre formalité ni pièce.
 
 
 **Article R. 25. Maintien des agréments et contrats en cours**

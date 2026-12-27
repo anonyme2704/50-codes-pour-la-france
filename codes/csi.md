@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -443,7 +443,7 @@ Les policiers nationaux, gendarmes et policiers municipaux en intervention porte
 
 **Article R. 5. Protection fonctionnelle et anonymisation des agents**
 
-L'agent de la force publique menacé ou poursuivi pour des faits accomplis dans l'exercice de ses fonctions bénéficie de la protection fonctionnelle de l'État dès que l'administration a connaissance des faits, conformément à l'article 9. La décision qui en formalise les modalités intervient dans un délai de sept jours, sans que ce délai suspende le bénéfice de la protection. Dans les procédures sensibles, l'agent est désigné par un numéro d'identification administrative ; la correspondance entre ce numéro et son identité est conservée dans un registre tenu par le chef de service et communiquée au juge saisi, qui peut lever l'anonymisation dans les conditions prévues à l'article 9.
+L'agent de la force publique menacé ou poursuivi pour des faits accomplis dans l'exercice de ses fonctions bénéficie de la protection fonctionnelle de la collectivité qui l'emploie dès que l'administration a connaissance des faits, conformément à l'article 9. La décision qui en formalise les modalités intervient dans un délai de sept jours, sans que ce délai suspende le bénéfice de la protection. Dans les procédures sensibles, l'agent est désigné par un numéro d'identification administrative ; la correspondance entre ce numéro et son identité est conservée dans un registre tenu par le chef de service et communiquée au juge saisi, qui peut lever l'anonymisation dans les conditions prévues à l'article 9.
 
 
 **Article R. 6. Réserve opérationnelle : procédure d'engagement**
@@ -541,12 +541,12 @@ La déclaration électronique de conformité incendie, réservée aux établisse
 
 **Article R. 21. Protection des données policières et interopérabilité sécurisée**
 
-Les traitements de données à caractère personnel par les autorités compétentes respectent les principes de licéité et de proportionnalité de la directive (UE) 2016/680 et du RGPD. Les fichiers de police judiciaire et de sécurité sont interopérables dans le respect de leurs finalités propres et des règlements (UE) 2019/817 et 2019/818. Ils sont traçables et soumis à des audits indépendants. Les modalités de mise en œuvre et de contrôle sont fixées par arrêté conjoint des ministres de l'intérieur et de la justice.
+Les traitements de données à caractère personnel par les autorités compétentes respectent les principes de licéité et de proportionnalité de la directive (UE) 2016/680 et du RGPD. Les fichiers de police judiciaire et de sécurité sont interopérables dans le respect de leurs finalités propres et des règlements (UE) 2019/817 et 2019/818. Ils sont traçables et soumis à des audits indépendants. Toute mise en relation de fichiers est autorisée par décret en Conseil d'État pris après avis de la CNIL conformément à l'article 23 ; les modalités techniques de traçabilité sont fixées par arrêté conjoint des ministres de l'intérieur et de la justice, sans préjudice du contrôle exercé par la CNIL en application de l'article 14.
 
 
 **Article R. 22. Vidéoprotection, drones et lecture de plaques**
 
-La déclaration d'installation de caméras de vidéoprotection prévue à l'article 15 est déposée par voie électronique auprès du préfet ; elle comporte les indications exigées par cet article et atteste de l'information du public et d'une durée de conservation maximale de trente jours. L'autorisation d'usage de drones et de traitements algorithmiques d'images prévue à l'article 16 est demandée au préfet, au vu de l'analyse d'impact exigée par cet article ; il statue dans un délai de trente jours pour une durée et un périmètre limités. Les dispositifs de lecture automatisée des plaques d'immatriculation sont mis en œuvre sans formalité préalable, dans les conditions de l'article 17.
+La déclaration d'installation de caméras de vidéoprotection prévue à l'article 15 est déposée par voie électronique auprès du préfet ; elle comporte les indications exigées par cet article et atteste de l'information du public et d'une durée de conservation maximale de trente jours. L'autorisation d'usage de drones et de traitements algorithmiques d'images prévue à l'article 16 est demandée au préfet, au vu de l'analyse d'impact exigée par cet article ; il statue dans un délai de trente jours pour une durée et un périmètre limités. Les dispositifs de lecture automatisée des plaques d'immatriculation sont mis en œuvre dans les conditions de l'article 17.
 
 
 ### Livre VII — Dispositions finales

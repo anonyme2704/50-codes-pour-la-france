@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -932,7 +932,7 @@ La Banque de France publie chaque trimestre, sur son site internet et dans un fo
 
 **Article R. 18. Modalités de la procédure de surendettement**
 
-La demande prévue à l'article 61 de la partie législative est adressée ou remise à la commission de surendettement du domicile du débiteur. Elle est accompagnée d'un état de son patrimoine, de ses ressources et de ses charges, ainsi que de la liste de ses créanciers avec le montant et la nature de chaque dette. La saisine de la commission est gratuite. La recevabilité, l'instruction, les recours et le rétablissement personnel suivent les articles 61 et 81 à 83 de la partie législative et, jusqu'à leur remplacement, les dispositions réglementaires antérieures relatives au surendettement qui ne leur sont pas contraires. En cas de liquidation, les créanciers déclarent leur créance dans les deux mois de la publicité du jugement d'ouverture.
+La demande prévue à l'article 61 de la partie législative est adressée ou remise à la commission de surendettement du domicile du débiteur. Elle est accompagnée d'un état de son patrimoine, de ses ressources et de ses charges, ainsi que de la liste de ses créanciers avec le montant et la nature de chaque dette. La saisine de la commission est gratuite. La recevabilité, l'instruction, les recours et le rétablissement personnel suivent les articles 61 et 81 à 83 de la partie législative ainsi que les décrets en Conseil d'État pris pour leur application. En cas de liquidation, les créanciers déclarent leur créance dans les deux mois de la publicité du jugement d'ouverture.
 
 
 ### Livre V — Sécurité des produits et surveillance du marché
@@ -976,7 +976,7 @@ Les consommateurs concernés par une action représentative prévue à l'article
 
 **Article R. 25. Abrogation des articles réglementaires antérieurs**
 
-Les dispositions réglementaires de l'ancien code de la consommation sont abrogées à la date d'entrée en vigueur du présent code, à l'exception de celles qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise, et de celles prises pour l'application des dispositions législatives que l'article 77 maintient, qui demeurent en vigueur, conformément au 1 de l'article 77 de la partie législative. Ces dispositions sont signalées dans la table de concordance indicative publiée en données ouvertes en application du même article. L'abrogation est sans effet sur les décisions individuelles prises sur le fondement des dispositions abrogées.
+Les dispositions réglementaires de l'ancien code de la consommation sont abrogées à la date d'entrée en vigueur du présent code, à l'exception de celles qui transposent un acte de l'Union non repris par le présent code, qui demeurent en vigueur jusqu'à leur reprise, des articles R. 212-1 et R. 212-2 du même code et de celles prises pour l'application des dispositions législatives que l'article 77 maintient, qui demeurent en vigueur, conformément au 1 de l'article 77 de la partie législative. Ces dispositions sont signalées dans la table de concordance indicative publiée en données ouvertes en application du même article. L'abrogation est sans effet sur les décisions individuelles prises sur le fondement des dispositions abrogées.
 
 
 **Article R. 26. Entrée en vigueur et application dans le temps**

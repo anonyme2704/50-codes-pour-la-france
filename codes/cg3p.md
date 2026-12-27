@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -299,7 +299,7 @@ L'avis de concession est publié sur le guichet numérique unique et au Journal 
 
 **Article R. 7. Modalités de fixation et de publication des redevances**
 
-Le montant de la redevance d'occupation économique est fixé par référence aux prix du marché selon des modalités transparentes publiées sur le guichet numérique unique. La gratuité peut être accordée aux œuvres caritatives et aux manifestations non lucratives, conformément à l'article 16. Toute modulation est motivée et publiée. Le défaut de paiement dans un délai de trente jours donne lieu à une mise en demeure, notifiée par voie électronique, de payer dans un délai de quinze jours. Les modalités de calcul et de révision sont fixées par l'autorité gestionnaire du domaine et publiées sur le guichet numérique unique.
+Le montant de la redevance d'occupation économique est fixé par référence aux prix du marché selon des modalités transparentes publiées sur le guichet numérique unique. La gratuité peut être accordée dans les cas prévus à l'article 16. Toute modulation est motivée et publiée. Le défaut de paiement dans un délai de trente jours donne lieu à une mise en demeure, notifiée par voie électronique, de payer dans un délai de quinze jours. Les modalités de calcul et de révision sont fixées par l'autorité gestionnaire du domaine et publiées sur le guichet numérique unique.
 
 
 **Article R. 8. Modalités d'instruction des permissions de voirie**
@@ -314,7 +314,7 @@ Les concessions de plages préservent un accès libre et gratuit du public au ri
 
 **Article R. 10. Modalités de constat et d'évacuation des occupations illicites**
 
-Toute occupation sans droit ni titre d'un bien du domaine public ou privé d'une personne publique fait l'objet d'une mise en demeure de quitter les lieux dans un délai de quarante-huit heures. À défaut, l'évacuation est poursuivie sous le contrôle du juge des référés, qui statue dans les quarante-huit heures de sa saisine. Le juge des référés peut mettre à la charge de l'occupant les frais d'évacuation et de remise en état. Les manquements formels aux obligations déclaratives sont sanctionnés par l'amende administrative prévue à l'article R. 18.
+Toute occupation sans droit ni titre d'un bien du domaine public ou privé d'une personne publique fait l'objet d'une mise en demeure de quitter les lieux dans un délai de quarante-huit heures. À défaut, l'évacuation est poursuivie sous le contrôle du juge des référés, qui statue dans les quarante-huit heures de sa saisine. Le juge des référés peut mettre à la charge de l'occupant les frais d'évacuation et de remise en état. Les manquements formels aux obligations déclaratives sont sanctionnés dans les conditions prévues aux articles 41 et R. 18.
 
 
 ### Livre III — Domaine privé et gestion patrimoniale
@@ -322,12 +322,12 @@ Toute occupation sans droit ni titre d'un bien du domaine public ou privé d'une
 
 **Article R. 11. Modalités de cession des immeubles du domaine privé**
 
-Les immeubles que l'État décide de vendre en application de l'article 4 font l'objet d'un avis publié sur le guichet numérique unique trente jours avant la vente. Le prix tient compte de la valeur du marché. Les collectivités territoriales cèdent librement leurs biens du domaine privé au prix du marché ; la consultation du service des Domaines est obligatoire au-delà de 500 000 euros et rendue sous trente jours.
+Les immeubles que l'État décide de vendre en application de l'article 4 font l'objet d'un avis publié sur le guichet numérique unique trente jours avant la vente. Le prix tient compte de la valeur du marché. Les collectivités territoriales cèdent librement leurs biens du domaine privé au prix du marché ; l'avis de l'autorité compétente de l'État est requis à compter de 500 000 euros et réputé donné à l'issue d'un mois à compter de la saisine.
 
 
 **Article R. 12. Modalités de vente des biens mobiliers réformés**
 
-Les véhicules, matériels informatiques et biens mobiliers réformés sont vendus aux enchères électroniques ouvertes au public sur le guichet numérique unique dans un délai de trois mois à compter de leur réforme. Ils peuvent aussi être cédés gratuitement à des œuvres caritatives. La liste des biens mis en vente ou cédés est publiée en open data. Les modalités de la procédure d'enchères sont fixées par arrêté.
+Les véhicules, matériels informatiques et biens mobiliers réformés sont vendus aux enchères électroniques ouvertes au public sur le guichet numérique unique dans un délai de trois mois à compter de leur réforme. Ils ne peuvent être cédés gratuitement que dans les cas et plafonds prévus par décret en Conseil d'État, conformément à l'article 9. La liste des biens mis en vente ou cédés est publiée en open data. Les modalités de la procédure d'enchères sont fixées par arrêté.
 
 
 **Article R. 13. Modalités d'exercice des droits de préemption**
@@ -337,17 +337,17 @@ Toute acquisition immobilière publique privilégie l'accord amiable au prix du 
 
 **Article R. 14. Modalités d'incorporation des biens sans maître et d'acceptation des dons et legs**
 
-L'incorporation des biens sans maître au patrimoine de la personne publique est prononcée par acte motivé publié sur le guichet numérique unique, à l'issue de la procédure prévue à l'article 12. Les dons et legs consentis à l'État, aux communes ou aux hôpitaux sont acceptés par délibération, dans le respect des charges souhaitées par le donateur ; l'organe compétent se prononce dans un délai de deux mois à compter de la réception de l'acte. Les pièces du dossier et les modalités de publication sont fixées par arrêté du ministre chargé du domaine.
+L'incorporation des biens sans maître au patrimoine de la personne publique est prononcée par acte motivé publié sur le guichet numérique unique, à l'issue de la procédure prévue à l'article 12. Les dons et legs sont acceptés, dans le respect des charges souhaitées par le donateur, selon les compétences et formes prévues à l'article 13 ; l'autorité ou l'organe compétent se prononce dans un délai de deux mois à compter de la réception de l'acte. Les pièces du dossier et les modalités de publication sont fixées par arrêté du ministre chargé du domaine.
 
 
 **Article R. 15. Modalités de conclusion et de résiliation des baux et droits réels**
 
-Les autorisations d'occupation constitutives de droits réels et les baux emphytéotiques peuvent être consentis pour une durée maximale de soixante-dix ans et sont librement hypothécables. La résiliation anticipée pour motif d'intérêt général ouvre droit à l'indemnisation intégrale des investissements non amortis, régulièrement autorisés, dans un délai de six mois. Les baux commerciaux et d'habitation du domaine privé relèvent du droit commun du Code civil et du Code de commerce minimal. Les modalités de calcul de l'indemnisation sont fixées par arrêté.
+Les autorisations d'occupation constitutives de droits réels et les baux emphytéotiques peuvent être consentis pour une durée maximale de soixante-dix ans et ne peuvent être hypothéqués que dans les conditions et limites fixées à l'article 17. Le retrait avant terme pour un motif autre que l'inexécution des clauses et conditions ouvre droit à l'indemnisation prévue à l'article 18, versée dans un délai de six mois. Les baux commerciaux et d'habitation du domaine privé relèvent du droit commun du Code civil et du Code de commerce minimal. Les modalités de calcul de l'indemnisation sont fixées par arrêté.
 
 
 **Article R. 16. Modalités d'attribution et de cession des logements de fonction**
 
-La concession gratuite de logement de fonction est limitée aux agents soumis à une astreinte physique immédiate de sécurité. Les autres logements sont vendus ou loués au prix du marché dans un délai de douze mois. Les administrations ne peuvent louer de bureaux privés tant que des surfaces publiques adaptées demeurent vacantes dans le même bassin d'emploi. La liste des surfaces vacantes est publiée en open data semestriellement. Les modalités de recensement et de publication sont fixées par arrêté.
+La concession gratuite de logement de fonction est accordée par nécessité absolue de service dans les conditions prévues à l'article 31. Les autres logements qui ne font pas l'objet d'une convention d'occupation précaire avec astreinte ni d'une attribution moyennant redevance sont vendus ou loués au prix du marché dans un délai de douze mois. Les administrations ne peuvent louer de bureaux privés tant que des surfaces publiques adaptées demeurent vacantes dans le même bassin d'emploi. La liste des surfaces vacantes est publiée en open data semestriellement. Les modalités de recensement et de publication sont fixées par arrêté.
 
 
 ### Livre IV — Contentieux, garanties et dispositions diverses
@@ -355,12 +355,12 @@ La concession gratuite de logement de fonction est limitée aux agents soumis à
 
 **Article R. 17. Modalités de publicité foncière et d'exécution des décisions**
 
-Les litiges relatifs aux autorisations ou contrats comportant occupation du domaine public relèvent de la juridiction administrative et ceux relatifs à la gestion, à la location et à la cession du domaine privé de la juridiction judiciaire, dans les conditions de l'article 32, le juge compétent s'efforçant de statuer dans un délai de quarante-cinq jours. Les cessions immobilières publiques sont publiées au fichier immobilier dans les mêmes conditions que les ventes entre personnes privées. Les biens publics sont insaisissables ; toute condamnation pécuniaire est payée dans un délai de trente jours. Conformément à l'article 35, tout dépassement mineur d'une autorisation d'occupation sans danger pour la circulation fait l'objet d'une mise en demeure de régularisation sous quinze jours.
+Les litiges relatifs aux autorisations ou contrats comportant occupation du domaine public relèvent de la juridiction administrative et les autres litiges relatifs à la gestion, à la location et à la cession du domaine privé de la juridiction judiciaire, dans les conditions de l'article 32, le juge compétent s'efforçant de statuer dans un délai de quarante-cinq jours. Les cessions immobilières publiques sont publiées au fichier immobilier dans les mêmes conditions que les ventes entre personnes privées. Les biens publics sont insaisissables ; toute condamnation pécuniaire passée en force de chose jugée est ordonnancée dans les délais de deux mois et, pour l'ordonnancement complémentaire, de quatre mois prévus à l'article 33. Conformément à l'article 35, tout dépassement d'une autorisation d'occupation constitue une contravention de grande voirie constatée, poursuivie et réprimée par voie administrative.
 
 
 **Article R. 18. Modalités de la procédure d'amende administrative**
 
-Les manquements aux obligations déclaratives, de publicité ou de forme prévues par le présent code, sans atteinte matérielle au domaine, sont punis d'une amende administrative d'un montant maximal de 1 500 euros. L'amende est prononcée par l'autorité gestionnaire du domaine concerné, après une notification des griefs qui informe la personne en cause de son droit de se taire sur les faits qui lui sont reprochés et l'invite à présenter ses observations dans un délai de quinze jours. Les atteintes matérielles au domaine public demeurent sanctionnées dans les conditions prévues aux articles 25 et 41. Les recours contre les amendes sont portés devant la juridiction administrative dans un délai de deux mois.
+Les manquements aux obligations déclaratives, de publicité ou de forme prévues par le présent code, sans atteinte matérielle au domaine, sont punis de l'amende prévue à l'article 41, dans la limite du montant de l'amende prévue pour les contraventions de la cinquième classe. Les atteintes matérielles au domaine public et l'occupation sans titre demeurent sanctionnées dans les conditions prévues aux articles 25 et 41.
 
 
 ### Livre V — Dispositions finales

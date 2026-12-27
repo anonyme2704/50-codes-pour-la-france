@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -366,12 +366,12 @@ Le présent code s'applique dans les départements et régions d'outre-mer, en N
 
 **Article R. 2. Inscription en ligne et délais**
 
-L'inscription sur les listes électorales, la modification du bureau de vote et la radiation sont accessibles par un guichet numérique unique sécurisé. L'électeur reçoit un accusé de réception électronique sous vingt-quatre heures. Le maire statue dans un délai de cinq jours à compter de la réception de la demande. La commission de contrôle des listes électorales examine les inscriptions dans un délai de dix jours. Les pièces justificatives sont produites sous format numérique ; aucune pièce papier n'est exigée lorsque l'identité est certifiée par un service de vérification électronique conforme au règlement (UE) n° 910/2014.
+L'inscription sur les listes électorales, la modification du bureau de vote et la radiation sont accessibles par un guichet numérique unique sécurisé. L'électeur reçoit un accusé de réception électronique sous vingt-quatre heures. Le maire statue dans un délai de cinq jours à compter de la réception de la demande, ou de trois jours pour les inscriptions tardives prévues à l'article 4, et notifie sa décision sous deux jours. La commission de contrôle des listes électorales examine les inscriptions dans un délai de dix jours. Les pièces justificatives sont produites sous format numérique ; aucune pièce papier n'est exigée lorsque l'identité est certifiée par un service de vérification électronique conforme au règlement (UE) n° 910/2014.
 
 
 **Article R. 3. Modalités de consultation en ligne et de notification des décisions**
 
-La consultation électronique de la liste électorale communale s'effectue via un service sécurisé dont les caractéristiques techniques sont fixées par arrêté du ministre de l'intérieur. La contestation peut être adressée au greffe du tribunal judiciaire par voie électronique ; le greffe délivre un accusé d'enregistrement sous vingt-quatre heures. La notification des décisions intervient par voie électronique. Les modalités de publication en open data, de pseudonymisation et de conservation des données sont précisées par arrêté, dans le respect du règlement (UE) 2016/679 et de la loi n° 78-17 du 6 janvier 1978.
+La consultation électronique de la liste électorale communale s'effectue via un service sécurisé dont les caractéristiques techniques sont fixées par arrêté du ministre de l'intérieur. La contestation peut être adressée au greffe du tribunal judiciaire par voie électronique ; le greffe délivre un accusé d'enregistrement sous vingt-quatre heures. La notification des décisions intervient par voie électronique. Les modalités d'accès sécurisé, de masquage de l'adresse des personnes bénéficiaires d'une ordonnance de protection et de conservation des données sont précisées par arrêté, dans le respect du règlement (UE) 2016/679 et de la loi n° 78-17 du 6 janvier 1978.
 
 
 ### Livre III — Candidatures et campagnes électorales
@@ -379,7 +379,7 @@ La consultation électronique de la liste électorale communale s'effectue via u
 
 **Article R. 4. Déclaration de candidature dématérialisée**
 
-La déclaration de candidature prévue à l'article 8 peut être déposée par voie électronique sécurisée auprès de l'autorité compétente, sans préjudice du dépôt sur support matériel prévu par cet article. Un récépissé provisoire est délivré sous vingt-quatre heures ; le récépissé définitif est délivré dans les conditions de l'article 8. Le récépissé ne préjuge pas de l'éligibilité du candidat, dont l'appréciation relève du juge de l'élection. Les pièces justificatives sont produites sous format numérique. Aucune pièce papier n'est exigée lorsque l'identité et la capacité juridique sont certifiées par un service de vérification électronique conforme au règlement (UE) n° 910/2014.
+La déclaration de candidature prévue à l'article 8 est déposée par voie électronique sécurisée auprès de l'autorité compétente. Un accusé de réception provisoire est délivré automatiquement sous vingt-quatre heures ; le récépissé définitif est délivré dans les conditions de l'article 8. Le récépissé ne préjuge pas de l'éligibilité du candidat, dont l'appréciation relève du juge de l'élection. Les pièces justificatives sont produites sous format numérique. Aucune pièce papier n'est exigée lorsque l'identité et la capacité juridique sont certifiées par un service de vérification électronique conforme au règlement (UE) n° 910/2014.
 
 
 **Article R. 5. Information des listes sur la conformité paritaire**
@@ -457,7 +457,7 @@ Les modalités techniques d'établissement, d'enregistrement et de consultation 
 
 **Article R. 15. Établissement de la procuration en cas d'empêchement**
 
-L'électeur empêché établit une procuration en ligne, selon les modalités de l'article R. 14, ou devant une autorité habilitée, conformément à l'article 15. Sous réserve du vote par correspondance des personnes détenues et du vote par internet des Français établis hors de France prévus par la loi, aucun bulletin n'est recueilli avant le jour du scrutin.
+L'électeur empêché établit une procuration en ligne, selon les modalités de l'article R. 14, ou devant une autorité habilitée, conformément à l'article 15. Sous réserve du vote par correspondance des personnes détenues et du vote par internet ou par correspondance des Français établis hors de France prévus par la loi, aucun bulletin n'est recueilli avant le jour du scrutin.
 
 
 **Article R. 16. Modalités de numérisation et de publication des procès-verbaux**
@@ -477,7 +477,7 @@ Les modalités techniques d'accessibilité physique et autonome des bureaux de v
 
 **Article R. 19. Contentieux électoral local**
 
-Les recours prévus à l'article 42 sont déposés, enregistrés, notifiés et instruits dans les conditions prévues par le code de justice administrative, notamment par la voie de l'application informatique de transmission électronique des requêtes qu'il prévoit. Le délai de soixante jours, porté à trois mois en cas de renouvellement général conformément à l'article 42, court à compter de l'enregistrement de la requête au greffe ; à son expiration, le dossier est transmis au Conseil d'État conformément à l'article 42.
+Sous réserve des dispositions particulières de l'article 42, les recours prévus à cet article sont déposés, enregistrés, notifiés et instruits dans les conditions prévues par le code de justice administrative, notamment par la voie de l'application informatique de transmission électronique des requêtes qu'il prévoit. Le délai de soixante jours, porté à trois mois en cas de renouvellement général et sous réserve du sursis à statuer prévus à l'article 42, court à compter de l'enregistrement de la requête au greffe ; à son expiration, le dossier est transmis au Conseil d'État conformément à l'article 42.
 
 
 **Article R. 20. Modalités de calcul et de publication des critères de délimitation des circonscriptions**
@@ -503,7 +503,7 @@ Les projets de modification du mode de scrutin ou du découpage électoral sont 
 
 **Article R. 23. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code électoral (articles R, D et A), sous réserve de celles qui sont prises pour l'application des dispositions expressément maintenues en vigueur par le présent code ou des dispositions organiques mentionnées aux articles 12 et 54, ainsi que de celles qui sont nécessaires, jusqu'à leur remplacement, à l'application des articles 56 à 64, qui demeurent applicables dans les conditions prévues par ces articles. Les dispositions abrogées demeurent applicables aux scrutins dont le premier tour a lieu dans les douze mois suivant la promulgation du présent code, conformément à l'article 55, ainsi qu'aux contentieux en cours, conformément à l'article 34.
+Sont abrogées les dispositions réglementaires antérieures du code électoral (articles R, D et A), sous réserve des dispositions réglementaires du code électoral antérieur expressément maintenues en vigueur par le présent code (notamment à l'article 18), de celles qui sont prises pour l'application des dispositions expressément maintenues en vigueur par le présent code ou des dispositions organiques mentionnées aux articles 12 et 54, ainsi que de celles qui sont nécessaires, jusqu'à leur remplacement, à l'application des articles 56 à 64, qui demeurent applicables dans les conditions prévues par ces articles. Les dispositions abrogées demeurent applicables aux scrutins dont le premier tour a lieu dans les douze mois suivant la promulgation du présent code, conformément à l'article 55, ainsi qu'aux contentieux en cours, conformément à l'article 34.
 
 
 **Article R. 24. Entrée en vigueur et application dans le temps**

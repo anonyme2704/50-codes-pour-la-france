@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -338,7 +338,7 @@ Lorsque l'état de santé d'un fonctionnaire titulaire ne lui permet plus d'exer
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des agents et des candidats ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve des dispositions dont l'article 51 de la partie législative prévoit le maintien, et des textes pris pour l'application des articles 35 et 38 et des articles de l'ancien code que la partie législative maintient.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve des dispositions dont l'article 51 de la partie législative prévoit le maintien, et des textes pris pour l'application des articles 35, 38 et 52 à 60 et des articles de l'ancien code que la partie législative maintient.
 
 
 **Article R. 2. Modalités de publication et de traitement dématérialisé des candidatures**
@@ -393,7 +393,7 @@ L'agent qui estime se trouver en situation de conflit d'intérêts peut saisir l
 
 **Article R. 10. Modalités d'information préalable et d'opposition de l'employeur à une activité accessoire**
 
-L'agent adresse à son employeur, par tout moyen écrit et avant le début de l'activité accessoire, la déclaration préalable prévue à l'article 13. L'employeur ne peut s'y opposer que par décision motivée fondée sur l'un des motifs objectifs énumérés à cet article : conflit d'intérêts au sens de l'article 2 de la loi n° 2013-907 du 11 octobre 2013, confidentialité, santé et sécurité, intégrité du service public ou respect du temps de travail principal. L'opposition est notifiée dans un délai de quinze jours suivant la réception de la déclaration ou, si l'un de ces motifs apparaît ultérieurement, dès sa survenance. Aucune autorisation n'est requise.
+L'agent adresse à son employeur, par tout moyen écrit et avant le début de l'activité accessoire, la déclaration préalable prévue à l'article 13. L'employeur ne peut s'y opposer que par décision motivée fondée sur l'un des motifs objectifs énumérés à cet article : conflit d'intérêts au sens de l'article 2 de la loi n° 2013-907 du 11 octobre 2013, confidentialité, santé et sécurité, intégrité du service public ou respect du temps de travail principal. L'opposition est notifiée dans un délai de quinze jours suivant la réception de la déclaration ou, si l'un de ces motifs apparaît ultérieurement, dès sa survenance. Sous réserve de la dérogation prévue à l'article 13 pour les fonctionnaires des emplois régaliens, aucune autorisation n'est requise.
 
 
 **Article R. 11. Modalités de fonctionnement du canal de signalement interne**
@@ -449,7 +449,7 @@ L'employeur public organise des contrôles médicaux effectifs, si possible dans
 
 **Article R. 20. Modalités de procédure de licenciement, de rupture conventionnelle et de mobilité**
 
-Le licenciement d'un agent contractuel intervient selon les règles du code du travail auquel renvoie l'article 32. Le licenciement d'un fonctionnaire titulaire en application de cet article pour insuffisance professionnelle n'intervient que dans les cas prévus à l'article L. 553-1 du code général de la fonction publique antérieur et est précédé de la procédure disciplinaire, avec l'avis motivé du conseil de discipline : l'agent est informé par écrit des motifs envisagés, reçoit communication de son dossier et peut présenter ses observations, assisté d'un conseil, dans un délai d'au moins quinze jours ; la décision motivée lui est notifiée. La rupture conventionnelle ou le départ volontaire est convenu librement par écrit, sans homologation ; chaque partie peut se rétracter dans les quinze jours. L'employeur d'origine ne peut s'opposer au départ de l'agent au-delà d'un préavis de trois mois. La suppression d'emploi ne met pas fin aux fonctions : l'article 38 s'applique.
+Le licenciement d'un agent recruté par contrat de travail intervient selon les règles du Code du travail minimal auquel renvoie l'article 32. Le licenciement d'un fonctionnaire titulaire n'intervient que dans les cas prévus à l'article L. 553-1 du code général de la fonction publique antérieur et aux articles 57 et 60 du présent code ; lorsqu'il est prononcé pour insuffisance professionnelle, il est précédé de la procédure disciplinaire, avec l'avis motivé du conseil de discipline : l'agent est informé par écrit des motifs envisagés, reçoit communication de son dossier et peut présenter ses observations, assisté d'un conseil, dans un délai d'au moins quinze jours ; la décision motivée lui est notifiée. La rupture conventionnelle ou le départ volontaire est convenu librement par écrit, sans homologation ; chaque partie peut se rétracter dans les quinze jours. L'employeur d'origine ne peut s'opposer au départ de l'agent au-delà d'un préavis de trois mois. La suppression d'emploi ne met pas fin aux fonctions : l'article 38 s'applique.
 
 
 **Article R. 21. Modalités de procédure disciplinaire et de notification des décisions**
@@ -464,7 +464,7 @@ Les administrations et collectivités recourent librement aux entreprises de tra
 
 **Article R. 23. Cotisations aux centres de gestion et au centre national**
 
-Le taux de la cotisation au centre de gestion est fixé par délibération de son conseil d'administration, au plus tard le 30 novembre de l'année précédente, dans la limite prévue à l'article 35. Le taux de la cotisation au Centre national de la fonction publique territoriale est voté par son conseil d'administration dans la même limite légale. Les textes réglementaires relatifs à ces organismes demeurent en vigueur.
+Le taux de la cotisation au centre de gestion est fixé par délibération de son conseil d'administration, au plus tard le 30 novembre de l'année précédente, dans la limite prévue à l'article 35. Le taux de la cotisation au Centre national de la fonction publique territoriale est voté par son conseil d'administration dans la limite prévue à l'article 35. Les textes réglementaires relatifs à ces organismes demeurent en vigueur.
 
 
 **Article R. 24. Modalités de fonctionnement de l'instance unique et de publication des données ouvertes**
@@ -477,9 +477,9 @@ L'instance unique d'information-consultation est instituée dans les administrat
 
 **Article R. 25. Abrogation des articles réglementaires antérieurs**
 
-Sont abrogées, à la date d'entrée en vigueur du présent code, les dispositions réglementaires antérieures du code général de la fonction publique ainsi que les dispositions contraires des décrets statutaires particuliers, sous réserve de celles que l'article 51 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions que fixe cet article : pour les fonctionnaires titulaires à cette date, les dispositions relatives aux positions statutaires, aux congés, au temps partiel, à la mobilité, au reclassement et à la discipline, en tant qu'elles ne sont pas contraires aux articles 21 à 23, 32 et 42, ainsi que les dispositions relatives au recours subrogatoire mentionnées au IV de cet article. Demeurent également en vigueur les textes réglementaires pris pour l'application des articles 35, 38 et 52 à 60 et des articles de l'ancien code que la partie législative maintient, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur remplacement. Ces abrogations sont sans effet sur les décisions individuelles prises antérieurement.
+Sont abrogées, à la date d'entrée en vigueur du présent code, les dispositions réglementaires antérieures du code général de la fonction publique ainsi que les dispositions contraires des décrets statutaires particuliers, sous réserve de celles que l'article 51 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions que fixe cet article : pour les fonctionnaires titulaires, qu'ils soient en poste à cette date ou recrutés ensuite dans les emplois régaliens, les dispositions relatives aux réorganisations, aux positions statutaires, à la discipline, à la suppression d'emploi, aux congés, à la santé et au reclassement ainsi que les règles de gestion propres à leurs corps ou cadres d'emplois, en tant qu'elles ne sont pas contraires au présent code, ainsi que les dispositions relatives au recours subrogatoire mentionnées au IV de cet article. Demeurent également en vigueur les textes réglementaires pris pour l'application des articles 35, 38 et 52 à 60 et des articles de l'ancien code que la partie législative maintient, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur remplacement. Ces abrogations sont sans effet sur les décisions individuelles prises antérieurement.
 
 
 **Article R. 26. Entrée en vigueur et régime transitoire des fonctionnaires titulaires**
 
-La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le premier jour du septième mois suivant sa promulgation. Conformément au I de l'article 51, les fonctionnaires titulaires à cette date sont régis, pour les positions statutaires, les congés, la mobilité, le reclassement et la discipline, par les articles 54 à 60 de la partie législative et, en tant qu'ils ne sont pas contraires au présent code, par les articles de l'ancien code qu'elle maintient, leurs textes d'application et leurs statuts particuliers dans leur rédaction antérieure.
+La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le premier jour du septième mois suivant sa promulgation. Conformément au I de l'article 51, les fonctionnaires titulaires, qu'ils soient en poste à cette date ou recrutés ensuite dans les emplois régaliens, sont régis, pour les réorganisations, les positions statutaires, la discipline, la suppression d'emploi, les congés, la santé et le reclassement, par les articles 54 à 60 de la partie législative et, en tant qu'ils ne sont pas contraires au présent code, par les articles de l'ancien code qu'elle maintient, leurs textes d'application et, pour les seules règles de gestion propres à leurs corps ou cadres d'emplois, leurs statuts particuliers.

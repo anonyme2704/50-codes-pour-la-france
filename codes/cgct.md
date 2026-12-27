@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -412,7 +412,7 @@ Dans le respect des règles fixées aux articles 14, 17, 18, 22 et 52, la coopé
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve des dispositions dont l'article 57 de la partie législative prévoit le maintien.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris par un arrêté publié au Journal officiel avant cette date et sous réserve des dispositions dont les articles 54 et 57 de la partie législative prévoient le maintien.
 
 
 **Article R. 2. Démarches en ligne**
@@ -437,7 +437,7 @@ La publication en données ouvertes s'effectue sur le portail national des donn�
 
 4° les actes relatifs aux plans locaux d'urbanisme et aux cartes communales, les permis de construire, d'aménager et de démolir et les décisions de non-opposition à déclaration préalable ;
 
-5° les conventions d'emprunt et les garanties d'emprunt. Les autres actes sont exécutoires dès leur publication électronique.
+5° les conventions d'emprunt et les garanties d'emprunt. Les autres actes sont exécutoires dès leur publication électronique ou, pour les décisions individuelles, dès leur notification à l'intéressé.
 
 2. La transmission s'effectue par voie électronique sécurisée, avec accusé de réception mentionnant la date de réception. Le cahier des charges technique du dispositif de transmission est fixé par arrêté du ministre de l'intérieur.
 
@@ -455,7 +455,7 @@ La publication en données ouvertes s'effectue sur le portail national des donn�
 
 **Article R. 6. Délibération d'expérimentation et évaluation**
 
-1. La délibération instituant une expérimentation précise les dispositions réglementaires auxquelles il est dérogé, la durée, qui ne peut excéder cinq ans, les objectifs et les indicateurs d'évaluation. Elle fait l'objet de la déclaration préalable au représentant de l'État prévue par la loi organique.
+1. La délibération instituant une expérimentation précise les dispositions législatives ou réglementaires auxquelles il est dérogé, la durée, qui ne peut excéder cinq ans, les objectifs et les indicateurs d'évaluation. Elle fait l'objet de la déclaration préalable au représentant de l'État prévue par la loi organique.
 
 2. La délibération est exécutoire dès sa publication et sa transmission au représentant de l'État, qui peut la déférer au tribunal administratif, assortie le cas échéant d'une demande de suspension.
 
@@ -500,7 +500,7 @@ Les bulletins d'information locaux réservent aux élus n'appartenant pas à la 
 
 **Article R. 12. Commune nouvelle : consultation et acte constatant la création**
 
-Lorsque la demande n'émane pas de tous les conseils municipaux mais remplit les conditions de majorité de l'article 15, la consultation des électeurs est organisée dans un délai de trois mois à compter de la dernière délibération ; le représentant de l'État est informé de sa date. La création de la commune nouvelle est constatée par arrêté du représentant de l'État dans le département, publié au recueil des actes administratifs de la préfecture dans un délai de quinze jours. Les biens sont transférés à la commune nouvelle dans les conditions prévues par les dispositions que l'article 57 maintient en vigueur.
+Lorsque la demande n'émane pas de tous les conseils municipaux mais remplit les conditions de majorité de l'article 15, la consultation des électeurs est organisée dans un délai de trois mois à compter de la dernière délibération ; le représentant de l'État est informé de sa date. La création de la commune nouvelle est constatée par arrêté du représentant de l'État dans le département, publié au recueil des actes administratifs de la préfecture dans un délai de quinze jours. Les biens sont transférés à la commune nouvelle dans les conditions prévues aux articles 15 et 65.
 
 
 **Article R. 13. Dissolution des syndicats inactifs**

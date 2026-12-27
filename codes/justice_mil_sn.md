@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -288,7 +288,7 @@ Le volontariat international permet aux ressortissants français ou d'un État m
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve des dispositions dont les articles 27 et 39 de la partie législative prévoient le maintien.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve des dispositions dont l'article 39 de la partie législative prévoit le maintien.
 
 
 **Article R. 2. Démarches en ligne**
@@ -321,7 +321,7 @@ La constitution de partie civile devant la juridiction spécialisée obéit aux 
 
 **Article R. 7. Modalités de déclaration d'appel et de pourvoi**
 
-L'appel et le pourvoi en cassation sont formés dans les formes et délais prévus par le code de procédure pénale. Lorsque ce code le permet, la déclaration peut être faite par voie électronique sécurisée ; le greffe enregistre la déclaration et délivre un récépissé mentionnant la date et l'heure. Les spécifications techniques de la transmission électronique sont fixées par arrêté du ministre de la justice.
+L'appel et le pourvoi en cassation sont formés dans les formes et délais prévus par le code de procédure pénale, sous réserve du délai d'un jour franc prévu à l'article 10 de la partie législative pour le pourvoi en cassation. Lorsque ce code le permet, la déclaration peut être faite par voie électronique sécurisée ; le greffe enregistre la déclaration et délivre un récépissé mentionnant la date et l'heure. Les spécifications techniques de la transmission électronique sont fixées par arrêté du ministre de la justice.
 
 
 **Article R. 8. Modalités de traitement de la demande de protection fonctionnelle**
@@ -343,7 +343,7 @@ Les peines d'emprisonnement prononcées contre des militaires s'exécutent dans 
 
 2. Les données traitées sont : les nom de famille, nom d'usage et prénoms, le sexe, la date et le lieu de naissance, extraits du répertoire national d'identification des personnes physiques ; la nationalité française et l'adresse, communiquées par l'intéressé ou par son représentant légal. Sont également traitées, lorsque l'intéressé les communique, son adresse électronique et son numéro de téléphone, ainsi que la date de recensement et la date de validation du module mentionné à l'article 23.
 
-3. Les données sont conservées jusqu'au 31 décembre de l'année du vingt-cinquième anniversaire de l'intéressé, puis effacées. L'attestation de recensement demeure dans l'espace numérique de l'intéressé.
+3. Les données sont conservées jusqu'au 31 décembre de l'année du cinquantième anniversaire de l'intéressé, puis effacées. L'attestation de recensement demeure dans l'espace numérique de l'intéressé.
 
 4. Seuls ont accès aux données, à raison de leurs attributions et dans la limite du besoin d'en connaître, les agents habilités de la direction du ministère des armées chargée du service national. Chaque consultation, création ou modification est enregistrée avec l'identifiant de son auteur, sa date et sa nature ; ces enregistrements sont conservés un an.
 
@@ -357,7 +357,7 @@ Chaque personne recensée est convoquée, par voie électronique et dans son esp
 
 **Article R. 12. Modalités de traitement de l'engagement volontaire**
 
-La demande d'engagement au titre du service militaire volontaire ou adapté peut être déposée par le guichet numérique unique. Le contrat écrit mentionne sa durée, comprise entre six et douze mois, la formation militaire de base, la préparation au permis de conduire, la qualification professionnelle visée et les conditions de rupture. À l'issue de l'engagement, une attestation des compétences acquises est délivrée selon un modèle fixé par arrêté du ministre des armées. La demande d'intégration dans la réserve opérationnelle présentée au titre de l'article 26 de la partie législative est instruite dans les conditions du Code de la défense minimal et reçoit une réponse dans un délai de trente jours.
+La demande d'engagement au titre du service militaire volontaire ou adapté peut être déposée par le guichet numérique unique. Le contrat écrit mentionne sa durée initiale, comprise entre six et douze mois, dans la limite d'une durée totale de vingt-quatre mois, la formation militaire de base, la préparation au permis de conduire, la qualification professionnelle visée et les conditions de rupture. À l'issue de l'engagement, une attestation des compétences acquises est délivrée selon un modèle fixé par arrêté du ministre des armées. La demande d'intégration dans la réserve opérationnelle présentée au titre de l'article 26 de la partie législative est instruite dans les conditions du Code de la défense minimal et reçoit une réponse dans un délai de trente jours.
 
 
 **Article R. 13. Modalités d'agrément et de suivi du service civique volontaire**
@@ -367,7 +367,7 @@ Les missions de l'Agence du service civique dissoute par l'article 33 de la part
 
 **Article R. 14. Modalités de traitement de la demande de statut d'objecteur de conscience**
 
-En cas de rétablissement de l'appel sous les drapeaux par la loi, la demande de statut d'objecteur de conscience est adressée à la direction du ministère des armées chargée du service national, qui en accuse réception. L'objecteur est affecté, par arrêté conjoint des ministres des armées et de l'intérieur, à un service de la protection civile, de la logistique sanitaire ou de la défense civile non armée. La durée de l'affectation n'excède pas celle du service armé auquel l'objecteur était appelé.
+En cas de rétablissement de l'appel sous les drapeaux par la loi, la demande de statut d'objecteur de conscience est adressée à la direction du ministère des armées chargée du service national, qui en accuse réception. L'objecteur est affecté, par arrêté conjoint des ministres des armées et de l'intérieur, à un service de la protection civile, de la logistique sanitaire ou de la défense civile non armée. La durée de l'affectation est de vingt mois, conformément à l'article 30 de la partie législative.
 
 
 **Article R. 15. Modalités de calcul et de versement de l'indemnisation de réquisition**
@@ -395,7 +395,7 @@ Les procédures judiciaires militaires en cours à la date d'entrée en vigueur 
 
 **Article R. 19. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code de justice militaire et du code du service national, sous réserve de celles relatives aux juridictions et à la procédure du temps de guerre et de celles nécessaires à l'application des articles 27 et 41 à 49 de la partie législative, qui demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement. Les dispositions abrogées demeurent applicables aux procédures et engagements en cours dans la mesure prévue à l'article 38.
+Sont abrogées les dispositions réglementaires antérieures du code de justice militaire et du code du service national, sous réserve de celles relatives aux juridictions et à la procédure du temps de guerre et de celles nécessaires à l'application des dispositions maintenues par l'article 39 ainsi que des articles 27 et 41 à 49 de la partie législative, qui demeurent applicables, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement. Les dispositions abrogées demeurent applicables aux procédures et engagements en cours dans la mesure prévue à l'article 38.
 
 
 **Article R. 20. Entrée en vigueur**

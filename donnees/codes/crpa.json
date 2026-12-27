@@ -327,7 +327,7 @@
    "num": 1,
    "livre": "Livre I — Dispositions générales",
    "titre": "Encadrement et extinction des textes d'application",
-   "texte": "1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire ou par un acte contraignant de l'Union européenne.\n2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation, dans les conditions des articles 19 et 20.\n3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris avant cette date dans le répertoire numérique unique mentionné à l'article R. 10 et sous réserve des dispositions que l'article 44 maintient en vigueur. Les arrêtés et circulaires repris demeurent soumis à l'article 27."
+   "texte": "1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire ou par un acte contraignant de l'Union européenne.\n2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation, dans les conditions des articles 19 et 20.\n3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris avant cette date dans le répertoire numérique unique mentionné à l'article R.\n10. Les arrêtés et circulaires repris demeurent soumis à l'article 27."
   },
   {
    "num": 2,
@@ -411,7 +411,7 @@
    "num": 15,
    "livre": "Livre IV — Recours, responsabilité et exécution des décisions",
    "titre": "Modalités de médiation et de transaction",
-   "texte": "Les personnes publiques peuvent recourir à la médiation ou transiger pour régler rapidement tout litige indemnitaire ou contractuel, dans les conditions du droit commun. Les délais de médiation sont fixés par convention entre les parties et ne peuvent excéder trois mois, sauf accord contraire. La saisine du médiateur de la simplification est gratuite et peut être faite en ligne ; elle interrompt les délais de prescription et de recours dans les conditions de l'article 14. Les modalités de désignation du médiateur choisi par les parties, de convocation et de conclusion de la transaction sont fixées par arrêté du ministre chargé de la simplification."
+   "texte": "Les personnes publiques peuvent recourir à la médiation ou transiger pour régler rapidement tout différend, dans les conditions du droit commun. Les délais de médiation sont fixés par convention entre les parties et ne peuvent excéder trois mois, sauf accord contraire. La saisine du médiateur de la simplification est gratuite et peut être faite en ligne ; elle interrompt les délais de prescription et de recours dans les conditions de l'article 14. Les modalités de désignation du médiateur choisi par les parties, de convocation et de conclusion de la transaction sont fixées par arrêté du ministre chargé de la simplification."
   },
   {
    "num": 16,
@@ -435,7 +435,7 @@
    "num": 19,
    "livre": "Livre V — Champ d'application, évaluation et dispositions finales",
    "titre": "Abrogation des dispositions réglementaires antérieures et caducité",
-   "texte": "Sont abrogées, à compter de l'entrée en vigueur du présent code, les dispositions réglementaires (R., D. et A.) du code des relations entre le public et l'administration antérieur contraires au présent code. Les autres demeurent en vigueur jusqu'à la codification prévue à l'article 44. Le sort des arrêtés, instructions et circulaires est réglé par le 3 de l'article R. 1. Dans les textes réglementaires, les références aux dispositions abrogées s'entendent des articles correspondants du présent code."
+   "texte": "Sont abrogées, à compter de l'entrée en vigueur du présent code, les dispositions réglementaires (R., D. et A.) du code des relations entre le public et l'administration antérieur contraires au présent code. Les autres demeurent en vigueur en tant qu'elles ne sont pas contraires au présent code. Le sort des arrêtés, instructions et circulaires est réglé par le 3 de l'article R. 1. Dans les textes réglementaires, les références aux dispositions abrogées s'entendent des articles correspondants du présent code."
   },
   {
    "num": 20,

@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -705,12 +705,12 @@ Les références de la présente partie à des actes de l'Union européenne vise
 
 **Article R. 4. Infractions contre les personnes**
 
-La constatation des infractions prévues aux articles 21 à 32 de la partie législative, l'information des victimes sur leurs droits et les mesures de protection dont elles bénéficient relèvent du Code de procédure pénale minimal, conformément à l'article 76. Les délais de prescription sont ceux fixés aux articles 19 et 82. L'accès des victimes aux dispositifs de protection n'est subordonné à aucune formalité qui ne soit prévue par la loi.
+La constatation des infractions prévues aux articles 21 à 42 et 86 à 90 de la partie législative, l'information des victimes sur leurs droits et les mesures de protection dont elles bénéficient relèvent du Code de procédure pénale minimal, conformément à l'article 76. Les délais de prescription sont ceux fixés aux articles 19 et 82. L'accès des victimes aux dispositifs de protection n'est subordonné à aucune formalité qui ne soit prévue par la loi.
 
 
 **Article R. 5. Homicide involontaire et mise en danger liés à la conduite d'un véhicule**
 
-La constatation de l'homicide involontaire et de la mise en danger délibérée d'autrui commis à l'occasion de la conduite d'un véhicule relève du Code de procédure pénale minimal. L'échange transfrontalier des données d'immatriculation des véhicules impliqués s'effectue dans les conditions de la directive (UE) 2015/413. Les données à caractère personnel sont traitées dans les conditions de la directive (UE) 2016/680.
+La constatation de l'homicide involontaire, de l'homicide routier et de la mise en danger délibérée d'autrui commis à l'occasion de la conduite d'un véhicule relève du Code de procédure pénale minimal. L'échange transfrontalier des données d'immatriculation des véhicules impliqués s'effectue dans les conditions de la directive (UE) 2015/413. Les données à caractère personnel sont traitées dans les conditions de la directive (UE) 2016/680.
 
 
 ### Livre III — Des crimes et délits contre les biens
@@ -737,7 +737,7 @@ La constatation des infractions prévues aux articles 43 à 55 de la partie lég
 
 **Article R. 8. Indemnisation des victimes sur le produit des confiscations**
 
-Pour l'application de l'article 18 de la partie législative, la victime titulaire d'une décision exécutoire adresse sa demande à l'organisme public de gestion des avoirs saisis et confisqués. Seules peuvent être exigées la décision exécutoire et les coordonnées nécessaires au paiement. L'organisme procède au paiement dans un délai de six mois à compter de la réception de la demande complète, sur le produit des confiscations prononcées à raison de l'infraction, après les droits des tiers de bonne foi et par priorité sur les créances de l'État.
+Pour l'application de l'article 18 de la partie législative, la victime titulaire d'une décision définitive adresse sa demande à l'organisme public de gestion des avoirs saisis et confisqués. Seules peuvent être exigées la décision définitive et les coordonnées nécessaires au paiement. L'organisme procède au paiement dans un délai de six mois à compter de la réception de la demande complète, sur le produit des confiscations prononcées à raison de l'infraction, après les droits des tiers de bonne foi et par priorité sur les créances de l'État.
 
 
 **Article R. 9. Réhabilitation et casier judiciaire**
@@ -755,7 +755,7 @@ Les données prévues à l'article 75 de la partie législative sont publiées p
 
 **Article R. 11. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code pénal, sous réserve de celles que l'article 84 de la partie législative maintient en vigueur, qui demeurent applicables dans les conditions et jusqu'aux dates que fixe cet article, et de celles nécessaires, jusqu'à leur remplacement, à l'application des articles 85 à 92, y compris en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna. Par dérogation, les dispositions réglementaires qui définissent des contraventions demeurent en vigueur dans les conditions prévues au 4 de l'article R. 7, jusqu'à leur remplacement par des dispositions de la présente partie. L'abrogation est sans effet sur les condamnations et les décisions individuelles prises antérieurement.
+Sont abrogées les dispositions réglementaires antérieures du code pénal, sous réserve des dispositions que les articles 79 et 84 de la partie législative maintiennent en vigueur, notamment en Nouvelle-Calédonie, en Polynésie française et dans les îles Wallis et Futuna tant que la loi n'y a pas étendu le présent code, et de celles nécessaires, jusqu'à leur remplacement, à l'application des articles 85 à 92. Par dérogation, les dispositions réglementaires qui définissent des contraventions demeurent en vigueur dans les conditions prévues au 4 de l'article R. 7, jusqu'à leur remplacement par des dispositions de la présente partie. L'abrogation est sans effet sur les condamnations et les décisions individuelles prises antérieurement.
 
 
 **Article R. 12. Entrée en vigueur**

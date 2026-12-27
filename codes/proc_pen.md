@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -583,7 +583,7 @@ Le dossier pénal numérique unique est la seule source de référence pour les 
 
 **Article R. 5. Délais réglementaires de traitement des demandes d'actes et d'expertise**
 
-Les demandes d'actes ou d'expertise sont enregistrées dans le dossier numérique unique dès leur réception. Le juge ne peut rejeter une demande d'acte que par ordonnance motivée, dans les cas prévus à l'article 44 ; cette ordonnance est susceptible d'appel devant la chambre de l'instruction. Les experts déposent leur rapport dans le délai fixé par le juge, qui ne peut excéder quatre mois. Les demandes et décisions sont notifiées par voie numérique. Les modalités de transmission et de format des rapports d'expertise sont fixées par arrêté du ministre de la justice.
+Les demandes d'actes ou d'expertise sont enregistrées dans le dossier numérique unique dès leur réception. Le juge ne peut rejeter une demande d'acte que par ordonnance motivée, dans les cas prévus à l'article 44 ; cette ordonnance est susceptible d'appel devant la chambre de l'instruction. Les experts déposent leur rapport dans le délai fixé par le juge, qui ne peut excéder quatre mois, sauf prorogation motivée dans les conditions de l'article 44. Les demandes et décisions sont notifiées par voie numérique. Les modalités de transmission et de format des rapports d'expertise sont fixées par arrêté du ministre de la justice.
 
 
 ### Livre II — De l'enquête et des mesures de contrainte
@@ -591,7 +591,7 @@ Les demandes d'actes ou d'expertise sont enregistrées dans le dossier numériqu
 
 **Article R. 6. Délais réglementaires de l'enquête préliminaire et de flagrance**
 
-L'enquête préliminaire est ouverte par procès-verbal versé au dossier numérique unique. Sa durée est portée à la connaissance du procureur de la République tous les six mois. Au-delà des durées de deux ans ou, en criminalité organisée, de quatre ans prévues à l'article 12, la prolongation est autorisée par décision motivée du juge des libertés et de la détention, versée au dossier. L'enquête de flagrance dure huit jours ; sa prolongation de huit jours est décidée dans les conditions de l'article 17. Le procureur contrôle ces délais et peut ordonner la clôture. Les modalités de suivi et d'alerte sont fixées par arrêté.
+L'enquête préliminaire est ouverte par procès-verbal versé au dossier numérique unique. Sa durée est portée à la connaissance du procureur de la République tous les six mois. Au-delà des durées de deux ans ou, en criminalité organisée ou en terrorisme, de trois ans prévues à l'article 12, la prolongation est décidée par décision écrite et motivée du procureur de la République dans les conditions fixées au même article, versée au dossier. L'enquête de flagrance dure huit jours ; sa prolongation de huit jours est décidée dans les conditions de l'article 17. Le procureur contrôle ces délais et peut ordonner la clôture. Les modalités de suivi et d'alerte sont fixées par arrêté.
 
 
 **Article R. 7. Garde à vue : information et droits**
@@ -636,7 +636,7 @@ Les réquisitions de données informatiques sont adressées par voie numérique 
 
 **Article R. 15. Modalités réglementaires des contrôles d'identité sur réquisition**
 
-La réquisition du procureur de la République est écrite, transmise par voie numérique et versée au dossier numérique unique. Elle précise la zone, la plage horaire, les infractions recherchées, les motifs et la durée de l'opération, dans la limite de douze heures renouvelable par décision expresse prévue à l'article 22. Les modalités de traçabilité des contrôles sont fixées par arrêté conjoint des ministres de la justice et de l'intérieur.
+La réquisition du procureur de la République est écrite, transmise par voie numérique et versée au dossier numérique unique. Elle précise la zone, la plage horaire, les infractions recherchées, les motifs et la durée de l'opération, dans la limite de vingt-quatre heures renouvelable par décision expresse prévue à l'article 22. Les modalités de traçabilité des contrôles sont fixées par arrêté conjoint des ministres de la justice et de l'intérieur.
 
 
 **Article R. 16. Modalités réglementaires de l'audition libre**
@@ -646,7 +646,7 @@ La personne entendue librement reçoit, avant l'audition, une information écrit
 
 **Article R. 17. Modalités réglementaires des prélèvements biométriques et fichiers nationaux**
 
-Les prélèvements d'empreintes génétiques et digitales sont réalisés dans un délai maximal de vingt-quatre heures après la décision, selon les protocoles techniques fixés par arrêté conjoint des ministres de la justice et de l'intérieur. Les données sont inscrites aux fichiers nationaux sécurisés et conservées pour une durée maximale de quarante ans pour les crimes et de vingt ans pour les délits. La demande d'effacement est adressée par voie numérique au gestionnaire du fichier, qui statue dans un délai maximal de deux mois.
+Les prélèvements d'empreintes génétiques et digitales sont réalisés dans un délai maximal de vingt-quatre heures après la décision, selon les protocoles techniques fixés par arrêté conjoint des ministres de la justice et de l'intérieur. Les données sont inscrites aux fichiers nationaux sécurisés et conservées pour une durée maximale de quarante ans pour les crimes et de vingt ans pour les délits. La demande d'effacement est adressée par voie numérique au procureur de la République, qui statue dans un délai maximal de deux mois.
 
 
 **Article R. 18. Modalités réglementaires d'inscription des mandats au fichier national**
@@ -684,7 +684,7 @@ La demande d'indemnisation est adressée par voie numérique au premier préside
 
 **Article R. 24. Modalités réglementaires de saisine de la chambre de l'instruction et de clôture**
 
-Les appels en matière de détention provisoire sont transmis par voie numérique à la chambre de l'instruction, qui statue dans les délais prévus à l'article 45. À l'issue de l'instruction, les parties disposent d'un délai unique de trente jours pour présenter leurs observations par voie numérique. Les moyens de nullité sont soulevés dans les conditions et délais de l'article 48. Les demandes d'actes sont formées par voie numérique. Les modalités de transmission et de convocation sont fixées par arrêté du ministre de la justice.
+Les appels en matière de détention provisoire sont transmis par voie numérique à la chambre de l'instruction, qui statue dans les délais prévus à l'article 45. À l'issue de l'instruction, les parties disposent des délais prévus à l'article 46 pour présenter leurs observations par voie numérique. Les moyens de nullité sont soulevés dans les conditions et délais de l'article 48. Les demandes d'actes sont formées par voie numérique. Les modalités de transmission et de convocation sont fixées par arrêté du ministre de la justice.
 
 
 ### Livre IV — Du jugement et des voies de recours
@@ -697,7 +697,7 @@ La citation est délivrée et enregistrée par voie numérique. Le tribunal corr
 
 **Article R. 26. Modalités réglementaires d'appel, de cassation et d'exécution des peines**
 
-L'appel est formé, le cas échéant par voie numérique, dans un délai de dix jours. La cour d'appel statue dans un délai maximal de quatre mois lorsque le condamné est détenu. Le pourvoi en cassation est formé, le cas échéant par voie numérique, dans les cinq jours. Les amendes et dommages-intérêts sont recouvrés par prélèvement bancaire ou vente des biens saisis selon les modalités fixées par arrêté conjoint des ministres de la justice et de l'économie. Le casier judiciaire est mis à jour et interconnecté au système ECRIS selon les spécifications techniques fixées par arrêté.
+L'appel est formé, le cas échéant par voie numérique, dans un délai de dix jours. La cour d'appel statue dans un délai maximal de quatre mois lorsque le condamné est détenu. Le pourvoi en cassation est formé, le cas échéant par voie numérique, dans les dix jours francs prévus à l'article 63. Les amendes et dommages-intérêts sont recouvrés par prélèvement bancaire ou vente des biens saisis selon les modalités fixées par arrêté conjoint des ministres de la justice et de l'économie. Le casier judiciaire est mis à jour et interconnecté au système ECRIS selon les spécifications techniques fixées par arrêté.
 
 
 ### Livre V — Dispositions finales

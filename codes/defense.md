@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -399,7 +399,7 @@ Le présent code s'applique de plein droit dans les départements et régions d'
 
 **Article R. 2. Démarches en ligne et effet du silence**
 
-Les demandes de licence, d'autorisation ou d'agrément relevant du présent code sont déposées auprès d'un guichet numérique unique accessible en ligne. Le guichet délivre un accusé de réception électronique mentionnant le délai applicable et les voies de recours. Les pièces justificatives déjà détenues par l'administration ne peuvent être redemandées. Un référentiel unique des pièces exigibles est publié et mis à jour chaque année. Le silence gardé par l'administration vaut décision de rejet sur les demandes de licence d'exportation ou de transfert de produits liés à la défense, d'autorisation d'investissement étranger, de permis industriel unique et d'autorisation relative aux matériels de guerre, armes, munitions et explosifs.
+Les demandes de licence, d'autorisation ou d'agrément relevant du présent code sont déposées auprès d'un guichet numérique unique accessible en ligne. Le guichet délivre un accusé de réception électronique mentionnant le délai applicable et les voies de recours. Les pièces justificatives déjà détenues par l'administration ne peuvent être redemandées. Un référentiel unique des pièces exigibles est publié et mis à jour chaque année. Le silence gardé par l'administration vaut décision de rejet sur les demandes de licence d'exportation ou de transfert de produits liés à la défense, de permis industriel unique et d'autorisation relative aux matériels de guerre, armes, munitions et explosifs.
 
 
 **Article R. 3. Suppression d'organismes consultatifs**
@@ -416,12 +416,12 @@ En application de l'article 11 :
 
 **Article R. 4. Classification au titre du secret de la défense nationale**
 
-Toute décision de classification est écrite et mentionne l'autorité émettrice, le niveau et la durée de la classification. L'autorité émettrice tient un registre de ses décisions. La revue, la levée de la classification et la saisine de la commission du secret de la défense nationale obéissent à la procédure maintenue par l'article 56.
+Toute décision de classification est écrite et mentionne l'autorité émettrice, le niveau et la durée de la classification. L'autorité émettrice tient un registre de ses décisions. La revue, la levée de la classification et la saisine de la commission du secret de la défense nationale obéissent à la procédure prévue aux articles 7 et 62.
 
 
 **Article R. 5. Notification et indemnisation des réquisitions**
 
-La décision de réquisition est écrite et motivée ; elle est notifiée au destinataire et mentionne la durée, les biens ou services requis, l'autorité qui l'a prise et les voies de recours. Les indemnités sont fixées selon le régime des réquisitions maintenu par l'article 56. Lorsque la réquisition, renouvellements compris, excède trois mois, des acomptes sur l'indemnité sont versés à la fin de chaque trimestre.
+La décision de réquisition est écrite et motivée ; elle est notifiée au destinataire et mentionne la durée, les biens ou services requis, l'autorité qui l'a prise et les voies de recours. Les indemnités sont fixées selon le régime prévu aux articles 9 et 61. Lorsque la réquisition, renouvellements compris, excède trois mois, des acomptes sur l'indemnité sont versés à la fin de chaque trimestre.
 
 
 **Article R. 6. Zones protégées : délimitation, accès et habilitation aux mesures de neutralisation**
@@ -471,7 +471,7 @@ La demande de permis industriel unique est déposée auprès du guichet numériq
 
 **Article R. 12. Contrôle des investissements étrangers**
 
-La demande d'autorisation est déposée auprès du guichet numérique unique ; elle comporte les informations requises par le règlement (UE) 2019/452. L'autorisation est délivrée par le ministre chargé de l'économie, après avis du ministre de la défense, dans un délai de trente jours à compter de la réception du dossier complet. Les décisions sont motivées et mentionnent les voies et délais de recours. Les échanges avec la Commission européenne et les autres États membres sont assurés par le point de contact désigné en application du même règlement.
+La demande d'autorisation est déposée auprès du guichet numérique unique ; elle comporte les informations requises par le règlement (UE) 2019/452. L'autorisation est délivrée par le ministre chargé de l'économie, après avis du ministre de la défense, dans un délai de trente jours ouvrés à compter de la réception du dossier complet. Les décisions sont motivées et mentionnent les voies et délais de recours. Les échanges avec la Commission européenne et les autres États membres sont assurés par le point de contact désigné en application du même règlement.
 
 
 **Article R. 13. Mise au secret et indemnisation des brevets de défense**
@@ -494,12 +494,12 @@ Les offres d'emploi sont publiées sur le portail numérique des armées et pré
 
 **Article R. 16. Engagement dans la réserve opérationnelle**
 
-La demande d'engagement est déposée par voie électronique sur le portail des armées, accompagnée d'une pièce d'identité. L'aptitude est constatée par un examen médical organisé par le service de santé des armées ; la probité est vérifiée par l'administration au vu du bulletin n° 2 du casier judiciaire, qu'elle obtient directement. La décision d'agrément est notifiée dans un délai maximal de trente jours à compter du dépôt du dossier complet ; elle est motivée en cas de refus et mentionne les voies et délais de recours. La réduction fiscale prévue à l'article 31 est régie par la loi de finances.
+La demande d'engagement est déposée par voie électronique sur le portail des armées, accompagnée d'une pièce d'identité. L'aptitude est constatée par un examen médical organisé par le service de santé des armées ; la probité est vérifiée par l'administration au vu du bulletin n° 2 du casier judiciaire, qu'elle obtient directement. La décision d'agrément est notifiée dans un délai maximal de trente jours à compter du dépôt du dossier complet ; elle est motivée en cas de refus et mentionne les voies et délais de recours.
 
 
 **Article R. 17. Aide à la reconversion et contrôle déontologique**
 
-La demande de chèque formation est adressée à l'agence de reconversion de la défense, qui en accuse réception et l'instruit dans un délai maximal de trente jours à compter de la réception du dossier complet. Le chèque est utilisable auprès de l'organisme de formation choisi par le bénéficiaire. Le contrôle déontologique est exercé par la commission de déontologie des militaires, au vu des seules informations strictement nécessaires à la prévention de l'infraction prévue à l'article 30.
+La demande de bénéfice des dispositifs de reconversion et du congé de reconversion prévus à l'article 30 est adressée à l'agence de reconversion de la défense, qui en accuse réception et l'instruit dans un délai maximal de trente jours à compter de la réception du dossier complet. Le contrôle déontologique est exercé par la commission de déontologie des militaires, au vu des seules informations strictement nécessaires à la prévention de l'infraction prévue à l'article 30.
 
 
 **Article R. 18. Droits de la défense et recours en matière disciplinaire**
@@ -524,7 +524,7 @@ La constatation de l'inutilité est établie par procès-verbal de l'autorité c
 
 **Article R. 21. Coordination de l'action de l'État en mer**
 
-Les protocoles opérationnels de l'action de l'État en mer sont établis par le préfet maritime, dans le cadre du régime maintenu par l'article 56 ; ils précisent les moyens civils et militaires mis à disposition, les circuits d'alerte et les autorités compétentes. Les demandes d'assistance en mer sont traitées sans délai. La coopération avec l'Agence européenne de garde-frontières et de garde-côtes est assurée par le préfet maritime, dans les conditions du règlement (UE) 2019/1896.
+Les protocoles opérationnels de l'action de l'État en mer sont établis par le préfet maritime, dans le cadre prévu aux articles 43 et 59 ; ils précisent les moyens civils et militaires mis à disposition, les circuits d'alerte et les autorités compétentes. Les demandes d'assistance en mer sont traitées sans délai. La coopération avec l'Agence européenne de garde-frontières et de garde-côtes est assurée par le préfet maritime, dans les conditions du règlement (UE) 2019/1896.
 
 
 **Article R. 22. Publication des programmes d'armement**

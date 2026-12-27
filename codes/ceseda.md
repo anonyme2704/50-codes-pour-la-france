@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -474,7 +474,7 @@ Pour l'application de l'article 13, sont des métiers en tension sur l'ensemble 
 
 **Article R. 12. Renouvellement des titres et sanction des employeurs**
 
-1. Les demandes de renouvellement sont déposées par voie électronique ; le téléservice délivre un accusé de réception électronique mentionnant la date de dépôt. L'autorité compétente statue dans un délai de trente jours à compter de la réception du dossier complet. Dès le dépôt d'un dossier complet, un récépissé numérique est délivré automatiquement ; il maintient l'ensemble des droits attachés au titre, notamment le droit au travail. Le silence gardé pendant trois mois vaut décision de rejet.
+1. Les demandes de renouvellement sont déposées par voie électronique ; le téléservice délivre un accusé de réception électronique mentionnant la date de dépôt. L'autorité compétente statue dans un délai de trente jours à compter de la réception du dossier complet. Dès le dépôt d'un dossier complet, un récépissé numérique est délivré automatiquement ; lorsque la demande est présentée avant l'expiration du titre, il maintient l'ensemble des droits attachés au titre, notamment le droit au travail. Le silence gardé pendant trois mois vaut décision de rejet.
 
 2. L'amende administrative et la fermeture temporaire prévues à l'article 22, dans les limites qu'il fixe, sont prononcées, pour l'amende administrative, par le ministre chargé de l'immigration et, pour la fermeture temporaire, par le préfet du département où l'infraction a été constatée, sur le fondement du procès-verbal de constatation. L'employeur est préalablement informé des faits reprochés et dispose d'un délai de quinze jours pour présenter ses observations. La décision est motivée et mentionne les voies et délais de recours.
 
@@ -563,7 +563,7 @@ Le recours contre les décisions relatives au séjour et à l'éloignement est f
 
 **Article R. 23. Modalités d'aide au retour volontaire, de visioconférence et de dignité en rétention**
 
-L'aide au retour volontaire est versée par l'Office français de l'immigration et de l'intégration selon les modalités et le barème fixés par arrêté conjoint, après constat du franchissement de la frontière dans le délai prévu à l'article 44. Les modalités techniques de la visioconférence sécurisée garantissant la publicité des débats et l'assistance de l'avocat et de l'interprète sont fixées par arrêté conjoint du ministre de l'intérieur et du ministre de la justice. Dans chaque centre de rétention, l'étranger retenu peut à tout moment communiquer avec un avocat, bénéficie de l'assistance d'un interprète et a accès à une permanence médicale. L'organisation matérielle de ces accès est fixée par arrêté conjoint.
+L'aide au retour volontaire est versée par l'Office français de l'immigration et de l'intégration selon les modalités et le barème fixés par arrêté conjoint des ministres chargés de l'immigration et du budget, après constat du franchissement de la frontière dans le délai prévu à l'article 44. Les modalités techniques de la visioconférence sécurisée garantissant la publicité des débats et l'assistance de l'avocat et de l'interprète sont fixées par arrêté conjoint du ministre de l'intérieur et du ministre de la justice. Dans chaque centre de rétention, l'étranger retenu peut à tout moment communiquer avec un avocat, bénéficie de l'assistance d'un interprète et a accès à une permanence médicale. L'organisation matérielle de ces accès est fixée par arrêté conjoint des ministres chargés de l'immigration, de la justice et de la santé.
 
 
 ### Livre V — Dispositions diverses et transitoires
@@ -580,7 +580,7 @@ L'aide au retour volontaire est versée par l'Office français de l'immigration 
 
 **Article R. 25. Adaptations à Mayotte et en Guyane**
 
-1. Pour l'application de l'article 49, les contrôles d'identité peuvent être opérés : a) en Guyane, dans une zone comprise entre les frontières terrestres ou le littoral et une ligne tracée à vingt kilomètres en deçà, sur une ligne tracée à cinq kilomètres de part et d'autre, ainsi que sur la route nationale 2 sur le territoire de la commune de Régina ; b) à Mayotte, sur l'ensemble du territoire.
+1. Pour l'application de l'article 49, les contrôles d'identité en Guyane et à Mayotte sont opérés dans les zones prévues à l'article 78-2 du code de procédure pénale antérieur, maintenu par l'article 61.
 
 2. Les autres dispositions de la présente partie s'appliquent à Mayotte et en Guyane, sous réserve des adaptations que l'article 63 maintient en vigueur.
 

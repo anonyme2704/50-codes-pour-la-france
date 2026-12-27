@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -391,7 +391,7 @@ Les mandataires judiciaires à la protection des majeurs, qu'ils exercent en ser
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve des dispositions dont les articles 6, 15, 23, 26, 28, 29, 30, 31, 37, 55, 56, 62, 65, 68 et 69 de la partie législative prévoient le maintien.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sous réserve des dispositions dont les articles 6, 26, 28, 29, 55, 56, 62, 65, 68 et 69 de la partie législative prévoient le maintien.
 
 
 **Article R. 2. Dépôt et instruction des demandes en ligne**
@@ -404,7 +404,7 @@ Les demandes, déclarations et réclamations sont déposées via le portail num�
 
 **Article R. 3. Modalités de calcul et de versement de l'Allocation sociale unique**
 
-Le montant mensuel est calculé par le guichet numérique unique à partir des données fiscales, sociales et de résidence transmises par les administrations compétentes dans les conditions prévues à l'article 8. Les paramètres de plafonnement prévus à l'article 3 et de dégressivité prévus à l'article 5 sont appliqués par le traitement automatisé, de même que l'écart minimal de 500 euros prévu au même article. Le seuil de prise en compte des actifs financiers et immobiliers est celui fixé par la loi de finances en application de l'article 12, la résidence principale étant intégralement exonérée. Le versement intervient au plus tard le cinquième jour ouvré de chaque mois sur un compte bancaire domicilié dans l'espace unique de paiement en euros (SEPA) ou, pour les personnes dépourvues de compte bancaire, par tout moyen de paiement approprié.
+Le montant mensuel est calculé par le guichet numérique unique à partir des données fiscales, sociales et de résidence transmises par les administrations compétentes dans les conditions prévues à l'article 8. Les paramètres de plafonnement prévus à l'article 3 et de dégressivité prévus à l'article 5 sont appliqués par le traitement automatisé, de même que l'écart minimal de 500 euros prévu à l'article 3. Le seuil de prise en compte des actifs financiers et immobiliers est celui fixé par la loi de finances en application de l'article 12, la résidence principale étant intégralement exonérée. Le versement intervient au plus tard le cinquième jour ouvré de chaque mois sur un compte bancaire domicilié dans l'espace unique de paiement en euros (SEPA) ou, pour les personnes dépourvues de compte bancaire, par tout moyen de paiement approprié.
 
 
 **Article R. 4. Adaptations de l'Allocation sociale unique dans les collectivités régies par l'article 73 de la Constitution**
@@ -458,7 +458,7 @@ La déclaration d'ouverture d'une crèche, d'une micro-crèche ou d'une maison d
 
 **Article R. 10. Modalités de l'aide à la garde d'enfant et d'agrément des assistants maternels**
 
-Le complément de libre choix du mode de garde est attribué et versé dans les conditions des dispositions réglementaires maintenues en vigueur. La demande d'agrément des assistants maternels est déposée par voie électronique avec les pièces listées par arrêté ; aucun extrait de casier judiciaire n'est demandé, l'autorité administrative consultant directement le bulletin n° 2 du casier judiciaire et le fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes. L'autorité administrative statue dans un délai maximal de trente jours. L'agrément vaut sur l'ensemble du territoire national, sous réserve en cas de déménagement de la déclaration préalable et de la vérification du nouveau logement prévues à l'article 16. Les modalités de déclaration et de contrôle sont précisées par arrêté.
+Le complément de libre choix du mode de garde est attribué et versé dans les conditions de l'article 43 du Code de la sécurité sociale minimal et de ses dispositions réglementaires d'application. La demande d'agrément des assistants maternels est déposée par voie électronique avec les pièces listées par arrêté ; aucun extrait de casier judiciaire n'est demandé, l'autorité administrative consultant directement le bulletin n° 2 du casier judiciaire et le fichier judiciaire automatisé des auteurs d'infractions sexuelles ou violentes. L'autorité administrative statue dans un délai maximal de trente jours. L'agrément vaut sur l'ensemble du territoire national, sous réserve en cas de déménagement de la déclaration préalable et de la vérification du nouveau logement prévues à l'article 16. Les modalités de déclaration et de contrôle sont précisées par arrêté.
 
 
 **Article R. 11. Évaluation des mineurs non accompagnés**
@@ -480,7 +480,7 @@ La demande d'agrément en vue d'adoption est déposée par voie électronique av
 
 **Article R. 13. Modalités d'instruction de la demande de reconnaissance du handicap**
 
-La demande de reconnaissance du handicap et de compensation est déposée par voie numérique avec le certificat médical et les pièces listées par arrêté. L'autorité administrative statue dans un délai maximal de trente jours. L'allocation est calculée individuellement, sans prise en compte des revenus du conjoint, selon un montant mensuel de référence égal, à la date d'entrée en vigueur du présent code, au montant mensuel à taux plein de l'allocation aux adultes handicapés, diminué des seules ressources personnelles du demandeur ; seule la revalorisation annuelle de ce montant est fixée par arrêté. Lorsque le handicap n'est pas susceptible d'évolution, l'attribution est prononcée à vie sans renouvellement. Pour tout renouvellement, le silence de l'administration au-delà de trente jours vaut reconduction automatique. Les modalités de dépôt et les pièces justificatives sont précisées par arrêté.
+La demande de reconnaissance du handicap et de compensation est déposée par voie numérique avec le certificat médical et les pièces listées par arrêté. L'autorité administrative statue dans un délai maximal de trente jours. L'allocation est calculée individuellement, sans prise en compte des revenus du conjoint, selon un montant mensuel de référence égal, à la date d'entrée en vigueur du présent code, au montant mensuel à taux plein de l'allocation aux adultes handicapés, diminué des seules ressources personnelles du demandeur ; seule la revalorisation annuelle de ce montant est fixée par arrêté. Lorsque le handicap n'est pas susceptible d'évolution favorable, l'attribution est prononcée à vie sans renouvellement. Pour tout renouvellement, le silence de l'administration au-delà de trente jours vaut reconduction automatique. Les modalités de dépôt et les pièces justificatives sont précisées par arrêté.
 
 
 **Article R. 14. Modalités de délivrance des cartes européennes du handicap et de stationnement**
@@ -495,7 +495,7 @@ Les exigences d'accessibilité applicables aux produits et services numériques,
 
 **Article R. 16. Modalités de versement du chèque autonomie et d'autorisation des EHPAD**
 
-Le chèque autonomie est versé au bénéficiaire ou à son mandataire selon les modalités fixées par arrêté et utilisable pour financer des aides à domicile, un habitat inclusif ou un hébergement. La demande d'autorisation d'un EHPAD ou d'une résidence autonomie est instruite dans les conditions de l'article 30 et des dispositions réglementaires qu'il maintient.
+Le chèque autonomie est versé au bénéficiaire ou à son mandataire selon les modalités fixées par arrêté et utilisable pour financer des aides à domicile, un habitat inclusif ou un hébergement. La demande d'autorisation d'un EHPAD ou d'une résidence autonomie est instruite dans les conditions des articles 30, 65 et 66 et des dispositions réglementaires maintenues en vigueur en application de l'article 56.
 
 
 **Article R. 17. Modalités de publication tarifaire et de contrôle des EHPAD**
@@ -554,7 +554,7 @@ Sont abrogées les dispositions réglementaires antérieures du code de l'action
 
 3° les dispositions relatives à la carte mobilité inclusion et les annexes relatives aux barèmes d'évaluation du handicap, jusqu'à la publication des décrets prévus aux articles 26 et 28 ;
 
-4° les dispositions nécessaires à l'application des articles 6, 15, 23, 30, 31, 37 et 58 à 69, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement ;
+4° les dispositions nécessaires à l'application des articles 6 et 58 à 69, en tant qu'elles ne sont pas contraires au présent code, jusqu'à leur remplacement ;
 
 5° les dispositions relatives aux conditions d'âge, d'évaluation de la perte d'autonomie et de montant de l'allocation personnalisée d'autonomie, jusqu'à leur modification par décret, conformément à l'article 29. Les références faites à ces dispositions par d'autres textes s'entendent des dispositions correspondantes du présent code. La table de concordance indicative prévue à l'article 54 est publiée en données ouvertes par le ministre chargé de l'action sociale.
 

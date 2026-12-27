@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -421,7 +421,7 @@ L'organisateur ou le détaillant remet au voyageur, avant la conclusion du contr
 
 **Article R. 10. Déclaration des locations touristiques et collecte des données**
 
-Le loueur de meublé de tourisme se déclare, par voie électronique et gratuitement, sur le téléservice national mentionné à l'article 45 du Code de l'urbanisme et de la construction minimal, qui lui délivre un numéro d'enregistrement. Les plateformes de réservation transmettent les données relatives aux locations dans les conditions et selon la périodicité fixées par ce règlement, sans préjudice des autorisations de changement d'usage prévues à l'article 17. Les communes qui instituent une taxe de séjour en application de l'article 21 en fixent le barème dans les limites prévues par la loi de finances et publient annuellement en données ouvertes son produit et son affectation.
+Le loueur de meublé de tourisme se déclare, par voie électronique et gratuitement, sur le téléservice national mentionné à l'article 45 du Code de l'urbanisme et de la construction minimal, qui lui délivre un numéro d'enregistrement. Les plateformes de réservation transmettent les données relatives aux locations dans les conditions et selon la périodicité fixées par le règlement (UE) 2024/1028, conformément à l'article 22, sans préjudice des autorisations de changement d'usage prévues à l'article 17. Les communes qui instituent une taxe de séjour en application de l'article 21 en fixent le barème dans les limites prévues par la loi de finances et publient annuellement en données ouvertes son produit et son affectation.
 
 
 **Article R. 11. Modalités d'émission des titres-vacances et de gestion des remontées mécaniques**
@@ -439,12 +439,12 @@ L'encadrement sportif rémunéré requiert la qualification prévue à l'article
 
 **Article R. 13. Contrôle antidopage, agents sportifs et service d'ordre**
 
-L'agent sportif demande sa carte professionnelle à la fédération délégataire. Le contrat de représentation qu'il conclut mentionne le montant des honoraires et les liens d'intérêts de l'agent, conformément à l'article 31. L'Agence française de lutte contre le dopage exerce ses missions de contrôle et de sanction dans les conditions de l'article 30 et notifie ses décisions motivées aux intéressés. Conformément à l'article 32, les organisateurs de manifestations sportives assurent le service d'ordre privé à l'intérieur des enceintes.
+L'agent sportif demande sa carte professionnelle à la fédération délégataire. Le contrat de représentation qu'il conclut mentionne le montant des honoraires et les liens d'intérêts de l'agent, conformément à l'article 31. L'Agence française de lutte contre le dopage exerce ses missions de contrôle et de sanction dans les conditions de l'article 30 et notifie ses décisions motivées aux intéressés. Conformément à l'article 32, les organisateurs de manifestations sportives à but lucratif peuvent être tenus d'assurer un service d'ordre privé à l'intérieur des enceintes.
 
 
 **Article R. 14. Soutiens publics au sport et sélection des équipes nationales**
 
-Les fédérations sportives publient les critères objectifs de sélection des équipes représentant la France aux compétitions olympiques et internationales, conformément à l'article 34. L'État publie en données ouvertes les soutiens au sport de haut niveau et aux équipements financés sur ses crédits. Les collectivités territoriales peuvent transmettre les données relatives à leurs propres soutiens en vue de leur publication.
+Les fédérations délégataires publient les critères objectifs de sélection des équipes représentant la France aux compétitions olympiques et internationales, conformément à l'article 34. L'État publie en données ouvertes les soutiens au sport de haut niveau et aux équipements financés sur ses crédits. Les collectivités territoriales peuvent transmettre les données relatives à leurs propres soutiens en vue de leur publication.
 
 
 ### Livre V — Cinéma et audiovisuel
@@ -452,7 +452,7 @@ Les fédérations sportives publient les critères objectifs de sélection des �
 
 **Article R. 15. Signalement des œuvres préjudiciables aux mineurs et quotas européens**
 
-Les exploitants de salles, éditeurs et plateformes de médias audiovisuels à la demande signalent les œuvres comportant des contenus gravement préjudiciables aux mineurs, au sens de l'article 38, par un avertissement visible avant la diffusion et dans les catalogues, selon le format fixé par arrêté. Ils déclarent annuellement la part d'œuvres d'expression originale française et d'œuvres européennes proposée dans leurs catalogues et les modalités de leur mise en valeur, selon le format et la périodicité fixés par arrêté, conformément à l'article 13 de la directive (UE) 2018/1808. Les pièces justificatives et modalités de contrôle sont fixées par arrêté. Le présent article s'applique sans préjudice du contrôle parental et de la vérification d'âge prévus à l'article 38.
+Les exploitants de salles, éditeurs et plateformes de médias audiovisuels à la demande signalent les œuvres comportant des contenus gravement préjudiciables aux mineurs, au sens de l'article 38, par un avertissement visible avant la diffusion et dans les catalogues, selon le format fixé par arrêté. Les fournisseurs de services de médias audiovisuels à la demande soumis aux obligations de l'article 39 déclarent annuellement la part d'œuvres d'expression originale française et d'œuvres européennes proposée dans leurs catalogues et les modalités de leur mise en valeur, selon le format fixé par arrêté, conformément à l'article 13 de la directive (UE) 2018/1808. Les pièces justificatives et modalités de contrôle sont fixées par arrêté. Le présent article s'applique sans préjudice du contrôle parental et de la vérification d'âge prévus à l'article 38.
 
 
 **Article R. 16. Implantation des salles de cinéma et règles de publicité télévisée**
@@ -462,7 +462,7 @@ Conformément à l'article 40, l'ouverture, l'extension ou la réorganisation d'
 
 **Article R. 17. Registres du cinéma et publication des décisions du régulateur**
 
-Le registre électronique des contrats de production, de cession de droits et de nantissement portant sur les œuvres cinématographiques et audiovisuelles est tenu par le Centre national du cinéma et de l'image animée. Les déposants transmettent les contrats et pièces selon le format numérique fixé par arrêté ; le registre est publié en données ouvertes. L'autorité nationale de régulation audiovisuelle notifie ses décisions motivées aux parties et les publie selon le format fixé par arrêté. Les modalités de dépôt, de rectification et de consultation du registre sont fixées par décret.
+Le registre électronique des contrats de production, de cession de droits et de nantissement portant sur les œuvres cinématographiques et audiovisuelles est tenu par le Centre national du cinéma et de l'image animée. Les déposants transmettent les contrats et pièces selon le format numérique fixé par arrêté ; le registre est publié en données ouvertes. L'Autorité de régulation de la communication audiovisuelle et numérique (Arcom) notifie ses décisions motivées aux parties et les publie selon le format fixé par arrêté. Les modalités de dépôt, de rectification et de consultation du registre sont fixées par décret.
 
 
 ### Livre I — Dispositions générales et principes
@@ -475,12 +475,12 @@ Toute décision de refus d'autorisation, de refus de reconnaissance de qualifica
 
 **Article R. 19. Modalités de médiation et de liquidation des organismes dissous**
 
-Les différends relatifs aux contrats d'artisanat, de voyage, de sport professionnel ou de production audiovisuelle peuvent être réglés par médiation, transaction ou arbitrage, conformément à l'article 49. Les parties choisissent librement le médiateur ou l'arbitre ; aucun recours préalable n'est obligatoire. Les organismes consultatifs dissous en application de l'article 50 transmettent leurs archives dans les conditions de l'article R. 20.
+Les différends relatifs aux contrats d'artisanat, de voyage, de sport professionnel ou de production audiovisuelle peuvent être réglés par médiation, transaction ou arbitrage, conformément à l'article 49. Les parties choisissent librement le médiateur ou l'arbitre ; aucun recours préalable n'est obligatoire, sous réserve de la mission de conciliation préalable du médiateur du cinéma prévue à l'article 49. Les organismes consultatifs dissous en application de l'article 50 transmettent leurs archives dans les conditions de l'article R. 20.
 
 
 **Article R. 20. Modalités de liquidation et de transfert des actifs des organismes dissous**
 
-1. Pour l'application de l'article 53, chaque organisme dissous en application des articles 13, 20 et 33 est liquidé par un liquidateur nommé par arrêté du ministre chargé du budget.
+1. Pour l'application de l'article 53, chaque organisme dissous en application des articles 13, 20, 33 et 50 est liquidé par un liquidateur nommé par arrêté du ministre chargé du budget.
 
 2. À la clôture de la liquidation, les biens, droits et obligations de l'organisme sont transférés à l'État et inscrits au budget général, sauf cession à titre onéreux et au prix du marché décidée par le liquidateur.
 
@@ -488,7 +488,7 @@ Les différends relatifs aux contrats d'artisanat, de voyage, de sport professio
 
 4. Les fonctionnaires sont réaffectés dans les services de l'État avec maintien de leur statut et de leur ancienneté. Les contrats des salariés de droit privé sont transférés à l'État ou au cessionnaire dans les conditions de l'article 56 du code du travail minimal, avec maintien des droits acquis.
 
-5. Les archives sont versées aux Archives nationales .
+5. Les archives sont versées aux Archives nationales.
 
 6. Les opérations sont achevées dans le délai de douze mois prévu aux articles 53 et 56.
 
@@ -503,4 +503,4 @@ Sont abrogées, à la date d'entrée en vigueur du présent code, les dispositio
 
 **Article R. 22. Entrée en vigueur et dispositions transitoires**
 
-La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le premier jour du septième mois suivant sa promulgation. La personnalité morale des organismes dissous subsiste pour les seuls besoins de leur liquidation pendant le délai maximal de douze mois prévu à l'article 53. Les inscriptions portées aux registres du cinéma et de l'audiovisuel conservent leurs effets. Les procédures et instances en cours se poursuivent dans les conditions du même article.
+La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le premier jour du septième mois suivant sa promulgation. La personnalité morale des organismes dissous subsiste pour les seuls besoins de leur liquidation pendant le délai maximal de douze mois prévu à l'article 53. Les inscriptions portées aux registres du cinéma et de l'audiovisuel conservent leurs effets. Les procédures et instances en cours se poursuivent dans les conditions de l'article 56.

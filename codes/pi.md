@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -409,7 +409,7 @@ Le répertoire numérique unique est tenu par la direction chargée de la propri
 
 **Article R. 4. Rémunération du prêt public en bibliothèque**
 
-La rémunération du prêt public en bibliothèque prévue à l'article 3 de la partie législative comprend deux parts. La part à la charge de l'État est fixée à 1,50 euro par usager inscrit dans les bibliothèques accueillant du public pour le prêt et à 1 euro par usager inscrit dans les bibliothèques des établissements d'enseignement supérieur. Le nombre d'usagers inscrits est établi chaque année par le ministre chargé de la culture. La seconde part, versée par les fournisseurs des bibliothèques, est égale à 6 % du prix public de vente hors taxes des livres achetés pour le prêt. La rémunération est versée à l'organisme de gestion collective agréé à cet effet par le ministre chargé de la culture, qui la répartit à parts égales entre les auteurs et les éditeurs.
+La rémunération du prêt public en bibliothèque prévue aux articles 3 et 59 de la partie législative comprend deux parts. La part à la charge de l'État est fixée à 1,50 euro par usager inscrit dans les bibliothèques accueillant du public pour le prêt, à l'exception des bibliothèques scolaires, et à 1 euro par usager inscrit dans les bibliothèques des établissements d'enseignement supérieur. Le nombre d'usagers inscrits est établi chaque année par le ministre chargé de la culture. La seconde part, versée par les fournisseurs des bibliothèques, est égale à 6 % du prix public de vente hors taxes des livres achetés pour le prêt. La rémunération est versée à un ou plusieurs organismes de gestion collective agréés à cet effet par le ministre chargé de la culture, qui la répartissent à parts égales entre les auteurs et les éditeurs à raison des achats de livres effectués par les bibliothèques, sous réserve de la part pouvant être affectée aux cotisations de retraite complémentaire des auteurs dans les conditions prévues à l'article 59 de la partie législative.
 
 
 **Article R. 5. Modalités d'expression de la réserve de droits en matière de fouille de textes et de données**
@@ -441,14 +441,14 @@ Les organismes de gestion collective publient sur leur site internet le rapport 
 
 **Article R. 9. Dépôt électronique et examen des demandes de brevet**
 
-La demande de brevet est déposée par voie électronique auprès de l'INPI, qui délivre un accusé de réception dans un délai de deux jours ouvrés. L'INPI établit un rapport de recherche d'antériorité dans un délai de six mois à compter du dépôt. L'opposition prévue à l'article 24 est formée par voie électronique dans un délai de neuf mois suivant la délivrance du brevet. Les pièces justificatives sont produites dans un délai de deux mois suivant la notification. Les délais de réponse aux notifications de l'INPI sont de deux mois, prorogeables une fois pour une durée identique.
+La demande de brevet est déposée par voie électronique auprès de l'INPI, qui délivre un accusé de réception dans un délai de deux jours ouvrés. L'INPI établit un rapport de recherche d'antériorité dans un délai de six mois à compter du dépôt. L'opposition prévue à l'article 24 est formée par voie électronique dans un délai de neuf mois suivant la publication au Bulletin officiel de la propriété industrielle de la mention de la délivrance du brevet. Les pièces justificatives sont produites dans un délai de deux mois suivant la notification. Les délais de réponse aux notifications de l'INPI sont de deux mois, prorogeables une fois pour une durée identique.
 
 
 **Article R. 10. Procédure applicable aux licences obligatoires**
 
 1. La demande de licence obligatoire fondée sur le défaut d'exploitation ou sur la dépendance d'un brevet est portée devant le tribunal judiciaire de Paris. L'assignation précise l'identité du demandeur, le brevet en cause, le motif invoqué parmi ceux prévus à l'article 23 de la partie législative, les éléments justifiant de la capacité technique et financière du demandeur et le programme d'exploitation envisagé. Le tribunal fixe l'étendue et la durée de la licence ainsi que l'indemnité juste et équitable due au titulaire.
 
-2. En cas d'urgence sanitaire ou de défense nationale avérée, la licence obligatoire est accordée par décret pris sur le rapport du ministre chargé de la propriété industrielle et, selon le cas, du ministre chargé de la santé ou du ministre de la défense. Le décret précise le brevet, le bénéficiaire, l'étendue et la durée de la licence. À défaut d'accord amiable, l'indemnité juste et équitable est fixée par le tribunal judiciaire de Paris.
+2. Dans les cas de santé publique ou de défense nationale prévus à l'article 23 de la partie législative, la licence d'office est accordée par décret pris sur le rapport du ministre chargé de la propriété industrielle et, selon le cas, du ministre chargé de la santé ou du ministre de la défense. Le décret précise le brevet, le bénéficiaire, l'étendue et la durée de la licence. À défaut d'accord amiable, l'indemnité juste et équitable est fixée par le tribunal judiciaire de Paris.
 
 
 **Article R. 11. Modalités d'inscription au registre national des brevets**
@@ -489,7 +489,7 @@ Le fabricant ou le vendeur d'une pièce composant un produit complexe utilisée 
 
 **Article R. 17. Modalités de dépôt des topographies de semi-conducteurs et transmission des dossiers d'obtentions végétales**
 
-Le dépôt d'une topographie originale de produit semi-conducteur, qui n'est pas une condition de la protection prévue à l'article 41, peut être effectué par voie électronique auprès de l'INPI dans un délai de deux ans suivant la première exploitation commerciale, accompagné des reproductions graphiques et du paiement de la redevance. L'INPI délivre un accusé de réception dans un délai de deux jours ouvrés. Le dépôt national simplifié d'une obtention végétale est transmis par l'INPI à l'Office communautaire des variétés végétales dans un délai de cinq jours ouvrés. Les formats de fichiers acceptés sont fixés par décision du directeur général de l'INPI.
+Le dépôt d'une topographie originale de produit semi-conducteur prévu à l'article 41 est effectué par voie électronique auprès de l'INPI dans un délai de deux ans suivant la première exploitation commerciale et de quinze ans au plus suivant la fixation ou le codage, accompagné des reproductions graphiques et du paiement de la redevance. L'INPI délivre un accusé de réception dans un délai de deux jours ouvrés. Le dépôt national simplifié d'une obtention végétale est transmis par l'INPI à l'Office communautaire des variétés végétales dans un délai de cinq jours ouvrés. Les formats de fichiers acceptés sont fixés par décision du directeur général de l'INPI.
 
 
 **Article R. 18. Modalités de conservation et de consultation des pièces confidentielles**
@@ -520,7 +520,7 @@ La requête en saisie-contrefaçon est adressée au juge judiciaire par voie él
 
 **Article R. 21. Médiation et représentation devant l'INPI**
 
-Les parties à un litige relatif à un brevet, une marque ou un dessin ou modèle peuvent recourir à la médiation conventionnelle dans les conditions prévues par le code de procédure civile. La représentation devant l'INPI obéit à l'article 50 de la partie législative.
+Les parties à un litige relatif à un brevet, une marque ou un dessin ou modèle peuvent recourir à la médiation conventionnelle dans les conditions prévues par le code de procédure civile. La représentation devant l'INPI obéit aux articles 50 et 60 de la partie législative.
 
 
 **Article R. 22. Modalités de paiement des redevances et de reversement à l'Office européen des brevets**

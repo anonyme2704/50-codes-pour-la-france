@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -420,7 +420,9 @@ II. — Il s'applique en Nouvelle-Calédonie, en Polynésie française, dans les
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation, dans les conditions des articles 19 et 20.
 
-3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris avant cette date dans le répertoire numérique unique mentionné à l'article R. 10 et sous réserve des dispositions que l'article 44 maintient en vigueur. Les arrêtés et circulaires repris demeurent soumis à l'article 27.
+3. Les arrêtés, instructions et circulaires pris pour l'application des dispositions remplacées par le présent code sont abrogés à l'expiration d'un délai de douze mois à compter de l'entrée en vigueur de la présente partie, sauf s'ils ont été repris avant cette date dans le répertoire numérique unique mentionné à l'article R.
+
+10. Les arrêtés et circulaires repris demeurent soumis à l'article 27.
 
 
 **Article R. 2. Modalités de notification des pièces manquantes et de naissance de la décision tacite**
@@ -499,7 +501,7 @@ Les demandes d'abrogation d'un règlement illégal ou devenu sans objet sont adr
 
 **Article R. 15. Modalités de médiation et de transaction**
 
-Les personnes publiques peuvent recourir à la médiation ou transiger pour régler rapidement tout litige indemnitaire ou contractuel, dans les conditions du droit commun. Les délais de médiation sont fixés par convention entre les parties et ne peuvent excéder trois mois, sauf accord contraire. La saisine du médiateur de la simplification est gratuite et peut être faite en ligne ; elle interrompt les délais de prescription et de recours dans les conditions de l'article 14. Les modalités de désignation du médiateur choisi par les parties, de convocation et de conclusion de la transaction sont fixées par arrêté du ministre chargé de la simplification.
+Les personnes publiques peuvent recourir à la médiation ou transiger pour régler rapidement tout différend, dans les conditions du droit commun. Les délais de médiation sont fixés par convention entre les parties et ne peuvent excéder trois mois, sauf accord contraire. La saisine du médiateur de la simplification est gratuite et peut être faite en ligne ; elle interrompt les délais de prescription et de recours dans les conditions de l'article 14. Les modalités de désignation du médiateur choisi par les parties, de convocation et de conclusion de la transaction sont fixées par arrêté du ministre chargé de la simplification.
 
 
 **Article R. 16. Modalités de paiement des condamnations et de majoration des intérêts**
@@ -522,7 +524,7 @@ Les demandes déposées à compter de l'entrée en vigueur du code sont instruit
 
 **Article R. 19. Abrogation des dispositions réglementaires antérieures et caducité**
 
-Sont abrogées, à compter de l'entrée en vigueur du présent code, les dispositions réglementaires (R., D. et A.) du code des relations entre le public et l'administration antérieur contraires au présent code. Les autres demeurent en vigueur jusqu'à la codification prévue à l'article 44. Le sort des arrêtés, instructions et circulaires est réglé par le 3 de l'article R. 1. Dans les textes réglementaires, les références aux dispositions abrogées s'entendent des articles correspondants du présent code.
+Sont abrogées, à compter de l'entrée en vigueur du présent code, les dispositions réglementaires (R., D. et A.) du code des relations entre le public et l'administration antérieur contraires au présent code. Les autres demeurent en vigueur en tant qu'elles ne sont pas contraires au présent code. Le sort des arrêtés, instructions et circulaires est réglé par le 3 de l'article R. 1. Dans les textes réglementaires, les références aux dispositions abrogées s'entendent des articles correspondants du présent code.
 
 
 **Article R. 20. Entrée en vigueur et évaluation triennale**

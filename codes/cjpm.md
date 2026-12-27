@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -280,7 +280,7 @@ L'avocat est désigné d'office ou choisi par le mineur ou le titulaire de la re
 
 **Article R. 5. Retenue et garde à vue : délais et enregistrement**
 
-La garde à vue d'un mineur de treize ans et plus ne peut excéder vingt-quatre heures, renouvelable une fois après présentation du mineur, sur autorisation écrite et motivée du procureur de la République pour les infractions punies d'au moins cinq ans d'emprisonnement. Les auditions sont enregistrées audiovisuellement et le mineur peut demander une copie. L'examen médical est de droit ; il est réalisé sans délai et renouvelé à la demande du mineur. Le titulaire de la responsabilité parentale et l'avocat sont avisés sans délai.
+La garde à vue d'un mineur âgé d'au moins treize ans s'exerce dans les conditions prévues à l'article 13 et par le Code de procédure pénale minimal ; pour le mineur de moins de seize ans, elle ne peut excéder vingt-quatre heures, renouvelable une fois après présentation du mineur, sur autorisation écrite et motivée du procureur de la République pour les crimes ou les délits punis d'une peine égale ou supérieure à cinq ans d'emprisonnement. Les auditions sont enregistrées audiovisuellement et le mineur peut demander une copie. L'examen médical est de droit ; il est réalisé sans délai et renouvelé à la demande du mineur. Le titulaire de la responsabilité parentale et l'avocat sont avisés sans délai.
 
 
 **Article R. 6. Évaluation individuelle et délais**
@@ -290,12 +290,12 @@ L'évaluation individuelle prévue à l'article 14 est réalisée dans un délai
 
 **Article R. 7. Contrôle judiciaire et couvre-feu**
 
-Le contrôle judiciaire strict prévu à l'article 15 est notifié au mineur et au titulaire de la responsabilité parentale dans un délai de vingt-quatre heures. L'interdiction de sortie nocturne entre vingt et une heures et six heures est vérifiée par tout moyen de contrôle électronique ou par visite des services compétents, sans formalité préalable. Toute violation est signalée au juge dans un délai de vingt-quatre heures. Le juge statue sur la révocation ou l'aménagement dans les quarante-huit heures, après débat contradictoire en présence de l'avocat.
+Le contrôle judiciaire strict prévu à l'article 15 est notifié au mineur et au titulaire de la responsabilité parentale dans un délai de vingt-quatre heures. L'interdiction d'aller et venir sur la voie publique sans être accompagné de l'un de ses représentants légaux, pour les horaires et la durée fixés par la juridiction, est vérifiée par tout moyen de contrôle électronique ou par visite des services compétents, sans formalité préalable. Toute violation est signalée au juge dans un délai de vingt-quatre heures. Le juge statue sur la révocation ou l'aménagement dans les quarante-huit heures, après débat contradictoire en présence de l'avocat.
 
 
 **Article R. 8. Réponse pénale immédiate et délais de convocation**
 
-La convocation devant le juge des enfants ou le tribunal pour enfants est adressée dans un délai maximal de trente jours à compter de l'interpellation, ramené à quinze jours en cas de flagrance ou de récidive. Conformément à l'article 16, le mineur ne peut faire l'objet de plus de deux rappels à la loi ou alternatives aux poursuites. L'audience unique prévue à l'article 18 se tient au plus tôt dix jours et au plus tard un mois après la notification de sa date au mineur. Les délais sont décomptés en jours calendaires. Tout dépassement non justifié par une impossibilité matérielle ou juridique est signalé au président de la juridiction dans les quarante-huit heures.
+La convocation devant le juge des enfants ou le tribunal pour enfants est adressée dans un délai maximal de trente jours à compter de l'interpellation, ramené à quinze jours en cas de flagrance ou de récidive. L'audience unique prévue à l'article 18 se tient au plus tôt dix jours et au plus tard un mois après la notification de sa date au mineur. Les délais sont décomptés en jours calendaires. Tout dépassement non justifié par une impossibilité matérielle ou juridique est signalé au président de la juridiction dans les quarante-huit heures.
 
 
 **Article R. 9. Césure du procès et audience unique par exception**
@@ -305,7 +305,7 @@ La décision sur la culpabilité ouvre la mise à l'épreuve éducative et fixe 
 
 **Article R. 10. Nullités de procédure**
 
-Hors les cas de nullité de plein droit prévus à l'article 19, les nullités procédurales ne sont prononcées que si l'irrégularité a porté une atteinte concrète et démontrée aux droits de la défense du mineur.
+Hors les cas de nullité de plein droit et de méconnaissance des formalités de défèrement et de convocation prévus à l'article 19, les nullités procédurales ne sont prononcées que si l'irrégularité a porté une atteinte concrète et démontrée aux droits de la défense du mineur.
 
 
 ### Livre III — Mesures éducatives et peines
@@ -323,7 +323,7 @@ La confiscation est exécutée dans les quinze jours suivant la décision par re
 
 **Article R. 13. Modalités de la détention provisoire et de la séparation des mineurs**
 
-L'ordonnance de détention provisoire est notifiée dans les vingt-quatre heures au mineur et au titulaire de la responsabilité parentale. Le chef d'établissement consigne dans un registre unique la date d'écrou, l'âge du mineur et le régime de séparation appliqué. Les mineurs sont détenus dans des établissements pénitentiaires spécialisés ou des quartiers strictement isolés des adultes ; le jeune devenu majeur en cours d'incarcération peut être transféré en détention pour adultes dans les conditions de l'article 25. L'examen médical est réalisé dans les vingt-quatre heures suivant l'incarcération et consigné au dossier. Le renouvellement de la détention est notifié dans les mêmes délais.
+L'ordonnance de détention provisoire est notifiée dans les vingt-quatre heures au mineur et au titulaire de la responsabilité parentale. Le chef d'établissement consigne dans un registre unique la date d'écrou, l'âge du mineur et le régime de séparation appliqué. Les mineurs sont détenus dans des établissements pénitentiaires spécialisés ou des quartiers strictement isolés des adultes ; le jeune devenu majeur en cours d'incarcération peut, à titre exceptionnel, y être maintenu dans les conditions de l'article 25. L'examen médical est réalisé dans les vingt-quatre heures suivant l'incarcération et consigné au dossier. Le renouvellement de la détention est notifié dans les mêmes délais.
 
 
 **Article R. 14. Modalités de discipline et de signalement des manquements en centre éducatif fermé**
@@ -354,7 +354,7 @@ Le suivi probatoire est mis en place dans les sept jours suivant la sortie de d�
 
 **Article R. 18. Modalités de recours, d'évaluation et de publication des données**
 
-La déclaration d'appel est adressée au greffe dans le délai de dix jours prévu à l'article 38 ; le dossier est transmis à la chambre spéciale des mineurs dans les quarante-huit heures. Lorsque le mineur est détenu ou placé en centre éducatif fermé, la cour statue dans le délai de deux mois prévu au même article. Les données mentionnées à l'article 41 sont publiées chaque année en données ouvertes dans les conditions de cet article. Chaque structure fait l'objet de l'évaluation indépendante triennale prévue à l'article 42 ; l'agrément est retiré en cas de défaillance grave.
+La déclaration d'appel est adressée au greffe dans le délai de dix jours prévu à l'article 38 ; le dossier est transmis à la chambre spéciale des mineurs dans les quarante-huit heures. Lorsque le mineur est détenu ou placé en centre éducatif fermé, la cour statue dans le délai d'un mois prévu au même article. Les données mentionnées à l'article 41 sont publiées chaque année en données ouvertes dans les conditions de cet article. Chaque structure fait l'objet de l'évaluation indépendante triennale prévue à l'article 42 ; l'agrément est retiré en cas de défaillance grave.
 
 
 **Article R. 19. Abrogation des articles réglementaires antérieurs**

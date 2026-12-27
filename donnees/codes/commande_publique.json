@@ -351,7 +351,7 @@
    "num": 2,
    "livre": "Livre I — Dispositions générales",
    "titre": "Dématérialisation des procédures",
-   "texte": "1. Le guichet numérique unique national est accessible gratuitement et en continu. Au-dessus des seuils européens, les documents de la consultation sont mis à disposition, les candidatures et offres transmises et les échanges effectués par voie électronique via ce guichet ou tout dispositif conforme aux annexes du règlement d'exécution (UE) 2019/1783.\n2. Les données essentielles mentionnées à l'article 11 sont publiées en données ouvertes dans un délai de quinze jours à compter de la notification du contrat ou de l'avenant.\n3. Pour l'application de l'article 55, ces données sont publiées sur le guichet numérique unique dans un fichier au format ouvert JSON ou CSV, encodé en UTF-8 et librement réutilisable sous licence ouverte. Chaque contrat y est identifié par un identifiant unique et comporte au moins : l'identification de l'acheteur, l'objet, le numéro SIRET ou l'identifiant du titulaire, le montant hors taxes, la durée, la date de notification et, le cas échéant, l'objet, le montant et la date de chaque avenant."
+   "texte": "1. Le guichet numérique unique national est accessible gratuitement et en continu. Au-dessus des seuils européens, les documents de la consultation sont mis à disposition, les candidatures et offres transmises et les échanges effectués par voie électronique via ce guichet ou tout dispositif conforme aux annexes du règlement d'exécution (UE) 2019/1783.\n2. Les données essentielles mentionnées à l'article 11 sont publiées en données ouvertes dans un délai de deux mois à compter de la notification du contrat ou de l'avenant.\n3. Pour l'application de l'article 55, ces données sont publiées sur le guichet numérique unique dans un fichier au format ouvert JSON ou CSV, encodé en UTF-8 et librement réutilisable sous licence ouverte. Chaque contrat y est identifié par un identifiant unique et comporte au moins : l'identification de l'acheteur, l'objet, le numéro SIRET ou l'identifiant du titulaire, le montant hors taxes, la durée, la date de notification et, le cas échéant, l'objet, le montant et la date de chaque avenant."
   },
   {
    "num": 3,
@@ -381,7 +381,7 @@
    "num": 7,
    "livre": "Livre II — Marchés publics",
    "titre": "Modalités de notification et de conservation des pièces",
-   "texte": "L'acheteur notifie sans délai à chaque candidat et soumissionnaire les décisions d'attribution ou de déclaration sans suite. Au-dessus des seuils européens, sur demande écrite d'un soumissionnaire ayant présenté une offre recevable, il communique par écrit, dans un délai de quinze jours, les motifs du rejet, les caractéristiques et avantages relatifs de l'offre retenue et le nom de l'attributaire. Pour chaque marché d'un montant égal ou supérieur aux seuils européens, il établit un rapport succinct conforme à l'article 84 de la directive 2014/24/UE et conserve une copie du contrat pendant toute sa durée et au minimum trois ans à compter de l'attribution."
+   "texte": "L'acheteur notifie sans délai à chaque candidat et soumissionnaire les décisions d'attribution ou de déclaration sans suite. Sur demande écrite de tout candidat ou soumissionnaire dont la candidature ou l'offre a été rejetée, il communique par écrit, dans un délai de quinze jours à compter de la réception de la demande, les motifs du rejet, les caractéristiques et avantages relatifs de l'offre retenue et le nom de l'attributaire. Pour chaque marché d'un montant égal ou supérieur aux seuils européens, il établit un rapport succinct conforme à l'article 84 de la directive 2014/24/UE et conserve une copie du contrat pendant toute sa durée et au minimum trois ans à compter de l'attribution."
   },
   {
    "num": 8,
@@ -423,7 +423,7 @@
    "num": 14,
    "livre": "Livre V — Recours et contentieux",
    "titre": "Modalités procédurales des référés précontractuel et contractuel",
-   "texte": "Avant la signature, tout opérateur ayant intérêt à conclure le contrat et susceptible d'être lésé par un manquement aux obligations de publicité et de mise en concurrence peut saisir le juge des référés. La saisine suspend la signature du contrat jusqu'à la décision du juge, qui statue dans un délai de vingt jours. Après la signature, le juge peut prononcer l'absence d'effets du contrat ou une sanction alternative dans les cas prévus à l'article 48 ; le recours est introduit dans les délais fixés par cet article."
+   "texte": "Avant la signature, tout opérateur ayant intérêt à conclure le contrat et susceptible d'être lésé par un manquement aux obligations de publicité et de mise en concurrence peut saisir le juge des référés. La saisine suspend la signature du contrat jusqu'à la décision du juge, qui statue dans un délai de vingt jours. Après la signature, le juge prononce la nullité ou l'absence d'effets du contrat, ou une sanction alternative, dans les cas prévus à l'article 48 ; le recours est introduit dans les délais fixés par cet article."
   },
   {
    "num": 15,
@@ -453,7 +453,7 @@
    "num": 19,
    "livre": "Livre II — Marchés publics",
    "titre": "Modalités de réservation de marchés et de preuve des conditions de participation",
-   "texte": "L'acheteur peut, sans jamais y être contraint, réserver un marché ou un lot à des ateliers protégés ou à des opérateurs économiques dont l'objectif principal est l'intégration sociale et professionnelle de personnes handicapées ou défavorisées, dès lors qu'au moins 30 % de leur personnel appartient à ces catégories. Les conditions de participation sont proportionnées ; le chiffre d'affaires minimal exigé ne peut excéder le double de la valeur estimée du marché, sauf circonstances dûment justifiées liées aux risques particuliers du contrat. La capacité peut être attestée par une déclaration sur l'honneur établie sous toute forme. Aucun quota ni objectif chiffré national ne peut être imposé."
+   "texte": "L'acheteur peut, sans jamais y être contraint, réserver un marché ou un lot à des ateliers protégés ou à des opérateurs économiques dont l'objectif principal est l'intégration sociale et professionnelle de personnes handicapées ou défavorisées, dès lors qu'au moins 50 % de leur personnel appartient à ces catégories. Les conditions de participation sont proportionnées ; le chiffre d'affaires minimal exigé ne peut excéder le double de la valeur estimée du marché, sauf circonstances dûment justifiées liées aux risques particuliers du contrat. La capacité peut être attestée par une déclaration sur l'honneur établie sous toute forme. Aucun quota ni objectif chiffré national ne peut être imposé."
   },
   {
    "num": 20,
@@ -465,7 +465,7 @@
    "num": 21,
    "livre": "Livre III — Contrats de concession",
    "titre": "Modalités de notification et de publication des modifications et résiliations de concessions",
-   "texte": "Les concessions peuvent être modifiées sans nouvelle mise en concurrence et résiliées dans les conditions prévues à l'article 42. Les modifications et résiliations sont notifiées au concessionnaire. Les avenants sont publiés en données ouvertes dans un délai de quinze jours à compter de leur notification, dans les conditions de l'article 11 et de l'article R. 2."
+   "texte": "Les concessions peuvent être modifiées sans nouvelle mise en concurrence et résiliées dans les conditions prévues à l'article 42. Les modifications et résiliations sont notifiées au concessionnaire. Les avenants sont publiés en données ouvertes dans un délai de deux mois à compter de leur notification, dans les conditions de l'article 11 et de l'article R. 2."
   },
   {
    "num": 22,

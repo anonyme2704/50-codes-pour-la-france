@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -445,7 +445,7 @@ Les organismes certificateurs accrédités dans l'Union européenne et agréés 
 
 **Article R. 14. Modalités de contrôle sanitaire et de mise en conformité**
 
-Les contrôles sanitaires officiels sont effectués sur la base d'une analyse objective des risques conformément au règlement (UE) 2017/625. Hors danger sanitaire immédiat, mauvaise foi, fraude ou réitération, tout manquement mineur donne lieu à une mise en conformité accompagnée avant toute sanction. Le délai de mise en conformité ne peut excéder trente jours, sauf urgence justifiée. Un arrêté fixe les pièces du dossier de contrôle, les formats numériques des notifications et les modalités de transmission des résultats aux exploitants.
+Les contrôles sanitaires officiels sont effectués sur la base d'une analyse objective des risques conformément au règlement (UE) 2017/625. Hors danger sanitaire immédiat, mauvaise foi, fraude ou réitération, tout manquement mineur donne lieu à une mise en conformité accompagnée avant toute sanction. Le délai de mise en conformité ne peut excéder trente jours, sauf prolongation justifiée. Un arrêté fixe les pièces du dossier de contrôle, les formats numériques des notifications et les modalités de transmission des résultats aux exploitants.
 
 
 **Article R. 15. Modalités d'identification électronique et de contrôle des médicaments vétérinaires**
@@ -512,7 +512,7 @@ Toute décision administrative individuelle de refus d'aide, d'abattage sanitair
 
 **Article R. 24. Convergence du recouvrement des cotisations sociales agricoles**
 
-Le recouvrement, la procédure de contrainte, les assiettes minimales et les plafonds de majorations de retard des cotisations sociales agricoles sont régis par le code de la sécurité sociale minimal et ses dispositions réglementaires à compter du 1er janvier de la deuxième année civile suivant l'entrée en vigueur du présent code, et au plus tôt à la date d'entrée en vigueur de ce code. À compter de cette date, le recouvrement de ces cotisations est assuré par l'organisme chargé du recouvrement en application du code de la sécurité sociale minimal ; les caisses de mutualité sociale agricole lui transmettent les données nécessaires. Jusqu'à cette date, les dispositions législatives et réglementaires relatives à la mutualité sociale agricole demeurent applicables, conformément à l'article 46.
+Le recouvrement, la procédure de contrainte, les assiettes minimales et les plafonds de majorations de retard des cotisations sociales agricoles sont régis par le code de la sécurité sociale minimal et ses dispositions réglementaires à compter du 1er janvier de la deuxième année civile suivant l'entrée en vigueur du présent code, et au plus tôt à la date d'entrée en vigueur du code de la sécurité sociale minimal et de son décret d'application. À compter de cette date, le recouvrement de ces cotisations est assuré par l'organisme chargé du recouvrement en application du code de la sécurité sociale minimal ; les caisses de mutualité sociale agricole lui transmettent les données nécessaires. Jusqu'à cette date, les dispositions législatives et réglementaires relatives à la mutualité sociale agricole demeurent applicables, conformément à l'article 46.
 
 
 ### Livre VII — Dispositions finales
@@ -520,7 +520,7 @@ Le recouvrement, la procédure de contrainte, les assiettes minimales et les pla
 
 **Article R. 25. Abrogation des dispositions réglementaires antérieures**
 
-Sont abrogées les dispositions réglementaires antérieures du code rural et de la pêche maritime, sous réserve de celles que les articles 2, 3, 4, 5, 8, 11, 18, 19, 24, 27, 28, 29, 30, 31, 32, 34, 40, 43, 44, 46, 49, 52 et 55 de la partie législative maintiennent en vigueur ou qui sont nécessaires à l'application de ses articles 56 à 64, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles, à savoir :
+Sont abrogées les dispositions réglementaires antérieures du code rural et de la pêche maritime, sous réserve de celles que les articles 2, 3, 4, 5, 8, 11, 18, 19, 24, 27, 28, 29, 30, 31, 32, 34, 40, 43, 44, 46, 49, 52 et 55 de la partie législative maintiennent en vigueur ou qui sont nécessaires à l'application de ses articles 56 à 64, qui demeurent applicables dans les conditions et jusqu'aux dates que fixent ces articles, notamment :
 
 1° les dispositions réglementaires du livre IV, pour les baux ruraux et les tribunaux paritaires ainsi que pour les concessions et contrats en cours ;
 

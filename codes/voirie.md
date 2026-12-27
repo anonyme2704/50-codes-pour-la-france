@@ -2,7 +2,7 @@
 
 > Proposition citoyenne indépendante, sans valeur juridique. Voir le [README](../README.md).
 >
-> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. Aucun juriste ne l'a relue : des erreurs peuvent subsister. La partie réglementaire reste une ébauche.
+> Partie législative comparée article par article à l'ancien code, par une intelligence artificielle, puis corrigée. La partie réglementaire a été alignée sur la partie législative, sans comparaison article par article aux anciens textes réglementaires. Aucun juriste n'a relu l'ensemble : des erreurs peuvent subsister.
 
 
 ## Partie législative
@@ -234,7 +234,7 @@ Toute atteinte à l'intégrité ou à l'usage du domaine public routier, notamme
 
 **Article R. 1. Textes d'application**
 
-1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire par un acte contraignant de l'Union européenne ou par les actes réglementaires que l'article 39 maintient. Ils ne peuvent ajouter aux directives européennes de contrainte technique routière que dans les conditions prévues à l'article 31.
+1. Les arrêtés, instructions et circulaires pris pour l'application du présent code ne peuvent instituer aucune formalité, autorisation, déclaration, seuil, délai ou pièce justificative qui ne soit prévu par la partie législative, par la présente partie réglementaire, par un acte contraignant de l'Union européenne ou par les actes réglementaires que l'article 39 maintient. Ils ne peuvent ajouter aux directives européennes de contrainte technique routière que dans les conditions prévues à l'article 31.
 
 2. Une circulaire ou une instruction ne peut fonder aucune obligation ni aucune sanction à l'égard des administrés ; l'administré de bonne foi peut se prévaloir de son interprétation.
 
@@ -274,7 +274,7 @@ Le plan d'alignement est soumis à enquête publique d'une durée minimale de qu
 
 **Article R. 7. Permissions de voirie pour réseaux et coordination des chantiers**
 
-Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'électricité, de chaleur ou de bornes de recharge sont délivrées dans un délai de trente jours à compter de la réception du dossier complet. Le silence gardé pendant ce délai vaut accord, sauf dans les cas où l'article 7 prévoit qu'il vaut rejet. Les collectivités publient un calendrier numérique des travaux de voirie, mis à jour mensuellement, permettant aux opérateurs de mutualiser les tranchées. La redevance d'occupation est fixée par l'autorité gestionnaire du domaine, en tenant compte des avantages procurés à l'occupant, dans les conditions prévues à l'article 41.
+Les permissions de voirie nécessaires au déploiement des réseaux de communications électroniques, d'électricité, de gaz, de chaleur ou de bornes de recharge sont délivrées dans un délai de trente jours à compter de la réception du dossier complet. Le silence gardé pendant ce délai vaut accord, sauf dans les cas où l'article 7 prévoit qu'il vaut rejet. Les collectivités publient un calendrier numérique des travaux de voirie, mis à jour mensuellement, permettant aux opérateurs de mutualiser les tranchées. La redevance d'occupation est fixée par l'autorité gestionnaire du domaine, en tenant compte des avantages procurés à l'occupant, dans les conditions prévues à l'article 41.
 
 
 **Article R. 8. Modalités d'instruction et spécifications techniques de la signalisation directionnelle**
@@ -297,12 +297,12 @@ Les péages autoroutiers sont établis conformément à la directive 1999/62/CE 
 
 **Article R. 11. Modalités de publicité et de mise en concurrence des concessions**
 
-Les contrats de concession et leurs avenants, les trafics et les marges sont publiés gratuitement en open data dans un délai de trente jours après leur signature, sous la seule réserve du secret des affaires protégé par l'article 22 du Code des relations entre le public et l'administration minimal. La procédure de mise en concurrence est conduite conformément à la directive 2014/23/UE, sans recopie de ses annexes. Un arrêté précise le format des données publiées et la périodicité de leur mise à jour.
+Les contrats de concession autoroutière et leurs avenants, les recettes de péage, les coûts d'entretien et les taux de rentabilité sont publiés gratuitement en open data dans un délai de trente jours après leur signature ou leur arrêté, sans que les clauses tarifaires ni les engagements de travaux puissent être occultés, sous la seule réserve du secret des affaires protégé par l'article 22 du Code des relations entre le public et l'administration minimal. La procédure de mise en concurrence est conduite conformément à la directive 2014/23/UE, sans recopie de ses annexes. Un arrêté précise le format des données publiées et la périodicité de leur mise à jour.
 
 
 **Article R. 12. Modalités techniques du péage en flux libre et de l'interopérabilité**
 
-Le péage sans barrière en flux libre est mis en œuvre sous réserve d'une signalisation claire, d'un délai minimal de quinze jours pour régler sans frais et d'une notification loyale avant toute pénalité. Les données collectées sont traitées conformément au règlement (UE) 2016/679 et ne sont conservées que le temps nécessaire au recouvrement. Les systèmes de télépéage assurent l'interopérabilité du service européen de télépéage conformément à la directive (UE) 2019/520 et permettent l'usage d'un badge unique sans surcoût. Un arrêté fixe les spécifications techniques.
+Le péage sans barrière en flux libre est mis en œuvre sous réserve d'une signalisation claire, d'un délai minimal de quinze jours à compter de la notification de l'avis de paiement pour acquitter le péage assorti d'une indemnité forfaitaire réduite de dix euros, puis d'un délai de deux mois pour régler ou contester avant toute majoration, dans les conditions prévues à l'article 18. Les données collectées sont traitées conformément au règlement (UE) 2016/679 et ne sont conservées que le temps nécessaire au recouvrement. Les systèmes de télépéage assurent l'interopérabilité du service européen de télépéage conformément à la directive (UE) 2019/520 et permettent l'usage d'un badge unique sans surcoût. Un arrêté fixe les spécifications techniques.
 
 
 **Article R. 13. Modalités d'attribution, d'agrément et de tarification des services sur aires**
@@ -343,7 +343,7 @@ Les manquements formels définis à l'article 33 font l'objet d'une mise en deme
 
 **Article R. 19. Abrogation des articles réglementaires antérieurs**
 
-Sont abrogées les dispositions réglementaires antérieures du code de la voirie routière, sous réserve des actes réglementaires, plans d'alignement et servitudes que l'article 39 de la partie législative maintient en vigueur, qui demeurent applicables, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur remplacement. Les instances et poursuites pour contravention de grande voirie engagées avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures jusqu'à leur terme, dans les conditions prévues à l'article 39.
+Sont abrogées les dispositions réglementaires antérieures du code de la voirie routière, sous réserve des actes réglementaires, plans d'alignement et servitudes que l'article 39 de la partie législative maintient en vigueur, qui demeurent applicables, en tant qu'ils ne sont pas contraires au présent code, jusqu'à leur remplacement. Les instances et poursuites pour contravention de grande voirie engagées avant l'entrée en vigueur du présent code demeurent régies par les dispositions antérieures jusqu'à leur terme, sous réserve de l'application immédiate des dispositions répressives plus douces, dans les conditions prévues à l'article 39.
 
 
 **Article R. 20. Entrée en vigueur**

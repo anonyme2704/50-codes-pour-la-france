@@ -441,7 +441,7 @@
    "num": 10,
    "livre": "Livre III — Tourisme",
    "titre": "Déclaration des locations touristiques et collecte des données",
-   "texte": "Le loueur de meublé de tourisme se déclare, par voie électronique et gratuitement, sur le téléservice national mentionné à l'article 45 du Code de l'urbanisme et de la construction minimal, qui lui délivre un numéro d'enregistrement. Les plateformes de réservation transmettent les données relatives aux locations dans les conditions et selon la périodicité fixées par ce règlement, sans préjudice des autorisations de changement d'usage prévues à l'article 17. Les communes qui instituent une taxe de séjour en application de l'article 21 en fixent le barème dans les limites prévues par la loi de finances et publient annuellement en données ouvertes son produit et son affectation."
+   "texte": "Le loueur de meublé de tourisme se déclare, par voie électronique et gratuitement, sur le téléservice national mentionné à l'article 45 du Code de l'urbanisme et de la construction minimal, qui lui délivre un numéro d'enregistrement. Les plateformes de réservation transmettent les données relatives aux locations dans les conditions et selon la périodicité fixées par le règlement (UE) 2024/1028, conformément à l'article 22, sans préjudice des autorisations de changement d'usage prévues à l'article 17. Les communes qui instituent une taxe de séjour en application de l'article 21 en fixent le barème dans les limites prévues par la loi de finances et publient annuellement en données ouvertes son produit et son affectation."
   },
   {
    "num": 11,
@@ -459,19 +459,19 @@
    "num": 13,
    "livre": "Livre IV — Sport",
    "titre": "Contrôle antidopage, agents sportifs et service d'ordre",
-   "texte": "L'agent sportif demande sa carte professionnelle à la fédération délégataire. Le contrat de représentation qu'il conclut mentionne le montant des honoraires et les liens d'intérêts de l'agent, conformément à l'article 31. L'Agence française de lutte contre le dopage exerce ses missions de contrôle et de sanction dans les conditions de l'article 30 et notifie ses décisions motivées aux intéressés. Conformément à l'article 32, les organisateurs de manifestations sportives assurent le service d'ordre privé à l'intérieur des enceintes."
+   "texte": "L'agent sportif demande sa carte professionnelle à la fédération délégataire. Le contrat de représentation qu'il conclut mentionne le montant des honoraires et les liens d'intérêts de l'agent, conformément à l'article 31. L'Agence française de lutte contre le dopage exerce ses missions de contrôle et de sanction dans les conditions de l'article 30 et notifie ses décisions motivées aux intéressés. Conformément à l'article 32, les organisateurs de manifestations sportives à but lucratif peuvent être tenus d'assurer un service d'ordre privé à l'intérieur des enceintes."
   },
   {
    "num": 14,
    "livre": "Livre IV — Sport",
    "titre": "Soutiens publics au sport et sélection des équipes nationales",
-   "texte": "Les fédérations sportives publient les critères objectifs de sélection des équipes représentant la France aux compétitions olympiques et internationales, conformément à l'article 34. L'État publie en données ouvertes les soutiens au sport de haut niveau et aux équipements financés sur ses crédits. Les collectivités territoriales peuvent transmettre les données relatives à leurs propres soutiens en vue de leur publication."
+   "texte": "Les fédérations délégataires publient les critères objectifs de sélection des équipes représentant la France aux compétitions olympiques et internationales, conformément à l'article 34. L'État publie en données ouvertes les soutiens au sport de haut niveau et aux équipements financés sur ses crédits. Les collectivités territoriales peuvent transmettre les données relatives à leurs propres soutiens en vue de leur publication."
   },
   {
    "num": 15,
    "livre": "Livre V — Cinéma et audiovisuel",
    "titre": "Signalement des œuvres préjudiciables aux mineurs et quotas européens",
-   "texte": "Les exploitants de salles, éditeurs et plateformes de médias audiovisuels à la demande signalent les œuvres comportant des contenus gravement préjudiciables aux mineurs, au sens de l'article 38, par un avertissement visible avant la diffusion et dans les catalogues, selon le format fixé par arrêté. Ils déclarent annuellement la part d'œuvres d'expression originale française et d'œuvres européennes proposée dans leurs catalogues et les modalités de leur mise en valeur, selon le format et la périodicité fixés par arrêté, conformément à l'article 13 de la directive (UE) 2018/1808. Les pièces justificatives et modalités de contrôle sont fixées par arrêté. Le présent article s'applique sans préjudice du contrôle parental et de la vérification d'âge prévus à l'article 38."
+   "texte": "Les exploitants de salles, éditeurs et plateformes de médias audiovisuels à la demande signalent les œuvres comportant des contenus gravement préjudiciables aux mineurs, au sens de l'article 38, par un avertissement visible avant la diffusion et dans les catalogues, selon le format fixé par arrêté. Les fournisseurs de services de médias audiovisuels à la demande soumis aux obligations de l'article 39 déclarent annuellement la part d'œuvres d'expression originale française et d'œuvres européennes proposée dans leurs catalogues et les modalités de leur mise en valeur, selon le format fixé par arrêté, conformément à l'article 13 de la directive (UE) 2018/1808. Les pièces justificatives et modalités de contrôle sont fixées par arrêté. Le présent article s'applique sans préjudice du contrôle parental et de la vérification d'âge prévus à l'article 38."
   },
   {
    "num": 16,
@@ -483,7 +483,7 @@
    "num": 17,
    "livre": "Livre V — Cinéma et audiovisuel",
    "titre": "Registres du cinéma et publication des décisions du régulateur",
-   "texte": "Le registre électronique des contrats de production, de cession de droits et de nantissement portant sur les œuvres cinématographiques et audiovisuelles est tenu par le Centre national du cinéma et de l'image animée. Les déposants transmettent les contrats et pièces selon le format numérique fixé par arrêté ; le registre est publié en données ouvertes. L'autorité nationale de régulation audiovisuelle notifie ses décisions motivées aux parties et les publie selon le format fixé par arrêté. Les modalités de dépôt, de rectification et de consultation du registre sont fixées par décret."
+   "texte": "Le registre électronique des contrats de production, de cession de droits et de nantissement portant sur les œuvres cinématographiques et audiovisuelles est tenu par le Centre national du cinéma et de l'image animée. Les déposants transmettent les contrats et pièces selon le format numérique fixé par arrêté ; le registre est publié en données ouvertes. L'Autorité de régulation de la communication audiovisuelle et numérique (Arcom) notifie ses décisions motivées aux parties et les publie selon le format fixé par arrêté. Les modalités de dépôt, de rectification et de consultation du registre sont fixées par décret."
   },
   {
    "num": 18,
@@ -495,13 +495,13 @@
    "num": 19,
    "livre": "Livre I — Dispositions générales et principes",
    "titre": "Modalités de médiation et de liquidation des organismes dissous",
-   "texte": "Les différends relatifs aux contrats d'artisanat, de voyage, de sport professionnel ou de production audiovisuelle peuvent être réglés par médiation, transaction ou arbitrage, conformément à l'article 49. Les parties choisissent librement le médiateur ou l'arbitre ; aucun recours préalable n'est obligatoire. Les organismes consultatifs dissous en application de l'article 50 transmettent leurs archives dans les conditions de l'article R. 20."
+   "texte": "Les différends relatifs aux contrats d'artisanat, de voyage, de sport professionnel ou de production audiovisuelle peuvent être réglés par médiation, transaction ou arbitrage, conformément à l'article 49. Les parties choisissent librement le médiateur ou l'arbitre ; aucun recours préalable n'est obligatoire, sous réserve de la mission de conciliation préalable du médiateur du cinéma prévue à l'article 49. Les organismes consultatifs dissous en application de l'article 50 transmettent leurs archives dans les conditions de l'article R. 20."
   },
   {
    "num": 20,
    "livre": "Livre I — Dispositions générales et principes",
    "titre": "Modalités de liquidation et de transfert des actifs des organismes dissous",
-   "texte": "1. Pour l'application de l'article 53, chaque organisme dissous en application des articles 13, 20 et 33 est liquidé par un liquidateur nommé par arrêté du ministre chargé du budget.\n2. À la clôture de la liquidation, les biens, droits et obligations de l'organisme sont transférés à l'État et inscrits au budget général, sauf cession à titre onéreux et au prix du marché décidée par le liquidateur.\n3. Les contrats en cours sont poursuivis par l'État ou par le cessionnaire, dans les conditions de l'article 52.\n4. Les fonctionnaires sont réaffectés dans les services de l'État avec maintien de leur statut et de leur ancienneté. Les contrats des salariés de droit privé sont transférés à l'État ou au cessionnaire dans les conditions de l'article 56 du code du travail minimal, avec maintien des droits acquis.\n5. Les archives sont versées aux Archives nationales .\n6. Les opérations sont achevées dans le délai de douze mois prévu aux articles 53 et 56."
+   "texte": "1. Pour l'application de l'article 53, chaque organisme dissous en application des articles 13, 20, 33 et 50 est liquidé par un liquidateur nommé par arrêté du ministre chargé du budget.\n2. À la clôture de la liquidation, les biens, droits et obligations de l'organisme sont transférés à l'État et inscrits au budget général, sauf cession à titre onéreux et au prix du marché décidée par le liquidateur.\n3. Les contrats en cours sont poursuivis par l'État ou par le cessionnaire, dans les conditions de l'article 52.\n4. Les fonctionnaires sont réaffectés dans les services de l'État avec maintien de leur statut et de leur ancienneté. Les contrats des salariés de droit privé sont transférés à l'État ou au cessionnaire dans les conditions de l'article 56 du code du travail minimal, avec maintien des droits acquis.\n5. Les archives sont versées aux Archives nationales.\n6. Les opérations sont achevées dans le délai de douze mois prévu aux articles 53 et 56."
   },
   {
    "num": 21,
@@ -513,7 +513,7 @@
    "num": 22,
    "livre": "Livre VI — Dispositions finales",
    "titre": "Entrée en vigueur et dispositions transitoires",
-   "texte": "La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le premier jour du septième mois suivant sa promulgation. La personnalité morale des organismes dissous subsiste pour les seuls besoins de leur liquidation pendant le délai maximal de douze mois prévu à l'article 53. Les inscriptions portées aux registres du cinéma et de l'audiovisuel conservent leurs effets. Les procédures et instances en cours se poursuivent dans les conditions du même article."
+   "texte": "La présente partie réglementaire entre en vigueur à la même date que la partie législative du présent code, soit le premier jour du septième mois suivant sa promulgation. La personnalité morale des organismes dissous subsiste pour les seuls besoins de leur liquidation pendant le délai maximal de douze mois prévu à l'article 53. Les inscriptions portées aux registres du cinéma et de l'audiovisuel conservent leurs effets. Les procédures et instances en cours se poursuivent dans les conditions de l'article 56."
   }
  ]
 }
